@@ -1,12 +1,15 @@
 ---
 import type { Location } from '../lib/data';
-import { getWeather, summaryLine, typeLabel } from '../lib/data';
+import { getWeather, locationRoads, summaryLine, typeLabel } from '../lib/data';
 import UpdatedAt from './UpdatedAt.astro';
+import LevelBadge from './LevelBadge.astro';
 
 interface Props { location: Location }
 const { location: l } = Astro.props;
 const w = getWeather(l.slug);
 const alerts = w?.data.alerts ?? [];
+const roads = locationRoads(l);
+const temp = roads.passes[0]?.airTempF ?? w?.data.nowForecast?.temperature;
 ---
 <li class="status-card rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900" data-slug={l.slug}>
   <div class="flex items-start justify-between gap-3">
@@ -18,9 +21,7 @@ const alerts = w?.data.alerts ?? [];
         {typeLabel[l.type]}{l.resorts.length > 0 && ` · ${l.resorts.join(', ')}`}
       </p>
     </div>
-    {w?.data.nowForecast && (
-      <p class="text-2xl font-bold tabular-nums">{w.data.nowForecast.temperature}°</p>
-    )}
+    {temp != null && <p class="text-2xl font-bold tabular-nums">{temp}°</p>}
   </div>
   <p class="mt-2 text-sm">{summaryLine(w)}</p>
   {alerts.length > 0 && (
@@ -28,6 +29,9 @@ const alerts = w?.data.alerts ?? [];
       {alerts.map((a) => <li class="text-sm font-semibold text-red-700 dark:text-red-300">⚠ {a.event}</li>)}
     </ul>
   )}
-  <p class="mt-2 text-sm text-slate-500">Road status and traction law: coming soon.</p>
+  <p class="mt-2 text-sm flex flex-wrap items-center gap-2">
+    <span class="text-slate-500">Road:</span> <LevelBadge level={roads.level} />
+    {roads.events.length > 0 && <span class="text-slate-600 dark:text-slate-300">{roads.events.length} incident/roadwork nearby</span>}
+  </p>
   {w && <div class="mt-2"><UpdatedAt updatedAt={w.updatedAt} staleAfterMinutes={w.staleAfterMinutes} lastError={w.lastError} /></div>}
 </li>

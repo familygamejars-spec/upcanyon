@@ -4,6 +4,8 @@
 // - retries with backoff on network errors, 429 and 5xx, honouring Retry-After
 // - a timeout on every request
 
+import { redact } from './store.ts';
+
 const CONTACT = process.env.CONTACT_EMAIL || 'contact@example.com';
 export const USER_AGENT = `UpCanyon/0.1 (+https://upcanyon.com; ${CONTACT})`;
 
@@ -31,9 +33,10 @@ export class HttpError extends Error {
   status: number;
   url: string;
   constructor(status: number, url: string, body: string) {
-    super(`HTTP ${status} for ${url}${body ? `: ${body.slice(0, 200)}` : ''}`);
+    // URLs can carry API keys (UDOT uses ?key=), so scrub before the message is stored or logged.
+    super(redact(`HTTP ${status} for ${url}${body ? `: ${body.slice(0, 200)}` : ''}`));
     this.status = status;
-    this.url = url;
+    this.url = redact(url);
   }
 }
 
@@ -77,7 +80,9 @@ async function doFetch(url: string, opts: FetchOptions): Promise<Response> {
       await sleep(2000 * 2 ** attempt);
     }
   }
-  throw lastErr instanceof Error ? lastErr : new Error(String(lastErr));
+  if (lastErr instanceof HttpError) throw lastErr;
+  const msg = lastErr instanceof Error ? lastErr.message : String(lastErr);
+  throw new Error(redact(`${msg} (${new URL(url).host}${new URL(url).pathname})`));
 }
 
 /** Fetch a URL politely. Calls to the same host run one at a time with the host's gap. */

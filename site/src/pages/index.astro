@@ -6,11 +6,11 @@ import { locations } from '../lib/data';
 ---
 <Base
   title="UpCanyon: Live Utah Canyon, Ski and Road Conditions"
-  description="Live conditions for Little Cottonwood, Big Cottonwood, Parleys, Park City, Provo Canyon and Ogden Valley: forecasts, NWS alerts and more, updated automatically."
+  description="Live road status, traction law and weather for Little Cottonwood, Big Cottonwood, Parleys, Park City, Provo Canyon and Ogden Valley, from UDOT and the National Weather Service, updated automatically."
 >
   <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah canyon and ski conditions, live</h1>
   <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
-    Weather, forecasts and alerts for the Wasatch canyons and ski areas, refreshed automatically from official sources.
+    Road status, weather and alerts for the Wasatch canyons and ski areas, refreshed automatically from UDOT and the National Weather Service.
   </p>
 
   <section aria-label="3D Live Map" class="mt-6">
@@ -31,6 +31,6 @@ import { locations } from '../lib/data';
     <ul class="mt-4 grid gap-4 sm:grid-cols-2">
       {locations.map((l) => <StatusCard location={l} />)}
     </ul>
-    <div class="mt-6"><Attribution source="nws" /></div>
+    <div class="mt-6 space-y-1"><Attribution source="udot" /><Attribution source="nws" /></div>
   </section>
 </Base>

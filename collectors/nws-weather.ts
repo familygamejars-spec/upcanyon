@@ -7,7 +7,7 @@
 
 import { readFile } from 'node:fs/promises';
 import { getJson } from './lib/http.ts';
-import { dataPath, readJson, saveFailure, saveGood, writeJson } from './lib/store.ts';
+import { dataPath, flushMeta, readJson, redact, saveFailure, saveGood, writeJson } from './lib/store.ts';
 import type { Alert, ForecastPeriod, Location, Observation, WeatherData } from './lib/types.ts';
 
 const API = 'https://api.weather.gov';
@@ -188,9 +188,9 @@ export async function run(): Promise<CollectorResult> {
       result.ok++;
       console.log(`  ok    ${loc.slug} (${data.alerts.length} alerts, obs: ${data.observation?.stationId ?? 'none'})`);
     } catch (err) {
-      await saveFailure(rel, err);
+      await saveFailure(rel, SOURCE, err, STALE_AFTER_MINUTES);
       result.failed++;
-      const msg = `${loc.slug}: ${err instanceof Error ? err.message : String(err)}`;
+      const msg = redact(`${loc.slug}: ${err instanceof Error ? err.message : String(err)}`);
       result.errors.push(msg);
       console.error(`  FAIL  ${msg}`);
     }
@@ -201,6 +201,7 @@ export async function run(): Promise<CollectorResult> {
 
 if (import.meta.main) {
   const r = await run();
+  await flushMeta();
   console.log(`nws-weather: ${r.ok} ok, ${r.failed} failed`);
   process.exit(r.ok === 0 ? 1 : 0);
 }

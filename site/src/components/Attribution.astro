@@ -1,12 +1,17 @@
 ---
 // Source credit. Every page and map layer that shows a source's data includes this.
-interface Props { source: 'nws'; href?: string }
+interface Props { source: 'nws' | 'udot'; href?: string }
 const { source, href } = Astro.props;
 const sources = {
   nws: {
     name: 'National Weather Service',
     url: 'https://www.weather.gov/',
     note: 'Forecasts, observations and alerts from NOAA’s National Weather Service (api.weather.gov). Public domain.',
+  },
+  udot: {
+    name: 'UDOT Traffic',
+    url: 'https://udottraffic.utah.gov/',
+    note: 'Road conditions, mountain pass readings and traffic events from the Utah Department of Transportation. UDOT can’t guarantee accuracy or timeliness; check conditions yourself before you drive.',
   },
 };
 const s = sources[source];

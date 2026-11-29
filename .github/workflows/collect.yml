@@ -1,10 +1,13 @@
 name: Collect data
 
-# Weather (NWS) every 30 minutes, then deploys to Cloudflare Pages if the data changed. Build step 3 adds UDOT every 10 minutes
-# (switch the cron to every 10 min and run weather only on the :00/:30 slots).
+# Runs every 10 minutes. collectors/run-all.ts decides what's due from data/meta.json:
+#   UDOT road conditions, passes, events, alerts, plows, signs: every run
+#   UDOT cameras + weather stations: hourly
+#   NWS weather: every 30 minutes
+# Then commits /data if anything changed and deploys to Cloudflare Pages.
 on:
   schedule:
-    - cron: '7,37 * * * *' # every 30 min, offset from :00 when GitHub is busiest
+    - cron: '3-59/10 * * * *' # every 10 min, offset from :00 when GitHub is busiest
   workflow_dispatch:
 
 permissions:

@@ -4,6 +4,16 @@ export type LocationType = 'canyon' | 'resort' | 'freeway';
 
 export interface FaqItem { q: string; a: string }
 
+/** Which UDOT data belongs to a location. Names must match UDOT's exactly (see data/locations.json). */
+export interface LocationUdot {
+  /** UDOT road-condition segment names, e.g. "SR-210 Upper Little Cottonwood Canyon" */
+  roads: string[];
+  /** UDOT mountain pass names, e.g. "SR-210 Little Cottonwood Canyon" */
+  passes: string[];
+  /** Show UDOT events within this many km of the location point. */
+  eventRadiusKm: number;
+}
+
 export interface Location {
   slug: string;
   name: string;
@@ -15,9 +25,10 @@ export interface Location {
   resorts: string[];
   intro: string;
   faq: FaqItem[];
+  udot?: LocationUdot;
 }
 
-/** Every generated data file is wrapped in this envelope. */
+/** A generated data file merged with its data/meta.json entry (what the site reads). */
 export interface Stored<T> {
   source: string;
   /** When `data` was last fetched successfully (ISO). */
@@ -93,4 +104,138 @@ export interface WeatherData {
   observation: Observation | null;
   alerts: Alert[];
   forecastPageUrl: string;
+}
+
+// ---------- run metadata ----------
+
+/** data/meta.json: one small file updated every run, so data files only change when their data does. */
+export interface DatasetMeta {
+  source: string;
+  /** Last successful fetch (ISO). */
+  updatedAt: string;
+  /** Last attempt, success or not (ISO). */
+  lastAttemptAt: string;
+  /** Error from the latest attempt, or null. Never contains API keys. */
+  lastError: string | null;
+  /** When the stored data last actually changed (ISO). */
+  changedAt: string;
+  staleAfterMinutes: number;
+}
+export type Meta = Record<string, DatasetMeta>;
+
+// ---------- UDOT (udottraffic.utah.gov) ----------
+
+export type RoadStatusLevel = 'closed' | 'traction' | 'caution' | 'open' | 'unknown';
+
+export interface UdotRoad {
+  id: number;
+  name: string;
+  roadCondition: string;
+  weatherCondition: string;
+  restriction: string;
+  /** Our reading of `restriction` + conditions. See classifyRoad() in collectors/udot.ts. */
+  level: RoadStatusLevel;
+  lastUpdated: string | null;
+}
+
+export interface UdotEvent {
+  id: number;
+  roadway: string;
+  direction: string;
+  type: 'incident' | 'roadwork' | 'other';
+  subType: string;
+  category: string;
+  description: string;
+  location: string;
+  county: string;
+  lanesAffected: string;
+  fullClosure: boolean;
+  severity: string;
+  lat: number;
+  lon: number;
+  reported: string | null;
+  start: string | null;
+  plannedEnd: string | null;
+}
+
+export interface UdotAlert {
+  id: number;
+  message: string;
+  notes: string | null;
+  start: string | null;
+  end: string | null;
+  lastUpdated: string | null;
+  regions: string[];
+  highImportance: boolean;
+}
+
+export interface UdotPass {
+  id: number;
+  name: string;
+  roadway: string;
+  lat: number;
+  lon: number;
+  maxElevationFt: number | null;
+  stationName: string;
+  airTempF: number | null;
+  surfaceTempF: number | null;
+  surfaceStatus: string;
+  windDirection: string;
+  windMph: number | null;
+  gustMph: number | null;
+  visibilityMi: number | null;
+  forecasts: string;
+  cameraIds: number[];
+}
+
+export interface UdotPlow {
+  id: number;
+  name: string;
+  bearing: string;
+  lat: number;
+  lon: number;
+  lastUpdated: string | null;
+}
+
+/** data/udot/plow-history.json: last 60 minutes of plow positions. */
+export interface PlowTrack {
+  id: number;
+  /** [lat, lon, iso time], oldest first */
+  points: [number, number, string][];
+}
+
+export interface UdotCamera {
+  id: number;
+  roadway: string;
+  direction: string;
+  location: string;
+  lat: number;
+  lon: number;
+  /** UDOT camera page/image links. Shown as link cards only: see SOURCES.md. */
+  views: { id: number; url: string; status: string }[];
+}
+
+export interface UdotSign {
+  id: string;
+  name: string;
+  roadway: string;
+  direction: string;
+  lat: number;
+  lon: number;
+  messages: string[];
+}
+
+export interface UdotStation {
+  id: number;
+  name: string;
+  lat: number;
+  lon: number;
+  airTempF: number | null;
+  surfaceTempF: number | null;
+  surfaceStatus: string | null;
+  humidity: number | null;
+  windMph: number | null;
+  gustMph: number | null;
+  windDirection: string | null;
+  lastUpdated: string | null;
 }

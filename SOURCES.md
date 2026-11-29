@@ -8,7 +8,8 @@ our use, list it under "Skipped" with the reason and don't use it.
 
 ### National Weather Service API (api.weather.gov)
 - **Used for:** 7-day forecast, hourly forecast, nearest station observation, active alerts.
-- **Collector:** `collectors/nws-weather.ts`, every 30 minutes (GitHub Actions `collect.yml`).
+- **Collector:** `collectors/nws-weather.ts`, every 30 minutes (GitHub Actions `collect.yml` runs every
+  10 minutes and `collectors/run-all.ts` skips weather until it's due).
 - **Key:** none. NWS requires an identifying `User-Agent` with contact info. We send
   `UpCanyon/0.1 (+https://upcanyon.com; $CONTACT_EMAIL)`.
 - **Terms:** NWS data is a US government work and in the public domain. NWS asks for
@@ -21,11 +22,49 @@ our use, list it under "Skipped" with the reason and don't use it.
   "conditions here" if it's within 10 km and 400 m of elevation of the location. Otherwise the
   page shows the NWS hourly forecast for that exact point, labelled "Estimated".
 
+### UDOT Traffic API (udottraffic.utah.gov)
+- **Used for:** road conditions per segment, mountain pass station readings, traffic events
+  (crashes, closures, roadwork), alerts, snow plow positions, overhead sign messages, traffic
+  cameras, road weather stations.
+- **Collector:** `collectors/udot.ts`. Every 10 minutes: road conditions, passes, events, alerts,
+  plows, signs (6 calls). Hourly: cameras, weather stations (+2 calls).
+- **Key:** free developer key (`UDOT_API_KEY`), requested 2026-11-29 from a UDOT Traffic account
+  named "UpCanyon" (familygamejars+upcanyon@gmail.com). Docs: https://udottraffic.utah.gov/developers/doc
+- **Rate limit:** UDOT: "Throttling is enabled. Ten calls every 60 seconds." We space calls to this
+  host 7 seconds apart (`collectors/lib/http.ts`), so at most ~8.5 calls a minute, and each endpoint
+  returns the whole state in one call. A full run takes under a minute.
+- **Terms:** UDOT's disclaimer (https://udottraffic.utah.gov/about/disclaimer, read 2026-11-29) says
+  traveler information is a public service, published automatically, accuracy and timeliness not
+  guaranteed, the site is monitored Mon–Fri 7 am–6 pm, and users rely on it at their own risk. No
+  separate API terms of use were published on the developer page. robots.txt disallows `/my511/`,
+  `/map/map*/`, `/list/getdata/` and `/eventdetails/`; we use none of those (API only, no scraping).
+- **Camera images (hard rule 8):** nothing on the developer page, disclaimer or FAQ grants permission
+  to show UDOT camera images on another site. Until UDOT confirms in writing, cameras are shown as
+  **link cards** to UDOT Traffic, never as images. Owner: email UDOT Traffic (udottraffic.utah.gov →
+  Contact Us) to ask whether camera images may be embedded with credit, and record the answer here.
+- **Credit:** "Source: UDOT Traffic" with a link and UDOT's accuracy disclaimer, on every page and
+  section that shows UDOT data.
+- **What we store** (`data/udot/`): trimmed fields only. Times are converted from Unix to ISO.
+  Overhead signs that only show travel times, a speed limit or NO_MESSAGE are dropped (they change
+  every few minutes and say nothing about conditions). UDOT's per-item `LastUpdated` is not stored
+  for events and signs because it ticks every minute even when nothing changed.
+- **Things the owner should verify during the first storms** (`classifyRoad()` in `collectors/udot.ts`):
+  - On 2026-11-29 every segment's `Restriction` was `"none"`, so we haven't seen the real wording UDOT
+    uses for the traction law, chain restrictions or closures. We guess: text containing "clos" =
+    closed; "traction", "chain", "4WD/AWD", "snow tire" = traction law; anything else = caution.
+    Check a few pages against UDOT Traffic when the traction law is on.
+  - Road conditions seen so far: Dry, wet, patchy snow. Anything with snow/ice/slush is shown as
+    "Use caution".
+  - A full-closure *incident* within a location's radius marks the whole location Closed.
+  - Pass station readings are only shown if UDOT's weather-station feed says the station reported in
+    the last 3 hours (one station, "Alta – Base", was last updated in January 2026).
+  - UDOT's Cottonwood Canyons accounts and the Little Cottonwood "interlodge" status are not in the
+    API; the pages link to UDOT Traffic instead.
+
 ## Planned (not used yet)
 
 | Source | Build step | Notes to check before use |
 |---|---|---|
-| UDOT Traffic API (udottraffic.utah.gov/developers/doc) | 3 | Free key (`UDOT_API_KEY`). Limit 10 calls / 60 s; we will use ≤ 1 call / 7 s. Camera image terms to be recorded here. |
 | NOAA nowCOAST (radar, satellite, lightning) | 4, 7 | Public domain; check service usage notes. |
 | NOAA GFS (wind) | 7 | Public domain. |
 | WFIGS / NIFC (fire perimeters) | 7 | Check terms. |

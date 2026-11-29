@@ -1,0 +1,19 @@
+---
+import { levelInfo } from '../lib/data';
+import type { RoadStatusLevel } from '../lib/data';
+interface Props { level: RoadStatusLevel; size?: 'sm' | 'lg'; short?: boolean }
+const { level, size = 'sm', short = false } = Astro.props;
+const info = levelInfo[level];
+const tones = {
+  red: 'bg-red-600 text-white',
+  amber: 'bg-amber-500 text-slate-950',
+  yellow: 'bg-yellow-200 text-yellow-950 dark:bg-yellow-300',
+  green: 'bg-emerald-600 text-white',
+  gray: 'bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-100',
+};
+---
+<span data-level={level}
+      class:list={['road-level inline-flex items-center gap-1.5 rounded-full font-semibold whitespace-nowrap', tones[info.tone], size === 'lg' ? 'px-3 py-1 text-sm' : 'px-2 py-0.5 text-xs']}>
+  <span aria-hidden="true" class="h-2 w-2 rounded-full bg-current opacity-70"></span>
+  {short ? info.short : info.label}
+</span>

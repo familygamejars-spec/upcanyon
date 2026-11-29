@@ -65,5 +65,18 @@ const path = Astro.url.pathname.replace(/\/$/, '');
         <p>&copy; {new Date().getFullYear()} UpCanyon</p>
       </div>
     </footer>
+    <script>
+      // Turn <time data-ago> into "12 min ago" in the visitor's browser (the page itself is built ahead of time).
+      function ago() {
+        document.querySelectorAll<HTMLTimeElement>('time[data-ago]').forEach((t) => {
+          const m = Math.max(0, Math.round((Date.now() - Date.parse(t.dateTime)) / 60000));
+          const text = m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 2880 ? `${Math.round(m / 60)} hr ago` : `${Math.round(m / 1440)} days ago`;
+          if (!t.title) t.title = t.textContent ?? '';
+          t.textContent = text;
+        });
+      }
+      ago();
+      setInterval(ago, 60000);
+    </script>
   </body>
 </html>

@@ -18,6 +18,15 @@ for (const loc of locations) {
     await expect(attribution).toBeVisible();
     await expect(attribution).toContainText('National Weather Service');
 
+    // UDOT road status card: overall level, its own "Updated" time and UDOT attribution.
+    const road = page.locator('#road-status');
+    await expect(road).toBeVisible();
+    await expect(road.locator('.road-level').first()).toHaveAttribute('data-level', /^(closed|traction|caution|open|unknown)$/);
+    await expect(road.locator('.updated')).toContainText('Updated');
+    await expect(road.locator('.attribution[data-source="udot"]')).toContainText('UDOT Traffic');
+    const segments = await road.locator('.road-segment').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.name));
+    expect(segments).toEqual(loc.udot?.roads ?? []);
+
     // Never publish an empty page: the intro and a forecast are always there.
     await expect(page.getByText(loc.intro)).toBeVisible();
     await expect(page.getByRole('heading', { name: '7-day forecast' })).toBeVisible();

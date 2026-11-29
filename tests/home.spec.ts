@@ -10,8 +10,10 @@ test('home page shows a status card for every location', async ({ page }) => {
     const card = page.locator(`.status-card[data-slug="${loc.slug}"]`);
     await expect(card).toBeVisible();
     await expect(card.getByRole('link', { name: loc.name })).toHaveAttribute('href', `/${loc.slug}/`);
+    await expect(card.locator('.road-level')).toHaveCount(1);
   }
   await expect(page.locator('.attribution[data-source="nws"]')).toBeVisible();
+  await expect(page.locator('.attribution[data-source="udot"]')).toBeVisible();
 });
 
 test('no console errors on the home page', async ({ page }) => {

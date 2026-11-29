@@ -14,11 +14,13 @@ The full spec is in [CLAUDE.md](CLAUDE.md). Data sources and their terms are in 
 | `collectors/` | Node + TypeScript scripts that fetch data. Node 24+ runs the `.ts` files directly, so there's no build step. |
 | `collectors/lib/http.ts` | Polite fetch: per-host rate limit, retries with backoff, User-Agent with contact email. |
 | `collectors/lib/store.ts` | Writes `/data` atomically and keeps the last good copy if a run fails. |
-| `collectors/nws-weather.ts` | NWS forecasts, observations and alerts → `data/weather/<slug>.json`. |
-| `collectors/run-all.ts` | Runs every collector; fails only if all of them fail. |
+| `collectors/nws-weather.ts` | NWS forecasts, observations and alerts → `data/weather/<slug>.json`. Every 30 min. |
+| `collectors/udot.ts` | UDOT roads, passes, events, alerts, plows (+ 60-min history), signs every 10 min; cameras and weather stations hourly → `data/udot/`. |
+| `collectors/run-all.ts` | Runs whichever collectors are due; fails only if all of them fail. `--force` runs everything. |
+| `data/meta.json` | When each data file was last fetched / last changed, and any error. The only file that changes every run. |
 | `data/locations.json` | Hand-edited list of locations. Add an entry to get a new page. |
 | `tests/` | Playwright tests. Screenshots are saved to `tests/screenshots/` (not committed). |
-| `.github/workflows/collect.yml` | Runs the collectors every 30 minutes, commits `/data` if it changed, and deploys. |
+| `.github/workflows/collect.yml` | Runs every 10 minutes: collects what's due, commits `/data` if it changed, and deploys. |
 | `.github/workflows/deploy.yml` | Builds and uploads the site to Cloudflare Pages on every push to `main`. |
 | `.github/workflows/test.yml` | On every push, builds the site and runs the tests; opens an issue if they fail. |
 
@@ -28,8 +30,9 @@ You need Node 24 or newer (`.nvmrc` says 26).
 
 ```sh
 npm install
-cp .env.example .env          # then set CONTACT_EMAIL
-npm run collect               # fetch fresh data into /data
+cp .env.example .env          # then set CONTACT_EMAIL and UDOT_API_KEY
+npm run collect               # fetch whatever is due into /data
+npm run collect -- --force    # fetch everything now
 npm run dev                   # http://localhost:4321, live reload
 ```
 
@@ -48,6 +51,15 @@ npm run deploy                # upload site/dist to Cloudflare (needs CLOUDFLARE
 Open `data/locations.json` and change the `intro` text, or add a location with a new
 `slug`. The `lat`/`lon` is the spot the forecast is for, so put it where people actually
 go (near the resorts, or the summit for a pass). Run `npm run collect` and the new page appears.
+
+Each location also has a `udot` block:
+- `roads`: UDOT road-condition segment names, exactly as UDOT spells them
+  (e.g. `"SR-210 Upper Little Cottonwood Canyon"`).
+- `passes`: UDOT mountain pass names, for the road weather station readings.
+- `eventRadiusKm`: how far from `lat`/`lon` to list UDOT incidents and roadwork.
+
+If UDOT renames a segment, the collector prints a `WARN` line naming the location, and the page
+shows "No report" for that road until you fix the name.
 
 ## Set up Cloudflare Pages (one time, about 5 minutes)
 
@@ -102,7 +114,7 @@ add `SITE_URL` = `https://upcanyon.com` and run **Deploy** again.
 ### Limits
 
 - GitHub Actions minutes are unlimited because the repo is public. A private repo would get
-  only 2,000 minutes a month, which the 10-minute UDOT schedule in build step 3 would use up.
+  only 2,000 minutes a month, which the 10-minute schedule (about 4,300 runs a month) would use up.
 - Cloudflare Pages direct uploads: no monthly build cap on the free plan, and up to 20,000 files per deploy.
 
 ## Move to a new server
