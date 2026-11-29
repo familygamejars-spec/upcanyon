@@ -1,0 +1,45 @@
+import { expect, test } from '@playwright/test';
+import { locations } from './helpers.ts';
+
+for (const loc of locations) {
+  test(`location page renders: ${loc.slug}`, async ({ page }) => {
+    const res = await page.goto(`/${loc.slug}/`);
+    expect(res?.status()).toBe(200);
+
+    await expect(page).toHaveTitle(`${loc.name} Conditions Today | UpCanyon`);
+    const h1 = page.locator('h1');
+    await expect(h1).toHaveCount(1);
+    await expect(h1).toContainText(loc.name);
+
+    await expect(page.locator('.updated').first()).toContainText('Updated');
+    await expect(page.locator('.updated time').first()).toHaveAttribute('datetime', /\d{4}-\d{2}-\d{2}T/);
+
+    const attribution = page.locator('.attribution[data-source="nws"]');
+    await expect(attribution).toBeVisible();
+    await expect(attribution).toContainText('National Weather Service');
+
+    // Never publish an empty page: the intro and a forecast are always there.
+    await expect(page.getByText(loc.intro)).toBeVisible();
+    await expect(page.getByRole('heading', { name: '7-day forecast' })).toBeVisible();
+  });
+}
+
+test('no broken internal links', async ({ page, request }, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop', 'links are the same on every viewport');
+  const pages = ['/', ...locations.map((l) => `/${l.slug}/`)];
+  const links = new Set<string>();
+  for (const p of pages) {
+    await page.goto(p);
+    const hrefs = await page.locator('a[href]').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
+    for (const h of hrefs) {
+      const u = new URL(h);
+      if (u.origin === new URL(page.url()).origin) links.add(u.pathname);
+    }
+  }
+  const broken: string[] = [];
+  for (const path of links) {
+    const res = await request.get(path);
+    if (res.status() !== 200) broken.push(`${path} -> ${res.status()}`);
+  }
+  expect(broken, `broken links: ${broken.join(', ')}`).toEqual([]);
+});

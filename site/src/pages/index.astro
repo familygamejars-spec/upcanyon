@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import StatusCard from '../components/StatusCard.astro';
+import Attribution from '../components/Attribution.astro';
+import { locations } from '../lib/data';
+---
+<Base
+  title="UpCanyon: Live Utah Canyon, Ski and Road Conditions"
+  description="Live conditions for Little Cottonwood, Big Cottonwood, Parleys, Park City, Provo Canyon and Ogden Valley: forecasts, NWS alerts and more, updated automatically."
+>
+  <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah canyon and ski conditions, live</h1>
+  <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
+    Weather, forecasts and alerts for the Wasatch canyons and ski areas, refreshed automatically from official sources.
+  </p>
+
+  <section aria-label="3D Live Map" class="mt-6">
+    <div id="map-placeholder"
+         class="relative flex h-64 sm:h-96 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br from-brand-900 via-brand-700 to-brand-500 text-center text-white">
+      <svg aria-hidden="true" viewBox="0 0 400 120" preserveAspectRatio="none" class="absolute inset-x-0 bottom-0 h-1/2 w-full opacity-30">
+        <path d="M0 120 L60 50 L95 85 L150 20 L200 75 L250 35 L300 80 L350 40 L400 90 L400 120 Z" fill="#fff"/>
+      </svg>
+      <div class="relative px-6">
+        <p class="text-xl font-semibold">3D Live Map</p>
+        <p class="mt-1 text-sm text-brand-100">Coming soon: canyons, radar, plows, cams and incidents on one map.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mt-8" aria-labelledby="summary-heading">
+    <h2 id="summary-heading" class="text-xl font-bold">Conditions right now</h2>
+    <ul class="mt-4 grid gap-4 sm:grid-cols-2">
+      {locations.map((l) => <StatusCard location={l} />)}
+    </ul>
+    <div class="mt-6"><Attribution source="nws" /></div>
+  </section>
+</Base>

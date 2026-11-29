@@ -1,0 +1,31 @@
+{
+  "name": "upcanyon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "UpCanyon: live Utah canyon, ski and freeway conditions.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "collect": "node --env-file-if-exists=.env collectors/run-all.ts",
+    "collect:weather": "node --env-file-if-exists=.env collectors/nws-weather.ts",
+    "dev": "astro dev --root site",
+    "build": "astro build --root site",
+    "preview": "astro preview --root site --port 4321 --ignore-lock",
+    "check": "tsc --noEmit -p collectors",
+    "test": "playwright test",
+    "deploy": "wrangler pages project create upcanyon --production-branch=main >/dev/null 2>&1 || true; wrangler pages deploy site/dist --project-name=upcanyon --branch=main --commit-dirty=true"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.169.1"
+  }
+}

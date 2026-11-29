@@ -1,0 +1,17 @@
+---
+// Source credit. Every page and map layer that shows a source's data includes this.
+interface Props { source: 'nws'; href?: string }
+const { source, href } = Astro.props;
+const sources = {
+  nws: {
+    name: 'National Weather Service',
+    url: 'https://www.weather.gov/',
+    note: 'Forecasts, observations and alerts from NOAA’s National Weather Service (api.weather.gov). Public domain.',
+  },
+};
+const s = sources[source];
+---
+<p class="attribution text-xs text-slate-500 dark:text-slate-400" data-source={source}>
+  Source: <a class="underline hover:text-brand-600" href={href ?? s.url} rel="noopener" target="_blank">{s.name}</a>.{' '}
+  {s.note}
+</p>

@@ -1,0 +1,77 @@
+{
+  "_note": "Hand-edited. Add an entry here to get a new page; no code change needed. type: canyon | resort | freeway. lat/lon is the point used for the weather forecast (pick the spot drivers and skiers care about, usually near the top of the canyon). routes are UDOT route names, used from build step 3. faq is filled in build step 8.",
+  "locations": [
+    {
+      "slug": "little-cottonwood-canyon",
+      "name": "Little Cottonwood Canyon",
+      "shortName": "Little Cottonwood",
+      "type": "canyon",
+      "lat": 40.5812,
+      "lon": -111.6560,
+      "routes": ["SR-210"],
+      "resorts": ["Alta", "Snowbird"],
+      "intro": "Little Cottonwood Canyon (SR-210) climbs from Sandy to Snowbird and Alta. It is one of the most avalanche-prone highways in the country, so it can close for avalanche control after big storms, and the traction law is often in effect from October through April.",
+      "faq": []
+    },
+    {
+      "slug": "big-cottonwood-canyon",
+      "name": "Big Cottonwood Canyon",
+      "shortName": "Big Cottonwood",
+      "type": "canyon",
+      "lat": 40.6060,
+      "lon": -111.5870,
+      "routes": ["SR-190"],
+      "resorts": ["Solitude", "Brighton"],
+      "intro": "Big Cottonwood Canyon (SR-190) runs from Cottonwood Heights up to Solitude and Brighton. The road is long and winding, and the traction law and storm closures here are common in winter.",
+      "faq": []
+    },
+    {
+      "slug": "parleys-canyon",
+      "name": "Parleys Canyon (I-80 to Park City)",
+      "shortName": "Parleys / I-80",
+      "type": "canyon",
+      "lat": 40.7590,
+      "lon": -111.6230,
+      "routes": ["I-80"],
+      "resorts": [],
+      "intro": "Parleys Canyon carries I-80 from Salt Lake City over Parleys Summit to Park City. It is the main route to Park City and Summit County, and snow at the summit can slow traffic well before the valley sees any.",
+      "faq": []
+    },
+    {
+      "slug": "park-city",
+      "name": "Park City",
+      "shortName": "Park City",
+      "type": "resort",
+      "lat": 40.6460,
+      "lon": -111.4980,
+      "routes": ["SR-224", "SR-248", "US-40"],
+      "resorts": ["Park City Mountain", "Deer Valley"],
+      "intro": "Park City is home to Park City Mountain and Deer Valley. Most visitors arrive over Parleys Canyon on I-80, then take SR-224 into town.",
+      "faq": []
+    },
+    {
+      "slug": "provo-canyon",
+      "name": "Provo Canyon (Sundance)",
+      "shortName": "Provo Canyon",
+      "type": "canyon",
+      "lat": 40.3920,
+      "lon": -111.5870,
+      "routes": ["US-189", "SR-92"],
+      "resorts": ["Sundance"],
+      "intro": "Provo Canyon (US-189) links Orem and Provo with Heber Valley. Sundance sits up SR-92 off the canyon road, and conditions near the resort can be very different from the canyon floor.",
+      "faq": []
+    },
+    {
+      "slug": "ogden-valley",
+      "name": "Ogden Valley",
+      "shortName": "Ogden Valley",
+      "type": "resort",
+      "lat": 41.3010,
+      "lon": -111.8280,
+      "routes": ["SR-39", "SR-158", "SR-167", "SR-226"],
+      "resorts": ["Snowbasin", "Powder Mountain", "Nordic Valley"],
+      "intro": "Ogden Valley, around Eden and Huntsville, is the gateway to Snowbasin, Powder Mountain and Nordic Valley. Ogden Canyon (SR-39) and Trappers Loop (SR-167) are the main ways in, and the road up to Powder Mountain is steep.",
+      "faq": []
+    }
+  ]
+}

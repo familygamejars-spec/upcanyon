@@ -1,0 +1,112 @@
+# UpCanyon
+
+Live Utah canyon, ski and freeway conditions. A static site with no server: GitHub
+Actions runs the data collectors on a schedule, commits the JSON to `/data`, builds the
+site and uploads it to Cloudflare Pages.
+
+The full spec is in [CLAUDE.md](CLAUDE.md). Data sources and their terms are in [SOURCES.md](SOURCES.md).
+
+## What's in the repo
+
+| Path | What |
+|---|---|
+| `site/` | Astro (static) + TypeScript + Tailwind. One page per location from `data/locations.json`. |
+| `collectors/` | Node + TypeScript scripts that fetch data. Node 24+ runs the `.ts` files directly, so there's no build step. |
+| `collectors/lib/http.ts` | Polite fetch: per-host rate limit, retries with backoff, User-Agent with contact email. |
+| `collectors/lib/store.ts` | Writes `/data` atomically and keeps the last good copy if a run fails. |
+| `collectors/nws-weather.ts` | NWS forecasts, observations and alerts → `data/weather/<slug>.json`. |
+| `collectors/run-all.ts` | Runs every collector; fails only if all of them fail. |
+| `data/locations.json` | Hand-edited list of locations. Add an entry to get a new page. |
+| `tests/` | Playwright tests. Screenshots are saved to `tests/screenshots/` (not committed). |
+| `.github/workflows/collect.yml` | Runs the collectors every 30 minutes, commits `/data` if it changed, and deploys. |
+| `.github/workflows/deploy.yml` | Builds and uploads the site to Cloudflare Pages on every push to `main`. |
+| `.github/workflows/test.yml` | On every push, builds the site and runs the tests; opens an issue if they fail. |
+
+## Run it on your computer
+
+You need Node 24 or newer (`.nvmrc` says 26).
+
+```sh
+npm install
+cp .env.example .env          # then set CONTACT_EMAIL
+npm run collect               # fetch fresh data into /data
+npm run dev                   # http://localhost:4321, live reload
+```
+
+Other commands:
+
+```sh
+npm run build                 # static site → site/dist
+npm run preview               # serve site/dist on http://localhost:4321
+npx playwright install chromium   # once
+npm test                      # build, serve and run all Playwright tests
+npm run deploy                # upload site/dist to Cloudflare (needs CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID)
+```
+
+## Edit the locations
+
+Open `data/locations.json` and change the `intro` text, or add a location with a new
+`slug`. The `lat`/`lon` is the spot the forecast is for, so put it where people actually
+go (near the resorts, or the summit for a pass). Run `npm run collect` and the new page appears.
+
+## Set up Cloudflare Pages (one time, about 5 minutes)
+
+The site is deployed from GitHub Actions with Cloudflare's `wrangler` tool (a "direct
+upload"), not by connecting the repo in Cloudflare. That's because the free Pages plan allows
+500 Git builds a month, and refreshing data every 30 minutes would need about 1,440.
+Direct uploads don't count toward that limit.
+
+- `deploy.yml` deploys on every push to `main`.
+- `collect.yml` deploys after each data refresh that changed something.
+- The first deploy creates the Pages project `upcanyon` → https://upcanyon.pages.dev
+
+Don't also connect the repo under "Connect to Git" in Cloudflare, or you'll use up the build quota.
+
+### 1. Make a Cloudflare API token
+
+1. Sign in at https://dash.cloudflare.com (familygamejars@gmail.com).
+2. Top right: profile icon → **My Profile** → **API Tokens** → **Create Token**.
+3. Next to **Create Custom Token**, click **Get started**.
+4. Name it `upcanyon-deploy`. Under **Permissions**, choose **Account** → **Cloudflare Pages** → **Edit**.
+5. **Continue to summary** → **Create Token**, then copy the token. Cloudflare shows it only once.
+
+### 2. Find your account ID
+
+On the Cloudflare dashboard home, click your account. The long string of letters and numbers in the
+browser address bar (`dash.cloudflare.com/<this part>/...`) is the account ID. It's also on
+**Workers & Pages** in the right-hand column, labelled **Account ID**.
+
+### 3. Add the secrets in GitHub
+
+Go to https://github.com/familygamejars-spec/upcanyon/settings/secrets/actions and click
+**New repository secret** three times:
+
+| Name | Value |
+|---|---|
+| `CLOUDFLARE_API_TOKEN` | the token from step 1 |
+| `CLOUDFLARE_ACCOUNT_ID` | the ID from step 2 |
+| `CONTACT_EMAIL` | an email NWS and UDOT can contact you on about the collector. It goes only in the request header to those APIs, never on the site. |
+
+### 4. Run it once
+
+At https://github.com/familygamejars-spec/upcanyon/actions click **Deploy** → **Run workflow**.
+After about a minute the site is live at https://upcanyon.pages.dev. **Collect data** then runs by
+itself every 30 minutes (GitHub sometimes starts scheduled runs a few minutes late, which is normal).
+
+### Later: your own domain
+
+When you buy `upcanyon.com`: in Cloudflare open **Workers & Pages** → `upcanyon` → **Custom domains**
+and follow the steps. Then in GitHub, under **Settings → Secrets and variables → Actions → Variables**,
+add `SITE_URL` = `https://upcanyon.com` and run **Deploy** again.
+
+### Limits
+
+- GitHub Actions minutes are unlimited because the repo is public. A private repo would get
+  only 2,000 minutes a month, which the 10-minute UDOT schedule in build step 3 would use up.
+- Cloudflare Pages direct uploads: no monthly build cap on the free plan, and up to 20,000 files per deploy.
+
+## Move to a new server
+
+Docker and `docker-compose.yml` come in build step 8. The collectors already only need
+Node and the variables in `.env`, and write to `/data` (override with `DATA_DIR`), so they
+run the same from GitHub Actions, a laptop or a container.

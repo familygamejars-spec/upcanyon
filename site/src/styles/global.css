@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --color-brand-50: #eff8ff;
+  --color-brand-100: #dbeefe;
+  --color-brand-500: #2b7fd4;
+  --color-brand-600: #1f66b3;
+  --color-brand-700: #1b528f;
+  --color-brand-900: #10233d;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--color-slate-50); color: var(--color-slate-900); }
+@media (prefers-color-scheme: dark) {
+  body { background: var(--color-slate-950); color: var(--color-slate-100); }
+}
