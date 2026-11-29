@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-11-29T06:31:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-29T07:00:00-07:00",
+      "startTime": "2026-11-29T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "5 mph",
-      "windDirection": "SSE",
+      "windSpeed": "6 mph",
+      "windDirection": "S",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-29T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-29T08:00:00-07:00",
@@ -172,6 +159,19 @@
         "startTime": "2026-11-29T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "12 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-29T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "12 mph",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,50?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 19.5,
-      "elevationM": 1705.9656,
-      "timestamp": "2026-11-29T13:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 20,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 95,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.646&lon=-111.498"
   }
