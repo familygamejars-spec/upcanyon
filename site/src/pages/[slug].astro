@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import UpdatedAt from '../components/UpdatedAt.astro';
 import Attribution from '../components/Attribution.astro';
 import RoadStatus from '../components/RoadStatus.astro';
+import Cams from '../components/Cams.astro';
+import Videos from '../components/Videos.astro';
 import { formatTime, getWeather, levelInfo, locationRoads, locations, summaryLine, typeLabel } from '../lib/data';
 import type { Location } from '../lib/data';
 
@@ -78,6 +80,9 @@ const severityClass: Record<string, string> = {
       </section>
 
       <div class="mt-6"><RoadStatus location={l} /></div>
+
+      <Cams location={l} />
+      <Videos location={l} />
 
       <section class="mt-6 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" aria-labelledby="now-h">
         <h2 id="now-h" class="font-bold text-lg">Right now</h2>

@@ -67,6 +67,22 @@ our use, list it under "Skipped" with the reason and don't use it.
   - UDOT's Cottonwood Canyons accounts and the Little Cottonwood "interlodge" status are not in the
     API; the pages link to UDOT Traffic instead.
 
+### Resort webcams (data/webcams.json)
+- **Used for:** "Resort cams" cards on location pages (lift lines, snow stakes, base areas, parking).
+- **Permission (hard rule 8):** every resort cam starts as `link-only`: a card that links to the
+  resort's own official cam page. We don't copy, frame or embed resort images. To show one on our
+  page, the owner asks the resort; if they agree, set `permission: "allowed"` and record who agreed and
+  when in `permissionNote`.
+- **Official pages linked (checked 2026-11-29):** Snowbird, Alta, Brighton, Solitude, Park City
+  Mountain, Deer Valley, Sundance, Snowbasin, Powder Mountain.
+- **Missing:** Nordic Valley (its site returned "Database Error" on 2026-11-29; add it when it's back).
+- **YouTube:** no current official YouTube live streams were found for these resorts. If a resort runs
+  one with embedding turned on, add it as `kind: "youtube"`; it plays click-to-load from
+  youtube-nocookie.com, so nothing loads from YouTube until a visitor presses play.
+
+### Owner videos (locations.json `videos`)
+- The owner's own GoPro videos, uploaded to YouTube. Same click-to-load, no-cookie player.
+
 ## Planned (not used yet)
 
 | Source | Build step | Notes to check before use |
@@ -77,7 +93,6 @@ our use, list it under "Skipped" with the reason and don't use it.
 | USGS earthquakes | 7 | Public domain. |
 | TomTom traffic flow | 7 | Optional `TOMTOM_API_KEY`; check terms for display and attribution. |
 | Utah Avalanche Center | later | Check terms first; always link back. |
-| Resort/trail webcams | 6 | Only with owner permission (`data/webcams.json`). |
 
 ## Skipped
 

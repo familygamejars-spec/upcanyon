@@ -1,0 +1,46 @@
+---
+// The owner's own videos for a location (GoPro runs etc.), hosted on YouTube.
+// Click-to-play: nothing loads from YouTube until the visitor presses play (no tracking, hard rule 7),
+// then it uses youtube-nocookie.com.
+import { formatTime, youtubeId } from '../lib/data';
+import type { Location } from '../lib/data';
+
+interface Props { location: Location }
+const { location: l } = Astro.props;
+const videos = (l.videos ?? []).map((v) => ({ ...v, id: youtubeId(v.youtube) })).filter((v) => v.id);
+---
+{videos.length > 0 && (
+  <section id="videos" class="mt-6" aria-labelledby="videos-h">
+    <h2 id="videos-h" class="font-bold text-lg">See it before you go</h2>
+    <ul class="mt-3 grid gap-4 md:grid-cols-2">
+      {videos.map((v) => (
+        <li class="video rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900">
+          <button type="button" data-yt={v.id} aria-label={`Play video: ${v.title}`}
+                  class="yt-facade flex aspect-video w-full flex-col items-center justify-center gap-2 rounded-lg bg-gradient-to-br from-brand-900 to-brand-600 text-white">
+            <span aria-hidden="true" class="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-2xl text-brand-900">▶</span>
+            <span class="px-4 text-center text-sm font-medium">{v.title}</span>
+          </button>
+          <p class="mt-2 font-medium">{v.title}</p>
+          {v.description && <p class="text-sm text-slate-600 dark:text-slate-300">{v.description}</p>}
+          {v.recordedOn && <p class="text-xs text-slate-500">Filmed {formatTime(`${v.recordedOn}T12:00:00Z`, { hour: undefined, minute: undefined, timeZoneName: undefined, year: 'numeric' })}</p>}
+        </li>
+      ))}
+    </ul>
+    <p class="mt-2 text-xs text-slate-500">Videos play from YouTube when you press play.</p>
+  </section>
+)}
+
+<script>
+  // Swap a click-to-play button for the YouTube (no-cookie) player.
+  document.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('button.yt-facade');
+    if (!btn) return;
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1&rel=0`;
+    iframe.title = btn.getAttribute('aria-label') ?? 'YouTube video';
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.className = btn.className.replace('yt-facade', '');
+    iframe.setAttribute('allowfullscreen', '');
+    btn.replaceWith(iframe);
+  });
+</script>

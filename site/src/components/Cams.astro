@@ -1,0 +1,95 @@
+---
+// Cameras for one location: nearest UDOT road cams (live still images, allowed per owner,
+// loaded straight from UDOT and never stored) + resort/trail cams from data/webcams.json
+// (images only when permission = allowed; otherwise a link card).
+import Attribution from './Attribution.astro';
+import { locationWebcams, nearbyUdotCams, youtubeId } from '../lib/data';
+import type { Location } from '../lib/data';
+
+interface Props { location: Location }
+const { location: l } = Astro.props;
+const udotCams = nearbyUdotCams(l);
+const resortCams = locationWebcams(l);
+const label = (s: string) => s.replace(/,\s*[A-Z]{2,3}$/, '');
+---
+{(udotCams.length > 0 || resortCams.length > 0) && (
+  <section id="cams" class="cams mt-6" aria-labelledby="cams-h">
+    <h2 id="cams-h" class="font-bold text-lg">Cams</h2>
+
+    {udotCams.length > 0 && (
+      <>
+        <h3 class="mt-3 font-semibold text-sm">Road cams</h3>
+        <ul class="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {udotCams.map((c) => (
+            <li class="udot-cam overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-cam-id={c.id}>
+              <a href="https://udottraffic.utah.gov/" rel="noopener" target="_blank" class="block aspect-video bg-slate-200 dark:bg-slate-800">
+                <img src={c.imageUrl} data-live-src={c.imageUrl} alt={`UDOT camera: ${label(c.location)}`}
+                     loading="lazy" decoding="async" width="640" height="360"
+                     class="h-full w-full object-cover" />
+              </a>
+              <div class="p-2 text-xs">
+                <p class="font-medium text-sm leading-snug">{label(c.location)}</p>
+                <p class="text-slate-500 mt-0.5">{c.direction && c.direction !== 'None' ? `${c.direction} · ` : ''}UDOT Traffic · <span data-cam-time>live image</span></p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div class="mt-2"><Attribution source="udot" /></div>
+      </>
+    )}
+
+    {resortCams.length > 0 && (
+      <>
+        <h3 class="mt-5 font-semibold text-sm">Resort cams: lift lines, snow stake, crowds</h3>
+        <ul class="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          {resortCams.map((w) => {
+            const showImage = w.permission === 'allowed' && w.kind === 'image';
+            const yt = w.permission === 'allowed' && w.kind === 'youtube' ? youtubeId(w.url) : null;
+            return (
+              <li class="resort-cam rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900" data-permission={w.permission}>
+                {showImage && <img src={w.url} alt={w.name} loading="lazy" class="mb-2 aspect-video w-full rounded-lg object-cover" />}
+                {yt && (
+                  <button type="button" data-yt={yt} class="yt-facade mb-2 flex aspect-video w-full items-center justify-center rounded-lg bg-slate-900 text-white">
+                    <span>▶ Play live cam (loads YouTube)</span>
+                  </button>
+                )}
+                <p class="font-medium">{w.name}</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300">{w.shows}</p>
+                <a href={w.kind === 'page' ? w.url : w.sourceUrl} rel="noopener" target="_blank"
+                   class="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-brand-600 hover:underline dark:text-brand-100">
+                  {w.kind === 'page' ? `Open ${w.sourceName} cams` : `Source: ${w.sourceName}`} <span aria-hidden="true">↗</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+        <p class="mt-2 text-xs text-slate-500">Resort cams open on each resort’s own site.</p>
+      </>
+    )}
+  </section>
+)}
+
+<script>
+  // Refresh UDOT still images every 2 minutes, only while the page is visible and the image is on screen.
+  // A broken camera hides itself instead of showing a broken image.
+  const imgs = document.querySelectorAll<HTMLImageElement>('img[data-live-src]');
+  const onScreen = new Set<HTMLImageElement>();
+  const io = 'IntersectionObserver' in window
+    ? new IntersectionObserver((entries) => entries.forEach((e) => {
+        const img = e.target as HTMLImageElement;
+        e.isIntersecting ? onScreen.add(img) : onScreen.delete(img);
+      }))
+    : null;
+  imgs.forEach((img) => {
+    io?.observe(img);
+    img.addEventListener('error', () => img.closest('li')?.setAttribute('hidden', ''));
+    img.addEventListener('load', () => {
+      const t = img.closest('li')?.querySelector('[data-cam-time]');
+      if (t) t.textContent = `image loaded ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+    });
+  });
+  setInterval(() => {
+    if (document.hidden) return;
+    onScreen.forEach((img) => (img.src = `${img.dataset.liveSrc}?t=${Date.now()}`));
+  }, 120_000);
+</script>

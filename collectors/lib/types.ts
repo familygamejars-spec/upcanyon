@@ -26,6 +26,8 @@ export interface Location {
   intro: string;
   faq: FaqItem[];
   udot?: LocationUdot;
+  /** The owner's own videos (GoPro runs etc.), newest first. */
+  videos?: LocationVideo[];
 }
 
 /** A generated data file merged with its data/meta.json entry (what the site reads). */
@@ -238,4 +240,43 @@ export interface UdotStation {
   gustMph: number | null;
   windDirection: string | null;
   lastUpdated: string | null;
+}
+
+// ---------- hand-edited: data/webcams.json, location videos ----------
+
+/**
+ * allowed   = we may show the image/stream on our page (owner has permission, recorded in `permissionNote`)
+ * link-only = show a card that links to the owner's page (default for resort cams)
+ * pending   = asked for permission, waiting; shown as link-only
+ */
+export type WebcamPermission = 'allowed' | 'link-only' | 'pending';
+
+export interface Webcam {
+  id: string;
+  /** Location slug this cam belongs to (shown on that page). */
+  location: string;
+  name: string;
+  /** What you'll see, e.g. "lift lines, snow stake, base area" */
+  shows: string;
+  /** page = a web page of cams; image = a still image URL; youtube = a YouTube video/live ID or URL */
+  kind: 'page' | 'image' | 'youtube';
+  /** For page: the page. For image: the image URL. For youtube: video ID or URL. */
+  url: string;
+  sourceName: string;
+  sourceUrl: string;
+  permission: WebcamPermission;
+  permissionNote: string;
+  lat?: number;
+  lon?: number;
+  addedOn: string;
+}
+
+/** A video for a location page, e.g. the owner's GoPro run. Hosted on YouTube, embedded click-to-play. */
+export interface LocationVideo {
+  title: string;
+  /** YouTube link or 11-character video ID */
+  youtube: string;
+  /** e.g. "Run: Chip's Run to Big Emma" */
+  description?: string;
+  recordedOn?: string;
 }

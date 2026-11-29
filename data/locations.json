@@ -1,5 +1,5 @@
 {
-  "_note": "Hand-edited. Add an entry here to get a new page; no code change needed. type: canyon | resort | freeway. lat/lon is the point used for the weather forecast (pick the spot drivers and skiers care about, usually near the top of the canyon). routes are UDOT route names, used from build step 3. faq is filled in build step 8. udot.roads / udot.passes must match UDOT's names exactly (the collector warns if one stops matching); udot.eventRadiusKm = how far from lat/lon to show UDOT incidents and roadwork.",
+  "_note": "Hand-edited. Add an entry here to get a new page; no code change needed. type: canyon | resort | freeway. lat/lon is the point used for the weather forecast (pick the spot drivers and skiers care about, usually near the top of the canyon). routes are UDOT route names, used from build step 3. faq is filled in build step 8. udot.roads / udot.passes must match UDOT's names exactly (the collector warns if one stops matching); udot.eventRadiusKm = how far from lat/lon to show UDOT incidents and roadwork. videos: your own YouTube videos for this place (GoPro runs etc.): {\"title\", \"youtube\": link or ID, \"description\", \"recordedOn\": \"YYYY-MM-DD\"}; they play only when a visitor clicks.",
   "locations": [
     {
       "slug": "little-cottonwood-canyon",
@@ -26,7 +26,8 @@
           "SR-210 Little Cottonwood Canyon"
         ],
         "eventRadiusKm": 8
-      }
+      },
+      "videos": []
     },
     {
       "slug": "big-cottonwood-canyon",
@@ -54,7 +55,8 @@
           "SR-190 Guardsman Pass"
         ],
         "eventRadiusKm": 10
-      }
+      },
+      "videos": []
     },
     {
       "slug": "parleys-canyon",
@@ -79,7 +81,8 @@
           "I-80 Parleys Summit"
         ],
         "eventRadiusKm": 10
-      }
+      },
+      "videos": []
     },
     {
       "slug": "park-city",
@@ -110,7 +113,8 @@
           "US-40 Mayflower Summit"
         ],
         "eventRadiusKm": 10
-      }
+      },
+      "videos": []
     },
     {
       "slug": "provo-canyon",
@@ -138,7 +142,8 @@
           "SR-92 Alpine Loop Summit"
         ],
         "eventRadiusKm": 12
-      }
+      },
+      "videos": []
     },
     {
       "slug": "ogden-valley",
@@ -173,7 +178,8 @@
           "SR-226 Snowbasin"
         ],
         "eventRadiusKm": 15
-      }
+      },
+      "videos": []
     }
   ]
 }

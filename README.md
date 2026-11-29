@@ -61,6 +61,36 @@ Each location also has a `udot` block:
 If UDOT renames a segment, the collector prints a `WARN` line naming the location, and the page
 shows "No report" for that road until you fix the name.
 
+## Add your own videos (GoPro runs)
+
+1. Upload the video to YouTube (public or unlisted both work). Turn on **Allow embedding** in the
+   video's settings (it's on by default).
+2. Open `data/locations.json`, find the place, and add it to its `videos` list:
+   ```json
+   "videos": [
+     {
+       "title": "Snowbird: Chip's Run, top to bottom",
+       "youtube": "https://youtu.be/XXXXXXXXXXX",
+       "description": "Groomed blue from the top of the tram, about 3 miles.",
+       "recordedOn": "2027-01-15"
+     }
+   ]
+   ```
+3. Commit and push. The video shows on that page under "See it before you go". It only loads from
+   YouTube when a visitor presses play, so the page stays fast and nobody is tracked until then.
+
+## Add a cam (resort, trailhead or your own)
+
+Add an entry to `data/webcams.json` (copy one that's there). The important fields:
+- `location`: the slug of the page it belongs on.
+- `kind`: `page` (a link to a page of cams), `image` (a still image URL) or `youtube` (a YouTube live
+  stream or video).
+- `permission`: `link-only` (shows a card linking to the owner's site), `pending` (asked, waiting) or
+  `allowed` (we may show the image/stream on our page). Only set `allowed` when the owner said yes, and
+  write who said yes and when in `permissionNote`. For your own cams that's you.
+
+UDOT road cams need no setup: each page shows the 6 nearest working UDOT cameras automatically.
+
 ## Set up Cloudflare Pages (one time, about 5 minutes)
 
 The site is deployed from GitHub Actions with Cloudflare's `wrangler` tool (a "direct

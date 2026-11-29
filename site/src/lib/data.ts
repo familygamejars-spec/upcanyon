@@ -6,15 +6,18 @@ import type {
   Meta,
   RoadStatusLevel,
   Stored,
+  UdotCamera,
   UdotEvent,
   UdotPass,
+  Webcam,
   UdotRoad,
   UdotStation,
   WeatherData,
 } from '../../../collectors/lib/types.ts';
 import locationsFile from '../../../data/locations.json';
+import webcamsFile from '../../../data/webcams.json';
 
-export type { Location, RoadStatusLevel, Stored, UdotEvent, UdotPass, UdotRoad, WeatherData };
+export type { Location, RoadStatusLevel, Stored, UdotCamera, UdotEvent, UdotPass, UdotRoad, WeatherData, Webcam };
 
 export const TIME_ZONE = 'America/Denver';
 
@@ -152,3 +155,24 @@ export function minutesAgo(iso: string | null | undefined, now = Date.now()): st
   const h = Math.round(m / 60);
   return h < 48 ? `${h} hr ago` : `${Math.round(h / 24)} days ago`;
 }
+
+// ---------- cams ----------
+
+export const webcams: Webcam[] = (webcamsFile as unknown as { webcams: Webcam[] }).webcams;
+
+/** Nearest enabled UDOT cameras within the location's radius (images allowed per owner, see SOURCES.md). */
+export function nearbyUdotCams(l: Location, max = 6): (UdotCamera & { distanceKm: number; imageUrl: string })[] {
+  const cams = stored<UdotCamera[]>('udot/cameras.json')?.data ?? [];
+  const radius = l.udot?.eventRadiusKm ?? 10;
+  return cams
+    .map((c) => ({ ...c, distanceKm: distanceKm(l.lat, l.lon, c.lat, c.lon) }))
+    .filter((c) => c.distanceKm <= radius)
+    .map((c) => ({ ...c, imageUrl: c.views.find((v) => v.status === 'Enabled')?.url ?? '' }))
+    .filter((c) => c.imageUrl)
+    .sort((a, b) => a.distanceKm - b.distanceKm)
+    .slice(0, max);
+}
+
+export const locationWebcams = (l: Location) => webcams.filter((w) => w.location === l.slug);
+
+export { youtubeId } from './youtube';
