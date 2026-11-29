@@ -218,14 +218,17 @@ async function start() {
     new Cesium.OpenStreetMapImageryProvider({ url: 'https://tile.openstreetmap.org/' }),
   );
   streets.show = false;
-  const usgs = Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(USGS_IMAGERY), {});
-  usgs.show = false;
-  viewer.imageryLayers.add(usgs, 1);
+  // Created only when picked: Cesium probes a tile on setup, and USGS answers that probe with a 404.
+  let usgs: CesiumNS.ImageryLayer | null = null;
   let google3d: CesiumNS.Cesium3DTileset | null = null;
   async function setBase(base: string) {
     const sat = viewer.imageryLayers.get(0);
     sat.show = base === 'satellite';
-    usgs.show = base === 'usgs';
+    if (base === 'usgs' && !usgs) {
+      usgs = Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(USGS_IMAGERY), {});
+      viewer.imageryLayers.add(usgs, 1);
+    }
+    if (usgs) usgs.show = base === 'usgs';
     places.show = base === 'satellite' || base === 'usgs';
     streets.show = base === 'streets';
     if (base === 'google3d' && ionToken && !google3d) {
