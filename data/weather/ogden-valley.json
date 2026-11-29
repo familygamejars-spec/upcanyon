@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-11-29T06:31:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-29T08:00:00-07:00",
+      "startTime": "2026-11-29T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 20,
+      "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-29T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "SE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-29T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-29T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-11-29T07:00:00-07:00",
+        "startTime": "2026-11-29T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 47,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-11-29T14:53:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 30,
-      "windMph": 7,
+      "timestamp": "2026-11-29T15:50:00+00:00",
+      "textDescription": "",
+      "temperatureF": 36,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 69,
+      "windDirection": 140,
+      "humidity": 55,
       "representative": false
     },
     "alerts": [],
