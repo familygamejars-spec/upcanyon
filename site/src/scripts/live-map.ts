@@ -1,0 +1,668 @@
+// 3D Live Map (home page). CesiumJS is self-hosted at /cesium (see scripts/copy-cesium.mjs) and
+// loaded on demand, so the text on the page shows up first and phones that can't run WebGL still
+// get the plain-text status list under the map.
+//
+// Keyless by default:
+//   imagery  Esri World Imagery (satellite) or OpenStreetMap (streets)
+//   terrain  Mapzen Terrain Tiles on AWS Open Data (terrarium PNGs), decoded in the browser
+//   radar    NOAA nowCOAST WMS, past 2 hours
+//   snow     NOAA WPC chance of 4+ inches, day 1/2/3
+// Everything else comes from /map-data.json, built from /data at deploy time.
+// With a Cesium ion token (CESIUM_ION_TOKEN at build), ion world terrain and Google Photorealistic
+// 3D Tiles become available. Off by default.
+
+import type * as CesiumNS from 'cesium';
+import { decodePolyline } from '../lib/polyline';
+import type { MapData } from '../lib/data';
+
+type C = typeof CesiumNS;
+type LayerId = 'pins' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs';
+type Pin = MapData['pins'][number];
+type Road = MapData['roads'][number];
+type Cam = MapData['cams'][number];
+type Plow = MapData['plows'][number];
+type Incident = MapData['incidents'][number];
+type Sign = MapData['signs'][number];
+type Alert = MapData['alerts'][number];
+type Picked =
+  | { kind: 'pin'; item: Pin }
+  | { kind: 'road'; item: Road }
+  | { kind: 'cam'; item: Cam }
+  | { kind: 'plow'; item: Plow }
+  | { kind: 'incident'; item: Incident }
+  | { kind: 'sign'; item: Sign }
+  | { kind: 'alert'; item: Alert };
+
+export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
+  ski: ['pins', 'radar', 'snow', 'alerts'],
+  roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts'],
+};
+const ALL_LAYERS: LayerId[] = ['pins', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs'];
+
+const narrow = matchMedia('(max-width: 640px)').matches;
+const VIEWS = narrow
+  ? {
+      // Phones (tall screens): look north up the Wasatch Front so the pins spread top to bottom,
+      // Provo at the bottom, Ogden Valley at the top.
+      home: { lon: -111.64, lat: 40.2, height: 44000, heading: 0, pitch: -40 },
+      storm: { lon: -111.74, lat: 40.33, height: 19000, heading: 0, pitch: -38 },
+    }
+  : {
+      // Over the Salt Lake valley looking northeast: Cottonwoods and Park City in front,
+      // Ogden Valley up the Front on the left, Provo Canyon on the right.
+      home: { lon: -112.27, lat: 40.11, height: 34000, heading: 40, pitch: -27 },
+      // Storm mode: closer, on the canyons.
+      storm: { lon: -111.97, lat: 40.47, height: 13000, heading: 82, pitch: -27 },
+    };
+
+const LEVEL_COLOR: Record<string, string> = {
+  closed: '#dc2626',
+  traction: '#f59e0b',
+  caution: '#facc15',
+  open: '#16a34a',
+  unknown: '#94a3b8',
+};
+const LEVEL_SHORT: Record<string, string> = {
+  closed: 'Closed', traction: 'Traction law', caution: 'Use caution', open: 'Open', unknown: 'No report',
+};
+
+const ESRI_IMAGERY = 'https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer';
+// Public domain US imagery. Esri's free terms may not cover an ad-supported site (see SOURCES.md),
+// so this is the fallback default if ads are turned on.
+const USGS_IMAGERY = 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer';
+const ESRI_PLACES = 'https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer';
+const TERRARIUM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium';
+const RADAR_WMS = 'https://nowcoast.noaa.gov/geoserver/observations/weather_radar/wms';
+const WPC_WINTER = 'https://mapservices.weather.noaa.gov/vector/rest/services/precip/wpc_prob_winter_precip/MapServer';
+/** WPC layer ids: chance of at least 4 inches of snow on day 1, 2, 3. */
+const WPC_DAY_LAYER: Record<string, string> = { '1': '1', '2': '6', '3': '11' };
+
+const root = document.getElementById('live-map') as HTMLElement;
+const $ = <T extends Element = HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
+
+// ---------- small helpers ----------
+
+const esc = (s: unknown) =>
+  String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+
+function ago(iso: string | null | undefined): string {
+  if (!iso) return '';
+  const m = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000));
+  return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : m < 2880 ? `${Math.round(m / 60)} hr ago` : `${Math.round(m / 1440)} days ago`;
+}
+
+const clock = (d: Date) =>
+  new Intl.DateTimeFormat('en-US', { timeZone: 'America/Denver', hour: 'numeric', minute: '2-digit' }).format(d);
+
+function loadScript(src: string): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = src;
+    s.onload = () => resolve();
+    s.onerror = () => reject(new Error(`Could not load ${src}`));
+    document.head.append(s);
+  });
+}
+
+function loadCss(href: string) {
+  const l = document.createElement('link');
+  l.rel = 'stylesheet';
+  l.href = href;
+  document.head.append(l);
+}
+
+// ---------- keyless 3D terrain (terrarium tiles) ----------
+
+function terrariumTerrain(Cesium: C): CesiumNS.TerrainProvider {
+  const SIZE = 65; // heightmap samples per tile edge
+  const MAX_Z = 14; // deepest terrarium level we fetch; deeper tiles sample from it
+  const cache = new Map<string, Promise<Float32Array | null>>();
+
+  function decoded(z: number, x: number, y: number): Promise<Float32Array | null> {
+    const key = `${z}/${x}/${y}`;
+    let p = cache.get(key);
+    if (!p) {
+      p = fetch(`${TERRARIUM}/${key}.png`)
+        .then((r) => (r.ok ? r.blob() : Promise.reject(new Error(String(r.status)))))
+        .then((b) => createImageBitmap(b))
+        .then((bmp) => {
+          const canvas = new OffscreenCanvas(256, 256);
+          const ctx = canvas.getContext('2d', { willReadFrequently: true })!;
+          ctx.drawImage(bmp, 0, 0);
+          const px = ctx.getImageData(0, 0, 256, 256).data;
+          const h = new Float32Array(256 * 256);
+          for (let i = 0; i < h.length; i++) h[i] = px[i * 4] * 256 + px[i * 4 + 1] + px[i * 4 + 2] / 256 - 32768;
+          return h;
+        })
+        .catch(() => null);
+      cache.set(key, p);
+      if (cache.size > 400) cache.delete(cache.keys().next().value!);
+    }
+    return p;
+  }
+
+  return new Cesium.CustomHeightmapTerrainProvider({
+    width: SIZE,
+    height: SIZE,
+    tilingScheme: new Cesium.WebMercatorTilingScheme(),
+    credit: 'Terrain: Mapzen Terrain Tiles on AWS (USGS 3DEP, SRTM, others)',
+    callback: async (x: number, y: number, level: number) => {
+      const z = Math.min(level, MAX_Z);
+      const scale = 2 ** (level - z);
+      const ax = Math.floor(x / scale), ay = Math.floor(y / scale);
+      const ox = (x % scale) / scale, oy = (y % scale) / scale;
+      const src = await decoded(z, ax, ay);
+      const out = new Float32Array(SIZE * SIZE);
+      if (!src) return out; // sea level beats a hole in the globe
+      for (let j = 0; j < SIZE; j++) {
+        const v = Math.min(255, (oy + j / (SIZE - 1) / scale) * 256);
+        const v0 = Math.min(255, Math.floor(v)), v1 = Math.min(255, v0 + 1), fv = v - v0;
+        for (let i = 0; i < SIZE; i++) {
+          const u = Math.min(255, (ox + i / (SIZE - 1) / scale) * 256);
+          const u0 = Math.min(255, Math.floor(u)), u1 = Math.min(255, u0 + 1), fu = u - u0;
+          const a = src[v0 * 256 + u0], b = src[v0 * 256 + u1], c = src[v1 * 256 + u0], d = src[v1 * 256 + u1];
+          out[j * SIZE + i] = (a * (1 - fu) + b * fu) * (1 - fv) + (c * (1 - fu) + d * fu) * fv;
+        }
+      }
+      return out;
+    },
+  });
+}
+
+// ---------- the map ----------
+
+async function start() {
+  const data: MapData = await fetch('/map-data.json').then((r) => r.json());
+  const ionToken = root.dataset.ionToken ?? '';
+
+  (window as any).CESIUM_BASE_URL = '/cesium/';
+  loadCss('/cesium/Widgets/widgets.css');
+  await loadScript('/cesium/Cesium.js');
+  const Cesium = (window as any).Cesium as C;
+  if (ionToken) Cesium.Ion.defaultAccessToken = ionToken;
+
+  const terrainProvider = ionToken
+    ? await Cesium.CesiumTerrainProvider.fromIonAssetId(1)
+    : terrariumTerrain(Cesium);
+
+  const viewer = new Cesium.Viewer($('#cesium'), {
+    baseLayer: Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(ESRI_IMAGERY), {}),
+    terrainProvider,
+    animation: false,
+    timeline: false,
+    baseLayerPicker: false,
+    geocoder: false,
+    homeButton: false,
+    sceneModePicker: false,
+    navigationHelpButton: false,
+    fullscreenButton: false,
+    infoBox: false,
+    selectionIndicator: false,
+    requestRenderMode: true,
+    maximumRenderTimeChange: Infinity,
+    creditContainer: $('#map-credits'),
+  });
+  const scene = viewer.scene;
+  scene.globe.enableLighting = false;
+  scene.globe.depthTestAgainstTerrain = true;
+  scene.globe.maximumScreenSpaceError = narrow ? 3 : 2;
+  scene.fog.enabled = true;
+  scene.screenSpaceCameraController.minimumZoomDistance = 600;
+  scene.screenSpaceCameraController.maximumZoomDistance = 400000;
+  const render = () => scene.requestRender();
+
+  // Base layers: satellite (+ place names) or streets.
+  const places = Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(ESRI_PLACES), {});
+  viewer.imageryLayers.add(places);
+  const streets = viewer.imageryLayers.addImageryProvider(
+    new Cesium.OpenStreetMapImageryProvider({ url: 'https://tile.openstreetmap.org/' }),
+  );
+  streets.show = false;
+  const usgs = Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(USGS_IMAGERY), {});
+  usgs.show = false;
+  viewer.imageryLayers.add(usgs, 1);
+  let google3d: CesiumNS.Cesium3DTileset | null = null;
+  async function setBase(base: string) {
+    const sat = viewer.imageryLayers.get(0);
+    sat.show = base === 'satellite';
+    usgs.show = base === 'usgs';
+    places.show = base === 'satellite' || base === 'usgs';
+    streets.show = base === 'streets';
+    if (base === 'google3d' && ionToken && !google3d) {
+      google3d = await Cesium.createGooglePhotorealistic3DTileset();
+      scene.primitives.add(google3d);
+    }
+    if (google3d) google3d.show = base === 'google3d';
+    scene.globe.show = base !== 'google3d';
+    render();
+  }
+
+  // ---------- entity layers ----------
+  const picked = new Map<CesiumNS.Entity, Picked>();
+  const sources = {} as Record<Exclude<LayerId, 'radar' | 'snow'>, CesiumNS.CustomDataSource>;
+  for (const id of ['alerts', 'roads', 'plows', 'signs', 'cams', 'incidents', 'pins'] as const) {
+    sources[id] = new Cesium.CustomDataSource(id);
+    sources[id].show = false;
+    await viewer.dataSources.add(sources[id]);
+  }
+  const ground = { heightReference: Cesium.HeightReference.CLAMP_TO_GROUND, disableDepthTestDistance: Number.POSITIVE_INFINITY };
+  const pinBuilder = new Cesium.PinBuilder();
+  const iconCache = new Map<string, Promise<HTMLCanvasElement>>();
+  const icon = (maki: string | null, text: string, color: string, size: number) => {
+    const key = `${maki}|${text}|${color}|${size}`;
+    if (!iconCache.has(key)) {
+      const c = Cesium.Color.fromCssColorString(color);
+      iconCache.set(key, Promise.resolve(maki ? pinBuilder.fromMakiIconId(maki, c, size) : pinBuilder.fromText(text, c, size)));
+    }
+    return iconCache.get(key)!;
+  };
+
+  // 1. Canyon / resort pins
+  // Desktop: label to the right of the dot. Phone (looking north, narrow): the Cottonwoods and Park
+  // City run diagonally, so western pins label left, eastern pins right, the middle ones above.
+  function labelPlacement(lon: number) {
+    const side = !narrow ? 'right' : lon < -111.615 ? 'left' : lon > -111.55 ? 'right' : 'above';
+    const H = Cesium.HorizontalOrigin, V = Cesium.VerticalOrigin;
+    return side === 'left'
+      ? { horizontalOrigin: H.RIGHT, verticalOrigin: V.CENTER, pixelOffset: new Cesium.Cartesian2(-14, 0) }
+      : side === 'right'
+        ? { horizontalOrigin: H.LEFT, verticalOrigin: V.CENTER, pixelOffset: new Cesium.Cartesian2(14, 0) }
+        : { horizontalOrigin: H.CENTER, verticalOrigin: V.BOTTOM, pixelOffset: new Cesium.Cartesian2(0, -14) };
+  }
+  const pinEntities = new Map<string, CesiumNS.Entity>();
+  const FRONT = new Cesium.Cartesian3(0, 0, -3000); // draw canyon labels over cams and incidents
+  for (const p of data.pins) {
+    const snow = p.snow?.next24In ? ` · ❄ ${p.snow.next24In}" 24h` : '';
+    const e = sources.pins.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(p.lon, p.lat),
+      point: { pixelSize: 18, color: Cesium.Color.fromCssColorString(LEVEL_COLOR[p.level]), outlineColor: Cesium.Color.WHITE, outlineWidth: 3, ...ground },
+      label: {
+        eyeOffset: FRONT,
+        // One line, to the right of the dot: the Cottonwoods and Park City sit close together on
+        // screen, and stacked two-line labels covered each other's dots.
+        text: narrow ? `${p.shortName}${snow}` : `${p.shortName} · ${LEVEL_SHORT[p.level]}${snow}`,
+        font: '600 13px system-ui, sans-serif',
+        fillColor: Cesium.Color.WHITE,
+        showBackground: true,
+        backgroundColor: Cesium.Color.fromCssColorString('rgba(16,35,61,0.85)'),
+        backgroundPadding: new Cesium.Cartesian2(7, 4),
+        ...labelPlacement(p.lon),
+        ...ground,
+      },
+    });
+    picked.set(e, { kind: 'pin', item: p });
+    pinEntities.set(p.slug, e);
+  }
+
+  // Road segments colored by status
+  for (const r of data.roads) {
+    for (const enc of r.lines) {
+      const pts = decodePolyline(enc);
+      if (pts.length < 2) continue;
+      const e = sources.roads.entities.add({
+        polyline: {
+          positions: Cesium.Cartesian3.fromDegreesArray(pts.flatMap(([la, lo]) => [lo, la])),
+          width: 5,
+          material: Cesium.Color.fromCssColorString(LEVEL_COLOR[r.level]).withAlpha(0.9),
+          clampToGround: true,
+        },
+      });
+      picked.set(e, { kind: 'road', item: r });
+    }
+  }
+
+  // 4. NWS warnings / advisories as outlined zones
+  const alertColor = (ev: string) =>
+    /warning/i.test(ev) ? '#e11d48' : /watch/i.test(ev) ? '#ea580c' : /advisory/i.test(ev) ? '#9333ea' : '#64748b';
+  for (const a of data.alerts) {
+    const color = Cesium.Color.fromCssColorString(alertColor(a.event));
+    for (const ring of a.rings) {
+      const flat = ring.flatMap(([lo, la]) => [lo, la]);
+      const fill = sources.alerts.entities.add({
+        polygon: { hierarchy: Cesium.Cartesian3.fromDegreesArray(flat), material: color.withAlpha(0.12), classificationType: Cesium.ClassificationType.TERRAIN },
+      });
+      const line = sources.alerts.entities.add({
+        polyline: { positions: Cesium.Cartesian3.fromDegreesArray(flat), width: 3, material: color, clampToGround: true },
+      });
+      picked.set(fill, { kind: 'alert', item: a });
+      picked.set(line, { kind: 'alert', item: a });
+    }
+  }
+
+  // 5. Traffic cameras. There are ~1,000 in the map area, so nearby ones merge into a numbered
+  // bubble; tapping a bubble zooms in until single cameras show.
+  const camIcon = await icon('camera', '', '#2563eb', 26);
+  for (const c of data.cams) {
+    const e = sources.cams.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(c.lon, c.lat),
+      billboard: { image: camIcon, verticalOrigin: Cesium.VerticalOrigin.BOTTOM, ...ground },
+    });
+    picked.set(e, { kind: 'cam', item: c });
+  }
+  const bubbles = new Map<string, HTMLCanvasElement>();
+  const bubble = (n: number) => {
+    const text = n >= 100 ? '99+' : String(n);
+    if (!bubbles.has(text)) bubbles.set(text, pinBuilder.fromText(text, Cesium.Color.fromCssColorString('#2563eb'), 40));
+    return bubbles.get(text)!;
+  };
+  const cl = sources.cams.clustering;
+  cl.enabled = true;
+  cl.pixelRange = 38;
+  cl.minimumClusterSize = 3;
+  cl.clusterEvent.addEventListener((ids: CesiumNS.Entity[], cluster: any) => {
+    cluster.label.show = false;
+    cluster.billboard.show = true;
+    cluster.billboard.id = ids;
+    cluster.billboard.image = bubble(ids.length);
+    cluster.billboard.verticalOrigin = Cesium.VerticalOrigin.BOTTOM;
+    cluster.billboard.disableDepthTestDistance = Number.POSITIVE_INFINITY;
+  });
+
+  // 6. Snow plows with a fading 1-hour trail
+  for (const p of data.plows) {
+    const pts = p.trail;
+    for (let i = 1; i < pts.length; i++) {
+      const ageMin = (Date.now() - Date.parse(pts[i][2])) / 60000;
+      const alpha = Math.max(0.15, 1 - ageMin / 60);
+      sources.plows.entities.add({
+        polyline: {
+          positions: Cesium.Cartesian3.fromDegreesArray([pts[i - 1][1], pts[i - 1][0], pts[i][1], pts[i][0]]),
+          width: 4,
+          material: Cesium.Color.fromCssColorString('#f97316').withAlpha(alpha),
+          clampToGround: true,
+        },
+      });
+    }
+    const e = sources.plows.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(p.lon, p.lat),
+      point: { pixelSize: 12, color: Cesium.Color.fromCssColorString('#f97316'), outlineColor: Cesium.Color.WHITE, outlineWidth: 2, ...ground },
+    });
+    picked.set(e, { kind: 'plow', item: p });
+  }
+
+  // 7. Incidents: crashes, closures, construction
+  for (const ev of data.incidents) {
+    const [maki, color] = ev.fullClosure
+      ? ['roadblock', '#b91c1c']
+      : ev.type === 'incident'
+        ? ['car', '#dc2626']
+        : ev.type === 'roadwork'
+          ? ['triangle', '#ea580c']
+          : ['danger', '#64748b'];
+    const e = sources.incidents.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(ev.lon, ev.lat),
+      billboard: { image: await icon(maki, '', color, 36), verticalOrigin: Cesium.VerticalOrigin.BOTTOM, ...ground },
+    });
+    picked.set(e, { kind: 'incident', item: ev });
+  }
+
+  // 8. Overhead sign messages
+  const signIcon = await icon(null, 'i', '#7c3aed', 30);
+  for (const s of data.signs) {
+    const e = sources.signs.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(s.lon, s.lat),
+      billboard: { image: signIcon, verticalOrigin: Cesium.VerticalOrigin.BOTTOM, ...ground },
+    });
+    picked.set(e, { kind: 'sign', item: s });
+  }
+
+  // ---------- imagery overlays (loaded only when turned on) ----------
+
+  // 2. Animated radar, past 2 hours: one frame every 15 minutes (9 frames).
+  // Each frame is ONE image of all of Utah (not tiles), so a visitor costs NOAA 9 requests total.
+  // Tiled WMS (12 frames x dozens of tiles) got us rate-limited by nowCOAST's firewall in testing.
+  const UTAH = { west: -114.2, south: 36.8, east: -108.8, north: 42.2 };
+  const RADAR_FRAMES = 9;
+  const RADAR_STEP_MS = 15 * 60000;
+  let radarFrames: { layer: CesiumNS.ImageryLayer; time: Date }[] = [];
+  let radarTimer = 0;
+  let radarIndex = 0;
+  const radarChip = $('#radar-time');
+  function radarUrl(time: Date) {
+    const q = new URLSearchParams({
+      service: 'WMS', version: '1.3.0', request: 'GetMap', layers: 'conus_base_reflectivity_mosaic', styles: '',
+      crs: 'EPSG:4326', bbox: `${UTAH.south},${UTAH.west},${UTAH.north},${UTAH.east}`, // 1.3.0 + EPSG:4326 = lat,lon order
+      width: '1024', height: '1024', format: 'image/png', transparent: 'true', time: time.toISOString().replace('.000', ''),
+    });
+    return `${RADAR_WMS}?${q}`;
+  }
+  function radarStart() {
+    if (!radarFrames.length) {
+      const latest = Math.floor((Date.now() - 5 * 60000) / RADAR_STEP_MS) * RADAR_STEP_MS;
+      const rect = Cesium.Rectangle.fromDegrees(UTAH.west, UTAH.south, UTAH.east, UTAH.north);
+      for (let k = RADAR_FRAMES - 1; k >= 0; k--) {
+        const time = new Date(latest - k * RADAR_STEP_MS);
+        const layer = Cesium.ImageryLayer.fromProviderAsync(
+          Cesium.SingleTileImageryProvider.fromUrl(radarUrl(time), { rectangle: rect, credit: 'Radar: NOAA nowCOAST' }),
+          { alpha: 0 },
+        );
+        viewer.imageryLayers.add(layer);
+        radarFrames.push({ layer, time });
+      }
+    }
+    for (const f of radarFrames) f.layer.show = true;
+    radarChip.hidden = false;
+    radarIndex = radarFrames.length - 1;
+    const tick = () => {
+      radarFrames.forEach((f, i) => (f.layer.alpha = i === radarIndex ? 0.7 : 0));
+      const f = radarFrames[radarIndex];
+      radarChip.textContent = `Radar ${clock(f.time)}${radarIndex === radarFrames.length - 1 ? ' (latest)' : ''}`;
+      render();
+      const hold = radarIndex === radarFrames.length - 1 ? 2000 : 650;
+      radarIndex = (radarIndex + 1) % radarFrames.length;
+      radarTimer = window.setTimeout(tick, hold);
+    };
+    clearTimeout(radarTimer);
+    tick();
+  }
+  function radarStop() {
+    clearTimeout(radarTimer);
+    for (const f of radarFrames) f.layer.show = false;
+    radarChip.hidden = true;
+    render();
+  }
+
+  // 3. Snowfall forecast shading (WPC chance of 4+ inches). Like radar: one Utah-wide image.
+  let snowLayer: CesiumNS.ImageryLayer | null = null;
+  let snowDay = '1';
+  function snowUrl(day: string) {
+    const q = new URLSearchParams({
+      bbox: `${UTAH.west},${UTAH.south},${UTAH.east},${UTAH.north}`, bboxSR: '4326', imageSR: '4326',
+      size: '1024,1024', layers: `show:${WPC_DAY_LAYER[day]}`, transparent: 'true', format: 'png32', f: 'image',
+    });
+    return `${WPC_WINTER}/export?${q}`;
+  }
+  function snowShow(on: boolean) {
+    if (on && !snowLayer) {
+      snowLayer = Cesium.ImageryLayer.fromProviderAsync(
+        Cesium.SingleTileImageryProvider.fromUrl(snowUrl(snowDay), {
+          rectangle: Cesium.Rectangle.fromDegrees(UTAH.west, UTAH.south, UTAH.east, UTAH.north),
+          credit: 'Snowfall: NOAA Weather Prediction Center',
+        }),
+        { alpha: 0.55 },
+      );
+      viewer.imageryLayers.add(snowLayer);
+    }
+    if (snowLayer) snowLayer.show = on;
+    render();
+  }
+  $<HTMLSelectElement>('#snow-day').addEventListener('change', (e) => {
+    snowDay = (e.target as HTMLSelectElement).value;
+    if (snowLayer) viewer.imageryLayers.remove(snowLayer, true);
+    snowLayer = null;
+    snowShow(layerOn('snow'));
+  });
+
+  // ---------- layer toggles + presets ----------
+
+  const box = (id: LayerId) => $<HTMLInputElement>(`input[data-layer="${id}"]`);
+  const layerOn = (id: LayerId) => box(id).checked;
+  function apply() {
+    for (const id of ALL_LAYERS) {
+      const on = layerOn(id);
+      if (id === 'radar') on ? radarStart() : radarStop();
+      else if (id === 'snow') snowShow(on);
+      else sources[id].show = on;
+    }
+    root.dataset.layers = ALL_LAYERS.filter(layerOn).join(' ');
+    render();
+  }
+  function setPreset(name: 'ski' | 'roads', extra: LayerId[] = []) {
+    for (const id of ALL_LAYERS) box(id).checked = PRESETS[name].includes(id) || extra.includes(id);
+    root.dataset.preset = name;
+    root.querySelectorAll<HTMLButtonElement>('[data-preset-btn]').forEach((b) =>
+      b.setAttribute('aria-pressed', String(b.dataset.presetBtn === name)),
+    );
+    apply();
+  }
+  root.querySelectorAll<HTMLButtonElement>('[data-preset-btn]').forEach((b) =>
+    b.addEventListener('click', () => setPreset(b.dataset.presetBtn as 'ski' | 'roads')),
+  );
+  for (const id of ALL_LAYERS)
+    box(id).addEventListener('change', () => {
+      root.dataset.preset = 'custom';
+      root.querySelectorAll('[data-preset-btn]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+      apply();
+    });
+  $<HTMLSelectElement>('#base-map').addEventListener('change', (e) => setBase((e.target as HTMLSelectElement).value));
+
+  // Bottom sheet (layers) and side panel (details) never cover each other.
+  const sheet = $('#layer-sheet');
+  const panel = $('#map-panel');
+  const layersBtn = $('#layers-btn');
+  const openSheet = (open: boolean) => {
+    sheet.hidden = !open;
+    layersBtn.setAttribute('aria-expanded', String(open));
+    if (open) panel.hidden = true;
+  };
+  layersBtn.addEventListener('click', () => openSheet(!!sheet.hidden));
+  $('#layer-sheet-close').addEventListener('click', () => openSheet(false));
+  $('#map-panel-close').addEventListener('click', () => {
+    panel.hidden = true;
+    root.dataset.panel = '';
+  });
+
+  // ---------- tap anything: side panel ----------
+
+  function badge(level: string) {
+    return `<span class="inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 text-xs font-semibold text-slate-900" style="background:${LEVEL_COLOR[level]}">${esc(LEVEL_SHORT[level])}</span>`;
+  }
+  function panelHtml(p: Picked): string {
+    switch (p.kind) {
+      case 'pin': {
+        const l = p.item;
+        const snow = l.snow
+          ? `<p class="mt-2 text-sm"><strong>Forecast snow:</strong> ${l.snow.next24In}" next 24 h · ${l.snow.next48In}" 48 h · ${l.snow.next72In}" 72 h <span class="text-slate-500">(NWS)</span></p>`
+          : '';
+        const segs = l.segments
+          .map((s) => `<li class="flex items-start justify-between gap-2"><span>${esc(s.name)}<br><span class="text-slate-500">${esc(s.condition || 'No condition reported')}${s.restriction && s.restriction.toLowerCase() !== 'none' ? ` · ${esc(s.restriction)}` : ''}</span></span>${badge(s.level)}</li>`)
+          .join('');
+        const alerts = l.alerts.length ? `<p class="mt-2 text-sm font-semibold text-rose-700 dark:text-rose-300">${l.alerts.map(esc).join(', ')}</p>` : '';
+        return `<h3 class="text-lg font-bold">${esc(l.name)}</h3>
+          <p class="mt-1">${badge(l.level)}${l.levelLabel !== LEVEL_SHORT[l.level] ? ` <span class="text-sm">${esc(l.levelLabel)}</span>` : ''}</p>
+          ${alerts}
+          <p class="mt-2 text-sm">${esc(l.summary)}</p>${snow}
+          ${segs ? `<ul class="mt-3 space-y-2 text-sm">${segs}</ul>` : ''}
+          <a href="${esc(l.url)}" data-full-details class="mt-4 inline-block rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Full details →</a>`;
+      }
+      case 'road':
+        return `<h3 class="text-lg font-bold">${esc(p.item.name)}</h3><p class="mt-1">${badge(p.item.level)}</p>
+          <p class="mt-2 text-sm">${esc(p.item.condition || 'No condition reported')}${p.item.restriction && p.item.restriction.toLowerCase() !== 'none' ? ` · ${esc(p.item.restriction)}` : ''}</p>
+          <p class="mt-2 text-xs text-slate-500">Source: UDOT road conditions</p>`;
+      case 'cam':
+        return `<h3 class="text-lg font-bold">${esc(p.item.name)}</h3><p class="text-sm text-slate-500">${esc(p.item.roadway)}</p>
+          <img src="${esc(p.item.img)}" alt="UDOT camera: ${esc(p.item.name)}" class="mt-2 w-full rounded-lg bg-slate-200" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'mt-2 text-sm',textContent:'This camera has no image right now.'}))">
+          <p class="mt-1 text-xs text-slate-500">Live image from UDOT, loaded straight from udottraffic.utah.gov. Opened ${esc(clock(new Date()))}.</p>
+          <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://www.udottraffic.utah.gov/cctv" target="_blank" rel="noopener">All UDOT cameras</a>`;
+      case 'plow':
+        return `<h3 class="text-lg font-bold">Snow plow ${esc(p.item.name)}</h3>
+          <p class="mt-1 text-sm">Last seen ${esc(ago(p.item.seen))}${p.item.bearing ? `, heading ${esc(p.item.bearing)}` : ''}.</p>
+          <p class="mt-1 text-sm text-slate-500">The orange trail fades over the last hour.</p>`;
+      case 'incident': {
+        const e = p.item;
+        const what = e.fullClosure ? 'Road closed' : e.type === 'incident' ? 'Incident' : e.type === 'roadwork' ? 'Construction' : 'Road event';
+        return `<h3 class="text-lg font-bold">${esc(what)}${e.subType ? `: ${esc(e.subType)}` : ''}</h3>
+          <p class="text-sm text-slate-500">${esc(e.roadway)} ${esc(e.direction)}${e.reported ? ` · reported ${esc(ago(e.reported))}` : ''}</p>
+          <p class="mt-2 text-sm">${esc(e.description)}</p>${e.location ? `<p class="mt-1 text-sm text-slate-500">${esc(e.location)}</p>` : ''}`;
+      }
+      case 'sign':
+        return `<h3 class="text-lg font-bold">Overhead sign</h3><p class="text-sm text-slate-500">${esc(p.item.name)}</p>
+          <div class="mt-2 rounded-lg bg-black p-3 font-mono text-sm uppercase leading-snug text-amber-300">${p.item.messages.map(esc).join('<br>')}</div>`;
+      case 'alert':
+        return `<h3 class="text-lg font-bold">${esc(p.item.event)}</h3><p class="mt-1 text-sm">${esc(p.item.headline)}</p>
+          ${p.item.ends ? `<p class="mt-1 text-sm text-slate-500">Until ${esc(new Date(p.item.ends).toLocaleString('en-US', { timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', minute: '2-digit' }))}</p>` : ''}
+          <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://alerts.weather.gov/search?area=UT" target="_blank" rel="noopener">NWS alerts for Utah</a>`;
+    }
+  }
+  function openPanel(p: Picked) {
+    $('#map-panel-body').innerHTML = panelHtml(p);
+    openSheet(false);
+    panel.hidden = false;
+    root.dataset.panel = p.kind;
+  }
+  viewer.screenSpaceEventHandler.setInputAction((m: { position: CesiumNS.Cartesian2 }) => {
+    const hit = scene.pick(m.position);
+    if (Array.isArray(hit?.id)) {
+      // A camera bubble: zoom in on the cameras it holds.
+      const now = viewer.clock.currentTime;
+      const pts = (hit.id as CesiumNS.Entity[]).map((e) => e.position!.getValue(now)!).filter(Boolean);
+      const sphere = Cesium.BoundingSphere.fromPoints(pts);
+      viewer.camera.flyToBoundingSphere(sphere, {
+        offset: new Cesium.HeadingPitchRange(viewer.camera.heading, Cesium.Math.toRadians(-50), sphere.radius * 3 + 2500),
+        duration: 1,
+      });
+      return;
+    }
+    const entity = hit?.id as CesiumNS.Entity | undefined;
+    const p = entity ? picked.get(entity) : undefined;
+    if (p) openPanel(p);
+  }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+
+  // ---------- camera ----------
+
+  const fly = (v: typeof VIEWS.home, duration = 0) => {
+    const dest = Cesium.Cartesian3.fromDegrees(v.lon, v.lat, v.height);
+    const orientation = { heading: Cesium.Math.toRadians(v.heading), pitch: Cesium.Math.toRadians(v.pitch), roll: 0 };
+    if (duration) viewer.camera.flyTo({ destination: dest, orientation, duration });
+    else viewer.camera.setView({ destination: dest, orientation });
+  };
+  const startView = data.storm ? VIEWS.storm : VIEWS.home;
+  fly(startView);
+  $('#reset-view').addEventListener('click', () => fly(startView, 1.2));
+
+  // Storm mode: zoom to the canyons with radar and plows on.
+  if (data.storm) {
+    const banner = $('#storm-banner');
+    banner.hidden = false;
+    banner.textContent = `${data.storm.event}: ${data.storm.locations.join(', ')}. Storm mode is on: radar and plows shown.`;
+    setPreset('ski', ['plows']);
+    root.dataset.storm = 'true';
+  } else {
+    setPreset('ski');
+  }
+
+  // Test hook (read-only): lets the Playwright tests find a pin on screen and tap it.
+  (window as any).__upcanyonMap = {
+    viewer,
+    screenPositionOfPin(slug: string) {
+      const e = pinEntities.get(slug);
+      const pos = e?.position?.getValue(viewer.clock.currentTime);
+      if (!pos) return null;
+      const carto = Cesium.Cartographic.fromCartesian(pos);
+      const h = scene.globe.getHeight(carto) ?? 0;
+      const onGround = Cesium.Cartesian3.fromRadians(carto.longitude, carto.latitude, h);
+      const xy = scene.cartesianToCanvasCoordinates(onGround);
+      return xy ? { x: xy.x, y: xy.y } : null;
+    },
+  };
+  root.dataset.ready = 'true';
+  render();
+}
+
+if (root) {
+  start().catch((err) => {
+    console.warn('3D map failed to start:', err);
+    root.dataset.ready = 'error';
+    $('#map-fallback').hidden = false;
+  });
+}

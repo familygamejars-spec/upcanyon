@@ -10,7 +10,9 @@
   "scripts": {
     "collect": "node --env-file-if-exists=.env collectors/run-all.ts",
     "collect:weather": "node --env-file-if-exists=.env collectors/nws-weather.ts",
+    "predev": "node scripts/copy-cesium.mjs",
     "dev": "astro dev --root site",
+    "prebuild": "node scripts/copy-cesium.mjs",
     "build": "astro build --root site",
     "preview": "astro preview --root site --port 4321 --ignore-lock",
     "check": "tsc --noEmit -p collectors",
@@ -20,6 +22,7 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
+    "cesium": "1.147.0",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {

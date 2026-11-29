@@ -7,7 +7,10 @@ our use, list it under "Skipped" with the reason and don't use it.
 ## In use
 
 ### National Weather Service API (api.weather.gov)
-- **Used for:** 7-day forecast, hourly forecast, nearest station observation, active alerts.
+- **Used for:** 7-day forecast, hourly forecast, nearest station observation, active alerts,
+  gridded snowfall forecast (24/48/72 h totals on each map pin, from `/gridpoints`), and every
+  active Utah alert with its zone outline for the map (`data/nws/alerts-ut.json`; zone outlines
+  are simplified and cached in `data/nws/zones.json`, fetched once per new zone).
 - **Collector:** `collectors/nws-weather.ts`, every 30 minutes (GitHub Actions `collect.yml` runs every
   10 minutes and `collectors/run-all.ts` skips weather until it's due).
 - **Key:** none. NWS requires an identifying `User-Agent` with contact info. We send
@@ -16,7 +19,7 @@ our use, list it under "Skipped" with the reason and don't use it.
   attribution and says not to imply endorsement. Docs: https://www.weather.gov/documentation/services-web-api
 - **Rate limit:** not published; NWS says "reasonable" use and may return 429 for abuse.
   We make 1 call per second at most (`collectors/lib/http.ts`), back off on 429/5xx, and
-  cache `/points` lookups in `data/nws/points.json`. About 30 calls per run.
+  cache `/points` lookups in `data/nws/points.json`. About 40 calls per run.
 - **Credit:** "Source: National Weather Service" with a link to that spot's NWS forecast, on every page.
 - **Caveat:** NWS has no observation stations inside most canyons. A station only counts as
   "conditions here" if it's within 10 km and 400 m of elevation of the location. Otherwise the
@@ -83,11 +86,66 @@ our use, list it under "Skipped" with the reason and don't use it.
 ### Owner videos (locations.json `videos`)
 - The owner's own GoPro videos, uploaded to YouTube. Same click-to-load, no-cookie player.
 
+## 3D Live Map (loaded by visitors' browsers, not by collectors)
+
+These are requested straight from each visitor's browser while they use the map. Nothing is
+stored or re-hosted by us. Automated tests never call them (`tests/stub-tiles.ts`), except the
+one screenshot run.
+
+### CesiumJS
+- Apache 2.0. Self-hosted from `site/public/cesium` (copied from the `cesium` npm package at build
+  by `scripts/copy-cesium.mjs`), so there's no third-party script CDN.
+- Cesium ion is **off** unless `CESIUM_ION_TOKEN` is set at build. With a token, ion World Terrain
+  and Google Photorealistic 3D Tiles become available. The token ends up in the page (ion tokens
+  are browser tokens by design), so restrict it to the site's domain in the ion dashboard.
+
+### Esri World Imagery (default satellite) + World Boundaries and Places (labels)
+- `services.arcgisonline.com`, keyless tile service. Esri requires attribution (shown in the map
+  credits and under the map).
+- **Open question before ads go on:** Esri's free-use terms for this service are unclear for
+  ad-supported sites. A secondary source (OSM wiki, "Esri" page) lists the free-use conditions as:
+  a free ArcGIS account, no ad or subscription revenue, and under 1 million tiles/month. Check
+  the Terms of Use on the World Imagery item page in ArcGIS Online before `PUBLIC_ADS_ENABLED=true`.
+  If it doesn't allow it, switch the default to **USGS imagery** (below, public domain) and drop
+  the Esri label layer, or get an ArcGIS plan.
+
+### USGS National Map imagery (optional satellite)
+- `basemap.nationalmap.gov/.../USGSImageryOnly`. US government, public domain. CORS allowed.
+  Offered in the base map menu as "Satellite (USGS, public domain)".
+
+### OpenStreetMap tiles (streets option)
+- `tile.openstreetmap.org`. Data © OpenStreetMap contributors (ODbL), attribution shown.
+- OSM's tile usage policy allows light use by sites with attribution and a valid referer, and
+  forbids heavy use. Only loaded when a visitor picks "Streets". If traffic grows, move to a
+  tile provider (e.g. a paid plan) or self-host.
+
+### Terrain: Mapzen Terrain Tiles on AWS Open Data
+- `s3.amazonaws.com/elevation-tiles-prod/terrarium`. Free, keyless, CORS allowed. Sources include
+  USGS 3DEP and SRTM; attribution required ("Mapzen Terrain Tiles on AWS"), shown in the credits.
+  Decoded in the browser by a small custom terrain provider in `site/src/scripts/live-map.ts`.
+
+### NOAA nowCOAST radar
+- `nowcoast.noaa.gov/geoserver/observations/weather_radar/wms`, layer
+  `conus_base_reflectivity_mosaic`, time-enabled (about 8 hours of 4-minute scans).
+  Public domain (NOAA). CORS allowed.
+- **Rate limits:** not published, but its CloudFront firewall returned 403 to our test machine
+  for a while after repeated test runs that loaded 12 frames as dozens of tiles each. Fix: the
+  map now asks for **one Utah-wide image per frame**, 9 frames (every 15 minutes over 2 hours),
+  only while the radar layer is on. That's 9 requests per visitor.
+
+### NOAA Weather Prediction Center winter precipitation
+- `mapservices.weather.noaa.gov/vector/rest/services/precip/wpc_prob_winter_precip`. Public domain.
+  We show the chance of at least 4 inches of snow for day 1, 2 and 3 (layers 1, 6, 11), one
+  Utah-wide image per choice.
+- Note: the spec asks for "forecast snowfall shading 24/48/72h". NOAA's public map services don't
+  offer gridded snowfall *amounts*; WPC's day 1/2/3 probability is the closest. Exact
+  24/48/72-hour amounts are on each pin and in each location's panel (NWS gridpoints).
+
 ## Planned (not used yet)
 
 | Source | Build step | Notes to check before use |
 |---|---|---|
-| NOAA nowCOAST (radar, satellite, lightning) | 4, 7 | Public domain; check service usage notes. |
+| NOAA nowCOAST (satellite, lightning) | 7 | Radar already in use (see above). Same one-image-per-frame approach. |
 | NOAA GFS (wind) | 7 | Public domain. |
 | WFIGS / NIFC (fire perimeters) | 7 | Check terms. |
 | USGS earthquakes | 7 | Public domain. |

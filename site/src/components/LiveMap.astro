@@ -1,0 +1,136 @@
+---
+// 3D Live Map shell. The map itself is drawn by src/scripts/live-map.ts (CesiumJS, self-hosted).
+// Each layer row carries its source and its own "Updated X ago" + stale badge (hard rule 5).
+import UpdatedAt from './UpdatedAt.astro';
+import { mapData } from '../lib/data';
+
+const d = mapData();
+const s = d.stamps;
+// Optional, off by default. An ion token is a public browser token by design: restrict it to the
+// site's domain in the Cesium ion dashboard.
+const ionToken = process.env.CESIUM_ION_TOKEN ?? '';
+
+type Row = {
+  id: string;
+  name: string;
+  note: string;
+  source: string;
+  stamp?: { updatedAt: string; staleAfterMinutes: number; lastError: string | null } | null;
+  live?: string;
+  swatch?: string[];
+};
+const rows: Row[] = [
+  { id: 'pins', name: 'Canyon and resort status', note: 'Pin color is the worst road status in that area. Snow is the NWS forecast for the next 24 hours.', source: 'UDOT, NWS', stamp: s.roads, swatch: ['#16a34a', '#facc15', '#f59e0b', '#dc2626', '#94a3b8'] },
+  { id: 'roads', name: 'Road conditions', note: 'Green open, yellow snow or ice, amber traction law, red closed.', source: 'UDOT', stamp: s.roads, swatch: ['#16a34a', '#facc15', '#f59e0b', '#dc2626'] },
+  { id: 'radar', name: 'Radar, past 2 hours', note: 'Loops in 15-minute steps up to the latest scan.', source: 'NOAA nowCOAST', live: 'Live, straight from NOAA' },
+  { id: 'snow', name: 'Snowfall forecast', note: 'Shading is the chance of 4 inches or more of new snow.', source: 'NOAA Weather Prediction Center', live: 'Live, straight from NOAA' },
+  { id: 'alerts', name: 'NWS warnings and advisories', note: `${d.alerts.length} active in Utah right now.`, source: 'NWS', stamp: s.alerts, swatch: ['#e11d48', '#ea580c', '#9333ea'] },
+  { id: 'cams', name: 'Traffic cameras', note: `${d.cams.length} cameras. Tap one for the live image.`, source: 'UDOT', stamp: s.cams },
+  { id: 'plows', name: 'Snow plows, last hour', note: `${d.plows.length} out right now. Trails fade over 60 minutes.`, source: 'UDOT', stamp: s.plows, swatch: ['#f97316'] },
+  { id: 'incidents', name: 'Crashes, closures, construction', note: `${d.incidents.length} on the map.`, source: 'UDOT', stamp: s.incidents, swatch: ['#dc2626', '#b91c1c', '#ea580c'] },
+  { id: 'signs', name: 'Overhead sign messages', note: `${d.signs.length} signs with a message.`, source: 'UDOT', stamp: s.signs, swatch: ['#7c3aed'] },
+];
+---
+<section id="live-map" aria-label="3D Live Map" data-ready="false" data-ion-token={ionToken || undefined}
+         class="relative -mx-4 h-[72vh] min-h-[440px] overflow-hidden bg-slate-900 sm:mx-0 sm:h-[600px] sm:rounded-2xl">
+  <div id="cesium" class="absolute inset-0"></div>
+
+  <noscript><p class="absolute inset-x-4 top-16 rounded-lg bg-white/90 p-3 text-sm text-slate-900">The 3D Live Map needs JavaScript. The full status list is below the map.</p></noscript>
+  <p id="map-fallback" hidden class="absolute inset-x-4 top-16 z-10 rounded-lg bg-white/95 p-3 text-sm text-slate-900">
+    Your browser couldn't start the 3D map. Everything it shows is in the status list below.
+  </p>
+
+  <!-- Top bar: presets + layers -->
+  <div class="absolute inset-x-2 top-2 z-20 flex items-center gap-2">
+    <div role="group" aria-label="Map presets" class="flex rounded-full bg-white/95 p-1 text-[13px] font-semibold sm:text-sm text-slate-900 shadow-lg dark:bg-slate-900/95 dark:text-slate-100">
+      <button type="button" data-preset-btn="ski" aria-pressed="true"
+              class="whitespace-nowrap rounded-full px-2.5 py-1.5 aria-pressed:bg-brand-600 aria-pressed:text-white sm:px-3">Ski &amp; Snow</button>
+      <button type="button" data-preset-btn="roads" aria-pressed="false"
+              class="whitespace-nowrap rounded-full px-2.5 py-1.5 aria-pressed:bg-brand-600 aria-pressed:text-white sm:px-3">Roads &amp; Traffic</button>
+    </div>
+    <div class="ml-auto flex shrink-0 gap-1.5 sm:gap-2">
+      <button type="button" id="reset-view" title="Reset view" aria-label="Reset view"
+              class="grid h-10 w-10 place-items-center rounded-full bg-white/95 text-slate-900 shadow-lg dark:bg-slate-900/95 dark:text-slate-100">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+      </button>
+      <button type="button" id="layers-btn" aria-controls="layer-sheet" aria-expanded="false" aria-label="Layers"
+              class="flex h-10 min-w-10 items-center justify-center gap-1.5 rounded-full bg-white/95 px-2.5 text-sm sm:px-3 font-semibold text-slate-900 shadow-lg dark:bg-slate-900/95 dark:text-slate-100">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
+        <span class="hidden sm:inline">Layers</span>
+      </button>
+    </div>
+  </div>
+
+  <p id="storm-banner" hidden role="status"
+     class="absolute inset-x-2 top-14 z-10 rounded-lg bg-rose-700 px-3 py-2 text-sm font-semibold text-white shadow-lg"></p>
+  <p id="radar-time" hidden aria-live="off"
+     class="absolute bottom-10 left-2 z-10 rounded-full bg-slate-900/85 px-3 py-1 text-xs font-semibold text-white"></p>
+
+  <!-- Layer toggles: bottom sheet on phones, left panel on wider screens -->
+  <div id="layer-sheet" hidden role="dialog" aria-label="Map layers"
+       class="absolute inset-x-0 bottom-0 z-30 max-h-[65%] overflow-y-auto rounded-t-2xl bg-white p-4 text-slate-900 shadow-2xl sm:inset-x-auto sm:bottom-auto sm:left-2 sm:top-14 sm:max-h-[calc(100%-4.5rem)] sm:w-96 sm:rounded-2xl dark:bg-slate-900 dark:text-slate-100">
+    <div class="flex items-center justify-between">
+      <h2 class="text-base font-bold">Map layers</h2>
+      <button type="button" id="layer-sheet-close" class="rounded-full px-2 py-1 text-sm font-semibold text-brand-600">Done</button>
+    </div>
+    <ul class="mt-3 divide-y divide-slate-200 dark:divide-slate-800">
+      {rows.map((r) => (
+        <li class="layer-row py-3" data-layer-row={r.id}>
+          <label class="flex cursor-pointer items-start gap-3">
+            <input type="checkbox" data-layer={r.id} class="mt-1 h-5 w-5 accent-brand-600" />
+            <span class="min-w-0 flex-1">
+              <span class="flex items-center gap-2 font-semibold">
+                {r.name}
+                {r.swatch && <span aria-hidden="true" class="flex gap-0.5">{r.swatch.map((c) => <span class="h-2.5 w-2.5 rounded-full" style={`background:${c}`}></span>)}</span>}
+              </span>
+              <span class="block text-sm text-slate-600 dark:text-slate-400">{r.note}</span>
+              <span class="attribution block text-xs text-slate-500" data-source={r.source}>Source: {r.source}</span>
+            </span>
+          </label>
+          <div class="pl-8">
+            {r.stamp
+              ? <UpdatedAt updatedAt={r.stamp.updatedAt} staleAfterMinutes={r.stamp.staleAfterMinutes} lastError={r.stamp.lastError} />
+              : r.live
+                ? <p class="text-sm text-slate-600 dark:text-slate-400">{r.live}</p>
+                : <p class="text-sm text-slate-600">No data yet</p>}
+            {r.id === 'snow' && (
+              <label class="mt-1 flex items-center gap-2 text-sm">
+                Period
+                <select id="snow-day" class="rounded-md border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-800">
+                  <option value="1">Next 24 hours</option>
+                  <option value="2">24 to 48 hours</option>
+                  <option value="3">48 to 72 hours</option>
+                </select>
+              </label>
+            )}
+          </div>
+        </li>
+      ))}
+    </ul>
+    <label class="mt-2 flex items-center gap-2 border-t border-slate-200 pt-3 text-sm font-semibold dark:border-slate-800">
+      Base map
+      <select id="base-map" class="rounded-md border border-slate-300 bg-white px-2 py-1 font-normal dark:border-slate-700 dark:bg-slate-800">
+        <option value="satellite">Satellite (Esri)</option>
+        <option value="usgs">Satellite (USGS, public domain)</option>
+        <option value="streets">Streets (OpenStreetMap)</option>
+        {ionToken && <option value="google3d">Photorealistic 3D (Google)</option>}
+      </select>
+    </label>
+  </div>
+
+  <!-- Details for whatever was tapped -->
+  <aside id="map-panel" hidden aria-live="polite"
+         class="absolute inset-x-0 bottom-0 z-30 max-h-[60%] overflow-y-auto rounded-t-2xl bg-white p-4 text-slate-900 shadow-2xl sm:inset-x-auto sm:bottom-auto sm:right-2 sm:top-14 sm:max-h-[calc(100%-4.5rem)] sm:w-80 sm:rounded-2xl dark:bg-slate-900 dark:text-slate-100">
+    <button type="button" id="map-panel-close" aria-label="Close details"
+            class="float-right -mr-1 -mt-1 rounded-full px-2 py-1 text-xl leading-none text-slate-500">×</button>
+    <div id="map-panel-body"></div>
+  </aside>
+
+  <div id="map-credits" class="absolute bottom-0 right-0 z-10 max-w-full bg-slate-900/60 px-2 text-[10px] text-white/90"></div>
+</section>
+<p class="mt-2 text-xs text-slate-500">
+  Map: Esri World Imagery, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar: NOAA nowCOAST. Snowfall: NOAA WPC.
+  Roads, cameras, plows, incidents and signs: UDOT. Alerts and forecasts: National Weather Service.
+</p>
+
+<script src="../scripts/live-map.ts"></script>

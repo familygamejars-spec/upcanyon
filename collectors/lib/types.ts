@@ -106,6 +106,30 @@ export interface WeatherData {
   observation: Observation | null;
   alerts: Alert[];
   forecastPageUrl: string;
+  /** NWS gridded snowfall forecast at this point, inches. Null if the grid call failed. */
+  snow?: SnowTotals | null;
+}
+
+export interface SnowTotals {
+  next24In: number;
+  next48In: number;
+  next72In: number;
+  /** When NWS last updated the grid. */
+  gridUpdated: string | null;
+}
+
+/** A statewide NWS alert with its area outline, for the map. */
+export interface MapAlert {
+  id: string;
+  event: string;
+  severity: string;
+  headline: string;
+  onset: string | null;
+  ends: string | null;
+  url: string;
+  zones: string[];
+  /** Outline rings as [lon, lat] pairs. Either from the alert itself or from its zones. */
+  rings: [number, number][][];
 }
 
 // ---------- run metadata ----------

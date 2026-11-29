@@ -3,12 +3,16 @@
 // and is merged in here, so pages get { updatedAt, lastAttemptAt, lastError, ... , data }.
 import type {
   Location,
+  MapAlert,
   Meta,
+  PlowTrack,
   RoadStatusLevel,
   Stored,
   UdotCamera,
   UdotEvent,
   UdotPass,
+  UdotPlow,
+  UdotSign,
   Webcam,
   UdotRoad,
   UdotStation,
@@ -24,7 +28,7 @@ export const TIME_ZONE = 'America/Denver';
 export const locations: Location[] = (locationsFile as unknown as { locations: Location[] }).locations;
 
 const files = import.meta.glob<{ source: string; staleAfterMinutes: number; data: unknown }>(
-  ['../../../data/weather/*.json', '../../../data/udot/*.json'],
+  ['../../../data/weather/*.json', '../../../data/udot/*.json', '../../../data/nws/alerts-ut.json'],
   { eager: true, import: 'default' },
 );
 const metaFiles = import.meta.glob<Meta>('../../../data/meta.json', { eager: true, import: 'default' });
@@ -176,3 +180,103 @@ export function nearbyUdotCams(l: Location, max = 6): (UdotCamera & { distanceKm
 export const locationWebcams = (l: Location) => webcams.filter((w) => w.location === l.slug);
 
 export { youtubeId } from './youtube';
+
+// ---------- 3D Live Map data (built into /map-data.json) ----------
+
+import { decodePolyline } from './polyline';
+
+/** Area the map covers: Wasatch Front, Park City, Ogden Valley, Provo/Heber. */
+export const MAP_BOUNDS = { south: 39.7, north: 41.75, west: -112.45, east: -110.8 };
+const inBounds = (lat: number, lon: number) =>
+  lat >= MAP_BOUNDS.south && lat <= MAP_BOUNDS.north && lon >= MAP_BOUNDS.west && lon <= MAP_BOUNDS.east;
+
+export interface LayerStamp { source: string; updatedAt: string; staleAfterMinutes: number; lastError: string | null }
+const stamp = (rel: string): LayerStamp | null => {
+  const s = stored<unknown>(rel);
+  return s ? { source: s.source, updatedAt: s.updatedAt, staleAfterMinutes: s.staleAfterMinutes, lastError: s.lastError } : null;
+};
+
+/** Winter Storm Warning at any of our locations turns on storm mode. */
+export function stormAlert(): { event: string; locations: string[] } | null {
+  const hits = locations.filter((l) => getWeather(l.slug)?.data.alerts.some((a) => a.event === 'Winter Storm Warning'));
+  return hits.length ? { event: 'Winter Storm Warning', locations: hits.map((l) => l.shortName) } : null;
+}
+
+export function mapData() {
+  const pins = locations.map((l) => {
+    const r = locationRoads(l);
+    const w = getWeather(l.slug);
+    return {
+      slug: l.slug,
+      name: l.name,
+      shortName: l.shortName,
+      lat: l.lat,
+      lon: l.lon,
+      url: `/${l.slug}/`,
+      level: r.level,
+      levelLabel: levelInfo[r.level].label,
+      segments: r.roads.map((x) => ({ name: x.name, level: x.level, condition: x.roadCondition, restriction: x.restriction })),
+      closures: r.events.filter((e) => e.fullClosure).length,
+      summary: summaryLine(w),
+      tempF: w?.data.nowForecast?.temperature ?? null,
+      snow: w?.data.snow ?? null,
+      alerts: (w?.data.alerts ?? []).map((a) => a.event),
+    };
+  });
+
+  const geometry = stored<Record<string, string[]>>('udot/road-geometry.json')?.data ?? {};
+  const roads = (stored<UdotRoad[]>('udot/roads.json')?.data ?? [])
+    .map((r) => ({ id: r.id, name: r.name, level: r.level, condition: r.roadCondition, restriction: r.restriction, lines: geometry[r.id] ?? [] }))
+    .filter((r) => r.lines.some((enc) => decodePolyline(enc).some(([la, lo]) => inBounds(la, lo))));
+
+  // Freeway, US and state-route cameras (canyons are state routes). City-street cameras are left
+  // off the map to keep it readable; they're still on the location pages when nearby.
+  const cams = (stored<UdotCamera[]>('udot/cameras.json')?.data ?? [])
+    .filter((c) => inBounds(c.lat, c.lon) && /^(I|US|SR)[ -]?\d/i.test(c.roadway))
+    .map((c) => ({ id: c.id, name: c.location, roadway: c.roadway, lat: c.lat, lon: c.lon, img: c.views.find((v) => v.status === 'Enabled')?.url ?? '' }))
+    .filter((c) => c.img);
+
+  const plowNow = stored<UdotPlow[]>('udot/plows.json')?.data ?? [];
+  const tracks = stored<PlowTrack[]>('udot/plow-history.json')?.data ?? [];
+  const plows = plowNow
+    .filter((p) => inBounds(p.lat, p.lon))
+    .map((p) => ({ id: p.id, name: p.name, lat: p.lat, lon: p.lon, bearing: p.bearing, seen: p.lastUpdated, trail: tracks.find((t) => t.id === p.id)?.points ?? [] }));
+
+  const incidents = (stored<UdotEvent[]>('udot/events.json')?.data ?? [])
+    .filter((e) => inBounds(e.lat, e.lon))
+    .map((e) => ({
+      id: e.id, type: e.type, subType: e.subType, roadway: e.roadway, direction: e.direction,
+      description: e.description.length > 280 ? `${e.description.slice(0, 277)}…` : e.description,
+      location: e.location, fullClosure: e.fullClosure, lat: e.lat, lon: e.lon, reported: e.reported,
+    }));
+
+  const signs = (stored<UdotSign[]>('udot/signs.json')?.data ?? [])
+    .filter((s) => inBounds(s.lat, s.lon))
+    .map((s) => ({ id: s.id, name: s.name, roadway: s.roadway, direction: s.direction, lat: s.lat, lon: s.lon, messages: s.messages }));
+
+  const alerts = (stored<MapAlert[]>('nws/alerts-ut.json')?.data ?? []).map((a) => ({ ...a }));
+
+  return {
+    generatedAt: new Date().toISOString(),
+    bounds: MAP_BOUNDS,
+    storm: stormAlert(),
+    pins,
+    roads,
+    cams,
+    plows,
+    incidents,
+    signs,
+    alerts,
+    stamps: {
+      roads: stamp('udot/roads.json'),
+      weather: stamp(`weather/${locations[0].slug}.json`),
+      cams: stamp('udot/cameras.json'),
+      plows: stamp('udot/plow-history.json'),
+      incidents: stamp('udot/events.json'),
+      signs: stamp('udot/signs.json'),
+      alerts: stamp('nws/alerts-ut.json'),
+    },
+  };
+}
+
+export type MapData = ReturnType<typeof mapData>;

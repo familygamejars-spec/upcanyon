@@ -14,8 +14,11 @@ The full spec is in [CLAUDE.md](CLAUDE.md). Data sources and their terms are in 
 | `collectors/` | Node + TypeScript scripts that fetch data. Node 24+ runs the `.ts` files directly, so there's no build step. |
 | `collectors/lib/http.ts` | Polite fetch: per-host rate limit, retries with backoff, User-Agent with contact email. |
 | `collectors/lib/store.ts` | Writes `/data` atomically and keeps the last good copy if a run fails. |
-| `collectors/nws-weather.ts` | NWS forecasts, observations and alerts → `data/weather/<slug>.json`. Every 30 min. |
+| `collectors/nws-weather.ts` | NWS forecasts, observations, alerts and snow totals → `data/weather/<slug>.json`; statewide alerts with outlines → `data/nws/alerts-ut.json`. Every 30 min. |
 | `collectors/udot.ts` | UDOT roads, passes, events, alerts, plows (+ 60-min history), signs every 10 min; cameras and weather stations hourly → `data/udot/`. |
+| `site/src/scripts/live-map.ts` | The 3D Live Map on the home page (CesiumJS): presets, layers, side panel, storm mode. |
+| `site/src/pages/map-data.json.ts` | Builds `/map-data.json`, the small file the map loads (pins, roads, cams, plows, incidents, signs, alerts). |
+| `scripts/copy-cesium.mjs` | Copies CesiumJS into `site/public/cesium` before every build (gitignored). |
 | `collectors/run-all.ts` | Runs whichever collectors are due; fails only if all of them fail. `--force` runs everything. |
 | `data/meta.json` | When each data file was last fetched / last changed, and any error. The only file that changes every run. |
 | `data/locations.json` | Hand-edited list of locations. Add an entry to get a new page. |
@@ -45,6 +48,24 @@ npx playwright install chromium   # once
 npm test                      # build, serve and run all Playwright tests
 npm run deploy                # upload site/dist to Cloudflare (needs CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID)
 ```
+
+## The 3D Live Map
+
+The home page map runs entirely in the visitor's browser (CesiumJS, served from this site). It
+loads `/map-data.json`, which is rebuilt from `/data` on every deploy, so it's as fresh as the
+last collector run. Radar and snowfall shading load live from NOAA only while those layers are on.
+
+- **Presets:** *Ski & Snow* (pins, radar, snowfall, alerts) and *Roads & Traffic* (pins, road
+  conditions, cams, plows, incidents, signs, alerts). Any layer can be toggled in **Layers**; each
+  layer shows its source and when it was last updated.
+- **Storm mode** turns on automatically when any location has an NWS *Winter Storm Warning*: the
+  map opens closer on the canyons with radar and plows on, and a red banner says why.
+- **Base map:** Esri satellite by default; USGS satellite (public domain) and OpenStreetMap are in
+  the Layers menu. See SOURCES.md before turning on ads.
+- **Optional:** set `CESIUM_ION_TOKEN` (GitHub secret + pass it to the build) to add ion terrain
+  and Google Photorealistic 3D Tiles. Off by default; the free keyless terrain works without it.
+- **Camera views** (where the map opens on desktop and phone) are `VIEWS` at the top of
+  `site/src/scripts/live-map.ts`.
 
 ## Edit the locations
 

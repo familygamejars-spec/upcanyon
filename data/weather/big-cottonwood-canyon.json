@@ -366,20 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 9.5,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-11-29T19:40:00+00:00",
-      "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 5,
-      "windGustMph": 7,
-      "windDirection": 294.1,
-      "humidity": 52,
+      "stationId": "KHCR",
+      "stationName": "Heber Valley Airport",
+      "distanceKm": 19.3,
+      "elevationM": 1705.9656,
+      "timestamp": "2026-11-29T20:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 42,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 43,
       "representative": false
     },
     "alerts": [],
-    "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587"
+    "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
+    "snow": {
+      "next24In": 0,
+      "next48In": 1.8,
+      "next72In": 4.7,
+      "gridUpdated": "2026-11-29T18:31:27+00:00"
+    }
   }
 }

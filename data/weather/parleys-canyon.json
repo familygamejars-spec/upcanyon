@@ -366,20 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 12.6,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-11-29T19:40:00+00:00",
-      "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 5,
-      "windGustMph": 7,
-      "windDirection": 294.1,
-      "humidity": 52,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 28.8,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-11-29T20:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 50,
+      "windMph": 9,
+      "windGustMph": null,
+      "windDirection": 140,
+      "humidity": 32,
       "representative": false
     },
     "alerts": [],
-    "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623"
+    "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
+    "snow": {
+      "next24In": 0,
+      "next48In": 0.1,
+      "next72In": 0.2,
+      "gridUpdated": "2026-11-29T18:31:27+00:00"
+    }
   }
 }
