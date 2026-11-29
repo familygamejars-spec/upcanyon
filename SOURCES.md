@@ -38,10 +38,16 @@ our use, list it under "Skipped" with the reason and don't use it.
   guaranteed, the site is monitored Mon–Fri 7 am–6 pm, and users rely on it at their own risk. No
   separate API terms of use were published on the developer page. robots.txt disallows `/my511/`,
   `/map/map*/`, `/list/getdata/` and `/eventdetails/`; we use none of those (API only, no scraping).
-- **Camera images (hard rule 8):** nothing on the developer page, disclaimer or FAQ grants permission
-  to show UDOT camera images on another site. Until UDOT confirms in writing, cameras are shown as
-  **link cards** to UDOT Traffic, never as images. Owner: email UDOT Traffic (udottraffic.utah.gov →
-  Contact Us) to ask whether camera images may be embedded with credit, and record the answer here.
+- **Camera images (hard rule 8): allowed, per the owner (2026-11-29).** The owner confirmed UDOT
+  allows its camera images to be shown, and that UDOT deliberately publishes low-frame-rate still
+  images so they can't be used for tracking. UDOT's developer page, disclaimer and FAQ don't state
+  this in writing, so if UDOT ever asks, this is the basis. How we show them:
+  - Load the image straight from UDOT's URL (`views[].url`) each time; never copy, store or archive
+    camera images in this repo or anywhere else.
+  - Still images only, as UDOT serves them. No timelapses, no recording, no stitching cameras
+    together to follow vehicles (hard rule 7).
+  - Every camera image is credited "UDOT Traffic" with a link back, plus its "last updated" time.
+  - If a camera's status isn't "Enabled", show a link card instead of an image.
 - **Credit:** "Source: UDOT Traffic" with a link and UDOT's accuracy disclaimer, on every page and
   section that shows UDOT data.
 - **What we store** (`data/udot/`): trimmed fields only. Times are converted from Unix to ISO.
