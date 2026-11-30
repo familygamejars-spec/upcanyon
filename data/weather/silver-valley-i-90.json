@@ -9,10 +9,10 @@
     "gridX": 186,
     "gridY": 73,
     "elevationM": 914.0952,
-    "forecastUpdated": "2026-11-30T18:32:08+00:00",
+    "forecastUpdated": "2026-11-30T19:12:10+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T11:00:00-08:00",
+      "startTime": "2026-11-30T12:00:00-08:00",
       "isDaytime": true,
       "temperature": 44,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T12:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 52,
+        "windSpeed": "7 mph",
+        "windDirection": "E",
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-11-30T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-11-30T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 46,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-11-30T16:30:00+00:00",
+      "timestamp": "2026-11-30T19:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 39,
+      "temperatureF": 43,
       "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 216,
+      "windGustMph": null,
+      "windDirection": 11,
       "humidity": 99,
       "representative": true
     },
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-11-30T18:32:08+00:00"
+      "gridUpdated": "2026-11-30T19:12:10+00:00"
     }
   }
 }

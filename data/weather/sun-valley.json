@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-11-30T18:36:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T11:00:00-07:00",
+      "startTime": "2026-11-30T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 59,
-      "windSpeed": "5 mph",
-      "windDirection": "SE",
-      "shortForecast": "Rain And Snow Likely",
+      "precipChance": 50,
+      "windSpeed": "6 mph",
+      "windDirection": "SSE",
+      "shortForecast": "Chance Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 59,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "6 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T13:00:00-07:00",
@@ -179,6 +153,32 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 7,
+        "windSpeed": "2 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "2 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
       }
     ],
     "periods": [
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KLLJ",
-      "stationName": "Challis - Challis Airport",
-      "distanceKm": 94.5,
-      "elevationM": 1531.9248,
-      "timestamp": "2026-11-30T18:20:00+00:00",
-      "textDescription": "Mostly Clear",
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-11-30T18:50:00+00:00",
+      "textDescription": "",
       "temperatureF": 36,
-      "windMph": 0,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 69,
+      "windDirection": 120,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [],
