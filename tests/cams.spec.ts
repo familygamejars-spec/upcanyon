@@ -21,7 +21,16 @@ for (const loc of locations) {
     const mine = webcams.filter((w: any) => w.location === loc.slug);
     await expect(cams.locator('.resort-cam')).toHaveCount(mine.length);
     await expect(cams.locator('.resort-cam[data-permission="link-only"] img')).toHaveCount(0);
-    for (const w of mine) await expect(cams.getByRole('link', { name: new RegExp(`${w.sourceName} cams`) })).toHaveAttribute('href', w.url);
+    const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    for (const w of mine) {
+      if (w.kind === 'youtube' && w.permission === 'allowed') {
+        // Allowed YouTube stream: click-to-play player for that video, credited to its owner.
+        await expect(cams.locator(`button.yt-facade[data-yt="${youtubeId(w.url)}"]`)).toHaveCount(1);
+        await expect(cams.getByRole('link', { name: new RegExp(`Source: ${esc(w.sourceName)}`) })).toHaveAttribute('href', w.sourceUrl);
+      } else if (w.kind === 'page') {
+        await expect(cams.getByRole('link', { name: new RegExp(`${esc(w.sourceName)} cams`) })).toHaveAttribute('href', w.url);
+      }
+    }
   });
 }
 
