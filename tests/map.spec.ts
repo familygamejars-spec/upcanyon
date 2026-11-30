@@ -41,6 +41,45 @@ test('presets switch layers, and any layer can still be toggled', async ({ page 
   await expect(map).toHaveAttribute('data-layers', 'pins radar snow alerts');
 });
 
+test('on-screen buttons rotate, tilt and zoom the camera', async ({ page }) => {
+  const map = await openMap(page);
+  const num = async (attr: string) => Number(await map.getAttribute(attr));
+  await map.getByRole('button', { name: 'Zoom out' }).click(); // sets data-heading/pitch via camera.changed
+  await expect(map).toHaveAttribute('data-heading', /\d/);
+  await page.waitForTimeout(600);
+  const h0 = await num('data-heading');
+  await map.getByRole('button', { name: 'Rotate right' }).click();
+  await expect.poll(async () => (await num('data-heading') - h0 + 360) % 360, { timeout: 5000 }).toBeGreaterThan(20);
+
+  const p0 = await num('data-pitch');
+  await map.getByRole('button', { name: 'Tilt down' }).click();
+  await expect.poll(() => num('data-pitch'), { timeout: 5000 }).toBeLessThan(p0 - 5);
+
+  await map.getByRole('button', { name: 'Face north' }).click();
+  await expect.poll(async () => { const h = await num('data-heading'); return Math.min(h, 360 - h); }, { timeout: 5000 }).toBeLessThan(2);
+
+  const height = () => page.evaluate(() => (window as any).__upcanyonMap.viewer.camera.positionCartographic.height);
+  const z0 = await height();
+  await map.getByRole('button', { name: 'Zoom in' }).click();
+  await expect.poll(height, { timeout: 5000 }).toBeLessThan(z0 * 0.8);
+});
+
+test('right-drag rotates the map (desktop mouse)', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'mouse gesture');
+  const map = await openMap(page);
+  const box = (await map.locator('canvas').first().boundingBox())!;
+  await map.getByRole('button', { name: 'Zoom out' }).click();
+  await expect(map).toHaveAttribute('data-heading', /\d/);
+  await page.waitForTimeout(600);
+  const h0 = Number(await map.getAttribute('data-heading'));
+  const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
+  await page.mouse.move(cx, cy);
+  await page.mouse.down({ button: 'right' });
+  for (let i = 1; i <= 10; i++) await page.mouse.move(cx + i * 25, cy, { steps: 2 });
+  await page.mouse.up({ button: 'right' });
+  await expect.poll(async () => Number(await map.getAttribute('data-heading')), { timeout: 5000 }).not.toBe(h0);
+});
+
 test('every map layer shows its source and when it was updated', async ({ page }) => {
   const map = await openMap(page);
   await map.getByRole('button', { name: 'Layers' }).click();

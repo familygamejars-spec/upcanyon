@@ -207,8 +207,19 @@ async function start() {
   scene.globe.depthTestAgainstTerrain = true;
   scene.globe.maximumScreenSpaceError = narrow ? 3 : 2;
   scene.fog.enabled = true;
-  scene.screenSpaceCameraController.minimumZoomDistance = 600;
-  scene.screenSpaceCameraController.maximumZoomDistance = 400000;
+  const ctl = scene.screenSpaceCameraController;
+  ctl.minimumZoomDistance = 600;
+  ctl.maximumZoomDistance = 400000;
+  // Mouse: left-drag pans, wheel zooms, and RIGHT-drag (or Shift/Ctrl + left-drag, or middle-drag)
+  // rotates and tilts, like Google Earth. Touch: one finger pans; two fingers pinch-zoom, twist to
+  // rotate and drag up/down to tilt (Cesium's PINCH handles all three).
+  const E = Cesium.CameraEventType, K = Cesium.KeyboardEventModifier;
+  ctl.zoomEventTypes = [E.WHEEL, E.PINCH];
+  ctl.tiltEventTypes = [
+    E.MIDDLE_DRAG, E.PINCH, E.RIGHT_DRAG,
+    { eventType: E.LEFT_DRAG, modifier: K.SHIFT },
+    { eventType: E.LEFT_DRAG, modifier: K.CTRL },
+  ];
   const render = () => scene.requestRender();
 
   // Base layers: satellite (+ place names) or streets.
@@ -620,6 +631,59 @@ async function start() {
     const p = entity ? picked.get(entity) : undefined;
     if (p) openPanel(p);
   }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+
+  // ---------- on-screen camera buttons (rotate, tilt, zoom, compass) ----------
+
+  /** Point on the ground at the middle of the screen, which the buttons rotate and tilt around. */
+  function centerTarget(): CesiumNS.Cartesian3 | undefined {
+    const c = scene.canvas;
+    const ray = viewer.camera.getPickRay(new Cesium.Cartesian2(c.clientWidth / 2, c.clientHeight / 2));
+    return (ray && scene.globe.pick(ray, scene)) || undefined;
+  }
+  /** Orbit the camera around the screen-center point. dHeading/dPitch in degrees. */
+  function orbit(dHeading: number, dPitch: number, duration = 0.35) {
+    const target = centerTarget();
+    if (!target) return;
+    const cam = viewer.camera;
+    const range = Cesium.Cartesian3.distance(cam.positionWC, target);
+    const pitch = Cesium.Math.clamp(cam.pitch + Cesium.Math.toRadians(dPitch), Cesium.Math.toRadians(-89), Cesium.Math.toRadians(-8));
+    cam.flyToBoundingSphere(new Cesium.BoundingSphere(target, 0), {
+      offset: new Cesium.HeadingPitchRange(cam.heading + Cesium.Math.toRadians(dHeading), pitch, range),
+      duration,
+    });
+  }
+  function zoom(factor: number) {
+    const target = centerTarget();
+    const cam = viewer.camera;
+    const range = target ? Cesium.Cartesian3.distance(cam.positionWC, target) : cam.positionCartographic.height;
+    const next = Cesium.Math.clamp(range * factor, ctl.minimumZoomDistance, ctl.maximumZoomDistance);
+    if (target) {
+      cam.flyToBoundingSphere(new Cesium.BoundingSphere(target, 0), {
+        offset: new Cesium.HeadingPitchRange(cam.heading, cam.pitch, next),
+        duration: 0.35,
+      });
+    } else cam.zoomIn(range - next);
+  }
+  const ctrl = (id: string, fn: () => void) => $(`[data-cam="${id}"]`).addEventListener('click', fn);
+  ctrl('rotate-left', () => orbit(-30, 0));
+  ctrl('rotate-right', () => orbit(30, 0));
+  ctrl('tilt-up', () => orbit(0, 12)); // toward the horizon
+  ctrl('tilt-down', () => orbit(0, -12)); // toward straight down
+  ctrl('zoom-in', () => zoom(0.6));
+  ctrl('zoom-out', () => zoom(1.6));
+  ctrl('north', () => orbit(-Cesium.Math.toDegrees(viewer.camera.heading), 0, 0.6));
+  // Compass needle follows the camera heading.
+  const needle = $('[data-compass-needle]');
+  viewer.camera.changed.addEventListener(() => {
+    needle.style.transform = `rotate(${-Cesium.Math.toDegrees(viewer.camera.heading)}deg)`;
+    root.dataset.heading = String(Math.round(Cesium.Math.toDegrees(viewer.camera.heading)) % 360);
+    root.dataset.pitch = String(Math.round(Cesium.Math.toDegrees(viewer.camera.pitch)));
+  });
+  viewer.camera.percentageChanged = 0.01;
+  // The gesture hint fades after the first touch or 8 seconds.
+  const hideHints = () => root.querySelectorAll<HTMLElement>('.map-hint').forEach((h) => (h.style.opacity = '0'));
+  scene.canvas.addEventListener('pointerdown', hideHints, { once: true });
+  setTimeout(hideHints, 8000);
 
   // ---------- camera ----------
 

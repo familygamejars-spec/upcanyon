@@ -61,6 +61,35 @@ const rows: Row[] = [
     </div>
   </div>
 
+  <!-- Camera controls: rotate, tilt, zoom, compass (drag gestures work too; see live-map.ts) -->
+  <div class="map-controls absolute right-2 bottom-12 z-20 flex flex-col items-center gap-1 sm:bottom-14 sm:gap-1.5" role="group" aria-label="Map camera">
+    <button type="button" data-cam="north" title="Face north" aria-label="Face north"
+            class="grid h-10 w-10 place-items-center rounded-full bg-white/95 text-slate-900 shadow-lg dark:bg-slate-900/95 dark:text-slate-100">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-6 w-6 transition-transform" data-compass-needle><path d="M12 3 15 12H9Z" fill="#dc2626"/><path d="M12 21 9 12h6Z" fill="currentColor" opacity=".5"/></svg>
+    </button>
+    <div class="grid grid-cols-3 gap-0.5 rounded-2xl bg-white/95 p-0.5 sm:gap-1 sm:p-1 text-slate-900 shadow-lg dark:bg-slate-900/95 dark:text-slate-100">
+      <span></span>
+      <button type="button" data-cam="tilt-up" title="Tilt toward the horizon" aria-label="Tilt up" class="cam-btn"><svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button>
+      <span></span>
+      <button type="button" data-cam="rotate-left" title="Rotate left" aria-label="Rotate left" class="cam-btn"><svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v5h5"/></svg></button>
+      <span class="grid place-items-center text-[9px] font-bold text-slate-500">3D</span>
+      <button type="button" data-cam="rotate-right" title="Rotate right" aria-label="Rotate right" class="cam-btn"><svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></button>
+      <span></span>
+      <button type="button" data-cam="tilt-down" title="Tilt toward straight down" aria-label="Tilt down" class="cam-btn"><svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+      <span></span>
+    </div>
+    <div class="flex flex-col overflow-hidden rounded-2xl bg-white/95 text-slate-900 shadow-lg dark:bg-slate-900/95 dark:text-slate-100">
+      <button type="button" data-cam="zoom-in" title="Zoom in" aria-label="Zoom in" class="cam-btn text-lg">+</button>
+      <button type="button" data-cam="zoom-out" title="Zoom out" aria-label="Zoom out" class="cam-btn text-lg">−</button>
+    </div>
+  </div>
+  <p class="map-hint pointer-events-none absolute transition-opacity duration-700 bottom-6 left-1/2 z-10 hidden -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-900/75 px-3 py-1 text-xs text-white sm:block">
+    Drag to pan · right-drag or Shift+drag to rotate and tilt · scroll to zoom
+  </p>
+  <p class="map-hint pointer-events-none absolute transition-opacity duration-700 top-16 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-900/75 px-3 py-1 text-xs text-white sm:hidden">
+    Two fingers: twist to rotate, drag to tilt
+  </p>
+
   <p id="storm-banner" hidden role="status"
      class="absolute inset-x-2 top-14 z-10 rounded-lg bg-rose-700 px-3 py-2 text-sm font-semibold text-white shadow-lg"></p>
   <p id="radar-time" hidden aria-live="off"
@@ -132,5 +161,12 @@ const rows: Row[] = [
   Map: Esri World Imagery, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar: NOAA nowCOAST. Snowfall: NOAA WPC.
   Roads, cameras, plows, incidents and signs: UDOT. Alerts and forecasts: National Weather Service.
 </p>
+
+<style>
+  .cam-btn { display: grid; place-items: center; height: 2rem; width: 2rem; border-radius: 0.75rem; font-weight: 700; }
+  @media (min-width: 640px) { .cam-btn { height: 2.25rem; width: 2.25rem; } }
+  .cam-btn:hover { background: rgb(0 0 0 / 0.06); }
+  .cam-btn:active { background: rgb(0 0 0 / 0.12); }
+</style>
 
 <script src="../scripts/live-map.ts"></script>
