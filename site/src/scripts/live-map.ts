@@ -650,8 +650,8 @@ async function start() {
           : `<p class="mt-2 text-sm"><strong>Lift hours:</strong> <a class="text-brand-600 underline" href="${esc(r.website)}" target="_blank" rel="noopener">see ${esc(r.name)}'s website</a></p>`;
         const snow = r.snow ? `<p class="mt-1 text-sm"><strong>Forecast snow:</strong> ${r.snow.next24In}" next 24 h · ${r.snow.next48In}" 48 h · ${r.snow.next72In}" 72 h <span class="text-slate-500">(NWS, ${esc(r.area)})</span></p>` : '';
         return `<h3 class="text-lg font-bold">${esc(r.name)}</h3>
-          ${r.state === 'ID'
-            ? `<p class="mt-1 text-sm">Idaho · road reports coming soon (<a class="underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>)</p>`
+          ${r.state !== 'UT'
+            ? `<p class="mt-1 text-sm">${r.state === 'WY' ? 'Wyoming, reached from Driggs, Idaho' : 'Idaho'} · road reports coming soon (<a class="underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>)</p>`
             : r.area ? `<p class="mt-1 text-sm">Road via ${esc(r.area)}: ${badge(r.level)}</p>` : ''}
           ${hours}${snow}
           <div class="mt-4 flex flex-wrap gap-2">

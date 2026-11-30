@@ -1,5 +1,5 @@
 {
-  "about": "Ski resorts shown on the 3D Live Map and in its Go to menu. Hand-edited. To add a resort in Utah or Idaho, add an entry: id, name, lat/lon of the base area, its official website, `state` (UT or ID), and `location` (the slug in locations.json whose road status applies, or null if there's no location page for it yet). Coordinates: OpenStreetMap (Nominatim) on 2026-11-29 unless noted. Hours: `hours` is a short text like \"9:00 AM - 4:00 PM daily\" copied from the resort's official site, with `hoursSource` (URL) and `hoursVerified` (date). Leave null until verified; the map then links to the resort's site instead of guessing.",
+  "about": "Ski resorts shown on the 3D Live Map and in its Go to menu. Hand-edited. To add a resort in Utah or Idaho, add an entry: id, name, lat/lon of the base area, its official website, `state` (UT, ID, or WY for Grand Targhee), and `location` (the slug in locations.json whose road status applies, or null if there's no location page for it yet). Coordinates: OpenStreetMap (Nominatim) on 2026-11-29 unless noted. Hours: `hours` is a short text like \"9:00 AM - 4:00 PM daily\" copied from the resort's official site, with `hoursSource` (URL) and `hoursVerified` (date). Leave null until verified; the map then links to the resort's site instead of guessing.",
   "resorts": [
     {
       "id": "snowbird",
@@ -266,6 +266,19 @@
       "lon": -114.8405,
       "location": "soldier-mountain",
       "website": "https://soldiermountain.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "grand-targhee",
+      "name": "Grand Targhee",
+      "state": "WY",
+      "lat": 43.785,
+      "lon": -110.9469,
+      "location": "teton-valley-grand-targhee",
+      "website": "https://www.grandtarghee.com/",
+      "coordNote": "OSM, 2026-11-30. In Alta, Wyoming; reached from Driggs, Idaho",
       "hours": null,
       "hoursSource": null,
       "hoursVerified": null

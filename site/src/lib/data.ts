@@ -317,7 +317,7 @@ export function mapData() {
   const alerts = (stored<MapAlert[]>('nws/alerts-ut.json')?.data ?? []).map((a) => ({ ...a }));
 
   // Ski resorts (data/resorts.json), with the road status of the canyon/area they're reached by.
-  const resorts = (resortsFile as unknown as { resorts: { id: string; name: string; state: 'UT' | 'ID'; lat: number; lon: number; location: string | null; website: string; hours: string | null; hoursSource: string | null; hoursVerified: string | null }[] }).resorts
+  const resorts = (resortsFile as unknown as { resorts: { id: string; name: string; state: 'UT' | 'ID' | 'WY'; lat: number; lon: number; location: string | null; website: string; hours: string | null; hoursSource: string | null; hoursVerified: string | null }[] }).resorts
     .map((r) => {
       const pin = r.location ? pins.find((p) => p.slug === r.location) : undefined;
       return { ...r, url: pin?.url ?? null, area: pin?.name ?? null, level: pin?.level ?? 'unknown', levelLabel: pin?.levelLabel ?? 'No report', snow: pin?.snow ?? null };
