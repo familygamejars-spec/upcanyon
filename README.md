@@ -52,6 +52,16 @@ npm run deploy                # upload site/dist to Cloudflare (needs CLOUDFLARE
 
 ## The 3D Live Map
 
+**Moving around (works like Google Maps):** drag to move; scroll, trackpad-pinch or double-click to zoom
+at the cursor; Shift+drag, Ctrl+drag or right-drag to rotate and tilt; arrow keys pan and Shift+arrows
+rotate/tilt. On phones: one finger moves, two fingers pinch, twist and tilt. Buttons on the right do the
+same (compass = face north, 2D/3D = straight down or tilted), plus **Go to…** and **full screen**.
+
+**Adding a ski resort:** add an entry to `data/resorts.json` (name, lat/lon of the base area, website,
+and the `location` slug whose road status applies). It shows up on the map and in Go to… on the next
+deploy. Lift hours: fill `hours`, `hoursSource` and `hoursVerified` from the resort's own site; until
+then the map links to the resort's website instead of guessing.
+
 The home page map runs entirely in the visitor's browser (CesiumJS, served from this site). It
 loads `/map-data.json`, which is rebuilt from `/data` on every deploy, so it's as fresh as the
 last collector run. Radar and snowfall shading load live from NOAA only while those layers are on.

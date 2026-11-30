@@ -18,7 +18,7 @@ test('map loads with a WebGL canvas and the Ski & Snow preset', async ({ page })
   const map = await openMap(page);
   await expect(map.locator('canvas').first()).toBeVisible();
   await expect(map).toHaveAttribute('data-preset', 'ski');
-  await expect(map).toHaveAttribute('data-layers', 'pins radar snow alerts');
+  await expect(map).toHaveAttribute('data-layers', 'pins resorts radar snow alerts');
 });
 
 test('presets switch layers, and any layer can still be toggled', async ({ page }) => {
@@ -38,7 +38,7 @@ test('presets switch layers, and any layer can still be toggled', async ({ page 
 
   await sheet.getByRole('button', { name: 'Done' }).click();
   await map.getByRole('button', { name: 'Ski & Snow' }).click();
-  await expect(map).toHaveAttribute('data-layers', 'pins radar snow alerts');
+  await expect(map).toHaveAttribute('data-layers', 'pins resorts radar snow alerts');
 });
 
 test('on-screen buttons rotate, tilt and zoom the camera', async ({ page }) => {
@@ -80,11 +80,64 @@ test('right-drag rotates the map (desktop mouse)', async ({ page }, info) => {
   await expect.poll(async () => Number(await map.getAttribute('data-heading')), { timeout: 5000 }).not.toBe(h0);
 });
 
+test('laptop controls: scroll zooms at the cursor, Shift+drag rotates, arrow keys pan', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop', 'mouse/keyboard');
+  test.setTimeout(180_000);
+  const map = await openMap(page);
+  const cam = () => page.evaluate(() => { const c = (window as any).__upcanyonMap.viewer.camera; const g = c.positionCartographic; return { lon: g.longitude, lat: g.latitude, h: g.height, heading: c.heading }; });
+  const box = (await map.locator('canvas').first().boundingBox())!;
+  const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
+  const a = await cam();
+  await page.mouse.move(cx, cy);
+  for (let i = 0; i < 4; i++) await page.mouse.wheel(0, -120);
+  await expect.poll(async () => (await cam()).h).toBeLessThan(a.h * 0.8);
+  // trackpad pinch arrives as Ctrl + wheel
+  const b = await cam();
+  await page.keyboard.down('Control'); await page.mouse.wheel(0, 40); await page.keyboard.up('Control');
+  await expect.poll(async () => (await cam()).h).toBeGreaterThan(b.h * 1.1);
+  // Shift + drag rotates
+  const c = await cam();
+  await page.keyboard.down('Shift');
+  await page.mouse.move(cx, cy); await page.mouse.down();
+  for (let i = 1; i <= 5; i++) await page.mouse.move(cx + i * 50, cy);
+  await page.mouse.up(); await page.keyboard.up('Shift');
+  await expect.poll(async () => Math.abs((await cam()).heading - c.heading)).toBeGreaterThan(0.05);
+  // arrow keys pan
+  await map.locator('canvas').first().focus();
+  const d = await cam();
+  await page.keyboard.press('ArrowRight');
+  await expect.poll(async () => { const e = await cam(); return Math.hypot(e.lon - d.lon, e.lat - d.lat); }).toBeGreaterThan(0.0005);
+});
+
+test('full screen, 2D/3D, and resort pins with Go to', async ({ page }, info) => {
+  const map = await openMap(page);
+  await map.getByRole('button', { name: 'Full screen' }).click();
+  await expect(map).toHaveAttribute('data-expanded', 'true');
+  const vp = page.viewportSize()!;
+  await expect.poll(async () => (await map.boundingBox())!.height).toBeGreaterThan(vp.height - 2);
+  await page.keyboard.press('Escape');
+  await expect(map).toHaveAttribute('data-expanded', 'false');
+
+  await map.locator('[data-cam="tilt-toggle"]').click();
+  await expect.poll(async () => Number(await map.getAttribute('data-pitch')), { timeout: 5000 }).toBeLessThan(-80);
+  await map.locator('[data-cam="tilt-toggle"]').click();
+  await expect.poll(async () => Number(await map.getAttribute('data-pitch')), { timeout: 5000 }).toBeGreaterThan(-50);
+
+  if (info.project.name === 'desktop') {
+    await map.locator('#goto').selectOption('resort:brighton');
+    const panel = map.locator('#map-panel');
+    await expect(panel).toBeVisible();
+    await expect(panel).toContainText('Brighton');
+    await expect(panel).toContainText('Lift hours');
+    await expect(panel.getByRole('link', { name: /Official site/ })).toHaveAttribute('href', 'https://www.brightonresort.com/');
+  }
+});
+
 test('every map layer shows its source and when it was updated', async ({ page }) => {
   const map = await openMap(page);
   await map.getByRole('button', { name: 'Layers' }).click();
   const rows = map.locator('.layer-row');
-  await expect(rows).toHaveCount(9);
+  await expect(rows).toHaveCount(10);
   for (const row of await rows.all()) {
     await expect(row.locator('.attribution')).toContainText('Source:');
     await expect(row).toContainText(/Updated|Live, straight from NOAA/);

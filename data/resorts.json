@@ -1,0 +1,119 @@
+{
+  "about": "Ski resorts shown on the 3D Live Map and in its Go to menu. Hand-edited. To add a resort anywhere in Utah, add an entry: id, name, lat/lon of the base area, its official website, and `location` (the slug in locations.json whose road status applies, or null if there's no location page for it yet). Coordinates: OpenStreetMap (Nominatim) on 2026-11-29 unless noted. Hours: `hours` is a short text like \"9:00 AM - 4:00 PM daily\" copied from the resort's official site, with `hoursSource` (URL) and `hoursVerified` (date). Leave null until verified; the map then links to the resort's site instead of guessing.",
+  "resorts": [
+    {
+      "id": "snowbird",
+      "name": "Snowbird",
+      "lat": 40.581,
+      "lon": -111.657,
+      "location": "little-cottonwood-canyon",
+      "website": "https://www.snowbird.com/",
+      "coordNote": "Snowbird Center (Wikipedia); OSM search returned the company office",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "alta",
+      "name": "Alta",
+      "lat": 40.5882,
+      "lon": -111.6384,
+      "location": "little-cottonwood-canyon",
+      "website": "https://www.alta.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "solitude",
+      "name": "Solitude",
+      "lat": 40.6231,
+      "lon": -111.5976,
+      "location": "big-cottonwood-canyon",
+      "website": "https://www.solitudemountain.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton",
+      "lat": 40.5983,
+      "lon": -111.5837,
+      "location": "big-cottonwood-canyon",
+      "website": "https://www.brightonresort.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "park-city-mountain",
+      "name": "Park City Mountain",
+      "lat": 40.6512,
+      "lon": -111.5078,
+      "location": "park-city",
+      "website": "https://www.parkcitymountain.com/",
+      "coordNote": "Park City Mountain Village base area",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "deer-valley",
+      "name": "Deer Valley",
+      "lat": 40.6374,
+      "lon": -111.4783,
+      "location": "park-city",
+      "website": "https://www.deervalley.com/",
+      "coordNote": "Snow Park Lodge base area",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "sundance",
+      "name": "Sundance",
+      "lat": 40.3909,
+      "lon": -111.5777,
+      "location": "provo-canyon",
+      "website": "https://www.sundanceresort.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "snowbasin",
+      "name": "Snowbasin",
+      "lat": 41.2004,
+      "lon": -111.8653,
+      "location": "ogden-valley",
+      "website": "https://www.snowbasin.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "powder-mountain",
+      "name": "Powder Mountain",
+      "lat": 41.3804,
+      "lon": -111.7854,
+      "location": "ogden-valley",
+      "website": "https://powdermountain.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "nordic-valley",
+      "name": "Nordic Valley",
+      "lat": 41.3108,
+      "lon": -111.8647,
+      "location": "ogden-valley",
+      "website": "https://www.nordicvalley.ski/",
+      "coordNote": "approximate base area; OSM search returned a nearby subdivision",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    }
+  ]
+}

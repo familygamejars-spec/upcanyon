@@ -21,6 +21,7 @@ import type {
 import locationsFile from '../../../data/locations.json';
 import webcamsFile from '../../../data/webcams.json';
 import tractionFile from '../../../data/traction-rules.json';
+import resortsFile from '../../../data/resorts.json';
 import type { Rules as TractionRules } from './traction';
 
 export type { Location, RoadStatusLevel, Stored, UdotCamera, UdotEvent, UdotPass, UdotRoad, WeatherData, Webcam };
@@ -258,6 +259,13 @@ export function mapData() {
 
   const alerts = (stored<MapAlert[]>('nws/alerts-ut.json')?.data ?? []).map((a) => ({ ...a }));
 
+  // Ski resorts (data/resorts.json), with the road status of the canyon/area they're reached by.
+  const resorts = (resortsFile as unknown as { resorts: { id: string; name: string; lat: number; lon: number; location: string | null; website: string; hours: string | null; hoursSource: string | null; hoursVerified: string | null }[] }).resorts
+    .map((r) => {
+      const pin = r.location ? pins.find((p) => p.slug === r.location) : undefined;
+      return { ...r, url: pin?.url ?? null, area: pin?.name ?? null, level: pin?.level ?? 'unknown', levelLabel: pin?.levelLabel ?? 'No report', snow: pin?.snow ?? null };
+    });
+
   return {
     generatedAt: new Date().toISOString(),
     bounds: MAP_BOUNDS,
@@ -269,6 +277,7 @@ export function mapData() {
     incidents,
     signs,
     alerts,
+    resorts,
     stamps: {
       roads: stamp('udot/roads.json'),
       weather: stamp(`weather/${locations[0].slug}.json`),

@@ -16,7 +16,7 @@ import { decodePolyline } from '../lib/polyline';
 import type { MapData } from '../lib/data';
 
 type C = typeof CesiumNS;
-type LayerId = 'pins' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs';
+type LayerId = 'pins' | 'resorts' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs';
 type Pin = MapData['pins'][number];
 type Road = MapData['roads'][number];
 type Cam = MapData['cams'][number];
@@ -24,6 +24,7 @@ type Plow = MapData['plows'][number];
 type Incident = MapData['incidents'][number];
 type Sign = MapData['signs'][number];
 type Alert = MapData['alerts'][number];
+type Resort = MapData['resorts'][number];
 type Picked =
   | { kind: 'pin'; item: Pin }
   | { kind: 'road'; item: Road }
@@ -31,13 +32,14 @@ type Picked =
   | { kind: 'plow'; item: Plow }
   | { kind: 'incident'; item: Incident }
   | { kind: 'sign'; item: Sign }
-  | { kind: 'alert'; item: Alert };
+  | { kind: 'alert'; item: Alert }
+  | { kind: 'resort'; item: Resort };
 
 export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
-  ski: ['pins', 'radar', 'snow', 'alerts'],
+  ski: ['pins', 'resorts', 'radar', 'snow', 'alerts'],
   roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts'],
 };
-const ALL_LAYERS: LayerId[] = ['pins', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs'];
+const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs'];
 
 const narrow = matchMedia('(max-width: 640px)').matches;
 const VIEWS = narrow
@@ -214,12 +216,17 @@ async function start() {
   // rotates and tilts, like Google Earth. Touch: one finger pans; two fingers pinch-zoom, twist to
   // rotate and drag up/down to tilt (Cesium's PINCH handles all three).
   const E = Cesium.CameraEventType, K = Cesium.KeyboardEventModifier;
-  ctl.zoomEventTypes = [E.WHEEL, E.PINCH];
+  // Wheel and trackpad zoom are handled below (zoomAtCursor), so laptop pinch (which browsers
+  // send as Ctrl + wheel) zooms smoothly instead of being ignored. Cesium keeps touch pinch.
+  ctl.zoomEventTypes = [E.PINCH];
   ctl.tiltEventTypes = [
     E.MIDDLE_DRAG, E.PINCH, E.RIGHT_DRAG,
     { eventType: E.LEFT_DRAG, modifier: K.SHIFT },
     { eventType: E.LEFT_DRAG, modifier: K.CTRL },
+    { eventType: E.LEFT_DRAG, modifier: K.ALT },
   ];
+  ctl.inertiaSpin = 0.85;
+  ctl.inertiaTranslate = 0.85;
   const render = () => scene.requestRender();
 
   // Base layers: satellite (+ place names) or streets.
@@ -254,7 +261,7 @@ async function start() {
   // ---------- entity layers ----------
   const picked = new Map<CesiumNS.Entity, Picked>();
   const sources = {} as Record<Exclude<LayerId, 'radar' | 'snow'>, CesiumNS.CustomDataSource>;
-  for (const id of ['alerts', 'roads', 'plows', 'signs', 'cams', 'incidents', 'pins'] as const) {
+  for (const id of ['alerts', 'roads', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
     sources[id] = new Cesium.CustomDataSource(id);
     sources[id].show = false;
     await viewer.dataSources.add(sources[id]);
@@ -418,6 +425,32 @@ async function start() {
       billboard: { image: signIcon, verticalOrigin: Cesium.VerticalOrigin.BOTTOM, ...ground },
     });
     picked.set(e, { kind: 'sign', item: s });
+  }
+
+  // Ski resorts (data/resorts.json)
+  const resortIcon = await icon('skiing', '', '#0ea5e9', 34);
+  const resortEntities = new Map<string, CesiumNS.Entity>();
+  for (const r of data.resorts) {
+    const e = sources.resorts.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(r.lon, r.lat),
+      billboard: { image: resortIcon, verticalOrigin: Cesium.VerticalOrigin.BOTTOM, eyeOffset: new Cesium.Cartesian3(0, 0, -1500), distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 32000), ...ground },
+      label: {
+        text: r.name,
+        font: '600 12px system-ui, sans-serif',
+        fillColor: Cesium.Color.WHITE,
+        showBackground: true,
+        backgroundColor: Cesium.Color.fromCssColorString('rgba(3,105,161,0.85)'),
+        backgroundPadding: new Cesium.Cartesian2(6, 3),
+        verticalOrigin: Cesium.VerticalOrigin.TOP,
+        pixelOffset: new Cesium.Cartesian2(0, 4),
+        eyeOffset: new Cesium.Cartesian3(0, 0, -1500),
+        // Resorts appear once you're close enough for them not to pile up on the canyon pins.
+        distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 32000),
+        ...ground,
+      },
+    });
+    picked.set(e, { kind: 'resort', item: r });
+    resortEntities.set(r.id, e);
   }
 
   // ---------- imagery overlays (loaded only when turned on) ----------
@@ -602,6 +635,20 @@ async function start() {
       case 'sign':
         return `<h3 class="text-lg font-bold">Overhead sign</h3><p class="text-sm text-slate-500">${esc(p.item.name)}</p>
           <div class="mt-2 rounded-lg bg-black p-3 font-mono text-sm uppercase leading-snug text-amber-300">${p.item.messages.map(esc).join('<br>')}</div>`;
+      case 'resort': {
+        const r = p.item;
+        const hours = r.hours
+          ? `<p class="mt-2 text-sm"><strong>Lift hours:</strong> ${esc(r.hours)} <a class="text-brand-600 underline" href="${esc(r.hoursSource)}" target="_blank" rel="noopener">source</a>, checked ${esc(r.hoursVerified)}</p>`
+          : `<p class="mt-2 text-sm"><strong>Lift hours:</strong> <a class="text-brand-600 underline" href="${esc(r.website)}" target="_blank" rel="noopener">see ${esc(r.name)}'s website</a></p>`;
+        const snow = r.snow ? `<p class="mt-1 text-sm"><strong>Forecast snow:</strong> ${r.snow.next24In}" next 24 h · ${r.snow.next48In}" 48 h · ${r.snow.next72In}" 72 h <span class="text-slate-500">(NWS, ${esc(r.area)})</span></p>` : '';
+        return `<h3 class="text-lg font-bold">${esc(r.name)}</h3>
+          ${r.area ? `<p class="mt-1 text-sm">Road via ${esc(r.area)}: ${badge(r.level)}</p>` : ''}
+          ${hours}${snow}
+          <div class="mt-4 flex flex-wrap gap-2">
+            ${r.url ? `<a href="${esc(r.url)}" data-full-details class="rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Conditions &amp; cams →</a>` : ''}
+            <a href="${esc(r.website)}" target="_blank" rel="noopener" class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold dark:border-slate-700">Official site ↗</a>
+          </div>`;
+      }
       case 'alert':
         return `<h3 class="text-lg font-bold">${esc(p.item.event)}</h3><p class="mt-1 text-sm">${esc(p.item.headline)}</p>
           ${p.item.ends ? `<p class="mt-1 text-sm text-slate-500">Until ${esc(new Date(p.item.ends).toLocaleString('en-US', { timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', minute: '2-digit' }))}</p>` : ''}
@@ -637,8 +684,10 @@ async function start() {
   /** Point on the ground at the middle of the screen, which the buttons rotate and tilt around. */
   function centerTarget(): CesiumNS.Cartesian3 | undefined {
     const c = scene.canvas;
-    const ray = viewer.camera.getPickRay(new Cesium.Cartesian2(c.clientWidth / 2, c.clientHeight / 2));
-    return (ray && scene.globe.pick(ray, scene)) || undefined;
+    const mid = new Cesium.Cartesian2(c.clientWidth / 2, c.clientHeight / 2);
+    const ray = viewer.camera.getPickRay(mid);
+    // Terrain may still be loading: fall back to the plain globe surface so buttons never do nothing.
+    return (ray && scene.globe.pick(ray, scene)) || viewer.camera.pickEllipsoid(mid) || undefined;
   }
   /** Orbit the camera around the screen-center point. dHeading/dPitch in degrees. */
   function orbit(dHeading: number, dPitch: number, duration = 0.35) {
@@ -664,7 +713,137 @@ async function start() {
       });
     } else cam.zoomIn(range - next);
   }
+  /** Ground point under a screen position (canvas pixels). */
+  function groundAt(x: number, y: number): CesiumNS.Cartesian3 | undefined {
+    const p = new Cesium.Cartesian2(x, y);
+    const ray = viewer.camera.getPickRay(p);
+    return (ray && scene.globe.pick(ray, scene)) || viewer.camera.pickEllipsoid(p) || undefined;
+  }
+  /** Google-Maps-style zoom toward the point under the cursor. factor < 1 zooms in. */
+  function zoomAtCursor(x: number, y: number, factor: number) {
+    const cam = viewer.camera;
+    const target = groundAt(x, y) ?? centerTarget();
+    if (!target) return;
+    const dist = Cesium.Cartesian3.distance(cam.positionWC, target);
+    const next = Cesium.Math.clamp(dist * factor, ctl.minimumZoomDistance, ctl.maximumZoomDistance);
+    const dir = Cesium.Cartesian3.normalize(Cesium.Cartesian3.subtract(target, cam.positionWC, new Cesium.Cartesian3()), new Cesium.Cartesian3());
+    cam.move(dir, dist - next);
+  }
+  // Mouse wheel, two-finger trackpad scroll and trackpad pinch (Ctrl + wheel) all zoom at the cursor.
+  scene.canvas.addEventListener(
+    'wheel',
+    (ev) => {
+      ev.preventDefault();
+      const px = ev.deltaMode === 1 ? ev.deltaY * 16 : ev.deltaMode === 2 ? ev.deltaY * 400 : ev.deltaY;
+      const k = ev.ctrlKey ? 0.012 : 0.0025; // pinch deltas are small, wheel deltas big
+      const rect = scene.canvas.getBoundingClientRect();
+      zoomAtCursor(ev.clientX - rect.left, ev.clientY - rect.top, Math.exp(Cesium.Math.clamp(px * k, -0.6, 0.6)));
+    },
+    { passive: false },
+  );
+  // Ctrl/right-click drags rotate the map; don't pop the browser menu.
+  scene.canvas.addEventListener('contextmenu', (ev) => ev.preventDefault());
+
+  // Double-click / double-tap zooms in on that spot (Google Maps).
+  viewer.screenSpaceEventHandler.removeInputAction(Cesium.ScreenSpaceEventType.LEFT_DOUBLE_CLICK);
+  viewer.screenSpaceEventHandler.setInputAction((m: { position: CesiumNS.Cartesian2 }) => {
+    const target = groundAt(m.position.x, m.position.y);
+    if (!target) return;
+    const cam = viewer.camera;
+    const range = Cesium.Cartesian3.distance(cam.positionWC, target);
+    cam.flyToBoundingSphere(new Cesium.BoundingSphere(target, 0), {
+      offset: new Cesium.HeadingPitchRange(cam.heading, cam.pitch, Math.max(ctl.minimumZoomDistance, range * 0.45)),
+      duration: 0.5,
+    });
+  }, Cesium.ScreenSpaceEventType.LEFT_DOUBLE_CLICK);
+
+  /** Slide the camera over the ground. dx = right, dy = forward, as a fraction of the view distance. */
+  function pan(dx: number, dy: number) {
+    const cam = viewer.camera;
+    const target = centerTarget();
+    const range = target ? Cesium.Cartesian3.distance(cam.positionWC, target) : cam.positionCartographic.height;
+    const up = Cesium.Ellipsoid.WGS84.geodeticSurfaceNormal(cam.positionWC, new Cesium.Cartesian3());
+    const flat = (v: CesiumNS.Cartesian3) => {
+      const r = Cesium.Cartesian3.subtract(v, Cesium.Cartesian3.multiplyByScalar(up, Cesium.Cartesian3.dot(v, up), new Cesium.Cartesian3()), new Cesium.Cartesian3());
+      return Cesium.Cartesian3.normalize(r, r);
+    };
+    // Looking almost straight down, "forward" is the top of the screen.
+    const fwd = flat(Math.abs(cam.pitch) > Cesium.Math.toRadians(75) ? cam.upWC : cam.directionWC);
+    const right = flat(cam.rightWC);
+    const move = Cesium.Cartesian3.add(
+      Cesium.Cartesian3.multiplyByScalar(fwd, dy * range, new Cesium.Cartesian3()),
+      Cesium.Cartesian3.multiplyByScalar(right, dx * range, new Cesium.Cartesian3()),
+      new Cesium.Cartesian3(),
+    );
+    cam.flyTo({
+      destination: Cesium.Cartesian3.add(cam.positionWC, move, new Cesium.Cartesian3()),
+      orientation: { heading: cam.heading, pitch: cam.pitch, roll: 0 },
+      duration: 0.3,
+    });
+  }
+
+  // Keyboard (click the map first): arrows pan, Shift+arrows rotate/tilt, +/- zoom, N faces north.
+  scene.canvas.tabIndex = 0;
+  scene.canvas.setAttribute('aria-label', '3D map. Arrow keys pan, Shift plus arrows rotate and tilt, plus and minus zoom.');
+  scene.canvas.addEventListener('pointerdown', () => scene.canvas.focus({ preventScroll: true }));
+  scene.canvas.addEventListener('keydown', (ev) => {
+    const k = ev.key;
+    const handled = () => ev.preventDefault();
+    if (ev.shiftKey && k === 'ArrowLeft') { orbit(-20, 0); return handled(); }
+    if (ev.shiftKey && k === 'ArrowRight') { orbit(20, 0); return handled(); }
+    if (ev.shiftKey && k === 'ArrowUp') { orbit(0, 10); return handled(); }
+    if (ev.shiftKey && k === 'ArrowDown') { orbit(0, -10); return handled(); }
+    if (k === 'ArrowLeft') { pan(-0.25, 0); return handled(); }
+    if (k === 'ArrowRight') { pan(0.25, 0); return handled(); }
+    if (k === 'ArrowUp') { pan(0, 0.25); return handled(); }
+    if (k === 'ArrowDown') { pan(0, -0.25); return handled(); }
+    if (k === '+' || k === '=') { zoom(0.6); return handled(); }
+    if (k === '-' || k === '_') { zoom(1.6); return handled(); }
+    if (k === 'n' || k === 'N') { orbit(-Cesium.Math.toDegrees(viewer.camera.heading), 0, 0.6); return handled(); }
+  });
+
   const ctrl = (id: string, fn: () => void) => $(`[data-cam="${id}"]`).addEventListener('click', fn);
+  // 2D / 3D toggle (like Google's tilt button): straight down <-> tilted.
+  const tiltBtn = $('[data-cam="tilt-toggle"]');
+  ctrl('tilt-toggle', () => {
+    const flat = viewer.camera.pitch < Cesium.Math.toRadians(-75);
+    const target = centerTarget();
+    if (!target) return;
+    const cam = viewer.camera;
+    const range = Cesium.Cartesian3.distance(cam.positionWC, target);
+    cam.flyToBoundingSphere(new Cesium.BoundingSphere(target, 0), {
+      offset: new Cesium.HeadingPitchRange(cam.heading, Cesium.Math.toRadians(flat ? -35 : -89.9), range),
+      duration: 0.6,
+    });
+  });
+  // Full screen: the map fills the window (CSS), Esc or the button exits.
+  const expandBtn = $('[data-cam="expand"]');
+  const setExpanded = (on: boolean) => {
+    root.dataset.expanded = String(on);
+    document.documentElement.classList.toggle('overflow-hidden', on);
+    expandBtn.setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen');
+    expandBtn.setAttribute('aria-pressed', String(on));
+    setTimeout(() => { viewer.resize(); render(); }, 50);
+  };
+  ctrl('expand', () => setExpanded(root.dataset.expanded !== 'true'));
+  document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && root.dataset.expanded === 'true') setExpanded(false); });
+
+  // Go to: fly to any canyon area or resort and open its panel.
+  $<HTMLSelectElement>('#goto').addEventListener('change', (ev) => {
+    const sel = ev.target as HTMLSelectElement;
+    const [kind, id] = sel.value.split(':');
+    sel.value = '';
+    const item = kind === 'resort' ? data.resorts.find((r) => r.id === id) : data.pins.find((p) => p.slug === id);
+    if (!item) return;
+    if (kind === 'resort' && !layerOn('resorts')) { box('resorts').checked = true; apply(); }
+    // Aim at the mountain, not sea level under it (the base areas sit 1,500-2,700 m up).
+    const groundH = scene.globe.getHeight(Cesium.Cartographic.fromDegrees(item.lon, item.lat)) ?? 2200;
+    viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(item.lon, item.lat, groundH), 0), {
+      offset: new Cesium.HeadingPitchRange(viewer.camera.heading, Cesium.Math.toRadians(-35), kind === 'resort' ? 7000 : 14000),
+      duration: 1.5,
+    });
+    openPanel(kind === 'resort' ? { kind: 'resort', item: item as Resort } : { kind: 'pin', item: item as Pin });
+  });
   ctrl('rotate-left', () => orbit(-30, 0));
   ctrl('rotate-right', () => orbit(30, 0));
   ctrl('tilt-up', () => orbit(0, 12)); // toward the horizon
@@ -674,10 +853,16 @@ async function start() {
   ctrl('north', () => orbit(-Cesium.Math.toDegrees(viewer.camera.heading), 0, 0.6));
   // Compass needle follows the camera heading.
   const needle = $('[data-compass-needle]');
-  viewer.camera.changed.addEventListener(() => {
+  let lastCam = '';
+  scene.postRender.addEventListener(() => {
+    const key = `${viewer.camera.heading.toFixed(3)},${viewer.camera.pitch.toFixed(3)}`;
+    if (key === lastCam) return;
+    lastCam = key;
     needle.style.transform = `rotate(${-Cesium.Math.toDegrees(viewer.camera.heading)}deg)`;
     root.dataset.heading = String(Math.round(Cesium.Math.toDegrees(viewer.camera.heading)) % 360);
     root.dataset.pitch = String(Math.round(Cesium.Math.toDegrees(viewer.camera.pitch)));
+    tiltBtn.textContent = viewer.camera.pitch < Cesium.Math.toRadians(-75) ? '3D' : '2D';
+    tiltBtn.setAttribute('aria-label', tiltBtn.textContent === '3D' ? 'Tilt to 3D' : 'Look straight down (2D)');
   });
   viewer.camera.percentageChanged = 0.01;
   // The gesture hint fades after the first touch or 8 seconds.
