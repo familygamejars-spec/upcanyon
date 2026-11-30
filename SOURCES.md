@@ -117,8 +117,8 @@ our use, list it under "Skipped" with the reason and don't use it.
 - **Idaho camera images: shown, per the owner (2026-11-30).** Idaho 511 publishes no terms about
   showing its camera images elsewhere, either allowing or forbidding it (checked the developer docs
   and site, 2026-11-30). The owner chose to show them the same way as UDOT's: loaded straight from
-  511.idaho.gov (never stored), credited "Idaho 511" with a link back. Written permission requested
-  from ITD on 2026-11-30. **If ITD says no, set `idaho.images` to `false` in
+  511.idaho.gov (never stored), credited "Idaho 511" with a link back. Written permission to be requested
+  from ITD (itdCommunication@itd.idaho.gov); update this line with the date sent and the answer. **If ITD says no, set `idaho.images` to `false` in
   `data/camera-permissions.json`** and every Idaho camera goes back to a link card on the next deploy.
 - Idaho has its own chain law page on 511.idaho.gov ("Chain Law"); the traction checker is Utah only.
 
