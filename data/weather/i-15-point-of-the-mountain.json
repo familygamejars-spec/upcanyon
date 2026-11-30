@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-11-30T09:46:38+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T04:00:00-07:00",
+      "startTime": "2026-11-30T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 42,
       "temperatureUnit": "F",
-      "precipChance": 20,
+      "precipChance": 12,
       "windSpeed": "17 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Slight Chance Light Rain",
+      "windDirection": "SE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 20,
-        "windSpeed": "17 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "9 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-11-30T04:00:00-07:00",
+        "startTime": "2026-11-30T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 41,
         "temperatureUnit": "F",
-        "precipChance": 20,
+        "precipChance": 12,
         "windSpeed": "17 mph",
         "windDirection": "SE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain before 5am. Mostly cloudy, with a low around 41. Southeast wind around 17 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 41. Southeast wind around 17 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Monday",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 31.6,
       "elevationM": 1370.076,
-      "timestamp": "2026-11-30T11:15:00+00:00",
+      "timestamp": "2026-11-30T12:00:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 39,
+      "temperatureF": 41,
       "windMph": 6,
       "windGustMph": null,
       "windDirection": 120,
-      "humidity": 60,
+      "humidity": 52,
       "representative": false
     },
     "alerts": [],
