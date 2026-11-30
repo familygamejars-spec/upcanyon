@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-11-30T12:00:00-07:00",
+        "startTime": "2026-11-30T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 35,
-        "windSpeed": "6 to 16 mph",
+        "precipChance": 29,
+        "windSpeed": "6 to 15 mph",
         "windDirection": "W",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 3pm. Partly sunny. High near 35, with temperatures falling to around 31 in the afternoon. West wind 6 to 16 mph, with gusts as high as 26 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
+        "detailedForecast": "A chance of snow before 3pm. Partly sunny. High near 35, with temperatures falling to around 31 in the afternoon. West wind 6 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-11-30T19:00:00+00:00",
+      "timestamp": "2026-11-30T20:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 47,
-      "windMph": 11,
-      "windGustMph": null,
-      "windDirection": 205,
-      "humidity": 58,
+      "temperatureF": 40,
+      "windMph": 7,
+      "windGustMph": 13,
+      "windDirection": 284,
+      "humidity": 95,
       "representative": false
     },
     "alerts": [],

@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-11-30T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-11-30T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
-        "precipChance": 59,
+        "precipChance": 52,
         "windSpeed": "6 mph",
         "windDirection": "SE",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain and snow likely before 5pm. Mostly cloudy. High near 40, with temperatures falling to around 38 in the afternoon. Southeast wind around 6 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,50?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow before 5pm. Mostly cloudy. High near 40, with temperatures falling to around 38 in the afternoon. Southeast wind around 6 mph. Chance of precipitation is 50%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-11-30T18:50:00+00:00",
-      "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 6,
+      "timestamp": "2026-11-30T19:50:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 37,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 120,
+      "windDirection": 0,
       "humidity": 100,
       "representative": false
     },

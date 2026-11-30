@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-11-30T12:00:00-07:00",
+        "startTime": "2026-11-30T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "5 to 16 mph",
+        "precipChance": 6,
+        "windSpeed": "5 to 15 mph",
         "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. West wind 5 to 16 mph, with gusts as high as 28 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 37, with temperatures falling to around 34 in the afternoon. West wind 5 to 15 mph, with gusts as high as 26 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,11 +370,11 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-11-30T18:58:00+00:00",
+      "timestamp": "2026-11-30T19:58:00+00:00",
       "textDescription": "",
       "temperatureF": 49,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 25,
       "windDirection": null,
       "humidity": null,
       "representative": false

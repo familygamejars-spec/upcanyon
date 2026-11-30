@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-11-30T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-11-30T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 100,
         "windSpeed": "9 mph",
         "windDirection": "S",
-        "shortForecast": "Rain Showers Likely then Rain And Snow Showers",
-        "detailedForecast": "Rain showers likely before noon, then rain and snow showers. Cloudy, with a high near 36. South wind around 9 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain_showers,70/snow,100?size=medium"
+        "shortForecast": "Rain And Snow Showers",
+        "detailedForecast": "Rain and snow showers. Cloudy, with a high near 36. South wind around 9 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-11-30T19:50:00+00:00",
+      "timestamp": "2026-11-30T20:20:00+00:00",
       "textDescription": "Light Rain",
-      "temperatureF": 37,
-      "windMph": 11,
+      "temperatureF": 39,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 150,
-      "humidity": 93,
+      "windDirection": 160,
+      "humidity": 87,
       "representative": true
     },
     "alerts": [],
