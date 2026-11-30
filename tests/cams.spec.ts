@@ -52,3 +52,33 @@ test('YouTube links and IDs are understood', () => {
   expect(youtubeId('dQw4w9WgXcQ')).toBe('dQw4w9WgXcQ');
   expect(youtubeId('not a video')).toBeNull();
 });
+
+test('cams page: resort cams follow permissions, road cams filter, search and page', async ({ page }) => {
+  await page.goto('/cams/');
+  await expect(page.locator('h1')).toHaveText(/traffic and ski cams/i);
+  // Every webcams.json entry, and no image unless permission is "allowed".
+  await expect(page.locator('[data-webcam-list] .resort-cam')).toHaveCount(webcams.length);
+  await expect(page.locator('.resort-cam:not([data-permission="allowed"]) img')).toHaveCount(0);
+  await expect(page.locator('.resort-cam:not([data-permission="allowed"]) button.yt-facade')).toHaveCount(0);
+
+  const list = page.locator('[data-cam-list] .udot-cam');
+  await expect(list).toHaveCount(24);
+  await expect(page.locator('.attribution[data-source="udot"]')).toBeVisible();
+
+  // Pick Little Cottonwood: only its cams, all of them on SR-210/SR-209.
+  await page.locator('select[name="where"]').selectOption('little-cottonwood-canyon');
+  await expect(page.locator('[data-cam-count]')).toHaveText(/of \d+\./);
+  for (const t of await list.locator('p.font-medium').allTextContents()) expect(t).toMatch(/Little Cottonwood|SR-21?0|SR-209/);
+
+  // Search ignores dashes: "sr210" finds SR-210 cams.
+  await page.locator('select[name="where"]').selectOption('');
+  await page.locator('input[name="q"]').fill('sr210');
+  await expect.poll(() => list.count()).toBeGreaterThan(0);
+  for (const t of await list.locator('p.font-medium').allTextContents()) expect(t.replace(/[-\s]/g, '').toLowerCase()).toContain('sr210');
+
+  // Show more adds another page.
+  await page.locator('input[name="q"]').fill('');
+  await expect(list).toHaveCount(24);
+  await page.getByRole('button', { name: 'Show more cameras' }).click();
+  await expect(list).toHaveCount(48);
+});

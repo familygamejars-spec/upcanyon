@@ -25,7 +25,8 @@
         "passes": [
           "SR-210 Little Cottonwood Canyon"
         ],
-        "eventRadiusKm": 8
+        "eventRadiusKm": 8,
+        "corridorKm": 1.5
       },
       "videos": []
     },
@@ -54,7 +55,8 @@
           "SR-190 Big Cottonwood Canyon",
           "SR-190 Guardsman Pass"
         ],
-        "eventRadiusKm": 10
+        "eventRadiusKm": 10,
+        "corridorKm": 1.5
       },
       "videos": []
     },
@@ -80,7 +82,8 @@
         "passes": [
           "I-80 Parleys Summit"
         ],
-        "eventRadiusKm": 10
+        "eventRadiusKm": 10,
+        "corridorKm": 1.5
       },
       "videos": []
     },
@@ -141,7 +144,8 @@
           "US-189 Provo Canyon",
           "SR-92 Alpine Loop Summit"
         ],
-        "eventRadiusKm": 12
+        "eventRadiusKm": 12,
+        "corridorKm": 1.5
       },
       "videos": []
     },
@@ -178,6 +182,340 @@
           "SR-226 Snowbasin"
         ],
         "eventRadiusKm": 15
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-15-nephi-to-spanish-fork",
+      "name": "I-15 Nephi to Spanish Fork",
+      "shortName": "I-15 Nephi–Spanish Fork",
+      "type": "freeway",
+      "lat": 39.9,
+      "lon": -111.77,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "This stretch of I-15 runs from Nephi in Juab County north through Payson to Spanish Fork. It's the main route between the Wasatch Front and central and southern Utah, and crosswinds and blowing snow can affect the open stretches south of Payson.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-15 Juab Co Through Nephi",
+          "I-15 Payson to Juab Co Ln",
+          "I-15 Spanish Fork to Payson"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3,
+        "clip": {
+          "south": 39.6,
+          "north": 40.115
+        }
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-15-utah-county",
+      "name": "I-15 Utah County",
+      "shortName": "I-15 Utah County",
+      "type": "freeway",
+      "lat": 40.27,
+      "lon": -111.71,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "I-15 through Utah County, from Spanish Fork north through Provo, Orem, American Fork and Lehi. It's the busiest corridor in the county, so crashes and lane closures here back up quickly at rush hour.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-15 Provo to Spanish Fork",
+          "I-15 Orem to Provo",
+          "I-15 Point of the Mountain to Orem"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3,
+        "clip": {
+          "south": 40.1,
+          "north": 40.43
+        }
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-15-point-of-the-mountain",
+      "name": "I-15 Point of the Mountain",
+      "shortName": "I-15 Point of the Mtn",
+      "type": "freeway",
+      "lat": 40.475,
+      "lon": -111.9,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "Point of the Mountain is where I-15 crosses the Traverse Ridge between Salt Lake County and Utah County, near Lehi and Draper. It's a known spot for strong winds and for weather that changes quickly between the two valleys.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-15 Point of the Mountain"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3,
+        "clip": {
+          "south": 40.42,
+          "north": 40.53
+        }
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-15-salt-lake-county",
+      "name": "I-15 Salt Lake County",
+      "shortName": "I-15 Salt Lake County",
+      "type": "freeway",
+      "lat": 40.66,
+      "lon": -111.9,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "I-15 through Salt Lake County, from Draper north through Sandy, Midvale, Murray and downtown Salt Lake City. It carries the heaviest traffic in the state and connects with I-215 and I-80.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-15 Farmington South through Salt Lake",
+          "I-15 Point of the Mountain"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3,
+        "clip": {
+          "south": 40.52,
+          "north": 40.81
+        }
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-15-davis-county",
+      "name": "I-15 Davis County",
+      "shortName": "I-15 Davis County",
+      "type": "freeway",
+      "lat": 40.96,
+      "lon": -111.9,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "I-15 through Davis County, from North Salt Lake through Bountiful, Farmington and Layton toward Roy. Legacy Parkway (SR-67) runs alongside it between North Salt Lake and Farmington.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-15 Farmington South through Salt Lake",
+          "I-15 Roy to Farmington"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3,
+        "clip": {
+          "south": 40.81,
+          "north": 41.15
+        }
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-15-weber-county-to-brigham-city",
+      "name": "I-15 Weber County to Brigham City",
+      "shortName": "I-15 Weber–Brigham City",
+      "type": "freeway",
+      "lat": 41.3,
+      "lon": -112.03,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "I-15 from Roy and Ogden north through Weber County to Brigham City in Box Elder County. I-84 joins and leaves I-15 in this stretch.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-15 Roy to Farmington",
+          "I-15 Box Elder/Weber Co Ln to Roy",
+          "I-15 Honeyville to Box Elder/Weber Co Ln"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3,
+        "clip": {
+          "south": 41.15,
+          "north": 41.53
+        }
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-80",
+      "name": "I-80 Across Northern Utah",
+      "shortName": "I-80",
+      "type": "freeway",
+      "lat": 40.76,
+      "lon": -111.95,
+      "routes": [
+        "I-80"
+      ],
+      "resorts": [],
+      "intro": "I-80 crosses northern Utah from Wendover on the Nevada line, past the Great Salt Lake and through Salt Lake City, then climbs Parleys Canyon to Park City and continues past Echo to Wyoming. Each stretch is listed separately below because conditions on the salt flats and in the mountains are often very different. The weather on this page is for Salt Lake City.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-80 Wendover to Exit 77",
+          "I-80 Exit 77 to Lake Point Jct",
+          "I-80 Lake Point Jct to I-15 at Salt Lake",
+          "I-80 Through Salt Lake",
+          "I-80 Parleys Canyon",
+          "I-80 Parleys Summit",
+          "I-80 Jeremy Ranch to US 40 at Silver Ck Jct",
+          "I-80 US 40 Jct at Silver Ck to Wanship",
+          "I-80 Wanship to Echo Jct",
+          "I-80 Echo Jct to Wyoming Stateline"
+        ],
+        "passes": [
+          "I-80 Parleys Summit"
+        ],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-215",
+      "name": "I-215 Belt Route",
+      "shortName": "I-215",
+      "type": "freeway",
+      "lat": 40.68,
+      "lon": -111.88,
+      "routes": [
+        "I-215"
+      ],
+      "resorts": [],
+      "intro": "I-215 is the belt route around the Salt Lake Valley. The east side passes the mouths of Big and Little Cottonwood Canyons (via 6200 South and Wasatch Blvd), so it carries much of the ski traffic heading to the canyons.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-215 Salt Lake Westside Belt Route",
+          "I-215 Salt Lake Eastside Belt Route"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3
+      },
+      "videos": []
+    },
+    {
+      "slug": "i-84",
+      "name": "I-84 Idaho Line to Echo",
+      "shortName": "I-84",
+      "type": "freeway",
+      "lat": 41.14,
+      "lon": -111.83,
+      "routes": [
+        "I-84"
+      ],
+      "resorts": [],
+      "intro": "I-84 enters Utah from Idaho near Snowville, shares I-15 between Tremonton and Ogden, then runs up Weber Canyon through Mountain Green and Morgan to meet I-80 at Echo. Mountain Green is the turnoff for Snowbasin via Trappers Loop (SR-167). The weather on this page is for Mountain Green.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "I-84 Idaho Stateline to Blue Creek Summit",
+          "I-84 Blue Creek to Tremonton",
+          "I-84 I-15 Jct at Riverdale to SR-89",
+          "I-84 Uintah Jct to Jct SR-167 at Mountain Green",
+          "I-84 SR-167 at Mountain Green to Morgan",
+          "I-84 Morgan to Henefer",
+          "I-84 Henefer to I-80 at Echo Jct"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3
+      },
+      "videos": []
+    },
+    {
+      "slug": "us-89",
+      "name": "US-89 Farmington to Brigham City",
+      "shortName": "US-89",
+      "type": "freeway",
+      "lat": 41.1,
+      "lon": -111.93,
+      "routes": [
+        "US-89"
+      ],
+      "resorts": [],
+      "intro": "US-89 runs along the foot of the Wasatch from Farmington past Layton and South Weber to Ogden and on toward Brigham City. It's the main alternative to I-15 through Davis and Weber counties.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "US-89 From Lagoon to Jct. SR-193",
+          "US-89 From Jct. SR-193 to I-84",
+          "US-89 I-84 Jct Ogden to Box Elder/Weber Co Ln",
+          "US-89 Box Elder/Weber Co Line North Jct SR-91"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3
+      },
+      "videos": []
+    },
+    {
+      "slug": "us-6",
+      "name": "US-6 Spanish Fork Canyon and Soldier Summit",
+      "shortName": "US-6",
+      "type": "freeway",
+      "lat": 39.98,
+      "lon": -111.35,
+      "routes": [
+        "US-6"
+      ],
+      "resorts": [],
+      "intro": "US-6 climbs Spanish Fork Canyon from Spanish Fork to Soldier Summit and continues toward Price. UDOT doesn't publish a road-condition segment for this stretch, so this page shows the Soldier Summit weather station, cameras and incidents along the canyon. The weather on this page is for the middle of the canyon.",
+      "faq": [],
+      "udot": {
+        "roads": [],
+        "passes": [
+          "US-6 Soldier Summit"
+        ],
+        "eventRadiusKm": 35,
+        "clip": {
+          "south": 39.85,
+          "north": 40.1,
+          "west": -111.58,
+          "east": -110.95
+        }
+      },
+      "videos": []
+    },
+    {
+      "slug": "sr-201",
+      "name": "SR-201 Salt Lake to Magna",
+      "shortName": "SR-201",
+      "type": "freeway",
+      "lat": 40.72,
+      "lon": -112.03,
+      "routes": [
+        "SR-201"
+      ],
+      "resorts": [],
+      "intro": "SR-201 (the 21st South Freeway) runs west from I-15 in Salt Lake City past West Valley City and Magna to I-80 near the Great Salt Lake.",
+      "faq": [],
+      "udot": {
+        "roads": [
+          "SR-201 Salt Air to Salt Lake"
+        ],
+        "passes": [],
+        "eventRadiusKm": 10,
+        "corridorKm": 0.3
       },
       "videos": []
     }

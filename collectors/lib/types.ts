@@ -10,8 +10,15 @@ export interface LocationUdot {
   roads: string[];
   /** UDOT mountain pass names, e.g. "SR-210 Little Cottonwood Canyon" */
   passes: string[];
-  /** Show UDOT events within this many km of the location point. */
+  /** Show UDOT events within this many km of the location point (canyons, areas). */
   eventRadiusKm: number;
+  /**
+   * Freeway segments: match events and cameras by distance (km) to the UDOT road lines of `roads`
+   * instead of a radius around the point, because roadway names in UDOT's feeds are inconsistent.
+   */
+  corridorKm?: number;
+  /** Only events/cameras inside this box count (splits a long UDOT segment between two pages). */
+  clip?: { south: number; north: number; west?: number; east?: number };
 }
 
 export interface Location {

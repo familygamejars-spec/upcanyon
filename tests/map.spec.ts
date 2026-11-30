@@ -41,41 +41,32 @@ test('presets switch layers, and any layer can still be toggled', async ({ page 
   await expect(map).toHaveAttribute('data-layers', 'pins resorts radar snow alerts');
 });
 
-test('on-screen buttons rotate, tilt and zoom the camera', async ({ page }) => {
+test('no on-screen arrow/zoom buttons; compass rotates the view back to north', async ({ page }, info) => {
   const map = await openMap(page);
-  const num = async (attr: string) => Number(await map.getAttribute(attr));
-  await map.getByRole('button', { name: 'Zoom out' }).click(); // sets data-heading/pitch via camera.changed
-  await expect(map).toHaveAttribute('data-heading', /\d/);
-  await page.waitForTimeout(600);
-  const h0 = await num('data-heading');
-  await map.getByRole('button', { name: 'Rotate right' }).click();
-  await expect.poll(async () => (await num('data-heading') - h0 + 360) % 360, { timeout: 5000 }).toBeGreaterThan(20);
-
-  const p0 = await num('data-pitch');
-  await map.getByRole('button', { name: 'Tilt down' }).click();
-  await expect.poll(() => num('data-pitch'), { timeout: 5000 }).toBeLessThan(p0 - 5);
-
+  for (const name of ['Rotate left', 'Rotate right', 'Tilt up', 'Tilt down', 'Zoom in', 'Zoom out']) {
+    await expect(map.getByRole('button', { name })).toHaveCount(0);
+  }
+  await expect(map.locator('[data-cam="tilt-toggle"]')).toHaveCount(0);
+  // Start view is rotated on desktop (heading 40°); on phone rotate it first with the keyboard.
+  if (info.project.name !== 'desktop') {
+    await map.locator('canvas').first().focus();
+    await page.keyboard.press('Shift+ArrowRight');
+  }
+  await expect.poll(async () => { const h = Number(await map.getAttribute('data-heading')); return Math.min(h, 360 - h); }, { timeout: 10_000 }).toBeGreaterThan(5);
   await map.getByRole('button', { name: 'Face north' }).click();
-  await expect.poll(async () => { const h = await num('data-heading'); return Math.min(h, 360 - h); }, { timeout: 5000 }).toBeLessThan(2);
-
-  const height = () => page.evaluate(() => (window as any).__upcanyonMap.viewer.camera.positionCartographic.height);
-  const z0 = await height();
-  await map.getByRole('button', { name: 'Zoom in' }).click();
-  await expect.poll(height, { timeout: 5000 }).toBeLessThan(z0 * 0.8);
+  await expect.poll(async () => { const h = Number(await map.getAttribute('data-heading')); return Math.min(h, 360 - h); }, { timeout: 10_000 }).toBeLessThan(2);
 });
 
 test('right-drag rotates the map (desktop mouse)', async ({ page }, info) => {
   test.skip(info.project.name !== 'desktop', 'mouse gesture');
   const map = await openMap(page);
   const box = (await map.locator('canvas').first().boundingBox())!;
-  await map.getByRole('button', { name: 'Zoom out' }).click();
   await expect(map).toHaveAttribute('data-heading', /\d/);
-  await page.waitForTimeout(600);
   const h0 = Number(await map.getAttribute('data-heading'));
   const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
   await page.mouse.move(cx, cy);
   await page.mouse.down({ button: 'right' });
-  for (let i = 1; i <= 10; i++) await page.mouse.move(cx + i * 25, cy, { steps: 2 });
+  for (let i = 1; i <= 5; i++) await page.mouse.move(cx + i * 50, cy);
   await page.mouse.up({ button: 'right' });
   await expect.poll(async () => Number(await map.getAttribute('data-heading')), { timeout: 5000 }).not.toBe(h0);
 });
@@ -109,7 +100,7 @@ test('laptop controls: scroll zooms at the cursor, Shift+drag rotates, arrow key
   await expect.poll(async () => { const e = await cam(); return Math.hypot(e.lon - d.lon, e.lat - d.lat); }).toBeGreaterThan(0.0005);
 });
 
-test('full screen, 2D/3D, and resort pins with Go to', async ({ page }, info) => {
+test('full screen, and resort pins with Go to', async ({ page }, info) => {
   const map = await openMap(page);
   await map.getByRole('button', { name: 'Full screen' }).click();
   await expect(map).toHaveAttribute('data-expanded', 'true');
@@ -117,11 +108,6 @@ test('full screen, 2D/3D, and resort pins with Go to', async ({ page }, info) =>
   await expect.poll(async () => (await map.boundingBox())!.height).toBeGreaterThan(vp.height - 2);
   await page.keyboard.press('Escape');
   await expect(map).toHaveAttribute('data-expanded', 'false');
-
-  await map.locator('[data-cam="tilt-toggle"]').click();
-  await expect.poll(async () => Number(await map.getAttribute('data-pitch')), { timeout: 5000 }).toBeLessThan(-80);
-  await map.locator('[data-cam="tilt-toggle"]').click();
-  await expect.poll(async () => Number(await map.getAttribute('data-pitch')), { timeout: 5000 }).toBeGreaterThan(-50);
 
   if (info.project.name === 'desktop') {
     await map.locator('#goto').selectOption('resort:brighton');

@@ -35,7 +35,7 @@ for (const loc of locations) {
 
 test('no broken internal links', async ({ page, request }, testInfo) => {
   test.skip(testInfo.project.name !== 'desktop', 'links are the same on every viewport');
-  const pages = ['/', ...locations.map((l) => `/${l.slug}/`)];
+  const pages = ['/', '/incidents/', '/cams/', '/traction-checker/', ...locations.map((l) => `/${l.slug}/`)];
   const links = new Set<string>();
   for (const p of pages) {
     await page.goto(p);

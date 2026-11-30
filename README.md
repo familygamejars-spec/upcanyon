@@ -22,7 +22,10 @@ The full spec is in [CLAUDE.md](CLAUDE.md). Data sources and their terms are in 
 | `data/traction-rules.json` | Hand-edited traction law rules and routes for the chain checker. |
 | `collectors/run-all.ts` | Runs whichever collectors are due; fails only if all of them fail. `--force` runs everything. |
 | `data/meta.json` | When each data file was last fetched / last changed, and any error. The only file that changes every run. |
-| `data/locations.json` | Hand-edited list of locations. Add an entry to get a new page. |
+| `data/locations.json` | Hand-edited list of locations (canyons, ski areas, freeway segments). Add an entry to get a new page. |
+| `data/resorts.json` | Hand-edited ski resorts shown on the map (name, base-area lat/lon, website, lift hours when verified). |
+| `scripts/add-webcam.ts` | Adds a cam to `data/webcams.json` after checking it. |
+| `site/src/pages/incidents.astro`, `cams.astro` | Statewide incidents page and all-cams page (`/cams.json` holds the full camera list). |
 | `tests/` | Playwright tests. Screenshots are saved to `tests/screenshots/` (not committed). |
 | `.github/workflows/collect.yml` | Runs every 10 minutes: collects what's due, commits `/data` if it changed, and deploys. |
 | `.github/workflows/deploy.yml` | Builds and uploads the site to Cloudflare Pages on every push to `main`. |
@@ -96,7 +99,15 @@ Each location also has a `udot` block:
 - `roads`: UDOT road-condition segment names, exactly as UDOT spells them
   (e.g. `"SR-210 Upper Little Cottonwood Canyon"`).
 - `passes`: UDOT mountain pass names, for the road weather station readings.
-- `eventRadiusKm`: how far from `lat`/`lon` to list UDOT incidents and roadwork.
+- `eventRadiusKm`: how far from `lat`/`lon` to list UDOT incidents, roadwork and cams.
+- `corridorKm` (freeways and canyons): instead of a circle, list incidents and cams within this many
+  km of the UDOT road lines named in `roads`. UDOT's own roadway names are too inconsistent to match
+  by name (I-80 shows up as "Dwight D. Eisenhower Highway", hundreds of cams say "Unknown").
+- `clip` (optional): `{ "south", "north", "west", "east" }` box. Only incidents and cams inside it
+  count. Used where one long UDOT segment is shared by two pages (e.g. I-15 Salt Lake / Davis County).
+
+Freeway segments are locations with `"type": "freeway"`. They get a page, a status card and a spot
+in the incidents and cams filters, but no map pin (the map already colors the road itself).
 
 If UDOT renames a segment, the collector prints a `WARN` line naming the location, and the page
 shows "No report" for that road until you fix the name.
@@ -121,7 +132,17 @@ shows "No report" for that road until you fix the name.
 
 ## Add a cam (resort, trailhead or your own)
 
-Add an entry to `data/webcams.json` (copy one that's there). The important fields:
+The easy way is the script, which checks everything before it saves:
+
+```sh
+node scripts/add-webcam.ts --location little-cottonwood-canyon --name "Alta Collins base" \
+  --shows "base area, lift line" --kind page --url https://www.alta.com/weather \
+  --source-name "Alta Ski Area" --source-url https://www.alta.com/ \
+  --permission pending --note "Asked marketing on 2026-11-30"
+```
+
+Add `--dry-run` to see the entry without saving it. Or edit `data/webcams.json` by hand (copy an
+entry that's there). The important fields:
 - `location`: the slug of the page it belongs on.
 - `kind`: `page` (a link to a page of cams), `image` (a still image URL) or `youtube` (a YouTube live
   stream or video).
@@ -129,7 +150,14 @@ Add an entry to `data/webcams.json` (copy one that's there). The important field
   `allowed` (we may show the image/stream on our page). Only set `allowed` when the owner said yes, and
   write who said yes and when in `permissionNote`. For your own cams that's you.
 
-UDOT road cams need no setup: each page shows the 6 nearest working UDOT cameras automatically.
+UDOT road cams need no setup: each page shows the 6 nearest working UDOT cameras automatically, and
+`/cams/` lists every UDOT camera in Utah (filter by place, search by road) plus every webcams.json cam.
+
+## Incidents page
+
+`/incidents/` lists every crash, closure and construction zone UDOT is reporting, newest first, with
+UDOT's statewide alerts on top. Filter by freeway/canyon and by type; location pages link to it with
+`?where=<slug>` when they have more than 6. Official UDOT data only: no user reports.
 
 ## Set up Cloudflare Pages (one time, about 5 minutes)
 

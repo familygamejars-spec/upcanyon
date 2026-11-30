@@ -1,0 +1,149 @@
+---
+// Statewide crashes, closures and roadwork from UDOT's events and alerts feeds. Official data only
+// (no user reports). Built at each deploy; the filter runs in the browser.
+import Base from '../layouts/Base.astro';
+import UpdatedAt from '../components/UpdatedAt.astro';
+import Attribution from '../components/Attribution.astro';
+import { formatTime, locations, minutesAgo, nearLocation, stored } from '../lib/data';
+import type { UdotEvent } from '../lib/data';
+import type { UdotAlert } from '../../../collectors/lib/types.ts';
+
+const eventsStored = stored<UdotEvent[]>('udot/events.json');
+const alertsStored = stored<UdotAlert[]>('udot/alerts.json');
+const now = Date.now();
+
+type Kind = 'closure' | 'incident' | 'roadwork';
+const kindOf = (e: UdotEvent): Kind => (e.fullClosure ? 'closure' : e.type === 'incident' ? 'incident' : 'roadwork');
+const KIND = {
+  closure: { label: 'Closure', cls: 'bg-red-600 text-white' },
+  incident: { label: 'Crash / incident', cls: 'bg-red-100 text-red-900 dark:bg-red-900/50 dark:text-red-100' },
+  roadwork: { label: 'Construction', cls: 'bg-orange-100 text-orange-900 dark:bg-orange-900/50 dark:text-orange-100' },
+} as const;
+
+// Current events only (planned ones that haven't started are left out), newest first.
+const events = (eventsStored?.data ?? [])
+  .filter((e) => !e.start || Date.parse(e.start) <= now)
+  .map((e) => ({
+    ...e,
+    kind: kindOf(e),
+    where: locations.filter((l) => nearLocation(l, e.lat, e.lon).hit).map((l) => l.slug),
+  }))
+  .sort((a, b) => (b.reported ?? b.start ?? '').localeCompare(a.reported ?? a.start ?? ''));
+
+const counts = { closure: 0, incident: 0, roadwork: 0 } as Record<Kind, number>;
+for (const e of events) counts[e.kind]++;
+// Only offer locations that have something to show.
+const whereOptions = locations.filter((l) => events.some((e) => e.where.includes(l.slug)));
+const alerts = (alertsStored?.data ?? []).filter((a) => !a.end || Date.parse(a.end) > now);
+---
+<Base
+  title="Utah Road Closures, Crashes and Construction Now | UpCanyon"
+  description={`Current Utah road closures, crashes and construction from UDOT, newest first: ${counts.closure} closures, ${counts.incident} incidents and ${counts.roadwork} construction zones right now. Filter by freeway or canyon.`}
+>
+  <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah road closures, crashes and construction</h1>
+  <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
+    Everything UDOT is reporting statewide right now, newest first. Official UDOT data only.
+  </p>
+  {eventsStored && <div class="mt-2"><UpdatedAt updatedAt={eventsStored.updatedAt} staleAfterMinutes={eventsStored.staleAfterMinutes} lastError={eventsStored.lastError} label="UDOT events updated" /></div>}
+
+  {alerts.length > 0 && (
+    <section class="mt-6 space-y-2" aria-label="UDOT alerts">
+      {alerts.map((a) => (
+        <div class:list={['rounded-xl border-l-4 p-3', a.highImportance ? 'border-red-600 bg-red-50 dark:bg-red-950/40' : 'border-amber-500 bg-amber-50 dark:bg-amber-950/40']} data-udot-alert>
+          <p class="font-semibold">{a.message}</p>
+          {a.notes && <p class="mt-1 text-sm">{a.notes}</p>}
+          {a.lastUpdated && <p class="mt-1 text-xs text-slate-500">Updated <time datetime={a.lastUpdated} data-ago>{formatTime(a.lastUpdated)}</time></p>}
+        </div>
+      ))}
+    </section>
+  )}
+
+  <form class="mt-6 flex flex-wrap items-end gap-3" data-incident-filter onsubmit="return false">
+    <label class="block">
+      <span class="text-sm font-semibold">Where</span>
+      <select name="where" class="mt-1 block rounded-lg border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-800">
+        <option value="">All of Utah ({events.length})</option>
+        <optgroup label="Freeways">
+          {whereOptions.filter((l) => l.type === 'freeway').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
+        </optgroup>
+        <optgroup label="Canyons and ski areas">
+          {whereOptions.filter((l) => l.type !== 'freeway').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
+        </optgroup>
+      </select>
+    </label>
+    <fieldset class="flex flex-wrap gap-2">
+      <legend class="sr-only">Type</legend>
+      {(Object.keys(KIND) as Kind[]).map((k) => (
+        <label class="flex cursor-pointer items-center gap-2 rounded-full border border-slate-300 px-3 py-2 text-sm has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50 dark:border-slate-700 dark:has-[:checked]:bg-brand-900/40">
+          <input type="checkbox" name="kind" value={k} checked class="h-4 w-4 accent-brand-600" />
+          {KIND[k].label} ({counts[k]})
+        </label>
+      ))}
+    </fieldset>
+  </form>
+
+  <p class="mt-4 text-sm text-slate-600 dark:text-slate-400" data-incident-count aria-live="polite">Showing {events.length}.</p>
+
+  {events.length === 0 ? (
+    <p class="mt-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">UDOT isn't reporting any crashes, closures or construction right now.</p>
+  ) : (
+    <ul class="mt-3 space-y-3" data-incident-list>
+      {events.map((e) => (
+        <li class="incident rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900"
+            data-kind={e.kind} data-where={e.where.join(' ')} data-reported={e.reported ?? e.start ?? ''}>
+          <p class="flex flex-wrap items-center gap-2">
+            <span class:list={['rounded px-1.5 py-0.5 text-xs font-semibold', KIND[e.kind].cls]}>{KIND[e.kind].label}</span>
+            <strong>{e.roadway || 'Road not named'}</strong>{e.direction && <span class="text-sm text-slate-600 dark:text-slate-400">{e.direction}</span>}
+            {e.county && <span class="text-sm text-slate-500">· {e.county} County</span>}
+          </p>
+          <p class="mt-1">{e.description}</p>
+          {e.location && <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">{e.location}</p>}
+          <p class="mt-1 text-xs text-slate-500">
+            {e.reported && <>Reported <time datetime={e.reported} data-ago>{minutesAgo(e.reported)}</time></>}
+            {e.lanesAffected && e.lanesAffected !== 'No Data' && <> · Lanes: {e.lanesAffected}</>}
+            {e.plannedEnd && <> · Planned end {formatTime(e.plannedEnd, { hour: undefined, minute: undefined, timeZoneName: undefined })}</>}
+            {e.where.length > 0 && <> · {e.where.map((s, i) => <>{i > 0 && ', '}<a class="underline" href={`/${s}/`}>{locations.find((l) => l.slug === s)!.shortName}</a></>)}</>}
+            {' · '}<a class="underline" href={`https://www.openstreetmap.org/?mlat=${e.lat}&mlon=${e.lon}#map=14/${e.lat}/${e.lon}`} target="_blank" rel="noopener">Map</a>
+          </p>
+        </li>
+      ))}
+    </ul>
+  )}
+  <p class="mt-4 hidden rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" data-incident-empty>Nothing matches these filters right now.</p>
+
+  <p class="mt-6 text-sm">
+    Conditions change fast. For the latest, check{' '}<a class="underline" href="https://udottraffic.utah.gov/" target="_blank" rel="noopener">UDOT Traffic</a>{' '}or call 511.
+  </p>
+  <div class="mt-3"><Attribution source="udot" /></div>
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-incident-filter]');
+  if (form) {
+    const items = [...document.querySelectorAll<HTMLElement>('.incident')];
+    const count = document.querySelector<HTMLElement>('[data-incident-count]')!;
+    const empty = document.querySelector<HTMLElement>('[data-incident-empty]')!;
+    const sel = form.querySelector<HTMLSelectElement>('select[name="where"]')!;
+    // ?where=slug from a location page's "See all" link
+    const want = new URLSearchParams(location.search).get('where');
+    if (want && [...sel.options].some((o) => o.value === want)) sel.value = want;
+    const update = () => {
+      const f = new FormData(form);
+      const where = String(f.get('where') ?? '');
+      const kinds = new Set(f.getAll('kind').map(String));
+      let n = 0;
+      for (const li of items) {
+        const show = kinds.has(li.dataset.kind!) && (!where || li.dataset.where!.split(' ').includes(where));
+        li.hidden = !show;
+        if (show) n++;
+      }
+      count.textContent = `Showing ${n} of ${items.length}.`;
+      empty.classList.toggle('hidden', n > 0 || items.length === 0);
+      const url = new URL(location.href);
+      if (where) url.searchParams.set('where', where); else url.searchParams.delete('where');
+      history.replaceState(null, '', url);
+    };
+    form.addEventListener('change', update);
+    update();
+  }
+</script>

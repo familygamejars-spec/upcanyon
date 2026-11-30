@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-11-30T06:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T00:00:00-07:00",
+      "startTime": "2026-11-30T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "13 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 21,
+        "windSpeed": "8 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-11-30T00:00:00-07:00",
+        "startTime": "2026-11-30T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 3.8,
       "elevationM": 2041.2456,
-      "timestamp": "2026-11-30T07:00:00+00:00",
+      "timestamp": "2026-11-30T07:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 5,
-      "windGustMph": null,
-      "windDirection": 313.2,
-      "humidity": 77,
+      "temperatureF": 34,
+      "windMph": 3,
+      "windGustMph": 7,
+      "windDirection": 302.8,
+      "humidity": 70,
       "representative": true
     },
     "alerts": [],

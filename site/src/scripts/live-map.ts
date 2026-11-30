@@ -803,19 +803,6 @@ async function start() {
   });
 
   const ctrl = (id: string, fn: () => void) => $(`[data-cam="${id}"]`).addEventListener('click', fn);
-  // 2D / 3D toggle (like Google's tilt button): straight down <-> tilted.
-  const tiltBtn = $('[data-cam="tilt-toggle"]');
-  ctrl('tilt-toggle', () => {
-    const flat = viewer.camera.pitch < Cesium.Math.toRadians(-75);
-    const target = centerTarget();
-    if (!target) return;
-    const cam = viewer.camera;
-    const range = Cesium.Cartesian3.distance(cam.positionWC, target);
-    cam.flyToBoundingSphere(new Cesium.BoundingSphere(target, 0), {
-      offset: new Cesium.HeadingPitchRange(cam.heading, Cesium.Math.toRadians(flat ? -35 : -89.9), range),
-      duration: 0.6,
-    });
-  });
   // Full screen: the map fills the window (CSS), Esc or the button exits.
   const expandBtn = $('[data-cam="expand"]');
   const setExpanded = (on: boolean) => {
@@ -844,12 +831,6 @@ async function start() {
     });
     openPanel(kind === 'resort' ? { kind: 'resort', item: item as Resort } : { kind: 'pin', item: item as Pin });
   });
-  ctrl('rotate-left', () => orbit(-30, 0));
-  ctrl('rotate-right', () => orbit(30, 0));
-  ctrl('tilt-up', () => orbit(0, 12)); // toward the horizon
-  ctrl('tilt-down', () => orbit(0, -12)); // toward straight down
-  ctrl('zoom-in', () => zoom(0.6));
-  ctrl('zoom-out', () => zoom(1.6));
   ctrl('north', () => orbit(-Cesium.Math.toDegrees(viewer.camera.heading), 0, 0.6));
   // Compass needle follows the camera heading.
   const needle = $('[data-compass-needle]');
@@ -861,8 +842,6 @@ async function start() {
     needle.style.transform = `rotate(${-Cesium.Math.toDegrees(viewer.camera.heading)}deg)`;
     root.dataset.heading = String(Math.round(Cesium.Math.toDegrees(viewer.camera.heading)) % 360);
     root.dataset.pitch = String(Math.round(Cesium.Math.toDegrees(viewer.camera.pitch)));
-    tiltBtn.textContent = viewer.camera.pitch < Cesium.Math.toRadians(-75) ? '3D' : '2D';
-    tiltBtn.setAttribute('aria-label', tiltBtn.textContent === '3D' ? 'Tilt to 3D' : 'Look straight down (2D)');
   });
   viewer.camera.percentageChanged = 0.01;
   // The gesture hint fades after the first touch or 8 seconds.

@@ -8,7 +8,7 @@ import { locations } from '../lib/data';
 ---
 <Base
   title="UpCanyon: Live Utah Canyon, Ski and Road Conditions"
-  description="Live road status, traction law and weather for Little Cottonwood, Big Cottonwood, Parleys, Park City, Provo Canyon and Ogden Valley, from UDOT and the National Weather Service, updated automatically."
+  description="Live road status, traction law and weather for Little Cottonwood, Big Cottonwood, Parleys, Park City, Provo Canyon, Ogden Valley and the I-15, I-80 and I-215 freeways, from UDOT and the National Weather Service, updated automatically."
 >
   <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah canyon and ski conditions, live</h1>
   <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
@@ -19,8 +19,13 @@ import { locations } from '../lib/data';
 
   <section class="mt-8" aria-labelledby="summary-heading">
     <h2 id="summary-heading" class="text-xl font-bold">Conditions right now</h2>
-    <ul class="mt-4 grid gap-4 sm:grid-cols-2">
-      {locations.map((l) => <StatusCard location={l} />)}
+    <h3 class="mt-4 text-lg font-semibold">Canyons and ski areas</h3>
+    <ul class="mt-3 grid gap-4 sm:grid-cols-2" data-group="canyons">
+      {locations.filter((l) => l.type !== 'freeway').map((l) => <StatusCard location={l} />)}
+    </ul>
+    <h3 class="mt-8 text-lg font-semibold">Freeways</h3>
+    <ul class="mt-3 grid gap-4 sm:grid-cols-2" data-group="freeways">
+      {locations.filter((l) => l.type === 'freeway').map((l) => <StatusCard location={l} />)}
     </ul>
     <div class="mt-6 space-y-1"><Attribution source="udot" /><Attribution source="nws" /></div>
   </section>

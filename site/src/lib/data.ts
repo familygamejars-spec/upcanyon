@@ -23,6 +23,7 @@ import webcamsFile from '../../../data/webcams.json';
 import tractionFile from '../../../data/traction-rules.json';
 import resortsFile from '../../../data/resorts.json';
 import type { Rules as TractionRules } from './traction';
+import { decodePolyline } from './polyline';
 
 export type { Location, RoadStatusLevel, Stored, UdotCamera, UdotEvent, UdotPass, UdotRoad, WeatherData, Webcam };
 
@@ -108,6 +109,54 @@ export interface LocationRoads {
   events: (UdotEvent & { distanceKm: number })[];
 }
 
+// ---------- freeway corridors ----------
+
+const corridorCache = new Map<string, [number, number][][]>();
+/** Decoded UDOT road lines ([lat, lon][]) for a location's `udot.roads`. */
+function corridorLines(l: Location): [number, number][][] {
+  const hit = corridorCache.get(l.slug);
+  if (hit) return hit;
+  const roadsData = stored<UdotRoad[]>('udot/roads.json')?.data ?? [];
+  const geometry = stored<Record<string, string[]>>('udot/road-geometry.json')?.data ?? {};
+  const lines = (l.udot?.roads ?? [])
+    .map((n) => roadsData.find((r) => r.name === n))
+    .flatMap((r) => (r ? geometry[String(r.id)] ?? [] : []))
+    .map((enc) => decodePolyline(enc));
+  corridorCache.set(l.slug, lines);
+  return lines;
+}
+
+/** Shortest distance (km) from a point to a polyline, flat-earth approximation (fine under ~50 km). */
+function distanceToLineKm(lat: number, lon: number, line: [number, number][]): number {
+  const kx = 111.32 * Math.cos((lat * Math.PI) / 180), ky = 110.57;
+  let best = Infinity;
+  for (let i = 1; i < line.length; i++) {
+    const ax = (line[i - 1][1] - lon) * kx, ay = (line[i - 1][0] - lat) * ky;
+    const bx = (line[i][1] - lon) * kx, by = (line[i][0] - lat) * ky;
+    const dx = bx - ax, dy = by - ay;
+    const len2 = dx * dx + dy * dy;
+    const t = len2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len2)) : 0;
+    best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy));
+  }
+  return best;
+}
+
+/** Does a point belong to this location? Freeways: near its road lines (and inside its clip box). Others: within the radius. */
+export function nearLocation(l: Location, lat: number, lon: number, radiusKm = l.udot?.eventRadiusKm ?? 10): { hit: boolean; distanceKm: number } {
+  const u = l.udot;
+  if (u?.clip) {
+    const c = u.clip;
+    if (lat < c.south || lat > c.north || (c.west != null && lon < c.west) || (c.east != null && lon > c.east)) return { hit: false, distanceKm: Infinity };
+  }
+  const lines = u?.corridorKm ? corridorLines(l) : [];
+  if (u?.corridorKm && lines.length) {
+    const d = Math.min(...lines.map((line) => distanceToLineKm(lat, lon, line)));
+    return { hit: d <= u.corridorKm, distanceKm: distanceKm(l.lat, l.lon, lat, lon) };
+  }
+  const d = distanceKm(l.lat, l.lon, lat, lon);
+  return { hit: d <= radiusKm, distanceKm: d };
+}
+
 export function locationRoads(l: Location, now = Date.now()): LocationRoads {
   const roadsStored = stored<UdotRoad[]>('udot/roads.json');
   const eventsStored = stored<UdotEvent[]>('udot/events.json');
@@ -119,10 +168,10 @@ export function locationRoads(l: Location, now = Date.now()): LocationRoads {
     .map((n) => roadsStored?.data.find((r) => r.name === n))
     .filter((r): r is UdotRoad => !!r);
 
-  const radius = l.udot?.eventRadiusKm ?? 10;
   const events = (eventsStored?.data ?? [])
-    .map((e) => ({ ...e, distanceKm: distanceKm(l.lat, l.lon, e.lat, e.lon) }))
-    .filter((e) => e.distanceKm <= radius && (!e.start || Date.parse(e.start) <= now))
+    .map((e) => ({ ...e, near: nearLocation(l, e.lat, e.lon) }))
+    .filter((e) => e.near.hit && (!e.start || Date.parse(e.start) <= now))
+    .map(({ near, ...e }) => ({ ...e, distanceKm: near.distanceKm }))
     .sort((a, b) => (b.reported ?? '').localeCompare(a.reported ?? ''));
 
   let level: RoadStatusLevel = roads.length
@@ -170,10 +219,10 @@ export const webcams: Webcam[] = (webcamsFile as unknown as { webcams: Webcam[] 
 /** Nearest enabled UDOT cameras within the location's radius (images allowed per owner, see SOURCES.md). */
 export function nearbyUdotCams(l: Location, max = 6): (UdotCamera & { distanceKm: number; imageUrl: string })[] {
   const cams = stored<UdotCamera[]>('udot/cameras.json')?.data ?? [];
-  const radius = l.udot?.eventRadiusKm ?? 10;
   return cams
-    .map((c) => ({ ...c, distanceKm: distanceKm(l.lat, l.lon, c.lat, c.lon) }))
-    .filter((c) => c.distanceKm <= radius)
+    .map((c) => ({ ...c, near: nearLocation(l, c.lat, c.lon) }))
+    .filter((c) => c.near.hit)
+    .map(({ near, ...c }) => ({ ...c, distanceKm: near.distanceKm }))
     .map((c) => ({ ...c, imageUrl: c.views.find((v) => v.status === 'Enabled')?.url ?? '' }))
     .filter((c) => c.imageUrl)
     .sort((a, b) => a.distanceKm - b.distanceKm)
@@ -186,7 +235,6 @@ export { youtubeId } from './youtube';
 
 // ---------- 3D Live Map data (built into /map-data.json) ----------
 
-import { decodePolyline } from './polyline';
 
 /** Area the map covers: Wasatch Front, Park City, Ogden Valley, Provo/Heber. */
 export const MAP_BOUNDS = { south: 39.7, north: 41.75, west: -112.45, east: -110.8 };
@@ -206,7 +254,8 @@ export function stormAlert(): { event: string; locations: string[] } | null {
 }
 
 export function mapData() {
-  const pins = locations.map((l) => {
+  // Freeway segments are drawn as colored road lines; pins are for canyons and ski areas.
+  const pins = locations.filter((l) => l.type !== 'freeway').map((l) => {
     const r = locationRoads(l);
     const w = getWeather(l.slug);
     return {
@@ -319,4 +368,41 @@ export function tractionRouteStatus(routeId: string) {
     staleAfterMinutes: roadsStored?.staleAfterMinutes ?? 30,
     lastError: roadsStored?.lastError ?? null,
   };
+}
+
+// ---------- cams page (all UDOT cams, built into /cams.json) ----------
+
+export interface CamListItem {
+  id: number;
+  name: string;
+  roadway: string;
+  dir: string;
+  lat: number;
+  lon: number;
+  img: string;
+  /** Location slugs this camera belongs to (same rules as the location pages). */
+  where: string[];
+}
+
+/** Every UDOT camera with a working image. Ours first (in location order), then the rest by road. */
+export function allUdotCams(): CamListItem[] {
+  const cams = stored<UdotCamera[]>('udot/cameras.json')?.data ?? [];
+  const order = new Map(locations.map((l, i) => [l.slug, i]));
+  return cams
+    .map((c) => ({
+      id: c.id,
+      name: c.location.replace(/,\s*[A-Z]{2,3}$/, ''),
+      roadway: c.roadway === 'Unknown' ? '' : c.roadway,
+      dir: c.direction && !['None', 'Unknown'].includes(c.direction) ? c.direction : '',
+      lat: c.lat,
+      lon: c.lon,
+      img: c.views.find((v) => v.status === 'Enabled')?.url ?? '',
+      where: locations.filter((l) => nearLocation(l, c.lat, c.lon).hit).map((l) => l.slug),
+    }))
+    .filter((c) => c.img)
+    .sort((a, b) => {
+      const oa = a.where.length ? Math.min(...a.where.map((w) => order.get(w)!)) : 999;
+      const ob = b.where.length ? Math.min(...b.where.map((w) => order.get(w)!)) : 999;
+      return oa - ob || (a.roadway || '~').localeCompare(b.roadway || '~') || a.name.localeCompare(b.name);
+    });
 }

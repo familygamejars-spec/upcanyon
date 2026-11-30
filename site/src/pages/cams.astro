@@ -1,0 +1,161 @@
+---
+// All cams: resort/trail cams from data/webcams.json (image only when permission = allowed, else a
+// link card) + every UDOT road camera (live stills, hotlinked from UDOT, allowed per owner; see
+// SOURCES.md). The first page of road cams is built in; the rest load from /cams.json on demand.
+import Base from '../layouts/Base.astro';
+import UpdatedAt from '../components/UpdatedAt.astro';
+import Attribution from '../components/Attribution.astro';
+import WebcamCard from '../components/WebcamCard.astro';
+import { allUdotCams, locations, stored, webcams } from '../lib/data';
+
+const PAGE = 24;
+const cams = allUdotCams();
+const camsStored = stored<unknown>('udot/cameras.json');
+const areaName = (slug: string) => locations.find((l) => l.slug === slug)?.name ?? slug;
+const whereOptions = locations.filter((l) => cams.some((c) => c.where.includes(l.slug)));
+const countIn = (slug: string) => cams.filter((c) => c.where.includes(slug)).length;
+---
+<Base
+  title="Utah Traffic Cams and Ski Resort Cams | UpCanyon"
+  description={`${cams.length.toLocaleString('en-US')} live UDOT traffic cameras plus ski resort and trail cams for the Cottonwood Canyons, Parleys, Park City, Provo Canyon, Ogden Valley and Utah freeways.`}
+>
+  <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah traffic and ski cams</h1>
+  <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
+    Live UDOT road cameras across Utah, plus resort and trail cams. Road cam images come straight from UDOT and refresh every couple of minutes while you watch.
+  </p>
+
+  <section class="mt-6" aria-labelledby="resort-cams-h">
+    <h2 id="resort-cams-h" class="text-xl font-bold">Resort and trail cams</h2>
+    <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+      We show a resort's cam here only with the owner's permission. Until then, the card links to the cams on their own site.
+    </p>
+    <ul class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3" data-webcam-list>
+      {webcams.map((w) => <WebcamCard cam={w} showArea={areaName(w.location)} />)}
+    </ul>
+  </section>
+
+  <section class="mt-10" aria-labelledby="road-cams-h">
+    <h2 id="road-cams-h" class="text-xl font-bold">Road cams</h2>
+    {camsStored && <div class="mt-1"><UpdatedAt updatedAt={camsStored.updatedAt} staleAfterMinutes={camsStored.staleAfterMinutes} lastError={camsStored.lastError} label="Camera list updated" /></div>}
+
+    <form class="mt-3 flex flex-wrap items-end gap-3" data-cam-filter onsubmit="return false">
+      <label class="block">
+        <span class="text-sm font-semibold">Where</span>
+        <select name="where" class="mt-1 block rounded-lg border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-800">
+          <option value="">All of Utah ({cams.length.toLocaleString('en-US')})</option>
+          <optgroup label="Canyons and ski areas">
+            {whereOptions.filter((l) => l.type !== 'freeway').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
+          </optgroup>
+          <optgroup label="Freeways">
+            {whereOptions.filter((l) => l.type === 'freeway').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
+          </optgroup>
+        </select>
+      </label>
+      <label class="block min-w-0 flex-1">
+        <span class="text-sm font-semibold">Search</span>
+        <input type="search" name="q" placeholder="Road or place, e.g. I-15 Lehi, SR-210, Kimball"
+               class="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-800" />
+      </label>
+    </form>
+    <p class="mt-3 text-sm text-slate-600 dark:text-slate-400" data-cam-count aria-live="polite">Showing {Math.min(PAGE, cams.length)} of {cams.length.toLocaleString('en-US')}.</p>
+
+    <ul class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3" data-cam-list data-page={PAGE}>
+      {cams.slice(0, PAGE).map((c) => (
+        <li class="udot-cam overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-cam-id={c.id}>
+          <a href="https://udottraffic.utah.gov/" rel="noopener" target="_blank" class="block aspect-video bg-slate-200 dark:bg-slate-800">
+            <img src={c.img} data-live-src={c.img} alt={`UDOT camera: ${c.name}`} loading="lazy" decoding="async" width="640" height="360" class="h-full w-full object-cover" />
+          </a>
+          <div class="p-2 text-xs">
+            <p class="text-sm font-medium leading-snug">{c.name}</p>
+            <p class="mt-0.5 text-slate-500">{[c.roadway, c.dir, c.where[0] && areaName(c.where[0])].filter(Boolean).join(' · ')}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+    <button type="button" data-cam-more class="mt-4 rounded-lg border border-slate-300 px-4 py-2 font-semibold dark:border-slate-700" hidden={cams.length <= PAGE}>
+      Show more cameras
+    </button>
+    <noscript><p class="mt-3 text-sm">Turn on JavaScript to filter and see all {cams.length.toLocaleString('en-US')} cameras, or browse them on <a class="underline" href="https://udottraffic.utah.gov/">UDOT Traffic</a>.</p></noscript>
+    <div class="mt-4"><Attribution source="udot" /></div>
+  </section>
+</Base>
+
+<script>
+  type Cam = { id: number; name: string; roadway: string; dir: string; img: string; where: string[] };
+  const list = document.querySelector<HTMLUListElement>('[data-cam-list]');
+  const form = document.querySelector<HTMLFormElement>('[data-cam-filter]');
+  if (list && form) {
+    const PAGE = Number(list.dataset.page);
+    const more = document.querySelector<HTMLButtonElement>('[data-cam-more]')!;
+    const count = document.querySelector<HTMLElement>('[data-cam-count]')!;
+    const sel = form.querySelector<HTMLSelectElement>('select[name="where"]')!;
+    const areaNames = new Map([...sel.querySelectorAll('option')].filter((o) => o.value).map((o) => [o.value, o.textContent!.replace(/ \(\d+\)$/, '')]));
+    let all: Cam[] | null = null;
+    let matches: Cam[] = [];
+    let shown = PAGE;
+
+    const want = new URLSearchParams(location.search).get('where');
+    if (want && areaNames.has(want)) sel.value = want;
+
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    const card = (c: Cam) => `
+      <li class="udot-cam overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-cam-id="${c.id}">
+        <a href="https://udottraffic.utah.gov/" rel="noopener" target="_blank" class="block aspect-video bg-slate-200 dark:bg-slate-800">
+          <img src="${esc(c.img)}" data-live-src="${esc(c.img)}" alt="UDOT camera: ${esc(c.name)}" loading="lazy" decoding="async" width="640" height="360" class="h-full w-full object-cover" />
+        </a>
+        <div class="p-2 text-xs">
+          <p class="text-sm font-medium leading-snug">${esc(c.name)}</p>
+          <p class="mt-0.5 text-slate-500">${esc([c.roadway, c.dir, c.where[0] && areaNames.get(c.where[0])].filter(Boolean).join(' · '))}</p>
+        </div>
+      </li>`;
+
+    // Search matches every word, ignoring dashes and spaces ("i15" finds "I-15").
+    const norm = (s: string) => s.toLowerCase().replace(/[-\s]+/g, '');
+    const render = () => {
+      if (!all) return;
+      const f = new FormData(form);
+      const where = String(f.get('where') ?? '');
+      const words = String(f.get('q') ?? '').toLowerCase().split(/\s+/).filter(Boolean).map(norm);
+      matches = all.filter((c) => (!where || c.where.includes(where)) &&
+        words.every((w) => norm(`${c.name} ${c.roadway} ${c.where.map((s) => areaNames.get(s)).join(' ')}`).includes(w)));
+      list.innerHTML = matches.slice(0, shown).map(card).join('');
+      wire();
+      count.textContent = matches.length ? `Showing ${Math.min(shown, matches.length)} of ${matches.length.toLocaleString('en-US')}.` : 'No cameras match.';
+      more.hidden = shown >= matches.length;
+      const url = new URL(location.href);
+      if (where) url.searchParams.set('where', where); else url.searchParams.delete('where');
+      history.replaceState(null, '', url);
+    };
+    const load = async () => {
+      if (all) return;
+      try {
+        all = await (await fetch('/cams.json')).json();
+      } catch {
+        count.textContent = 'Could not load the full camera list. Try reloading the page.';
+      }
+    };
+    form.addEventListener('input', async () => { shown = PAGE; await load(); render(); });
+    more.addEventListener('click', async () => { shown += PAGE; await load(); render(); });
+    if (want || new URLSearchParams(location.search).get('q')) load().then(render);
+
+    // Live refresh: every 2 minutes, only images on screen while the tab is visible. Broken cams hide.
+    const onScreen = new Set<HTMLImageElement>();
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+      const img = e.target as HTMLImageElement;
+      e.isIntersecting ? onScreen.add(img) : onScreen.delete(img);
+    }));
+    function wire() {
+      onScreen.clear();
+      io.disconnect();
+      list!.querySelectorAll<HTMLImageElement>('img[data-live-src]').forEach((img) => {
+        io.observe(img);
+        img.addEventListener('error', () => img.closest('li')?.setAttribute('hidden', ''), { once: true });
+      });
+    }
+    wire();
+    setInterval(() => {
+      if (document.hidden) return;
+      onScreen.forEach((img) => (img.src = `${img.dataset.liveSrc}?t=${Date.now()}`));
+    }, 120_000);
+  }
+</script>
