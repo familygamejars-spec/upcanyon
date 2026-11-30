@@ -12,8 +12,8 @@
     "forecastUpdated": "2026-11-30T09:46:38+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-11-30T07:00:00-07:00",
+      "isDaytime": true,
       "temperature": 42,
       "temperatureUnit": "F",
       "precipChance": 9,
@@ -21,35 +21,9 @@
       "windDirection": "SSE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T07:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 49,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 47,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-11-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 40, with temperatures rising to around 42 overnight. South southeast wind around 10 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Monday",
-        "startTime": "2026-11-30T06:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-11-30T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/rain,20/bkn?size=medium"
       },
       {
-        "name": "Monday Night",
+        "name": "Tonight",
         "startTime": "2026-11-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 39,
@@ -231,7 +218,7 @@
         "windSpeed": "5 to 8 mph",
         "windDirection": "S",
         "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Cloudy, with a high near 53. South wind 5 to 8 mph. Chance of precipitation is 70%.",
+        "detailedForecast": "Rain likely. Cloudy. High near 53, with temperatures falling to around 50 in the afternoon. South wind 5 to 8 mph. Chance of precipitation is 70%.",
         "icon": "https://api.weather.gov/icons/land/day/rain,70?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "1 to 8 mph",
         "windDirection": "NW",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow before 5pm. Partly sunny, with a high near 50. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of rain and snow before 5pm. Partly sunny, with a high near 50. Northwest wind 1 to 8 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a high near 46.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+      },
+      {
+        "name": "Sunday Night",
+        "startTime": "2026-12-06T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 39,
+        "windSpeed": "2 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain before 11pm, then a chance of rain and snow between 11pm and 2am, then a chance of rain and snow. Mostly cloudy, with a low around 31.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 7.9,
       "elevationM": 1288.0848,
-      "timestamp": "2026-11-30T12:00:00+00:00",
+      "timestamp": "2026-11-30T13:15:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 39,
-      "windMph": 0,
+      "temperatureF": 45,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 87,
+      "windDirection": 140,
+      "humidity": 61,
       "representative": true
     },
     "alerts": [],

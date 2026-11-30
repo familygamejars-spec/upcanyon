@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-11-30T10:06:16+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T04:00:00-08:00",
-      "isDaytime": false,
-      "temperature": 37,
+      "startTime": "2026-11-30T06:00:00-08:00",
+      "isDaytime": true,
+      "temperature": 39,
       "temperatureUnit": "F",
       "precipChance": 72,
       "windSpeed": "3 mph",
-      "windDirection": "SE",
+      "windDirection": "E",
       "shortForecast": "Light Rain Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T04:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 72,
-        "windSpeed": "3 mph",
-        "windDirection": "SE",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 72,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T06:00:00-08:00",
@@ -179,24 +153,37 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T16:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T17:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-11-30T04:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 72,
-        "windSpeed": "3 mph",
-        "windDirection": "SE",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Mostly cloudy. Low around 35, with temperatures rising to around 39 overnight. Southeast wind around 3 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,70?size=medium"
-      },
-      {
-        "name": "Monday",
+        "name": "Today",
         "startTime": "2026-11-30T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 46,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium"
       },
       {
-        "name": "Monday Night",
+        "name": "Tonight",
         "startTime": "2026-11-30T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 37,
@@ -231,7 +218,7 @@
         "windSpeed": "5 to 8 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain likely before 7am, then rain and snow likely. Cloudy, with a high near 42. Southwest wind 5 to 8 mph, with gusts as high as 22 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "Rain likely before 7am, then rain and snow likely. Cloudy. High near 42, with temperatures falling to around 39 in the afternoon. Southwest wind 5 to 8 mph, with gusts as high as 22 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "0 to 3 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 40.",
+        "detailedForecast": "Mostly cloudy, with a high near 40. West wind 0 to 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "Partly sunny, with a high near 39.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+      },
+      {
+        "name": "Sunday Night",
+        "startTime": "2026-12-06T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 17,
+        "windSpeed": "1 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow after 4am. Mostly cloudy, with a low around 30. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-11-30T12:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-11-30T13:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 5,
-      "windGustMph": 9,
-      "windDirection": 88,
-      "humidity": 90,
+      "temperatureF": 38,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 65,
+      "humidity": 99,
       "representative": true
     },
     "alerts": [],

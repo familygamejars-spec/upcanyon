@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-11-30T11:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 34,
+      "startTime": "2026-11-30T07:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 41,
+      "precipChance": 46,
       "windSpeed": "12 mph",
-      "windDirection": "S",
+      "windDirection": "SSE",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 41,
-        "windSpeed": "12 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 47,
-        "windSpeed": "12 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T07:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 29,
+        "windSpeed": "10 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 24,
+        "windSpeed": "12 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-11-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 41,
-        "windSpeed": "12 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. Low around 30, with temperatures rising to around 34 overnight. South wind around 12 mph, with gusts as high as 24 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
-      },
-      {
-        "name": "Monday",
-        "startTime": "2026-11-30T06:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-11-30T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,60?size=medium"
       },
       {
-        "name": "Monday Night",
+        "name": "Tonight",
         "startTime": "2026-11-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
@@ -231,7 +218,7 @@
         "windSpeed": "3 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy then Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow after 3pm. Mostly cloudy, with a high near 38. South wind 3 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of rain and snow after 3pm. Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. South wind 3 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "1 to 5 mph",
         "windDirection": "NNE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 36.",
+        "detailedForecast": "Mostly cloudy, with a high near 36. North northeast wind 1 to 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -363,21 +350,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Partly sunny, with a high near 33. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+      },
+      {
+        "name": "Sunday Night",
+        "startTime": "2026-12-06T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 23,
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow. Mostly cloudy, with a low around 25. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-11-30T12:00:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 34,
-      "windMph": 3,
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-11-30T13:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 36,
+      "windMph": 15,
       "windGustMph": null,
-      "windDirection": 110,
-      "humidity": 86,
-      "representative": false
+      "windDirection": 112,
+      "humidity": 90,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
