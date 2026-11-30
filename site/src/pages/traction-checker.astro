@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import TractionChecker from '../components/TractionChecker.astro';
+import { tractionRules } from '../lib/data';
+const rules = tractionRules;
+---
+<Base
+  title="Utah Traction Law Checker: Do I Need Chains or Snow Tires? | UpCanyon"
+  description="Check in 30 seconds whether your car meets Utah's traction law for Little and Big Cottonwood Canyon, Parleys, Park City, Sundance, Snowbasin and Powder Mountain, and whether it's in effect right now."
+>
+  <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah traction law checker</h1>
+  <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
+    Pick your route and answer a few questions about your car. You'll see whether the traction law is in effect right now
+    (from UDOT) and whether your car meets it, in plain words. Nothing you pick leaves your browser.
+  </p>
+
+  <div class="mt-6"><TractionChecker heading="Check your vehicle" /></div>
+
+  <section class="mt-10 max-w-3xl" aria-labelledby="classes-heading">
+    <h2 id="classes-heading" class="text-xl font-bold">The rules, in UDOT's words</h2>
+    <dl class="mt-3 space-y-4 text-sm">
+      {Object.entries(rules.classes).map(([, c]) => (
+        <div>
+          <dt class="font-semibold">{c.name}</dt>
+          <dd class="mt-1">{c.summary}</dd>
+          <dd class="mt-1"><blockquote class="border-l-4 border-slate-300 pl-3 text-slate-600 dark:border-slate-700 dark:text-slate-400">"{c.quote}"</blockquote></dd>
+          <dd class="mt-1 text-xs"><a class="underline" href={c.source} target="_blank" rel="noopener">Source</a></dd>
+        </div>
+      ))}
+    </dl>
+    <h2 class="mt-8 text-xl font-bold">What the alerts mean</h2>
+    <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
+      {(rules as any).alerts.map((a: { name: string; meaning: string }) => <li><strong>{a.name}:</strong> {a.meaning}</li>)}
+    </ul>
+  </section>
+</Base>

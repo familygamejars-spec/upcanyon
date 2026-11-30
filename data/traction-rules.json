@@ -1,0 +1,155 @@
+{
+  "lastVerified": "2026-11-29",
+  "about": "Utah traction requirements for passenger vehicles and light trucks under 12,000 lb, as UDOT publishes them. Hand-edited. The checker in site/src/lib/traction.ts reads only this file. JSON has no comments, so exact source wording is kept in the `quote` fields.",
+  "sources": [
+    {
+      "name": "UDOT Traction Law (Cottonwood Canyons)",
+      "url": "https://cottonwoodcanyons.udot.utah.gov/traction-law/",
+      "checked": "2026-11-29"
+    },
+    {
+      "name": "UDOT Traction Law (Wasatch Back: Parleys, US-40, SR-224)",
+      "url": "https://wasatchback.udot.utah.gov/traction-law/",
+      "checked": "2026-11-29"
+    },
+    {
+      "name": "Utah Administrative Code R920-6",
+      "url": "https://adminrules.utah.gov/public/search/R920-6/Current%20Rules",
+      "checked": "not read: the eRules site would not load for us; see `uncertain`"
+    }
+  ],
+  "devices": {
+    "label": "Chains, cables, snow socks or tire studs that fit your vehicle and can go on at least two drive tires",
+    "quote": "Traction devices are tire chains, tire cables, snow socks, or tire studs.",
+    "source": "https://cottonwoodcanyons.udot.utah.gov/traction-law/"
+  },
+  "classes": {
+    "1": {
+      "name": "Class 1",
+      "summary": "Only vehicles over 12,000 lb (buses, semis, some RVs). Passenger cars aren't affected.",
+      "appliesToPassengerVehicles": false,
+      "quote": "CLASS 1: only applies to vehicles over 12,000 Gross Vehicle Weight (GVW), like buses, semi-trucks, some RVs, etc.",
+      "source": "https://wasatchback.udot.utah.gov/traction-law/"
+    },
+    "2": {
+      "name": "Class 2",
+      "summary": "All vehicles. AWD/4WD need M+S or snow (3PMSF) tires on all wheels. 2WD need snow (3PMSF) tires on all wheels. Either can use chains or socks instead.",
+      "appliesToPassengerVehicles": true,
+      "requirements": {
+        "awd": [
+          { "tires": ["ms", "3pmsf"], "minTread32": null },
+          { "devices": true }
+        ],
+        "2wd": [
+          { "tires": ["3pmsf"], "minTread32": null },
+          { "devices": true }
+        ]
+      },
+      "quote": "CLASS 2: all vehicles. AWD/4WD: M + S or M/S tires on all wheels is the minimum requirement. Traction devices such as chains, snow socks, etc. or 3 peak mountain snowflake (3PMSF) tires on all wheels are also acceptable and provide the most reliable traction in severe winter conditions. 2WD: 3 peak mountain snowflake (3PMSF) tires on all wheels is the minimum requirement. Traction devices such as chains, snow socks, etc. on at least two drive wheels are also acceptable.",
+      "source": "https://wasatchback.udot.utah.gov/traction-law/"
+    },
+    "3": {
+      "name": "Class 3 (Cottonwood Canyons)",
+      "summary": "Like Class 2, plus tires must have at least 5/32 inch of tread. Without that tread, you need chains or socks.",
+      "appliesToPassengerVehicles": true,
+      "requirements": {
+        "awd": [
+          { "tires": ["ms", "3pmsf"], "minTread32": 5 },
+          { "devices": true }
+        ],
+        "2wd": [
+          { "tires": ["3pmsf"], "minTread32": 5 },
+          { "devices": true }
+        ]
+      },
+      "quote": "Tire tread: At least 5/32 inch tread depth on all wheels if you're relying on tires and not using traction devices. AWD/4WD vehicles: M+S or 3-peak mountain snowflake (3PMSF) tires (also called snow tires) on all wheels. ... Traction devices on at least two-wheels are also acceptable. 2WD vehicles: 3PMSF tires on all wheels. Traction devices on at least the drive wheels are also acceptable.",
+      "source": "https://cottonwoodcanyons.udot.utah.gov/traction-law/"
+    }
+  },
+  "alerts": [
+    {
+      "name": "Be Traction Law Ready",
+      "meaning": "Requirements are in effect ahead of a storm. Your vehicle must qualify, but chains and socks don't have to be on yet.",
+      "quote": "Traction requirements are in effect ahead of a storm. Your vehicle must have qualifying tires or carry approved traction devices, but chains, cables and snow socks don't need to be installed yet."
+    },
+    {
+      "name": "Traction Devices Required",
+      "meaning": "Put chains or socks on now if your vehicle needs them to qualify.",
+      "quote": "Road conditions warrant installing traction devices if your vehicle needs them to meet the requirements."
+    }
+  ],
+  "routes": [
+    {
+      "id": "little-cottonwood",
+      "name": "Little Cottonwood Canyon (SR-210) to Snowbird and Alta",
+      "class": "3",
+      "location": "little-cottonwood-canyon",
+      "udotRoads": ["SR-210 Mouth of Little Cottonwood to SR-190", "SR-210 Upper Little Cottonwood Canyon"]
+    },
+    {
+      "id": "big-cottonwood",
+      "name": "Big Cottonwood Canyon (SR-190) to Solitude and Brighton",
+      "class": "3",
+      "location": "big-cottonwood-canyon",
+      "udotRoads": ["SR-190 Big Cottonwood Canyon Mouth to Spruces", "SR-190 Spruces and above"]
+    },
+    {
+      "id": "parleys",
+      "name": "Parleys Canyon (I-80) to Park City",
+      "class": "2",
+      "location": "parleys-canyon",
+      "udotRoads": ["I-80 Parleys Canyon", "I-80 Parleys Summit", "I-80 Jeremy Ranch to US 40 at Silver Ck Jct"]
+    },
+    {
+      "id": "us-40",
+      "name": "US-40, Park City to Heber (Mayflower Summit)",
+      "class": "2",
+      "location": "park-city",
+      "udotRoads": ["US-40 Silver Ck Jct to Mayflower Summit"]
+    },
+    {
+      "id": "sr-224",
+      "name": "SR-224 / Marsac Ave, Park City to Empire Pass (Deer Valley)",
+      "class": "2",
+      "location": "park-city",
+      "udotRoads": ["SR-224 Kimball Jct to Park City", "SR-224 Park City to Empire Pass"]
+    },
+    {
+      "id": "sundance",
+      "name": "SR-92 to Sundance (Alpine Loop)",
+      "class": "2",
+      "location": "provo-canyon",
+      "udotRoads": ["SR-92 to Sundance"]
+    },
+    {
+      "id": "provo-canyon",
+      "name": "Provo Canyon (US-189)",
+      "class": "2",
+      "location": "provo-canyon",
+      "udotRoads": ["US-189 Provo Canyon"],
+      "uncertain": "US-189 is not on UDOT's list of traction-law routes. UDOT says the law can apply on roads throughout Utah; we assume Class 2 if UDOT puts it in effect here."
+    },
+    {
+      "id": "powder-mountain",
+      "name": "SR-158 to Powder Mountain",
+      "class": "2",
+      "location": "ogden-valley",
+      "udotRoads": ["SR-158 to Powder Mountain"]
+    },
+    {
+      "id": "snowbasin",
+      "name": "SR-226 to Snowbasin",
+      "class": "2",
+      "location": "ogden-valley",
+      "udotRoads": ["SR-226 to Snowbasin"]
+    }
+  ],
+  "uncertain": [
+    "We could not load the text of rule R920-6 itself (adminrules.utah.gov would not render for us). Everything here comes from UDOT's own traction-law pages. Compare against R920-6 before relying on it.",
+    "Class 2: UDOT's page lists no tread-depth minimum outside the Cottonwoods, so the checker doesn't ask about tread for Class 2 routes. Confirm in R920-6.",
+    "Class 3 says devices go on 'at least two-wheels' for AWD/4WD and 'at least the drive wheels' for 2WD. The checker treats both as 'devices that fit and can go on at least two drive tires', which is UDOT's own quiz wording.",
+    "Tire studs count as traction devices per UDOT's Cottonwood page; we fold them into the 'chains or socks' answer.",
+    "Which class applies to Provo Canyon (US-189), Ogden Canyon (SR-39) and Trappers Loop (SR-167) is not listed. We assume Class 2.",
+    "How UDOT's road-conditions feed words an active traction restriction ('Restriction' field) has not been seen yet (it said 'none' everywhere when this was built). The 'in effect now' status comes from collectors/udot.ts classifyRoad(); verify during the first storm."
+  ]
+}

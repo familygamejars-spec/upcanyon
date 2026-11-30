@@ -5,7 +5,8 @@ import Attribution from '../components/Attribution.astro';
 import RoadStatus from '../components/RoadStatus.astro';
 import Cams from '../components/Cams.astro';
 import Videos from '../components/Videos.astro';
-import { formatTime, getWeather, levelInfo, locationRoads, locations, summaryLine, typeLabel } from '../lib/data';
+import TractionChecker from '../components/TractionChecker.astro';
+import { formatTime, getWeather, levelInfo, locationRoads, locations, summaryLine, tractionRules, typeLabel } from '../lib/data';
 import type { Location } from '../lib/data';
 
 export function getStaticPaths() {
@@ -21,6 +22,8 @@ const ft = (m: number | null | undefined) => (m == null ? null : Math.round((m *
 const hourLabel = (iso: string) => formatTime(iso, { month: undefined, day: undefined, minute: undefined, timeZoneName: undefined });
 
 const roads = locationRoads(l);
+// First traction-law route for this location (Park City has two; the checker lets people switch).
+const tractionRoute = tractionRules.routes.find((r) => r.location === l.slug);
 const title = `${l.name} Conditions Today | UpCanyon`;
 const description = `${l.name} conditions now: road ${levelInfo[roads.level].short.toLowerCase()}, ${summaryLine(w)}. Road status, 7-day forecast and alerts${
   l.resorts.length ? ` for ${l.resorts.join(' and ')}` : ''
@@ -80,6 +83,12 @@ const severityClass: Record<string, string> = {
       </section>
 
       <div class="mt-6"><RoadStatus location={l} /></div>
+      {tractionRoute && (
+        <div class="mt-6" id="traction">
+          <TractionChecker route={tractionRoute.id} heading={`Do I need chains or snow tires for ${l.shortName}?`} />
+          <p class="mt-2 text-sm"><a class="text-brand-600 underline" href="/traction-checker/">Check another route</a></p>
+        </div>
+      )}
 
       <Cams location={l} />
       <Videos location={l} />

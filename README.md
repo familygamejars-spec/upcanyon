@@ -19,6 +19,7 @@ The full spec is in [CLAUDE.md](CLAUDE.md). Data sources and their terms are in 
 | `site/src/scripts/live-map.ts` | The 3D Live Map on the home page (CesiumJS): presets, layers, side panel, storm mode. |
 | `site/src/pages/map-data.json.ts` | Builds `/map-data.json`, the small file the map loads (pins, roads, cams, plows, incidents, signs, alerts). |
 | `scripts/copy-cesium.mjs` | Copies CesiumJS into `site/public/cesium` before every build (gitignored). |
+| `data/traction-rules.json` | Hand-edited traction law rules and routes for the chain checker. |
 | `collectors/run-all.ts` | Runs whichever collectors are due; fails only if all of them fail. `--force` runs everything. |
 | `data/meta.json` | When each data file was last fetched / last changed, and any error. The only file that changes every run. |
 | `data/locations.json` | Hand-edited list of locations. Add an entry to get a new page. |
@@ -66,6 +67,14 @@ last collector run. Radar and snowfall shading load live from NOAA only while th
   and Google Photorealistic 3D Tiles. Off by default; the free keyless terrain works without it.
 - **Camera views** (where the map opens on desktop and phone) are `VIEWS` at the top of
   `site/src/scripts/live-map.ts`.
+
+## Traction law checker
+
+`/traction-checker` and a widget on each canyon page. It runs entirely in the visitor's browser:
+nothing they pick is sent anywhere. The rules live in `data/traction-rules.json` (one entry per
+class, one per route, with UDOT's exact wording and a source link). To add a route, add an entry
+to `routes` with its class and the exact UDOT road segment names (same names as in
+`locations.json`). The tests check every combination of answers on every route.
 
 ## Edit the locations
 

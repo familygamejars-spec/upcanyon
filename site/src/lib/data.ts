@@ -20,6 +20,8 @@ import type {
 } from '../../../collectors/lib/types.ts';
 import locationsFile from '../../../data/locations.json';
 import webcamsFile from '../../../data/webcams.json';
+import tractionFile from '../../../data/traction-rules.json';
+import type { Rules as TractionRules } from './traction';
 
 export type { Location, RoadStatusLevel, Stored, UdotCamera, UdotEvent, UdotPass, UdotRoad, WeatherData, Webcam };
 
@@ -280,3 +282,32 @@ export function mapData() {
 }
 
 export type MapData = ReturnType<typeof mapData>;
+
+// ---------- traction checker ----------
+
+export const tractionRules = tractionFile as unknown as TractionRules;
+
+export type TractionStatus = 'in-effect' | 'closed' | 'not-in-effect' | 'unknown';
+
+/** Is the traction law in effect on this route right now, per UDOT's road-conditions feed? */
+export function tractionRouteStatus(routeId: string) {
+  const route = tractionRules.routes.find((r) => r.id === routeId);
+  const roadsStored = stored<UdotRoad[]>('udot/roads.json');
+  const segments = (route?.udotRoads ?? [])
+    .map((n) => roadsStored?.data.find((r) => r.name === n))
+    .filter((r): r is UdotRoad => !!r);
+  const status: TractionStatus = !segments.length
+    ? 'unknown'
+    : segments.some((r) => r.level === 'closed')
+      ? 'closed'
+      : segments.some((r) => r.level === 'traction')
+        ? 'in-effect'
+        : 'not-in-effect';
+  return {
+    status,
+    segments: segments.map((r) => ({ name: r.name, restriction: r.restriction, condition: r.roadCondition, level: r.level })),
+    updatedAt: roadsStored?.updatedAt ?? '',
+    staleAfterMinutes: roadsStored?.staleAfterMinutes ?? 30,
+    lastError: roadsStored?.lastError ?? null,
+  };
+}

@@ -1,0 +1,169 @@
+---
+// Traction / chain checker. Runs entirely in the browser from data/traction-rules.json.
+// "In effect now" comes from UDOT's road-conditions feed, baked in at the last deploy.
+import UpdatedAt from './UpdatedAt.astro';
+import { tractionRouteStatus, tractionRules } from '../lib/data';
+import { treadMatters } from '../lib/traction';
+
+interface Props {
+  /** Preselected route id (on a canyon page). */
+  route?: string;
+  /** Heading level text; the full page uses its own H1. */
+  heading?: string;
+}
+const { route: preselect = '', heading = 'Traction law checker' } = Astro.props;
+const rules = tractionRules;
+const STATUS_TEXT = {
+  'in-effect': { label: 'Traction law is IN EFFECT', cls: 'bg-amber-100 text-amber-950 dark:bg-amber-900/60 dark:text-amber-50' },
+  closed: { label: 'Road CLOSED', cls: 'bg-red-100 text-red-950 dark:bg-red-900/60 dark:text-red-50' },
+  'not-in-effect': { label: 'Traction law not in effect right now', cls: 'bg-emerald-100 text-emerald-950 dark:bg-emerald-900/50 dark:text-emerald-50' },
+  unknown: { label: 'No UDOT report for this route', cls: 'bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-slate-100' },
+} as const;
+const radio = 'mt-0.5 h-5 w-5 shrink-0 accent-brand-600';
+const option = 'flex items-start gap-2 rounded-lg border border-slate-200 px-3 py-2 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50 dark:border-slate-700 dark:has-[:checked]:bg-brand-900/40';
+---
+<section class="traction-checker rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-900" aria-labelledby="tc-heading">
+  <h2 id="tc-heading" class="text-xl font-bold">{heading}</h2>
+  <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+    For cars and light trucks under 12,000 lb. Answer a few questions to see whether your vehicle meets Utah's traction law on your route.
+  </p>
+
+  <form class="mt-4 space-y-5" data-traction-form onsubmit="return false">
+    <label class="block">
+      <span class="font-semibold">Where are you driving?</span>
+      <select name="route" class="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-800">
+        {rules.routes.map((r) => (
+          <option value={r.id} selected={r.id === preselect} data-tread={treadMatters(rules, r.id) ? 'true' : 'false'}>
+            {r.name} ({rules.classes[r.class].name.replace(/ \(.*\)/, '')})
+          </option>
+        ))}
+      </select>
+    </label>
+
+    <!-- Live status for the chosen route (one block per route; the script shows the right one) -->
+    {rules.routes.map((r) => {
+      const st = tractionRouteStatus(r.id);
+      const restrictions = st.segments.map((x) => x.restriction).filter((x) => x && x.toLowerCase() !== 'none');
+      return (
+        <div class="route-status rounded-xl p-3" data-route-status={r.id} data-status={st.status} hidden={r.id !== (preselect || rules.routes[0].id)}>
+          <p class:list={['inline-block rounded-full px-3 py-1 text-sm font-bold', STATUS_TEXT[st.status].cls]}>{STATUS_TEXT[st.status].label}</p>
+          {restrictions.length > 0 && <p class="mt-1 text-sm">UDOT says: {[...new Set(restrictions)].join('; ')}</p>}
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">
+            {rules.classes[r.class].name}: {rules.classes[r.class].summary}
+          </p>
+          {r.uncertain && <p class="mt-1 text-xs text-slate-500">Note: {r.uncertain}</p>}
+          {st.updatedAt && <UpdatedAt updatedAt={st.updatedAt} staleAfterMinutes={st.staleAfterMinutes} lastError={st.lastError} label="UDOT road report updated" />}
+        </div>
+      );
+    })}
+
+    <fieldset>
+      <legend class="font-semibold">What does your vehicle drive?</legend>
+      <div class="mt-2 grid gap-2 sm:grid-cols-3">
+        <label class={option}><input class={radio} type="radio" name="drive" value="awd" /> <span>All-wheel drive (AWD)</span></label>
+        <label class={option}><input class={radio} type="radio" name="drive" value="4wd" /> <span>Four-wheel drive (4WD)</span></label>
+        <label class={option}><input class={radio} type="radio" name="drive" value="2wd" /> <span>Two-wheel drive (front or rear)</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend class="font-semibold">What tires are on all four wheels?</legend>
+      <p class="text-sm text-slate-600 dark:text-slate-400">Look on the tire sidewall.</p>
+      <div class="mt-2 grid gap-2 sm:grid-cols-3">
+        <label class={option}><input class={radio} type="radio" name="tires" value="3pmsf" /> <span><strong>Snow tires</strong><br><span class="text-sm">3-peak mountain snowflake symbol (3PMSF)</span></span></label>
+        <label class={option}><input class={radio} type="radio" name="tires" value="ms" /> <span><strong>M+S</strong><br><span class="text-sm">"M+S" or "M/S" marking. Many all-season tires have it.</span></span></label>
+        <label class={option}><input class={radio} type="radio" name="tires" value="other" /> <span><strong>Neither</strong><br><span class="text-sm">No M+S and no snowflake (summer or some all-season tires), or not sure</span></span></label>
+      </div>
+    </fieldset>
+
+    <fieldset data-tread-question>
+      <legend class="font-semibold">Does every tire have at least 5/32" of tread?</legend>
+      <p class="text-sm text-slate-600 dark:text-slate-400">Required in the Cottonwood Canyons if you're relying on tires. A tread-depth gauge (a few dollars) or a tire shop can measure it. If you can see the top of Washington's head when you put a quarter upside down in the tread, you have less than about 4/32" (not enough).</p>
+      <div class="mt-2 grid gap-2 sm:grid-cols-3">
+        <label class={option}><input class={radio} type="radio" name="tread" value="yes" /> <span>Yes</span></label>
+        <label class={option}><input class={radio} type="radio" name="tread" value="no" /> <span>No</span></label>
+        <label class={option}><input class={radio} type="radio" name="tread" value="unknown" /> <span>Don't know</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend class="font-semibold">Do you carry chains or snow socks?</legend>
+      <p class="text-sm text-slate-600 dark:text-slate-400">Chains, cables, snow socks or tire studs that fit your vehicle and can go on at least two drive tires.</p>
+      <div class="mt-2 grid gap-2 sm:grid-cols-2">
+        <label class={option}><input class={radio} type="radio" name="devices" value="yes" /> <span>Yes</span></label>
+        <label class={option}><input class={radio} type="radio" name="devices" value="no" /> <span>No</span></label>
+      </div>
+    </fieldset>
+  </form>
+
+  <div class="mt-5 rounded-xl border-2 border-slate-200 p-4 dark:border-slate-700" data-result data-verdict="incomplete" aria-live="polite">
+    <p class="font-bold" data-result-title>Answer the questions above to see your result.</p>
+    <p class="mt-1 text-sm" data-result-reason></p>
+    <p class="mt-1 text-sm font-semibold" data-result-fix></p>
+  </div>
+
+  <p class="mt-4 rounded-lg bg-amber-50 p-3 text-sm text-amber-950 dark:bg-amber-950/50 dark:text-amber-100" data-traction-disclaimer>
+    Requirements can change during storms. Check{' '}<a class="underline" href="https://udottraffic.utah.gov" target="_blank" rel="noopener">UDOT Traffic</a>{' '}
+    or the UDOT Cottonwood Canyons accounts{' '}(<a class="underline" href="https://x.com/UDOTcottonwoods" target="_blank" rel="noopener">@UDOTcottonwoods on X</a>,{' '}
+    <a class="underline" href="https://cottonwoodcanyons.udot.utah.gov/" target="_blank" rel="noopener">cottonwoodcanyons.udot.utah.gov</a>) before you go.
+  </p>
+  <p class="mt-2 text-xs text-slate-500">
+    Based on UDOT's traction law pages (<a class="underline" href="https://cottonwoodcanyons.udot.utah.gov/traction-law/" target="_blank" rel="noopener">Cottonwood Canyons</a>,{' '}
+    <a class="underline" href="https://wasatchback.udot.utah.gov/traction-law/" target="_blank" rel="noopener">Wasatch Back</a>){' '}and Utah rule R920-6, last checked {rules.lastVerified}.
+    This is a guide, not legal advice.
+  </p>
+</section>
+
+<script>
+  import rules from '../../../data/traction-rules.json';
+  import { check, type Input, type Rules } from '../lib/traction';
+
+  const R = rules as unknown as Rules;
+  const TITLE = {
+    meets: 'Your vehicle meets the traction law on this route.',
+    'does-not-meet': 'Your vehicle does NOT meet the traction law on this route.',
+    unsure: 'Maybe: check your tread.',
+  } as const;
+  const TONE = {
+    meets: 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40',
+    'does-not-meet': 'border-red-500 bg-red-50 dark:bg-red-950/40',
+    unsure: 'border-amber-500 bg-amber-50 dark:bg-amber-950/40',
+  } as const;
+
+  document.querySelectorAll<HTMLElement>('.traction-checker').forEach((root) => {
+    const form = root.querySelector<HTMLFormElement>('[data-traction-form]')!;
+    const box = root.querySelector<HTMLElement>('[data-result]')!;
+    const treadQ = root.querySelector<HTMLFieldSetElement>('[data-tread-question]')!;
+    const update = () => {
+      const f = new FormData(form);
+      const route = String(f.get('route'));
+      root.querySelectorAll<HTMLElement>('[data-route-status]').forEach((el) => (el.hidden = el.dataset.routeStatus !== route));
+      const sel = form.querySelector<HTMLSelectElement>('select[name="route"]')!;
+      const needTread = sel.selectedOptions[0]?.dataset.tread === 'true';
+      treadQ.hidden = !needTread;
+      const input = {
+        route,
+        drive: f.get('drive'),
+        tires: f.get('tires'),
+        devices: f.get('devices'),
+        tread: needTread ? f.get('tread') : 'yes', // ignored when the route has no tread rule
+      } as Input;
+      box.className = box.className.replace(/border-(emerald|red|amber)-500 bg-\S+ dark:bg-\S+/g, '').trim();
+      if (!input.drive || !input.tires || !input.devices || !input.tread) {
+        box.dataset.verdict = 'incomplete';
+        box.querySelector('[data-result-title]')!.textContent = 'Answer the questions above to see your result.';
+        box.querySelector('[data-result-reason]')!.textContent = '';
+        box.querySelector('[data-result-fix]')!.textContent = '';
+        return;
+      }
+      const r = check(R, input);
+      box.dataset.verdict = r.verdict;
+      box.classList.add(...TONE[r.verdict].split(' '));
+      box.querySelector('[data-result-title]')!.textContent = TITLE[r.verdict];
+      box.querySelector('[data-result-reason]')!.textContent = r.reason;
+      box.querySelector('[data-result-fix]')!.textContent = r.fix;
+    };
+    form.addEventListener('change', update);
+    update();
+  });
+</script>

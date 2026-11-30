@@ -34,7 +34,8 @@ const path = Astro.url.pathname.replace(/\/$/, '');
           <svg aria-hidden="true" viewBox="0 0 32 32" class="h-7 w-7"><path d="M2 26 L11 10 L16 18 L21 8 L30 26 Z" fill="#dbeefe"/><path d="M11 10 L13.5 14.5 L11 13.5 L8.7 14.2 Z M21 8 L24 13.6 L21 12.4 L18.4 13.4 Z" fill="#fff"/></svg>
           UpCanyon
         </a>
-        <span class="hidden sm:block text-sm text-brand-100">Live Utah canyon, ski and road conditions</span>
+        <a href="/traction-checker/" class:list={['rounded-full border border-white/30 px-3 py-1 text-sm font-semibold hover:bg-white/10', path === '/traction-checker' && 'bg-white/15']}
+           aria-current={path === '/traction-checker' ? 'page' : undefined}>Chain checker</a>
       </div>
       <nav aria-label="Locations" class="border-t border-white/10">
         <ul class="mx-auto max-w-5xl px-4 flex gap-1 overflow-x-auto py-2 text-sm whitespace-nowrap">

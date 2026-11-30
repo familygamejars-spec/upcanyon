@@ -86,6 +86,26 @@ our use, list it under "Skipped" with the reason and don't use it.
 ### Owner videos (locations.json `videos`)
 - The owner's own GoPro videos, uploaded to YouTube. Same click-to-load, no-cookie player.
 
+## Traction law rules (data/traction-rules.json)
+
+- **Used for:** the traction / chain checker (`/traction-checker` and the widget on each canyon
+  page). Rules are hand-entered, with UDOT's exact wording in each `quote` field.
+- **Sources:** UDOT's traction law pages for the
+  [Cottonwood Canyons](https://cottonwoodcanyons.udot.utah.gov/traction-law/) (Class 3) and the
+  [Wasatch Back](https://wasatchback.udot.utah.gov/traction-law/) (Classes 1 and 2), read
+  2026-11-29. Public information from a state agency; we quote short passages with links.
+- **Not read:** Utah Administrative Code R920-6 itself. adminrules.utah.gov is a JavaScript app
+  that wouldn't render for us. Everything in the rules file is UDOT's own summary of R920-6.
+- **Owner to verify** (also listed in the file's `uncertain` array):
+  1. Compare the rules file against R920-6.
+  2. Class 2 has no tread-depth minimum on UDOT's page; the checker doesn't ask about tread there.
+  3. Which class applies on US-189 Provo Canyon, SR-39 Ogden Canyon and SR-167 Trappers Loop
+     (not on UDOT's list; we assume Class 2).
+  4. How UDOT's road-conditions `Restriction` field words an active traction law. It said "none"
+     on every road when this was built, so "in effect now" relies on `classifyRoad()` matching
+     words like "traction" or "chain". Check during the first storm.
+- **"In effect now"** comes from UDOT road conditions (`data/udot/roads.json`), as of the last deploy.
+
 ## 3D Live Map (loaded by visitors' browsers, not by collectors)
 
 These are requested straight from each visitor's browser while they use the map. Nothing is

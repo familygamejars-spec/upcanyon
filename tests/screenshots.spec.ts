@@ -1,30 +1,23 @@
-// Screenshots for review, saved to tests/screenshots/<page>-<desktop|phone>.png
+// Home page screenshot for review: tests/screenshots/home-<desktop|phone>.png
+// The 3D map needs WebGL, which headless Chromium gets from SwiftShader (playwright.config.ts).
+// SwiftShader can't capture pages taller than 8,192 px, so the other pages are in
+// screenshots-pages.spec.ts with a normal launch.
 import { test } from '@playwright/test';
 import { stubMapTiles } from './stub-tiles.ts';
 
-// Locally the screenshots show the real map for review. In CI nobody looks at them, so keep
+// Locally the screenshot shows the real map for review. In CI nobody looks at it, so keep
 // those runs off NOAA/Esri/OSM servers.
 if (process.env.CI) test.beforeEach(({ page }) => stubMapTiles(page));
 
-const shots = [
-  { name: 'home', path: '/' },
-  { name: 'little-cottonwood-canyon', path: '/little-cottonwood-canyon/' },
-  { name: 'big-cottonwood-canyon', path: '/big-cottonwood-canyon/' },
-];
-
-for (const s of shots) {
-  test(`screenshot: ${s.name}`, async ({ page }, testInfo) => {
-    test.setTimeout(120_000);
-    await page.goto(s.path);
-    await page.waitForLoadState('networkidle');
-    if (s.path === '/') {
-      // Wait for the 3D map and its terrain/imagery tiles so the screenshot shows the real map.
-      await page.locator('#live-map[data-ready="true"]').waitFor({ timeout: 60_000 });
-      await page
-        .waitForFunction(() => (window as any).__upcanyonMap?.viewer.scene.globe.tilesLoaded, null, { timeout: 60_000 })
-        .catch(() => {});
-      await page.waitForTimeout(1500);
-    }
-    await page.screenshot({ path: `tests/screenshots/${s.name}-${testInfo.project.name}.png`, fullPage: true, scale: 'css' });
-  });
-}
+test('screenshot: home', async ({ page }, testInfo) => {
+  test.setTimeout(120_000);
+  await page.goto('/');
+  await page.waitForLoadState('networkidle');
+  // Wait for the 3D map and its terrain/imagery tiles so the screenshot shows the real map.
+  await page.locator('#live-map[data-ready="true"]').waitFor({ timeout: 60_000 });
+  await page
+    .waitForFunction(() => (window as any).__upcanyonMap?.viewer.scene.globe.tilesLoaded, null, { timeout: 60_000 })
+    .catch(() => {});
+  await page.waitForTimeout(1500);
+  await page.screenshot({ path: `tests/screenshots/home-${testInfo.project.name}.png`, fullPage: true, scale: 'css' });
+});
