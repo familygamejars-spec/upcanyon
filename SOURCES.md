@@ -79,11 +79,16 @@ our use, list it under "Skipped" with the reason and don't use it.
 - **Official pages linked (checked 2026-11-29):** Snowbird, Alta, Brighton, Solitude, Park City
   Mountain, Deer Valley, Sundance, Snowbasin, Powder Mountain.
 - **Missing:** Nordic Valley (its site returned "Database Error" on 2026-11-29; add it when it's back).
-- **YouTube:** no current official YouTube live streams were found for these resorts. If a resort runs
-  one with embedding turned on, add it as `kind: "youtube"`; it plays click-to-load from
-  youtube-nocookie.com, so nothing loads from YouTube until a visitor presses play.
-
-### Owner videos (locations.json `videos`)
+- **YouTube live cams (2026-11-30): 50 streams** from resort channels' Live tabs: Brighton, Solitude,
+  Deer Valley (+ Stein Eriksen Lodge), Brundage, Tamarack, Schweitzer, Pebble Creek, Kelly Canyon,
+  Pomerelle (hosted by ATC Communications) and Grand Targhee (hosted by See Jackson Hole). Basis:
+  YouTube's Terms allow showing a video through YouTube's embedded player when the owner leaves
+  embedding on; each was checked with YouTube's oEmbed endpoint (200 = embeddable, 401 = off).
+  Played click-to-load from youtube-nocookie.com, never copied. No YouTube streams found for Snowbird,
+  Alta, Park City Mountain, Sundance, Snowbasin, Powder Mountain, Nordic Valley, Sun Valley, Bogus
+  Basin, Silver Mountain, Lookout Pass, Magic Mountain or Soldier Mountain.
+  **Upkeep:** a stream's video ID changes if the resort ends and restarts it; YouTube then shows
+  "video unavailable". Re-check each channel's Live tab at the start of each season.
 - The owner's own GoPro videos, uploaded to YouTube. Same click-to-load, no-cookie player.
 
 ### Ski resorts (data/resorts.json)
