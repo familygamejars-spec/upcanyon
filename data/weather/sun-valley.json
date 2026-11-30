@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-11-30T18:36:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T13:00:00-07:00",
+      "startTime": "2026-11-30T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 39,
       "temperatureUnit": "F",
-      "precipChance": 50,
+      "precipChance": 52,
       "windSpeed": "6 mph",
       "windDirection": "SSE",
       "shortForecast": "Chance Rain And Snow",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 50,
-        "windSpeed": "6 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 38,
+        "windSpeed": "2 mph",
+        "windDirection": "NE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-11-30T13:00:00-07:00",
+        "startTime": "2026-11-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "6 mph",
         "windDirection": "SE",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow before 5pm. Mostly cloudy. High near 40, with temperatures falling to around 38 in the afternoon. Southeast wind around 6 mph. Chance of precipitation is 50%.",
+        "detailedForecast": "A chance of rain and snow before 5pm. Partly sunny. High near 40, with temperatures falling to around 38 in the afternoon. Southeast wind around 6 mph. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
@@ -371,7 +371,7 @@
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
       "timestamp": "2026-11-30T19:50:00+00:00",
-      "textDescription": "Cloudy",
+      "textDescription": "",
       "temperatureF": 37,
       "windMph": 0,
       "windGustMph": null,

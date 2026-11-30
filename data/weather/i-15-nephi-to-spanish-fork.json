@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-11-30T18:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T13:00:00-07:00",
+      "startTime": "2026-11-30T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "14 mph",
+      "precipChance": 1,
+      "windSpeed": "13 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "14 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 23,
+        "windSpeed": "12 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-11-30T13:00:00-07:00",
+        "startTime": "2026-11-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "9 to 14 mph",
+        "windSpeed": "9 to 13 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. Southwest wind 9 to 14 mph.",
+        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. Southwest wind 9 to 13 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Nephi Municipal Airport",
       "distanceKm": 20,
       "elevationM": 1530.7056,
-      "timestamp": "2026-11-30T19:55:00+00:00",
-      "textDescription": "Clear",
+      "timestamp": "2026-11-30T20:15:00+00:00",
+      "textDescription": "Partly Cloudy",
       "temperatureF": 57,
-      "windMph": 3,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": null,
+      "windDirection": 220,
       "humidity": 36,
       "representative": false
     },

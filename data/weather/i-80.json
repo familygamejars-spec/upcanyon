@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-11-30T18:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T13:00:00-07:00",
+      "startTime": "2026-11-30T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 52,
+      "temperature": 53,
       "temperatureUnit": "F",
-      "precipChance": 17,
-      "windSpeed": "9 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Slight Chance Light Rain",
+      "precipChance": 3,
+      "windSpeed": "8 mph",
+      "windDirection": "S",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 52,
-        "temperatureUnit": "F",
-        "precipChance": 17,
-        "windSpeed": "9 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T14:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-11-30T13:00:00-07:00",
+        "startTime": "2026-11-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
-        "precipChance": 17,
-        "windSpeed": "5 to 9 mph",
+        "precipChance": 3,
+        "windSpeed": "5 to 8 mph",
         "windDirection": "SSE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain before 2pm. Mostly cloudy. High near 54, with temperatures falling to around 51 in the afternoon. South southeast wind 5 to 9 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. High near 54, with temperatures falling to around 51 in the afternoon. South southeast wind 5 to 8 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 1.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-11-30T20:20:00+00:00",
-      "textDescription": "Mostly Cloudy and Windy",
+      "timestamp": "2026-11-30T21:25:00+00:00",
+      "textDescription": "Partly Cloudy",
       "temperatureF": 57,
-      "windMph": 21,
+      "windMph": 14,
       "windGustMph": null,
       "windDirection": 180,
-      "humidity": 33,
+      "humidity": 36,
       "representative": true
     },
     "alerts": [],
