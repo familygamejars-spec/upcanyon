@@ -306,6 +306,8 @@ export interface Webcam {
   permissionNote: string;
   lat?: number;
   lon?: number;
+  /** Resort id from data/resorts.json; live YouTube cams with a resort appear on its /live/ wall. */
+  resort?: string;
   addedOn: string;
 }
 

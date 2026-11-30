@@ -1,0 +1,72 @@
+---
+// Live walls hub: one card per resort with YouTube live cams.
+import Base from '../../layouts/Base.astro';
+import { getWeather, levelInfo, liveWalls, locationRoads } from '../../lib/data';
+
+const walls = liveWalls().map((w) => {
+  const road = w.location ? locationRoads(w.location) : null;
+  const snow = w.location ? getWeather(w.location.slug)?.data.snow?.next24In ?? null : null;
+  return { ...w, level: road?.level ?? null, snow };
+});
+const total = walls.reduce((s, w) => s + w.cams.length, 0);
+const STATE = { UT: 'Utah', ID: 'Idaho', WY: 'Wyoming' } as const;
+const LEVEL_COLOR: Record<string, string> = { closed: '#dc2626', traction: '#f59e0b', caution: '#facc15', open: '#22c55e', unknown: '#94a3b8' };
+const groups = [
+  { label: 'Utah', walls: walls.filter((w) => w.state === 'UT') },
+  { label: 'Idaho and Grand Targhee', walls: walls.filter((w) => w.state !== 'UT') },
+].filter((g) => g.walls.length);
+---
+<Base
+  title="Ski Resort Live Cams on One Screen: Utah and Idaho | UpCanyon"
+  description={`${total} live ski resort cams from ${walls.length} Utah and Idaho resorts. Open a resort's live wall to watch every lift and snow stake cam at once, rotating automatically on a monitor, TV or phone.`}
+>
+  <section class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#10233d] via-[#0b1730] to-[#05080f] p-6 sm:p-8 text-white shadow-xl">
+    <div aria-hidden="true" class="pointer-events-none absolute -right-10 -top-10 h-56 w-56 rounded-full bg-brand-500/30 blur-3xl"></div>
+    <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-[.18em] text-brand-100">
+      <span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-rose-400 opacity-75"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-rose-500"></span></span>
+      Live walls
+    </p>
+    <h1 class="mt-2 text-3xl sm:text-4xl font-black tracking-tight">Every lift cam, one screen</h1>
+    <p class="mt-2 max-w-2xl text-slate-200">
+      Pick a resort and watch all of its live cams at once, or let them rotate on their own. Put it on a spare monitor, a TV or your phone.{' '}
+      {total} cams from {walls.length} resorts.
+    </p>
+  </section>
+
+  {groups.map((g) => (
+    <section class="mt-8">
+      <h2 class="text-lg font-bold">{g.label}</h2>
+      <ul class="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {g.walls.map((w) => (
+          <li>
+            <a href={`/live/${w.id}/`} class="live-card group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
+              <div class="relative grid aspect-video gap-1 bg-[#05080f] p-1.5" style={`grid-template-columns:repeat(${Math.min(4, Math.ceil(Math.sqrt(w.cams.length)))},1fr)`} aria-hidden="true">
+                {w.cams.slice(0, 16).map((_, i) => (
+                  <span class="rounded-[4px] bg-gradient-to-br from-[#16325a] to-[#0b1424] transition group-hover:from-[#1f4f8c]" style={`transition-delay:${i * 25}ms`}></span>
+                ))}
+                <span class="absolute left-3 top-3 rounded bg-rose-600 px-1.5 py-0.5 text-[10px] font-extrabold tracking-widest text-white">LIVE</span>
+                <span class="absolute inset-0 grid place-items-center text-4xl text-white/80 opacity-0 transition group-hover:opacity-100">▶</span>
+              </div>
+              <div class="p-4">
+                <p class="flex items-baseline justify-between gap-2">
+                  <span class="text-lg font-bold">{w.name}</span>
+                  <span class="text-sm text-slate-500">{w.cams.length} cam{w.cams.length > 1 ? 's' : ''}</span>
+                </p>
+                <p class="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-sm text-slate-600 dark:text-slate-300">
+                  <span>{STATE[w.state]}</span>
+                  {w.level && <span class="inline-flex items-center gap-1.5"><i class="inline-block h-2 w-2 rounded-full" style={`background:${LEVEL_COLOR[w.level]}`}></i>Road: {levelInfo[w.level].short}</span>}
+                  {w.snow != null && w.snow >= 0.5 && <span>❄ {w.snow.toFixed(w.snow < 3 ? 1 : 0)}″ next 24h</span>}
+                </p>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <p class="mt-8 text-sm text-slate-600 dark:text-slate-400">
+    Streams are the resorts' own public YouTube live cams (Grand Targhee's from See Jackson Hole, Pomerelle's from ATC Communications), played through YouTube's player only after you press Start.
+    Road status from UDOT and Idaho 511, snow forecast from the National Weather Service.
+  </p>
+</Base>

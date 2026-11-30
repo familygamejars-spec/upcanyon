@@ -282,7 +282,8 @@ export function idahoCams(l: Location, max = 6): (UdotCamera & { distanceKm: num
 
 export const locationWebcams = (l: Location) => webcams.filter((w) => w.location === l.slug);
 
-export { youtubeId } from './youtube';
+import { youtubeId } from './youtube';
+export { youtubeId };
 
 // ---------- 3D Live Map data (built into /map-data.json) ----------
 
@@ -511,4 +512,34 @@ export function allUdotCams(): CamListItem[] {
       const ob = b.where.length ? Math.min(...b.where.map((w) => order.get(w)!)) : 999;
       return oa - ob || (a.roadway || '~').localeCompare(b.roadway || '~') || a.name.localeCompare(b.name);
     });
+}
+
+/** Resorts listed in data/resorts.json. */
+export const resortList = (resortsFile as unknown as { resorts: { id: string; name: string; state: 'UT' | 'ID' | 'WY'; location: string | null; website: string }[] }).resorts;
+
+export interface LiveWall {
+  id: string;
+  name: string;
+  state: 'UT' | 'ID' | 'WY';
+  website: string;
+  location: Location | null;
+  cams: { id: string; yt: string; title: string; sourceName: string; sourceUrl: string }[];
+}
+
+/**
+ * One live wall per resort that has allowed YouTube live cams (webcams.json `resort` field),
+ * in resorts.json order. Snow stakes go first, then lifts, then the rest, as listed.
+ */
+export function liveWalls(): LiveWall[] {
+  return resortList
+    .map((r) => {
+      const cams = webcams
+        .filter((w) => w.resort === r.id && w.kind === 'youtube' && w.permission === 'allowed')
+        .map((w) => ({ id: w.id, yt: youtubeId(w.url) ?? '', title: w.name.replace(/^[^:]+:\s*/, ''), sourceName: w.sourceName.replace(/\s*\(YouTube\)$/, ''), sourceUrl: w.sourceUrl }))
+        .filter((c) => c.yt);
+      const rank = (t: string) => (/snow ?stake/i.test(t) ? 0 : /summit|top/i.test(t) ? 1 : 2);
+      cams.sort((a, b) => rank(a.title) - rank(b.title));
+      return { id: r.id, name: r.name, state: r.state, website: r.website, location: locations.find((l) => l.slug === r.location) ?? null, cams };
+    })
+    .filter((w) => w.cams.length > 0);
 }

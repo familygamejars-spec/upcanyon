@@ -32,7 +32,7 @@ for (const loc of locations.filter((l) => (l.state ?? 'UT') === 'UT')) {
     for (const w of mine) {
       if (w.kind === 'youtube' && w.permission === 'allowed') {
         // Allowed YouTube stream: click-to-play player for that video, credited to its owner.
-        await expect(cams.locator(`button.yt-facade[data-yt="${youtubeId(w.url)}"]`)).toHaveCount(1);
+        await expect(cams.locator(`button.cam-thumb[data-yt="${youtubeId(w.url)}"]`)).toHaveCount(1);
         await expect(cams.getByRole('link', { name: new RegExp(`Source: ${esc(w.sourceName)}`) }).first()).toHaveAttribute('href', w.sourceUrl);
       } else if (w.kind === 'page') {
         await expect(cams.getByRole('link', { name: new RegExp(`${esc(w.sourceName)} cams`) })).toHaveAttribute('href', w.url);
@@ -66,7 +66,7 @@ test('cams page: resort cams follow permissions, road cams filter, search and pa
   // Every webcams.json entry, and no image unless permission is "allowed".
   await expect(page.locator('[data-webcam-list] .resort-cam')).toHaveCount(webcams.length);
   await expect(page.locator('.resort-cam:not([data-permission="allowed"]) img')).toHaveCount(0);
-  await expect(page.locator('.resort-cam:not([data-permission="allowed"]) button.yt-facade')).toHaveCount(0);
+  await expect(page.locator('.resort-cam:not([data-permission="allowed"]) button.cam-thumb')).toHaveCount(0);
 
   const list = page.locator('[data-cam-list] .udot-cam');
   await expect(list).toHaveCount(24);

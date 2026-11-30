@@ -4,13 +4,14 @@
 // (images only when permission = allowed; otherwise a link card).
 import Attribution from './Attribution.astro';
 import WebcamCard from './WebcamCard.astro';
-import { cameraImagesAllowed, idahoCams, locationWebcams, nearbyUdotCams } from '../lib/data';
+import { cameraImagesAllowed, idahoCams, liveWalls, locationWebcams, nearbyUdotCams } from '../lib/data';
 import type { Location } from '../lib/data';
 
 interface Props { location: Location }
 const { location: l } = Astro.props;
 const udotCams = nearbyUdotCams(l);
 const resortCams = locationWebcams(l);
+const walls = liveWalls().filter((w) => w.location?.slug === l.slug);
 // Live (playable) cams first, then link cards; the first FIRST show, the rest fold away.
 const FIRST = 6;
 const playable = (w: (typeof resortCams)[number]) => w.permission === 'allowed' && w.kind !== 'page';
@@ -77,6 +78,16 @@ const label = (s: string) => s.replace(/,\s*[A-Z]{2,3}$/, '');
     {resortCams.length > 0 && (
       <>
         <h3 class="mt-5 font-semibold text-sm">Resort cams: lift lines, snow stake, crowds</h3>
+        {walls.length > 0 && (
+          <div class="mt-2 flex flex-wrap gap-2">
+            {walls.map((w) => (
+              <a href={`/live/${w.id}/`} class="live-wall-link inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#10233d] to-brand-600 px-3.5 py-1.5 text-sm font-semibold text-white shadow hover:brightness-110">
+                <span class="h-2 w-2 rounded-full bg-rose-500 animate-pulse" aria-hidden="true"></span>
+                Watch all {w.cams.length} {w.name} cams on one screen
+              </a>
+            ))}
+          </div>
+        )}
         <ul class="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {sortedResortCams.slice(0, FIRST).map((w) => <WebcamCard cam={w} />)}
         </ul>

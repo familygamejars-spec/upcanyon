@@ -1,0 +1,328 @@
+---
+// Live wall: every YouTube live cam for one resort on one screen, for a monitor, TV or phone.
+// Three views: Wall (all at once), Spotlight (one big, rotating), One at a time (lightest).
+// Nothing loads from YouTube until the visitor presses Start (or opens the page with ?autostart=1).
+import '../../styles/global.css';
+import { getWeather, levelInfo, liveWalls, locationRoads, stateOf } from '../../lib/data';
+import type { LiveWall } from '../../lib/data';
+
+export function getStaticPaths() {
+  return liveWalls().map((wall) => ({ params: { resort: wall.id }, props: { wall } }));
+}
+const { wall } = Astro.props as { wall: LiveWall };
+const l = wall.location;
+const road = l ? locationRoads(l) : null;
+const w = l ? getWeather(l.slug) : null;
+const now = w?.data.nowForecast;
+const snow24 = w?.data.snow?.next24In;
+const LEVEL_COLOR: Record<string, string> = { closed: '#dc2626', traction: '#f59e0b', caution: '#facc15', open: '#22c55e', unknown: '#94a3b8' };
+const roadSource = l && stateOf(l) === 'ID' ? 'Idaho 511' : 'UDOT';
+const sources = [...new Map(wall.cams.map((c) => [c.sourceName, c.sourceUrl])).entries()];
+const title = `${wall.name} Live Cams, All on One Screen | UpCanyon`;
+const description = `Watch all ${wall.cams.length} ${wall.name} live cams at once: lifts, snow stake and base area, rotating automatically. Made for a spare monitor, TV or phone.`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta name="theme-color" content="#05080f" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:site_name" content="UpCanyon" />
+</head>
+<body class="live-body" data-view="wall" data-started="false" data-n={wall.cams.length}>
+  <header class="bar" data-chrome>
+    <a href="/live/" class="back" aria-label="All live walls">‹</a>
+    <div class="who">
+      <h1><span class="dot" aria-hidden="true"></span>{wall.name} <span class="live-word">LIVE</span></h1>
+      <p class="facts">
+        {road && <span class="chip" title={`Road status from ${roadSource}`}><i style={`background:${LEVEL_COLOR[road.level]}`}></i>Road: {levelInfo[road.level].label}</span>}
+        {now && <span class="chip">{now.temperature}°{now.temperatureUnit} · {now.shortForecast}</span>}
+        {snow24 != null && <span class="chip">❄ {snow24 < 0.5 ? 'little snow' : `${snow24.toFixed(snow24 < 3 ? 1 : 0)}″`} next 24h</span>}
+        <span class="chip clock" data-clock></span>
+      </p>
+    </div>
+    <div class="ctrls">
+      <div class="seg" role="radiogroup" aria-label="View">
+        <button type="button" data-view-btn="wall" role="radio">Wall</button>
+        <button type="button" data-view-btn="spot" role="radio">Spotlight</button>
+        <button type="button" data-view-btn="one" role="radio">One at a time</button>
+      </div>
+      <label class="every">Switch every
+        <select data-interval>
+          <option value="10">10s</option><option value="20" selected>20s</option><option value="45">45s</option><option value="90">90s</option><option value="0">Never</option>
+        </select>
+      </label>
+      <button type="button" class="icon" data-pause aria-label="Pause rotation">⏸</button>
+      <button type="button" class="icon" data-fs aria-label="Full screen">⛶</button>
+    </div>
+  </header>
+  <div class="progress" data-chrome aria-hidden="true"><span data-progress></span></div>
+
+  <main id="main">
+    <ul class="wall" data-wall>
+      {wall.cams.map((c, i) => (
+        <li class="tile" data-i={i} data-yt={c.yt} data-title={c.title}>
+          <div class="screen"><span class="ph">{c.title}</span></div>
+          <div class="label"><span class="name">{c.title}</span><button type="button" class="yt" data-lightbox-yt={c.yt} data-lb-title={`${wall.name}: ${c.title}`} data-lb-source={c.sourceName} data-lb-source-url={c.sourceUrl} aria-label={`Enlarge ${c.title}`}>⤢ Enlarge</button></div>
+        </li>
+      ))}
+    </ul>
+
+    {wall.cams.length > 1 && (
+      <nav class="picker" data-chrome aria-label="Cams">
+        {wall.cams.map((c, i) => <button type="button" data-pick={i}>{c.title}</button>)}
+      </nav>
+    )}
+
+    <div class="start" data-start-panel>
+      <div class="start-card">
+        <p class="kicker">UpCanyon Live Wall</p>
+        <h2>{wall.name}</h2>
+        <p class="sub">{wall.cams.length} live cam{wall.cams.length > 1 ? 's' : ''}{wall.cams.length > 1 ? ', rotating on their own' : ''}. Muted. Made for a spare monitor, TV or phone.</p>
+        <button type="button" class="go" data-start>▶ Start live wall</button>
+        <p class="fine">Plays the resort's own YouTube live streams through YouTube's player, so YouTube loads when you press Start. The Wall view plays every cam at once and uses a lot of data; on a phone, One at a time is lighter.</p>
+        <p class="fine">Tip for a TV or kiosk: bookmark <code>{Astro.url.pathname}?autostart=1</code></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="credits" data-chrome>
+    Streams: {sources.map(([n, u], i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{n}</a></>)} on YouTube.
+    {road && <> Road status: {roadSource}.</>}{w && <> Weather: NWS.</>} Conditions as of the last site update.
+    {l && <> <a href={`/${l.slug}/`}>Full {l.shortName} conditions</a> ·</>} <a href="/live/">All live walls</a> · <a href="/">UpCanyon</a>
+    <span class="keys">Keys: ← → switch · Space pause · F full screen · 1 2 3 views</span>
+  </footer>
+  <script src="../../scripts/cam-lightbox.ts"></script>
+</body>
+</html>
+
+<style is:global>
+  .live-body { margin: 0; min-height: 100dvh; background: radial-gradient(1200px 600px at 20% -10%, #12305a 0%, #05080f 55%) fixed, #05080f; color: #e6edf7; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; display: flex; flex-direction: column; }
+  .live-body a { color: #9cc9ff; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; padding: .75rem max(1rem, env(safe-area-inset-left)); position: sticky; top: 0; z-index: 20; background: linear-gradient(#05080fee, #05080fcc); backdrop-filter: blur(8px); transition: opacity .4s; }
+  .back { font-size: 1.8rem; line-height: 1; text-decoration: none; color: #e6edf7 !important; opacity: .7; padding: 0 .25rem; }
+  .who { flex: 1 1 18rem; min-width: 0; }
+  .who h1 { margin: 0; font-size: clamp(1.15rem, 2.2vw, 1.6rem); font-weight: 800; letter-spacing: -.01em; display: flex; align-items: center; gap: .5rem; }
+  .live-word { font-size: .7rem; font-weight: 800; letter-spacing: .12em; background: #e11d48; color: white; padding: .15rem .45rem; border-radius: .3rem; }
+  .dot { width: .6rem; height: .6rem; border-radius: 50%; background: #f43f5e; box-shadow: 0 0 0 0 #f43f5e99; animation: pulse 1.8s infinite; }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 .6rem #f43f5e00; } 100% { box-shadow: 0 0 0 0 #f43f5e00; } }
+  .facts { margin: .35rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem; font-size: .8rem; }
+  .chip { display: inline-flex; align-items: center; gap: .35rem; padding: .2rem .55rem; border-radius: 999px; background: #ffffff12; border: 1px solid #ffffff1a; white-space: nowrap; }
+  .chip i { width: .55rem; height: .55rem; border-radius: 50%; display: inline-block; }
+  .clock { font-variant-numeric: tabular-nums; }
+  .ctrls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  .seg { display: inline-flex; background: #ffffff10; border: 1px solid #ffffff1f; border-radius: .6rem; padding: .15rem; }
+  .seg button { all: unset; cursor: pointer; padding: .35rem .7rem; border-radius: .45rem; font-size: .82rem; font-weight: 600; color: #b8c6da; }
+  .seg button[aria-checked="true"] { background: #2b7fd4; color: white; }
+  .seg button:focus-visible, .icon:focus-visible, .go:focus-visible { outline: 2px solid #9cc9ff; outline-offset: 2px; }
+  .every { font-size: .8rem; color: #b8c6da; display: inline-flex; align-items: center; gap: .35rem; }
+  .every select { background: #0d1626; color: #e6edf7; border: 1px solid #ffffff2a; border-radius: .45rem; padding: .3rem .4rem; }
+  .icon { all: unset; cursor: pointer; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; border-radius: .5rem; background: #ffffff10; border: 1px solid #ffffff1f; font-size: 1rem; }
+  .progress { height: 3px; background: #ffffff10; position: sticky; top: 0; z-index: 19; }
+  .progress span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #2b7fd4, #9cc9ff); }
+  main { flex: 1; position: relative; padding: .75rem; }
+  .wall { list-style: none; margin: 0 auto; padding: 0; display: grid; gap: .6rem; }
+  .tile { position: relative; border-radius: .8rem; overflow: hidden; background: #0b1322; border: 1px solid #ffffff14; aspect-ratio: 16 / 9; cursor: pointer; box-shadow: 0 10px 30px #0008; transition: outline-color .3s, transform .3s; outline: 2px solid transparent; }
+  .tile .screen, .tile iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .tile iframe { pointer-events: none; }
+  .ph { position: absolute; inset: 0; display: grid; place-items: center; color: #ffffff55; font-weight: 700; font-size: .9rem; text-align: center; padding: 1rem; background: repeating-linear-gradient(135deg, #0e1a2e 0 14px, #0b1424 14px 28px); }
+  .label { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: end; gap: .5rem; padding: 1.6rem .7rem .5rem; background: linear-gradient(transparent, #000c); font-size: .85rem; font-weight: 700; text-shadow: 0 1px 2px #000; }
+  .label .yt { all: unset; cursor: pointer; font-size: .72rem; font-weight: 700; opacity: 0; transition: opacity .2s; color: #fff; padding: .2rem .5rem; border-radius: .4rem; background: #ffffff26; backdrop-filter: blur(4px); }
+  .label .yt:hover { background: #ffffff40; }
+  @media (hover: none) { .label .yt { opacity: .85; } }
+  .tile:hover .yt, .tile:focus-within .yt { opacity: .85; }
+  /* Wall: JS sets the column count so every tile fits the screen. */
+  [data-view="wall"] .wall { grid-template-columns: repeat(var(--cols, 3), minmax(0, var(--tile-w, 1fr))); justify-content: center; }
+  /* Spotlight: one big tile, the rest beside and below it. */
+  [data-view="spot"] .wall { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-flow: dense; max-width: calc((100dvh - 7rem) * 16 / 9 * 4 / 3); }
+  [data-view="spot"] .tile.is-spot { grid-column: span 3; grid-row: span 3; order: -1; outline-color: #2b7fd4; }
+  [data-view="spot"] .tile:not(.is-spot) .label { font-size: .72rem; padding: 1rem .5rem .35rem; }
+  @media (max-width: 700px) {
+    [data-view="spot"] .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    [data-view="spot"] .tile.is-spot { grid-column: 1 / -1; grid-row: auto; }
+  }
+  /* One at a time: a single big tile. */
+  [data-view="one"] .wall { grid-template-columns: 1fr; width: 100%; max-width: calc((100dvh - 8rem) * 16 / 9); }
+  [data-view="one"] .tile:not(.is-spot) { display: none; }
+  .tile.entering { animation: fadein .6s ease; }
+  @keyframes fadein { from { opacity: .2; transform: scale(.985); } }
+  .picker { display: none; flex-wrap: wrap; justify-content: center; gap: .4rem; margin: .9rem auto 0; max-width: 70rem; transition: opacity .4s; }
+  [data-view="one"] .picker, [data-view="spot"] .picker { display: flex; }
+  .picker button { all: unset; cursor: pointer; font-size: .78rem; font-weight: 600; padding: .35rem .7rem; border-radius: 999px; background: #ffffff0f; border: 1px solid #ffffff1a; color: #b8c6da; }
+  .picker button[aria-current="true"] { background: #2b7fd4; color: #fff; border-color: #2b7fd4; }
+  @media (max-width: 700px) { [data-view="one"] main { display: flex; flex-direction: column; justify-content: center; } }
+  .start { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; background: #05080fcc; backdrop-filter: blur(3px); z-index: 10; }
+  [data-started="true"] .start { display: none; }
+  .start-card { max-width: 34rem; text-align: center; background: linear-gradient(160deg, #10233d, #0a1424); border: 1px solid #ffffff1f; border-radius: 1.2rem; padding: 2rem 1.5rem; box-shadow: 0 30px 80px #000a; }
+  .kicker { margin: 0; font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: #9cc9ff; font-weight: 700; }
+  .start-card h2 { margin: .4rem 0 .3rem; font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 900; letter-spacing: -.02em; }
+  .sub { margin: 0 0 1.2rem; color: #c6d3e6; }
+  .go { all: unset; cursor: pointer; display: inline-block; padding: .9rem 1.6rem; border-radius: .9rem; background: linear-gradient(135deg, #2b7fd4, #1f66b3); color: white; font-weight: 800; font-size: 1.1rem; box-shadow: 0 10px 30px #2b7fd455; }
+  .go:hover { filter: brightness(1.1); }
+  .fine { margin: 1rem 0 0; font-size: .75rem; color: #8fa3bf; }
+  .fine code { color: #c6d3e6; }
+  .credits { padding: .6rem 1rem 1rem; font-size: .72rem; color: #8fa3bf; transition: opacity .4s; }
+  .keys { margin-left: .75rem; opacity: .7; }
+  @media (hover: none) { .keys { display: none; } }
+  /* Full screen / idle: hide the controls until the mouse moves. */
+  [data-idle="true"] [data-chrome] { opacity: 0; pointer-events: none; }
+  [data-idle="true"] { cursor: none; }
+  :fullscreen main, [data-idle="true"] main { padding: .4rem; }
+</style>
+
+<script>
+  const body = document.body;
+  const wallEl = document.querySelector<HTMLElement>('[data-wall]')!;
+  const tiles = [...wallEl.querySelectorAll<HTMLElement>('.tile')];
+  const n = tiles.length;
+  const progress = document.querySelector<HTMLElement>('[data-progress]')!;
+  const intervalSel = document.querySelector<HTMLSelectElement>('[data-interval]')!;
+  const pauseBtn = document.querySelector<HTMLButtonElement>('[data-pause]')!;
+  type View = 'wall' | 'spot' | 'one';
+  const store = { get(k: string) { try { return localStorage.getItem(`livewall:${k}`); } catch { return null; } }, set(k: string, v: string) { try { localStorage.setItem(`livewall:${k}`, v); } catch {} } };
+
+  let view: View = (store.get('view') as View) ?? (matchMedia('(max-width: 700px)').matches ? 'one' : n > 12 ? 'spot' : 'wall');
+  if (n === 1) view = 'one';
+  let spot = 0, paused = false, started = false, timer = 0, tickStart = 0;
+  const savedEvery = store.get('every');
+  if (savedEvery && [...intervalSel.options].some((o) => o.value === savedEvery)) intervalSel.value = savedEvery;
+
+  const src = (yt: string) => `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&mute=1&playsinline=1&controls=0&rel=0&iv_load_policy=3&disablekb=1`;
+  function mount(t: HTMLElement) {
+    if (t.querySelector('iframe')) return;
+    const f = document.createElement('iframe');
+    f.src = src(t.dataset.yt!);
+    f.title = `${t.dataset.title} (live)`;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture';
+    f.loading = 'eager';
+    t.querySelector('.screen')!.replaceWith(f);
+  }
+  function unmount(t: HTMLElement) {
+    const f = t.querySelector('iframe');
+    if (!f) return;
+    const s = document.createElement('div');
+    s.className = 'screen';
+    s.innerHTML = `<span class="ph"></span>`;
+    s.firstElementChild!.textContent = t.dataset.title!;
+    f.replaceWith(s);
+  }
+  // Only the cams that are visible play: all of them on Wall/Spotlight, one on One at a time.
+  function syncPlayers() {
+    if (!started) return;
+    tiles.forEach((t, i) => (view === 'one' && i !== spot ? unmount(t) : mount(t)));
+  }
+  function fitWall() {
+    if (view !== 'wall') return;
+    // Fit every tile between the wall's top edge and the bottom of the screen.
+    const W = wallEl.parentElement!.clientWidth - 26, H = window.innerHeight - (wallEl.getBoundingClientRect().top + window.scrollY) - 14, gap = 10;
+    let best = { cols: 1, w: 0 };
+    for (let cols = 1; cols <= n; cols++) {
+      const rows = Math.ceil(n / cols);
+      const w = Math.min((W - gap * (cols - 1)) / cols, ((H - gap * (rows - 1)) / rows) * (16 / 9));
+      if (w > best.w) best = { cols, w };
+    }
+    wallEl.style.setProperty('--cols', String(best.cols));
+    wallEl.style.setProperty('--tile-w', `${Math.max(160, Math.floor(best.w))}px`);
+  }
+  function setSpot(i: number, animate = true) {
+    spot = (i + n) % n;
+    tiles.forEach((t, k) => t.classList.toggle('is-spot', k === spot));
+    document.querySelectorAll<HTMLElement>('[data-pick]').forEach((b) => b.setAttribute('aria-current', String(Number(b.dataset.pick) === spot)));
+    if (animate && view !== 'wall') { tiles[spot].classList.remove('entering'); void tiles[spot].offsetWidth; tiles[spot].classList.add('entering'); }
+    syncPlayers();
+    restartTimer();
+  }
+  function setView(v: View) {
+    view = v;
+    body.dataset.view = v;
+    store.set('view', v);
+    document.querySelectorAll<HTMLButtonElement>('[data-view-btn]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.viewBtn === v)));
+    fitWall();
+    syncPlayers();
+    restartTimer();
+  }
+  // Rotation: Spotlight and One at a time move to the next cam; Wall just keeps playing.
+  function restartTimer() {
+    cancelAnimationFrame(timer);
+    tickStart = performance.now();
+    const every = Number(intervalSel.value) * 1000;
+    const rotating = started && !paused && every > 0 && view !== 'wall' && n > 1;
+    progress.style.width = '0';
+    if (!rotating) return;
+    const tick = (t: number) => {
+      const p = (t - tickStart) / every;
+      progress.style.width = `${Math.min(100, p * 100)}%`;
+      if (p >= 1) { setSpot(spot + 1); return; }
+      timer = requestAnimationFrame(tick);
+    };
+    timer = requestAnimationFrame(tick);
+  }
+  let wakeLock: { release(): Promise<void> } | null = null;
+  async function keepAwake() {
+    try { wakeLock = await (navigator as any).wakeLock?.request('screen'); } catch { wakeLock = null; }
+  }
+  document.addEventListener('visibilitychange', () => { if (started && document.visibilityState === 'visible') keepAwake(); });
+
+  function start() {
+    if (started) return;
+    started = true;
+    body.dataset.started = 'true';
+    setSpot(spot, false);
+    keepAwake();
+  }
+
+  document.querySelector('[data-start]')!.addEventListener('click', start);
+  document.querySelectorAll<HTMLElement>('[data-pick]').forEach((b) => b.addEventListener('click', () => { if (!started) start(); setSpot(Number(b.dataset.pick)); }));
+  document.querySelectorAll<HTMLButtonElement>('[data-view-btn]').forEach((b) => b.addEventListener('click', () => setView(b.dataset.viewBtn as View)));
+  intervalSel.addEventListener('change', () => { store.set('every', intervalSel.value); restartTimer(); });
+  pauseBtn.addEventListener('click', () => {
+    paused = !paused;
+    pauseBtn.textContent = paused ? '▶' : '⏸';
+    pauseBtn.setAttribute('aria-label', paused ? 'Resume rotation' : 'Pause rotation');
+    restartTimer();
+  });
+  const toggleFs = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.())?.catch?.(() => {});
+  document.querySelector('[data-fs]')!.addEventListener('click', toggleFs);
+  wallEl.addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('a, button')) return;
+    const t = (e.target as HTMLElement).closest<HTMLElement>('.tile');
+    if (!t) return;
+    if (!started) { start(); return; }
+    if (view === 'wall') setView('spot');
+    setSpot(Number(t.dataset.i));
+  });
+  document.addEventListener('keydown', (e) => {
+    if ((e.target as HTMLElement).closest('select, input')) return;
+    if (document.querySelector('dialog[open]')) return; // the camera lightbox has its own keys
+    if (e.key === 'ArrowRight') setSpot(spot + 1);
+    else if (e.key === 'ArrowLeft') setSpot(spot - 1);
+    else if (e.key === ' ') { e.preventDefault(); pauseBtn.click(); }
+    else if (e.key === 'f' || e.key === 'F') toggleFs();
+    else if (e.key === '1') setView('wall');
+    else if (e.key === '2') setView('spot');
+    else if (e.key === '3') setView('one');
+    else if (e.key === 'Enter' && !started) start();
+  });
+  // Hide the controls after a few seconds without the mouse moving (nice on a TV).
+  let idleT = 0;
+  const wake = () => { if (body.dataset.idle === 'true') { body.dataset.idle = 'false'; fitWall(); } clearTimeout(idleT); idleT = window.setTimeout(() => { if (started && (document.fullscreenElement || matchMedia('(hover: hover)').matches)) { body.dataset.idle = 'true'; fitWall(); } }, 4000); };
+  ['mousemove', 'touchstart', 'keydown'].forEach((ev) => document.addEventListener(ev, wake, { passive: true }));
+  window.addEventListener('resize', fitWall);
+  document.addEventListener('fullscreenchange', fitWall);
+
+  const clock = document.querySelector<HTMLElement>('[data-clock]')!;
+  const tz = { timeZone: 'America/Denver', hour: 'numeric', minute: '2-digit' } as const;
+  const tickClock = () => { clock.textContent = new Date().toLocaleTimeString('en-US', tz); };
+  tickClock(); setInterval(tickClock, 15000);
+
+  setView(view);
+  setSpot(0, false);
+  if (new URLSearchParams(location.search).get('autostart') === '1') start();
+</script>

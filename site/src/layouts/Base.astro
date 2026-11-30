@@ -35,7 +35,7 @@ const path = Astro.url.pathname.replace(/\/$/, '');
           UpCanyon
         </a>
         <nav aria-label="Tools" class="flex gap-1 sm:gap-2">
-          {[['/incidents/', 'Incidents'], ['/cams/', 'Cams'], ['/traction-checker/', 'Chain checker']].map(([href, label]) => (
+          {[['/live/', 'Live walls'], ['/incidents/', 'Incidents'], ['/cams/', 'Cams'], ['/traction-checker/', 'Chain checker']].map(([href, label]) => (
             <a href={href} class:list={['whitespace-nowrap rounded-full border border-white/30 px-2.5 py-1 text-xs font-semibold hover:bg-white/10 sm:px-3 sm:text-sm', path === href.slice(0, -1) && 'bg-white/15']}
                aria-current={path === href.slice(0, -1) ? 'page' : undefined}>{label}</a>
           ))}
@@ -83,5 +83,6 @@ const path = Astro.url.pathname.replace(/\/$/, '');
       ago();
       setInterval(ago, 60000);
     </script>
+    <script src="../scripts/cam-lightbox.ts"></script>
   </body>
 </html>

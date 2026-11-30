@@ -12,8 +12,12 @@ const yt = w.permission === 'allowed' && w.kind === 'youtube' ? youtubeId(w.url)
 <li class="resort-cam rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900" data-permission={w.permission} data-webcam-id={w.id}>
   {showImage && <img src={w.url} alt={w.name} loading="lazy" class="mb-2 aspect-video w-full rounded-lg object-cover" />}
   {yt && (
-    <button type="button" data-yt={yt} class="yt-facade mb-2 flex aspect-video w-full items-center justify-center rounded-lg bg-slate-900 text-white">
-      <span>▶ Play live cam (loads YouTube)</span>
+    <button type="button" data-yt={yt} data-lightbox-yt={yt} data-lb-title={w.name} data-lb-source={w.sourceName.replace(/\s*\(YouTube\)$/, '')} data-lb-source-url={w.sourceUrl}
+            aria-label={`Play ${w.name} live`}
+            class="cam-thumb group relative mb-2 flex aspect-video w-full items-center justify-center overflow-hidden rounded-lg bg-gradient-to-br from-[#16325a] via-[#0d1a30] to-[#05080f] text-white">
+      <span class="absolute left-2 top-2 rounded bg-rose-600 px-1.5 py-0.5 text-[10px] font-extrabold tracking-widest">LIVE</span>
+      <span class="grid h-14 w-14 place-items-center rounded-full bg-white/15 text-2xl ring-1 ring-white/30 backdrop-blur transition group-hover:scale-110 group-hover:bg-white/25">▶</span>
+      <span class="absolute bottom-2 right-2 text-[10px] text-white/60">opens a player · YouTube</span>
     </button>
   )}
   <p class="font-medium">{w.name}</p>
@@ -25,4 +29,3 @@ const yt = w.permission === 'allowed' && w.kind === 'youtube' ? youtubeId(w.url)
   </a>
 </li>
 
-<script src="../scripts/yt-facade.ts"></script>

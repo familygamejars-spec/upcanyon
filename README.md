@@ -168,6 +168,21 @@ Each Idaho location has an `idaho` block:
 Idaho cameras are link cards to Idaho 511 (no image terms published; see SOURCES.md). UDOT data
 never shows on an Idaho page and vice versa. Storm mode only reacts to Utah warnings.
 
+## Live walls (`/live/`)
+
+Every resort with YouTube live cams gets a wall at `/live/<resort-id>/`: all its cams on one screen
+for a spare monitor, TV or phone. Views: **Wall** (every cam at once, sized to fit the screen),
+**Spotlight** (one big, rotating) and **One at a time** (one player, lightest on data; the phone default).
+Keys: arrows switch, Space pauses, F full screen, 1/2/3 views. Controls fade after 4 s without the mouse.
+YouTube loads only after **Start**; for a kiosk or TV bookmark `/live/<resort-id>/?autostart=1`.
+
+A cam joins a wall when its `data/webcams.json` entry is `kind: "youtube"`, `permission: "allowed"`
+and has `resort` set to an id from `data/resorts.json`.
+
+Clicking any camera on the site (resort live cams, UDOT and Idaho 511 road cams) opens it in a large
+window with zoom (scroll, pinch, double-click, + / −) and a small link to the source
+(`site/src/scripts/cam-lightbox.ts`).
+
 ## Incidents page
 
 `/incidents/` lists every crash, closure and construction zone UDOT is reporting, newest first, with
