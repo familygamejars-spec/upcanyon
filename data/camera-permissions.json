@@ -1,0 +1,15 @@
+{
+  "about": "Whether each road-camera source's images may be shown on the site (hard rule 8). Flip idaho.images to false to switch every Idaho 511 camera back to a link card (pages, cams page, map) on the next deploy. The udot entry records the owner's 2026-11-29 decision. Images are always loaded straight from the source and never stored.",
+  "udot": {
+    "images": true,
+    "decidedBy": "owner",
+    "date": "2026-11-29",
+    "basis": "Owner confirmed UDOT allows its camera images to be shown. See SOURCES.md."
+  },
+  "idaho": {
+    "images": true,
+    "decidedBy": "owner",
+    "date": "2026-11-30",
+    "basis": "Idaho 511 publishes no terms forbidding display; the owner chose to show the images, hotlinked and credited, while asking ITD for written permission. If ITD says no, set images to false."
+  }
+}

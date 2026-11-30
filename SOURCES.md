@@ -109,10 +109,12 @@ our use, list it under "Skipped" with the reason and don't use it.
   Slush, snow = caution; chain/traction wording in "Special Conditions" = traction law; closed =
   closed. Hazard notes (Animals on Roadway, Rock Fall) are shown but don't change the color.
   **Verify the chain/closure wording during the first Idaho storm.**
-- **Idaho camera images: link cards only.** We found no published terms for showing Idaho 511
-  camera images on other sites (checked the developer docs and site, 2026-11-30). Until ITD says
-  yes, cameras link to the image on 511.idaho.gov instead of embedding it (hard rule 8). To ask:
-  ITD's contact page on 511.idaho.gov.
+- **Idaho camera images: shown, per the owner (2026-11-30).** Idaho 511 publishes no terms about
+  showing its camera images elsewhere, either allowing or forbidding it (checked the developer docs
+  and site, 2026-11-30). The owner chose to show them the same way as UDOT's: loaded straight from
+  511.idaho.gov (never stored), credited "Idaho 511" with a link back. Written permission requested
+  from ITD on 2026-11-30. **If ITD says no, set `idaho.images` to `false` in
+  `data/camera-permissions.json`** and every Idaho camera goes back to a link card on the next deploy.
 - Idaho has its own chain law page on 511.idaho.gov ("Chain Law"); the traction checker is Utah only.
 
 ## Traction law rules (data/traction-rules.json)
@@ -200,7 +202,6 @@ one screenshot run.
 | USGS earthquakes | 7 | Public domain. |
 | TomTom traffic flow | 7 | Optional `TOMTOM_API_KEY`; check terms for display and attribution. |
 | Utah Avalanche Center | later | Check terms first; always link back. |
-| Idaho 511 (511.idaho.gov) | when key arrives | Developer key (`IDAHO_511_API_KEY`), 10 calls / 60 s. Check camera image terms. |
 
 ## Skipped
 

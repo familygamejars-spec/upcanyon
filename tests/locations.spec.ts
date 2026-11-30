@@ -1,5 +1,9 @@
 import { expect, test } from '@playwright/test';
+import { stubMapTiles } from './stub-tiles.ts';
 import { locations } from './helpers.ts';
+
+// Camera images come from UDOT/Idaho 511: stub them so test runs don't load hundreds of real images.
+test.beforeEach(({ page }) => stubMapTiles(page));
 
 for (const loc of locations) {
   test(`location page renders: ${loc.slug}`, async ({ page }) => {
@@ -30,6 +34,10 @@ for (const loc of locations) {
         expect(loc.idaho!.routes.some((r) => name.startsWith(`${r}:`)), name).toBe(true);
       }
       await expect(page.locator('.udot-cam')).toHaveCount(0);
+      // Idaho 511 cams (images allowed per owner, data/camera-permissions.json): loaded straight from Idaho 511.
+      for (const src of await page.locator('.idaho-cam img').evaluateAll((els) => els.map((e) => (e as HTMLImageElement).dataset.liveSrc))) {
+        expect(src).toMatch(/^https:\/\/511\.idaho\.gov\/map\/Cctv\//);
+      }
       await expect(page.getByText(loc.intro)).toBeVisible();
       await expect(page.getByRole('heading', { name: '7-day forecast' })).toBeVisible();
       return;

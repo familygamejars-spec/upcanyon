@@ -37,7 +37,7 @@ const ARCGIS_META = {
   copyrightText: 'test stub',
 };
 
-const HOSTS = /^https:\/\/(nowcoast\.noaa\.gov|mapservices\.weather\.noaa\.gov|services\.arcgisonline\.com|s3\.amazonaws\.com\/elevation-tiles-prod|tile\.openstreetmap\.org|basemap\.nationalmap\.gov|www\.udottraffic\.utah\.gov\/map\/Cctv)\//;
+const HOSTS = /^https:\/\/(nowcoast\.noaa\.gov|mapservices\.weather\.noaa\.gov|services\.arcgisonline\.com|s3\.amazonaws\.com\/elevation-tiles-prod|tile\.openstreetmap\.org|basemap\.nationalmap\.gov|www\.udottraffic\.utah\.gov\/map\/Cctv|511\.idaho\.gov\/map\/Cctv)\//;
 
 export async function stubMapTiles(page: Page) {
   await page.route(HOSTS, (route) => {

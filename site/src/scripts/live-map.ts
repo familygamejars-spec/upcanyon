@@ -625,9 +625,12 @@ async function start() {
           <p class="mt-2 text-xs text-slate-500">Source: ${esc(p.item.source)} road conditions</p>`;
       case 'cam':
         return `<h3 class="text-lg font-bold">${esc(p.item.name)}</h3><p class="text-sm text-slate-500">${esc(p.item.roadway)}</p>
-          <img src="${esc(p.item.img)}" alt="UDOT camera: ${esc(p.item.name)}" class="mt-2 w-full rounded-lg bg-slate-200" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'mt-2 text-sm',textContent:'This camera has no image right now.'}))">
-          <p class="mt-1 text-xs text-slate-500">Live image from UDOT, loaded straight from udottraffic.utah.gov. Opened ${esc(clock(new Date()))}.</p>
-          <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://www.udottraffic.utah.gov/cctv" target="_blank" rel="noopener">All UDOT cameras</a>`;
+          <img src="${esc(p.item.img)}" alt="${esc(p.item.source)} camera: ${esc(p.item.name)}" class="mt-2 w-full rounded-lg bg-slate-200" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'mt-2 text-sm',textContent:'This camera has no image right now.'}))">
+          ${p.item.source === 'Idaho 511'
+            ? `<p class="mt-1 text-xs text-slate-500">Live image from Idaho 511, loaded straight from 511.idaho.gov. Opened ${esc(clock(new Date()))}.</p>
+          <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>`
+            : `<p class="mt-1 text-xs text-slate-500">Live image from UDOT, loaded straight from udottraffic.utah.gov. Opened ${esc(clock(new Date()))}.</p>
+          <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://www.udottraffic.utah.gov/cctv" target="_blank" rel="noopener">All UDOT cameras</a>`}`;
       case 'plow':
         return `<h3 class="text-lg font-bold">Snow plow ${esc(p.item.name)}</h3>
           <p class="mt-1 text-sm">Last seen ${esc(ago(p.item.seen))}${p.item.bearing ? `, heading ${esc(p.item.bearing)}` : ''}.</p>

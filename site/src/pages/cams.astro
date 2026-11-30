@@ -6,7 +6,7 @@ import Base from '../layouts/Base.astro';
 import UpdatedAt from '../components/UpdatedAt.astro';
 import Attribution from '../components/Attribution.astro';
 import WebcamCard from '../components/WebcamCard.astro';
-import { allUdotCams, locations, stateOf, stored, webcams } from '../lib/data';
+import { allUdotCams, cameraImagesAllowed, locations, stateOf, stored, webcams } from '../lib/data';
 
 const PAGE = 24;
 const cams = allUdotCams();
@@ -21,7 +21,7 @@ const countIn = (slug: string) => cams.filter((c) => c.where.includes(slug)).len
 >
   <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah and Idaho traffic and ski cams</h1>
   <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
-    Live UDOT road cameras across Utah, Idaho 511 cameras, plus resort and trail cams. Road cam images come straight from UDOT and refresh every couple of minutes while you watch.
+    Live road cameras across Utah (UDOT) and Idaho (Idaho 511), plus resort and trail cams. Road cam images come straight from UDOT and Idaho 511 and refresh every couple of minutes while you watch.
   </p>
 
   <section class="mt-6" aria-labelledby="resort-cams-h">
@@ -67,12 +67,12 @@ const countIn = (slug: string) => cams.filter((c) => c.where.includes(slug)).len
     <ul class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3" data-cam-list data-page={PAGE}>
       {cams.slice(0, PAGE).map((c) => c.img ? (
         <li class="udot-cam overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-cam-id={c.id}>
-          <a href="https://udottraffic.utah.gov/" rel="noopener" target="_blank" class="block aspect-video bg-slate-200 dark:bg-slate-800">
-            <img src={c.img} data-live-src={c.img} alt={`UDOT camera: ${c.name}`} loading="lazy" decoding="async" width="640" height="360" class="h-full w-full object-cover" />
+          <a href={c.state === 'ID' ? 'https://511.idaho.gov/' : 'https://udottraffic.utah.gov/'} rel="noopener" target="_blank" class="block aspect-video bg-slate-200 dark:bg-slate-800">
+            <img src={c.img} data-live-src={c.img} alt={`${c.state === 'ID' ? 'Idaho 511' : 'UDOT'} camera: ${c.name}`} loading="lazy" decoding="async" width="640" height="360" class="h-full w-full object-cover" />
           </a>
           <div class="p-2 text-xs">
             <p class="text-sm font-medium leading-snug">{c.name}</p>
-            <p class="mt-0.5 text-slate-500">{[c.roadway, c.dir, c.where[0] && areaName(c.where[0])].filter(Boolean).join(' · ')}</p>
+            <p class="mt-0.5 text-slate-500">{[c.state === 'ID' && 'Idaho 511', c.roadway, c.dir, c.where[0] && areaName(c.where[0])].filter(Boolean).join(' · ')}</p>
           </div>
         </li>
       ) : (
@@ -87,7 +87,7 @@ const countIn = (slug: string) => cams.filter((c) => c.where.includes(slug)).len
       Show more cameras
     </button>
     <noscript><p class="mt-3 text-sm">Turn on JavaScript to filter and see all {cams.length.toLocaleString('en-US')} cameras, or browse them on <a class="underline" href="https://udottraffic.utah.gov/">UDOT Traffic</a>.</p></noscript>
-    <p class="mt-3 text-xs text-slate-500">Idaho cameras open on Idaho 511's own site: they haven't published terms for showing their images elsewhere.</p>
+    {!cameraImagesAllowed.idaho && <p class="mt-3 text-xs text-slate-500">Idaho cameras open on Idaho 511's own site.</p>}
     <div class="mt-4 space-y-1"><Attribution source="udot" /><Attribution source="idaho" /></div>
   </section>
 </Base>
@@ -117,12 +117,12 @@ const countIn = (slug: string) => cams.filter((c) => c.where.includes(slug)).len
         <a href="${esc(c.link)}" rel="noopener" target="_blank" class="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-brand-600 hover:underline">View on Idaho 511 <span aria-hidden="true">↗</span></a>
       </li>` : `
       <li class="udot-cam overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-cam-id="${c.id}">
-        <a href="https://udottraffic.utah.gov/" rel="noopener" target="_blank" class="block aspect-video bg-slate-200 dark:bg-slate-800">
-          <img src="${esc(c.img)}" data-live-src="${esc(c.img)}" alt="UDOT camera: ${esc(c.name)}" loading="lazy" decoding="async" width="640" height="360" class="h-full w-full object-cover" />
+        <a href="${c.state === 'ID' ? 'https://511.idaho.gov/' : 'https://udottraffic.utah.gov/'}" rel="noopener" target="_blank" class="block aspect-video bg-slate-200 dark:bg-slate-800">
+          <img src="${esc(c.img)}" data-live-src="${esc(c.img)}" alt="${c.state === 'ID' ? 'Idaho 511' : 'UDOT'} camera: ${esc(c.name)}" loading="lazy" decoding="async" width="640" height="360" class="h-full w-full object-cover" />
         </a>
         <div class="p-2 text-xs">
           <p class="text-sm font-medium leading-snug">${esc(c.name)}</p>
-          <p class="mt-0.5 text-slate-500">${esc([c.roadway, c.dir, c.where[0] && areaNames.get(c.where[0])].filter(Boolean).join(' · '))}</p>
+          <p class="mt-0.5 text-slate-500">${esc([c.state === 'ID' && 'Idaho 511', c.roadway, c.dir, c.where[0] && areaNames.get(c.where[0])].filter(Boolean).join(' · '))}</p>
         </div>
       </li>`;
 

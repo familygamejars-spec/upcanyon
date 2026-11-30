@@ -22,6 +22,7 @@ import locationsFile from '../../../data/locations.json';
 import webcamsFile from '../../../data/webcams.json';
 import tractionFile from '../../../data/traction-rules.json';
 import resortsFile from '../../../data/resorts.json';
+import cameraPermissionsFile from '../../../data/camera-permissions.json';
 import type { Rules as TractionRules } from './traction';
 import { decodePolyline } from './polyline';
 
@@ -257,9 +258,15 @@ export function nearbyUdotCams(l: Location, max = 6): (UdotCamera & { distanceKm
     .slice(0, max);
 }
 
+/** Per-source switch for showing road-camera images (data/camera-permissions.json, hard rule 8). */
+export const cameraImagesAllowed = {
+  udot: (cameraPermissionsFile as any).udot?.images === true,
+  idaho: (cameraPermissionsFile as any).idaho?.images === true,
+};
+
 /**
- * Nearest Idaho 511 cameras for an Idaho location. Link cards only: Idaho 511 publishes no terms for
- * showing its camera images elsewhere (checked 2026-11-30), so we link to the image on 511.idaho.gov.
+ * Nearest Idaho 511 cameras for an Idaho location. `link` is the live image on 511.idaho.gov; it's
+ * shown inline only when cameraImagesAllowed.idaho, otherwise as a link card.
  */
 export function idahoCams(l: Location, max = 6): (UdotCamera & { distanceKm: number; link: string })[] {
   if (stateOf(l) !== 'ID') return [];
@@ -343,7 +350,18 @@ export function mapData() {
   const cams = (stored<UdotCamera[]>('udot/cameras.json')?.data ?? [])
     .filter((c) => inBounds(c.lat, c.lon) && /^(I|US|SR)[ -]?\d/i.test(c.roadway))
     .map((c) => ({ id: c.id, name: c.location, roadway: c.roadway, lat: c.lat, lon: c.lon, img: c.views.find((v) => v.status === 'Enabled')?.url ?? '' }))
-    .filter((c) => c.img);
+    .filter((c) => c.img)
+    .map((c) => ({ ...c, source: 'UDOT' }));
+  if (cameraImagesAllowed.idaho) {
+    const seen = new Set<number>();
+    for (const l of locations.filter((x) => stateOf(x) === 'ID')) {
+      for (const c of idahoCams(l, 12)) {
+        if (seen.has(c.id)) continue;
+        seen.add(c.id);
+        cams.push({ id: c.id, name: c.location, roadway: c.roadway, lat: c.lat, lon: c.lon, img: c.link, source: 'Idaho 511' });
+      }
+    }
+  }
 
   const plowNow = stored<UdotPlow[]>('udot/plows.json')?.data ?? [];
   const tracks = stored<PlowTrack[]>('udot/plow-history.json')?.data ?? [];
@@ -449,7 +467,7 @@ export interface CamListItem {
   dir: string;
   lat: number;
   lon: number;
-  /** Live still image (UDOT, allowed). Empty for Idaho cams, which are link-only. */
+  /** Live still image, when that source's images are allowed (data/camera-permissions.json). */
   img: string;
   /** Idaho cams: link to the image on 511.idaho.gov. */
   link: string;
@@ -468,7 +486,7 @@ export function allUdotCams(): CamListItem[] {
     dir: c.direction && !['None', 'Unknown'].includes(c.direction) ? c.direction : '',
     lat: c.lat,
     lon: c.lon,
-    img: '',
+    img: cameraImagesAllowed.idaho ? c.views.find((v) => v.status === 'Enabled')?.url ?? '' : '',
     link: c.views.find((v) => v.status === 'Enabled')?.url ?? '',
     state: 'ID',
     where: locations.filter((l) => stateOf(l) === 'ID' && nearLocation(l, c.lat, c.lon).hit).map((l) => l.slug),

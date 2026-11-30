@@ -26,7 +26,7 @@ const rows: Row[] = [
   { id: 'radar', name: 'Radar, past 2 hours', note: 'Loops in 15-minute steps up to the latest scan.', source: 'NOAA nowCOAST', live: 'Live, straight from NOAA' },
   { id: 'snow', name: 'Snowfall forecast', note: 'Shading is the chance of 4 inches or more of new snow.', source: 'NOAA Weather Prediction Center', live: 'Live, straight from NOAA' },
   { id: 'alerts', name: 'NWS warnings and advisories', note: `${d.alerts.length} active in Utah and Idaho right now.`, source: 'NWS', stamp: s.alerts, swatch: ['#e11d48', '#ea580c', '#9333ea'] },
-  { id: 'cams', name: 'Traffic cameras', note: `${d.cams.length} cameras. Tap one for the live image.`, source: 'UDOT', stamp: s.cams },
+  { id: 'cams', name: 'Traffic cameras', note: `${d.cams.length} cameras. Tap one for the live image.`, source: 'UDOT, Idaho 511', stamp: s.cams },
   { id: 'plows', name: 'Snow plows, last hour', note: `${d.plows.length} out right now. Trails fade over 60 minutes.`, source: 'UDOT', stamp: s.plows, swatch: ['#f97316'] },
   { id: 'incidents', name: 'Crashes, closures, construction', note: `${d.incidents.length} on the map.`, source: 'UDOT, Idaho 511', stamp: s.incidents, swatch: ['#dc2626', '#b91c1c', '#ea580c'] },
   { id: 'signs', name: 'Overhead sign messages', note: `${d.signs.length} signs with a message.`, source: 'UDOT', stamp: s.signs, swatch: ['#7c3aed'] },

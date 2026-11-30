@@ -1,6 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+import { stubMapTiles } from './stub-tiles.ts';
 import { locations } from './helpers.ts';
+
+// Camera images come from UDOT/Idaho 511: stub them so test runs don't load hundreds of real images.
+test.beforeEach(({ page }) => stubMapTiles(page));
 import { youtubeId } from '../site/src/lib/youtube.ts';
 
 const webcams = JSON.parse(readFileSync(new URL('../data/webcams.json', import.meta.url), 'utf8')).webcams;
