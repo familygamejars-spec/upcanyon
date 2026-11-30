@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-11-30T09:46:38+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T03:00:00-07:00",
+      "startTime": "2026-11-30T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 39,
+      "temperature": 38,
       "temperatureUnit": "F",
       "precipChance": 13,
       "windSpeed": "7 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 13,
-        "windSpeed": "7 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-11-30T03:00:00-07:00",
+        "startTime": "2026-11-30T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-11-30T10:15:00+00:00",
+      "timestamp": "2026-11-30T11:15:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 43,
-      "windMph": 10,
+      "temperatureF": 39,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 49,
+      "windDirection": 120,
+      "humidity": 60,
       "representative": true
     },
     "alerts": [],

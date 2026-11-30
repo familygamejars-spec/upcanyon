@@ -9,34 +9,21 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-11-30T06:31:14+00:00",
+    "forecastUpdated": "2026-11-30T11:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T03:00:00-07:00",
+      "startTime": "2026-11-30T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 14,
-      "windSpeed": "13 mph",
+      "precipChance": 26,
+      "windSpeed": "14 mph",
       "windDirection": "SW",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "13 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "9 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-11-30T03:00:00-07:00",
+        "startTime": "2026-11-30T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "15 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 4am. Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight. Southwest wind around 15 mph, with gusts as high as 22 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight. Southwest wind around 15 mph, with gusts as high as 22 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 28.7,
-      "elevationM": 1260.9576,
-      "timestamp": "2026-11-30T10:15:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 37,
-      "windMph": 5,
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-11-30T10:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 41,
+      "windMph": 17,
       "windGustMph": null,
-      "windDirection": 60,
-      "humidity": 100,
+      "windDirection": 117,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 1.1,
       "next48In": 1.2,
       "next72In": 1.2,
-      "gridUpdated": "2026-11-30T06:31:14+00:00"
+      "gridUpdated": "2026-11-30T11:31:13+00:00"
     }
   }
 }
