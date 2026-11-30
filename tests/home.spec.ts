@@ -5,6 +5,7 @@ import { stubMapTiles } from './stub-tiles.ts';
 test.beforeEach(({ page }) => stubMapTiles(page));
 
 test('home page shows a status card for every location', async ({ page }) => {
+  test.setTimeout(120_000); // 29 locations and growing
   await page.goto('/');
   await expect(page).toHaveTitle(/UpCanyon/);
   await expect(page.locator('h1')).toHaveCount(1);
