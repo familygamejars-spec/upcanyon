@@ -156,15 +156,17 @@ UDOT road cams need no setup: each page shows the 6 nearest working UDOT cameras
 ## Idaho
 
 Idaho ski areas are locations with `"state": "ID"` in `data/locations.json` (resorts in
-`data/resorts.json`). They get pages, status cards and map pins with NWS forecasts, snow totals and
-alerts. Road status, cameras and incidents need Idaho 511:
+`data/resorts.json`, including Grand Targhee, WY, reached from Driggs). They get pages, status cards
+and map pins with NWS forecasts, snow totals and alerts, plus Idaho 511 road conditions, incidents and
+camera links from `collectors/idaho.ts` (needs `IDAHO_511_API_KEY`).
 
-1. Make an account at https://511.idaho.gov/my511 and request a developer key on
-   https://511.idaho.gov/developers/doc.
-2. Add it as the GitHub secret `IDAHO_511_API_KEY` (and in `.env` for local runs).
+Each Idaho location has an `idaho` block:
+- `routes`: Idaho 511 route names (`"SH-75"`, `"US-95"`, `"I-90"`). Road segments on those routes that
+  come within `radiusKm` of the location count toward its status.
+- `radiusKm`: also how far away incidents and cameras are listed.
 
-Until then Idaho pages say road reports are coming and link to Idaho 511. UDOT data never shows on
-an Idaho page. Storm mode only reacts to Utah warnings (it zooms to the Wasatch).
+Idaho cameras are link cards to Idaho 511 (no image terms published; see SOURCES.md). UDOT data
+never shows on an Idaho page and vice versa. Storm mode only reacts to Utah warnings.
 
 ## Incidents page
 

@@ -100,10 +100,20 @@ our use, list it under "Skipped" with the reason and don't use it.
   request is now `area=UT,ID` (one call).
 - Radar and snowfall shading: the same NOAA images, now one Utah + Idaho image per frame
   (1408x2048), so visitors' browsers make the same number of requests as before.
-- Road conditions, cameras, incidents: **Idaho 511 (511.idaho.gov), not yet in use.** Same platform
-  as UDOT's API: developer key required (needs a registered account), "Ten calls every 60 seconds"
-  (docs, checked 2026-11-30). Waiting on `IDAHO_511_API_KEY`. Camera image terms still to check
-  before showing any Idaho camera image.
+- Road conditions, incidents, cameras: **Idaho 511 API** (511.idaho.gov/developers/doc), key
+  `IDAHO_511_API_KEY` (account: familygamejars+upcanyon, approved 2026-11-30). Same platform as UDOT:
+  "Ten calls every 60 seconds". We make 2 calls every 10 minutes (`winterroads`, `event`) plus
+  `cameras` hourly, 7 s apart (collectors/idaho.ts). Credit and a link to Idaho 511 on every page and
+  map panel that shows it.
+- Idaho road status reading (`classifyIdahoRoad`): "Overall Status" Dry/Wet = open; Icy Patches,
+  Slush, snow = caution; chain/traction wording in "Special Conditions" = traction law; closed =
+  closed. Hazard notes (Animals on Roadway, Rock Fall) are shown but don't change the color.
+  **Verify the chain/closure wording during the first Idaho storm.**
+- **Idaho camera images: link cards only.** We found no published terms for showing Idaho 511
+  camera images on other sites (checked the developer docs and site, 2026-11-30). Until ITD says
+  yes, cameras link to the image on 511.idaho.gov instead of embedding it (hard rule 8). To ask:
+  ITD's contact page on 511.idaho.gov.
+- Idaho has its own chain law page on 511.idaho.gov ("Chain Law"); the traction checker is Utah only.
 
 ## Traction law rules (data/traction-rules.json)
 

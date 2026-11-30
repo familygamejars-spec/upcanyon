@@ -294,17 +294,17 @@ async function start() {
   const FRONT = new Cesium.Cartesian3(0, 0, -3000); // draw canyon labels over cams and incidents
   for (const p of data.pins) {
     const snow = p.snow?.next24In ? ` · ❄ ${p.snow.next24In}" 24h` : '';
-    // Idaho areas (no road report yet) show as one pin from far away; up close the resort pins take over.
+    // Idaho areas are far from the Wasatch: one pin from far away; up close the resort pins take over.
     const idaho = p.state === 'ID';
     const far = idaho ? { distanceDisplayCondition: new Cesium.DistanceDisplayCondition(32000, Number.MAX_VALUE) } : {};
     const e = sources.pins.entities.add({
       position: Cesium.Cartesian3.fromDegrees(p.lon, p.lat),
-      point: { pixelSize: 18, color: Cesium.Color.fromCssColorString(idaho ? '#0ea5e9' : LEVEL_COLOR[p.level]), outlineColor: Cesium.Color.WHITE, outlineWidth: 3, ...far, ...ground },
+      point: { pixelSize: 18, color: Cesium.Color.fromCssColorString(LEVEL_COLOR[p.level]), outlineColor: Cesium.Color.WHITE, outlineWidth: 3, ...far, ...ground },
       label: {
         eyeOffset: FRONT,
         // One line, to the right of the dot: the Cottonwoods and Park City sit close together on
         // screen, and stacked two-line labels covered each other's dots.
-        text: narrow || idaho ? `${p.shortName}${snow}` : `${p.shortName} · ${LEVEL_SHORT[p.level]}${snow}`,
+        text: narrow ? `${p.shortName}${snow}` : `${p.shortName} · ${LEVEL_SHORT[p.level]}${snow}`,
         font: '600 13px system-ui, sans-serif',
         fillColor: Cesium.Color.WHITE,
         showBackground: true,
@@ -610,20 +610,19 @@ async function start() {
           .map((s) => `<li class="flex items-start justify-between gap-2"><span>${esc(s.name)}<br><span class="text-slate-500">${esc(s.condition || 'No condition reported')}${s.restriction && s.restriction.toLowerCase() !== 'none' ? ` · ${esc(s.restriction)}` : ''}</span></span>${badge(s.level)}</li>`)
           .join('');
         const alerts = l.alerts.length ? `<p class="mt-2 text-sm font-semibold text-rose-700 dark:text-rose-300">${l.alerts.map(esc).join(', ')}</p>` : '';
-        const roadLine = l.state === 'ID'
-          ? `<p class="mt-1 text-sm">Idaho road reports are coming soon. Check <a class="underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>.</p>`
-          : `<p class="mt-1">${badge(l.level)}${l.levelLabel !== LEVEL_SHORT[l.level] ? ` <span class="text-sm">${esc(l.levelLabel)}</span>` : ''}</p>`;
+        const roadLine = `<p class="mt-1">${badge(l.level)}${l.levelLabel !== LEVEL_SHORT[l.level] ? ` <span class="text-sm">${esc(l.levelLabel)}</span>` : ''}</p>`;
         return `<h3 class="text-lg font-bold">${esc(l.name)}</h3>
           ${roadLine}
           ${alerts}
           <p class="mt-2 text-sm">${esc(l.summary)}</p>${snow}
           ${segs ? `<ul class="mt-3 space-y-2 text-sm">${segs}</ul>` : ''}
+          <p class="mt-2 text-xs text-slate-500">Roads: ${l.state === 'ID' ? 'Idaho 511' : 'UDOT'} · Weather: NWS</p>
           <a href="${esc(l.url)}" data-full-details class="mt-4 inline-block rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Full details →</a>`;
       }
       case 'road':
         return `<h3 class="text-lg font-bold">${esc(p.item.name)}</h3><p class="mt-1">${badge(p.item.level)}</p>
           <p class="mt-2 text-sm">${esc(p.item.condition || 'No condition reported')}${p.item.restriction && p.item.restriction.toLowerCase() !== 'none' ? ` · ${esc(p.item.restriction)}` : ''}</p>
-          <p class="mt-2 text-xs text-slate-500">Source: UDOT road conditions</p>`;
+          <p class="mt-2 text-xs text-slate-500">Source: ${esc(p.item.source)} road conditions</p>`;
       case 'cam':
         return `<h3 class="text-lg font-bold">${esc(p.item.name)}</h3><p class="text-sm text-slate-500">${esc(p.item.roadway)}</p>
           <img src="${esc(p.item.img)}" alt="UDOT camera: ${esc(p.item.name)}" class="mt-2 w-full rounded-lg bg-slate-200" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'mt-2 text-sm',textContent:'This camera has no image right now.'}))">
@@ -638,7 +637,8 @@ async function start() {
         const what = e.fullClosure ? 'Road closed' : e.type === 'incident' ? 'Incident' : e.type === 'roadwork' ? 'Construction' : 'Road event';
         return `<h3 class="text-lg font-bold">${esc(what)}${e.subType ? `: ${esc(e.subType)}` : ''}</h3>
           <p class="text-sm text-slate-500">${esc(e.roadway)} ${esc(e.direction)}${e.reported ? ` · reported ${esc(ago(e.reported))}` : ''}</p>
-          <p class="mt-2 text-sm">${esc(e.description)}</p>${e.location ? `<p class="mt-1 text-sm text-slate-500">${esc(e.location)}</p>` : ''}`;
+          <p class="mt-2 text-sm">${esc(e.description)}</p>${e.location ? `<p class="mt-1 text-sm text-slate-500">${esc(e.location)}</p>` : ''}
+          <p class="mt-2 text-xs text-slate-500">Source: ${esc(e.source)}</p>`;
       }
       case 'sign':
         return `<h3 class="text-lg font-bold">Overhead sign</h3><p class="text-sm text-slate-500">${esc(p.item.name)}</p>
@@ -650,9 +650,8 @@ async function start() {
           : `<p class="mt-2 text-sm"><strong>Lift hours:</strong> <a class="text-brand-600 underline" href="${esc(r.website)}" target="_blank" rel="noopener">see ${esc(r.name)}'s website</a></p>`;
         const snow = r.snow ? `<p class="mt-1 text-sm"><strong>Forecast snow:</strong> ${r.snow.next24In}" next 24 h · ${r.snow.next48In}" 48 h · ${r.snow.next72In}" 72 h <span class="text-slate-500">(NWS, ${esc(r.area)})</span></p>` : '';
         return `<h3 class="text-lg font-bold">${esc(r.name)}</h3>
-          ${r.state !== 'UT'
-            ? `<p class="mt-1 text-sm">${r.state === 'WY' ? 'Wyoming, reached from Driggs, Idaho' : 'Idaho'} · road reports coming soon (<a class="underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>)</p>`
-            : r.area ? `<p class="mt-1 text-sm">Road via ${esc(r.area)}: ${badge(r.level)}</p>` : ''}
+          ${r.state === 'WY' ? `<p class="mt-1 text-sm">In Wyoming, reached from Driggs, Idaho.</p>` : ''}
+          ${r.area ? `<p class="mt-1 text-sm">Road via ${esc(r.area)}: ${badge(r.level)}</p>` : ''}
           ${hours}${snow}
           <div class="mt-4 flex flex-wrap gap-2">
             ${r.url ? `<a href="${esc(r.url)}" data-full-details class="rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Conditions &amp; cams →</a>` : ''}

@@ -39,6 +39,7 @@ jobs:
         env:
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
           UDOT_API_KEY: ${{ secrets.UDOT_API_KEY }}
+          IDAHO_511_API_KEY: ${{ secrets.IDAHO_511_API_KEY }}
           TOMTOM_API_KEY: ${{ secrets.TOMTOM_API_KEY }}
         run: npm run collect
 

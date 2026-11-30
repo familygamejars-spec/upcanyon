@@ -14,6 +14,7 @@ const HOST_GAP_MS: Record<string, number> = {
   'api.weather.gov': 1000,
   'www.udottraffic.utah.gov': 7000,
   'udottraffic.utah.gov': 7000,
+  '511.idaho.gov': 7000, // Idaho 511: also 10 calls / 60 s
 };
 const DEFAULT_GAP_MS = 1000;
 

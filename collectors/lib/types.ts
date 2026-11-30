@@ -26,8 +26,10 @@ export interface Location {
   name: string;
   shortName: string;
   type: LocationType;
-  /** UT (default) or ID. Idaho locations have no UDOT data; Idaho 511 road data comes later. */
+  /** UT (default) or ID. Utah locations use `udot`, Idaho locations use `idaho`. */
   state?: 'UT' | 'ID';
+  /** Idaho 511: road segments on these routes (ITD names, e.g. "SH-75") within radiusKm, and events/cams within radiusKm. */
+  idaho?: { routes: string[]; radiusKm: number };
   lat: number;
   lon: number;
   routes: string[];
@@ -171,6 +173,9 @@ export interface UdotRoad {
   /** Our reading of `restriction` + conditions. See classifyRoad() in collectors/udot.ts. */
   level: RoadStatusLevel;
   lastUpdated: string | null;
+  /** Idaho only: route name (e.g. "SH-75") and hazard notes like "Animals on Roadway". */
+  roadway?: string;
+  notes?: string[];
 }
 
 export interface UdotEvent {

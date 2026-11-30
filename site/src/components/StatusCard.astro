@@ -31,7 +31,6 @@ const temp = roads.passes[0]?.airTempF ?? w?.data.nowForecast?.temperature;
   )}
   <p class="mt-2 text-sm flex flex-wrap items-center gap-2">
     <span class="text-slate-500">Road:</span> <LevelBadge level={roads.level} />
-    {stateOf(l) === 'ID' && <span class="text-slate-600 dark:text-slate-300">Idaho 511 reports coming soon</span>}
     {roads.events.length > 0 && <span class="text-slate-600 dark:text-slate-300">{roads.events.length} incident/roadwork nearby</span>}
   </p>
   {w && <div class="mt-2"><UpdatedAt updatedAt={w.updatedAt} staleAfterMinutes={w.staleAfterMinutes} lastError={w.lastError} /></div>}

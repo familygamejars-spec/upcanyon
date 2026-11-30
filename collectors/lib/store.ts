@@ -50,7 +50,7 @@ export function redact(text: string): string {
   return text
     .replace(/([?&](?:key|api_key|apikey|token|access_token)=)[^&\s"']+/gi, '$1REDACTED')
     .replace(new RegExp(
-      [process.env.UDOT_API_KEY, process.env.TOMTOM_API_KEY, process.env.CESIUM_ION_TOKEN]
+      [process.env.UDOT_API_KEY, process.env.IDAHO_511_API_KEY?.trim(), process.env.TOMTOM_API_KEY, process.env.CESIUM_ION_TOKEN]
         .filter((v): v is string => !!v && v.length >= 8)
         .map((v) => v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
         .join('|') || '(?!)',

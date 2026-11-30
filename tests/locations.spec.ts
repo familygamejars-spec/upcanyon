@@ -22,9 +22,13 @@ for (const loc of locations) {
     await expect(road).toBeVisible();
     await expect(road.locator('.road-level').first()).toHaveAttribute('data-level', /^(closed|traction|caution|open|unknown)$/);
     if (loc.state === 'ID') {
-      // No Idaho road feed yet: say so and send people to Idaho 511. Never show UDOT data in Idaho.
-      await expect(road.getByRole('link', { name: 'Idaho 511' })).toHaveAttribute('href', 'https://511.idaho.gov/');
+      // Idaho: road status from Idaho 511 with its own Updated time and credit. Never UDOT data in Idaho.
+      await expect(road.locator('.updated')).toContainText('Updated');
+      await expect(road.locator('.attribution[data-source="idaho"]')).toContainText('Idaho 511');
       await expect(road.locator('.attribution[data-source="udot"]')).toHaveCount(0);
+      for (const name of await road.locator('.road-segment p.font-medium').allTextContents()) {
+        expect(loc.idaho!.routes.some((r) => name.startsWith(`${r}:`)), name).toBe(true);
+      }
       await expect(page.locator('.udot-cam')).toHaveCount(0);
       await expect(page.getByText(loc.intro)).toBeVisible();
       await expect(page.getByRole('heading', { name: '7-day forecast' })).toBeVisible();

@@ -119,7 +119,7 @@ test('full screen, and resort pins with Go to', async ({ page }, info) => {
   }
 });
 
-test('Idaho: Go to Schweitzer flies there and the panel points to Idaho 511', async ({ page }, info) => {
+test('Idaho: Go to Schweitzer flies there and shows its Idaho 511 road status', async ({ page }, info) => {
   const map = await openMap(page);
   if (info.project.name !== 'desktop') await map.getByRole('button', { name: 'Layers' }).click();
   const goto = map.locator(info.project.name === 'desktop' ? '#goto' : '#layer-sheet select[data-goto]');
@@ -127,7 +127,7 @@ test('Idaho: Go to Schweitzer flies there and the panel points to Idaho 511', as
   const panel = map.locator('#map-panel');
   await expect(panel).toBeVisible();
   await expect(panel.locator('h3')).toHaveText('Schweitzer');
-  await expect(panel.getByRole('link', { name: 'Idaho 511' })).toHaveAttribute('href', 'https://511.idaho.gov/');
+  await expect(panel).toContainText('Road via Sandpoint and Schweitzer');
   await expect(panel.getByRole('link', { name: /Official site/ })).toHaveAttribute('href', 'https://www.schweitzer.com/');
   // The camera ends up over north Idaho.
   await expect.poll(() => page.evaluate(() => (window as any).__upcanyonMap.viewer.camera.positionCartographic.latitude * 180 / Math.PI), { timeout: 15_000 }).toBeGreaterThan(47.5);

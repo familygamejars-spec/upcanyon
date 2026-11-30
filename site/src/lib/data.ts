@@ -32,7 +32,7 @@ export const TIME_ZONE = 'America/Denver';
 export const locations: Location[] = (locationsFile as unknown as { locations: Location[] }).locations;
 
 const files = import.meta.glob<{ source: string; staleAfterMinutes: number; data: unknown }>(
-  ['../../../data/weather/*.json', '../../../data/udot/*.json', '../../../data/nws/alerts-ut.json'],
+  ['../../../data/weather/*.json', '../../../data/udot/*.json', '../../../data/idaho/*.json', '../../../data/nws/alerts-ut.json'],
   { eager: true, import: 'default' },
 );
 const metaFiles = import.meta.glob<Meta>('../../../data/meta.json', { eager: true, import: 'default' });
@@ -145,8 +145,11 @@ function distanceToLineKm(lat: number, lon: number, line: [number, number][]): n
 
 /** Does a point belong to this location? Freeways: near its road lines (and inside its clip box). Others: within the radius. */
 export function nearLocation(l: Location, lat: number, lon: number, radiusKm = l.udot?.eventRadiusKm ?? 10): { hit: boolean; distanceKm: number } {
-  // UDOT data is Utah only; Idaho locations get Idaho 511 data later.
-  if (stateOf(l) !== 'UT') return { hit: false, distanceKm: Infinity };
+  if (stateOf(l) === 'ID') {
+    // Idaho 511 events and cameras: within the location's radius.
+    const d = distanceKm(l.lat, l.lon, lat, lon);
+    return { hit: !!l.idaho && d <= l.idaho.radiusKm, distanceKm: d };
+  }
   const u = l.udot;
   if (u?.clip) {
     const c = u.clip;
@@ -161,8 +164,26 @@ export function nearLocation(l: Location, lat: number, lon: number, radiusKm = l
   return { hit: d <= radiusKm, distanceKm: d };
 }
 
+/** Idaho 511 winter-road segments on the location's routes that come within its radius. */
+function idahoRoads(l: Location, now: number): LocationRoads {
+  const roadsStored = stored<UdotRoad[]>('idaho/roads.json');
+  const eventsStored = stored<UdotEvent[]>('idaho/events.json');
+  const geometry = stored<Record<string, string[]>>('idaho/road-geometry.json')?.data ?? {};
+  const cfg = l.idaho;
+  const roads = !cfg ? [] : (roadsStored?.data ?? []).filter((r) => cfg.routes.includes(r.roadway ?? '') &&
+    (geometry[String(r.id)] ?? []).some((enc) => distanceToLineKm(l.lat, l.lon, decodePolyline(enc)) <= cfg.radiusKm));
+  const events = (eventsStored?.data ?? [])
+    .map((e) => ({ ...e, near: nearLocation(l, e.lat, e.lon) }))
+    .filter((e) => e.near.hit && (!e.start || Date.parse(e.start) <= now))
+    .map(({ near, ...e }) => ({ ...e, distanceKm: near.distanceKm }))
+    .sort((a, b) => (b.reported ?? '').localeCompare(a.reported ?? ''));
+  let level: RoadStatusLevel = roads.reduce<RoadStatusLevel>((w, r) => (levelInfo[r.level].rank > levelInfo[w].rank ? r.level : w), 'unknown');
+  if (events.some((e) => e.fullClosure && e.type === 'incident')) level = 'closed';
+  return { roadsStored, eventsStored, roads, level, passes: [], events };
+}
+
 export function locationRoads(l: Location, now = Date.now()): LocationRoads {
-  if (stateOf(l) !== 'UT') return { roadsStored: null, eventsStored: null, roads: [], level: 'unknown', passes: [], events: [] };
+  if (stateOf(l) === 'ID') return idahoRoads(l, now);
   const roadsStored = stored<UdotRoad[]>('udot/roads.json');
   const eventsStored = stored<UdotEvent[]>('udot/events.json');
   const passStored = stored<UdotPass[]>('udot/passes.json');
@@ -225,12 +246,29 @@ export const webcams: Webcam[] = (webcamsFile as unknown as { webcams: Webcam[] 
 export function nearbyUdotCams(l: Location, max = 6): (UdotCamera & { distanceKm: number; imageUrl: string })[] {
   if (stateOf(l) !== 'UT') return [];
   const cams = stored<UdotCamera[]>('udot/cameras.json')?.data ?? [];
+  // (Idaho cams: see idahoCams(); link cards only.)
   return cams
     .map((c) => ({ ...c, near: nearLocation(l, c.lat, c.lon) }))
     .filter((c) => c.near.hit)
     .map(({ near, ...c }) => ({ ...c, distanceKm: near.distanceKm }))
     .map((c) => ({ ...c, imageUrl: c.views.find((v) => v.status === 'Enabled')?.url ?? '' }))
     .filter((c) => c.imageUrl)
+    .sort((a, b) => a.distanceKm - b.distanceKm)
+    .slice(0, max);
+}
+
+/**
+ * Nearest Idaho 511 cameras for an Idaho location. Link cards only: Idaho 511 publishes no terms for
+ * showing its camera images elsewhere (checked 2026-11-30), so we link to the image on 511.idaho.gov.
+ */
+export function idahoCams(l: Location, max = 6): (UdotCamera & { distanceKm: number; link: string })[] {
+  if (stateOf(l) !== 'ID') return [];
+  const cams = stored<UdotCamera[]>('idaho/cameras.json')?.data ?? [];
+  return cams
+    .map((c) => ({ ...c, near: nearLocation(l, c.lat, c.lon) }))
+    .filter((c) => c.near.hit)
+    .map(({ near, ...c }) => ({ ...c, distanceKm: near.distanceKm, link: c.views.find((v) => v.status === 'Enabled')?.url ?? '' }))
+    .filter((c) => c.link)
     .sort((a, b) => a.distanceKm - b.distanceKm)
     .slice(0, max);
 }
@@ -275,7 +313,7 @@ export function mapData() {
       url: `/${l.slug}/`,
       level: r.level,
       levelLabel: levelInfo[r.level].label,
-      segments: r.roads.map((x) => ({ name: x.name, level: x.level, condition: x.roadCondition, restriction: x.restriction })),
+      segments: r.roads.map((x) => ({ name: x.roadway ? `${x.roadway}: ${x.name}` : x.name, level: x.level, condition: x.roadCondition, restriction: x.restriction })),
       closures: r.events.filter((e) => e.fullClosure).length,
       summary: summaryLine(w),
       tempF: w?.data.nowForecast?.temperature ?? null,
@@ -287,7 +325,18 @@ export function mapData() {
   const geometry = stored<Record<string, string[]>>('udot/road-geometry.json')?.data ?? {};
   const roads = (stored<UdotRoad[]>('udot/roads.json')?.data ?? [])
     .map((r) => ({ id: r.id, name: r.name, level: r.level, condition: r.roadCondition, restriction: r.restriction, lines: geometry[r.id] ?? [] }))
-    .filter((r) => r.lines.some((enc) => decodePolyline(enc).some(([la, lo]) => inBounds(la, lo))));
+    .filter((r) => r.lines.some((enc) => decodePolyline(enc).some(([la, lo]) => inBounds(la, lo))))
+    .map((r) => ({ ...r, source: 'UDOT' }));
+  // Idaho: only the segments that belong to our Idaho locations (the whole state would be too big).
+  const idGeometry = stored<Record<string, string[]>>('idaho/road-geometry.json')?.data ?? {};
+  const idSeen = new Set<number>();
+  for (const l of locations.filter((x) => stateOf(x) === 'ID')) {
+    for (const r of locationRoads(l).roads) {
+      if (idSeen.has(r.id)) continue;
+      idSeen.add(r.id);
+      roads.push({ id: r.id, name: `${r.roadway}: ${r.name}`, level: r.level, condition: r.roadCondition, restriction: r.restriction, lines: idGeometry[r.id] ?? [], source: 'Idaho 511' });
+    }
+  }
 
   // Freeway, US and state-route cameras (canyons are state routes). City-street cameras are left
   // off the map to keep it readable; they're still on the location pages when nearby.
@@ -307,8 +356,20 @@ export function mapData() {
     .map((e) => ({
       id: e.id, type: e.type, subType: e.subType, roadway: e.roadway, direction: e.direction,
       description: e.description.length > 280 ? `${e.description.slice(0, 277)}…` : e.description,
-      location: e.location, fullClosure: e.fullClosure, lat: e.lat, lon: e.lon, reported: e.reported,
+      location: e.location, fullClosure: e.fullClosure, lat: e.lat, lon: e.lon, reported: e.reported, source: 'UDOT',
     }));
+  const idIncidentIds = new Set<number>();
+  for (const l of locations.filter((x) => stateOf(x) === 'ID')) {
+    for (const e of locationRoads(l).events) {
+      if (idIncidentIds.has(e.id)) continue;
+      idIncidentIds.add(e.id);
+      incidents.push({
+        id: e.id, type: e.type, subType: e.subType, roadway: e.roadway, direction: e.direction,
+        description: e.description.length > 280 ? `${e.description.slice(0, 277)}…` : e.description,
+        location: e.location, fullClosure: e.fullClosure, lat: e.lat, lon: e.lon, reported: e.reported, source: 'Idaho 511',
+      });
+    }
+  }
 
   const signs = (stored<UdotSign[]>('udot/signs.json')?.data ?? [])
     .filter((s) => inBounds(s.lat, s.lon))
@@ -337,6 +398,7 @@ export function mapData() {
     resorts,
     stamps: {
       roads: stamp('udot/roads.json'),
+      idahoRoads: stamp('idaho/roads.json'),
       weather: stamp(`weather/${locations[0].slug}.json`),
       cams: stamp('udot/cameras.json'),
       plows: stamp('udot/plow-history.json'),
@@ -387,17 +449,33 @@ export interface CamListItem {
   dir: string;
   lat: number;
   lon: number;
+  /** Live still image (UDOT, allowed). Empty for Idaho cams, which are link-only. */
   img: string;
+  /** Idaho cams: link to the image on 511.idaho.gov. */
+  link: string;
+  state: 'UT' | 'ID';
   /** Location slugs this camera belongs to (same rules as the location pages). */
   where: string[];
 }
 
-/** Every UDOT camera with a working image. Ours first (in location order), then the rest by road. */
+/** Every UDOT and Idaho 511 camera. Ours first (in location order), then the rest by road. */
 export function allUdotCams(): CamListItem[] {
-  const cams = stored<UdotCamera[]>('udot/cameras.json')?.data ?? [];
   const order = new Map(locations.map((l, i) => [l.slug, i]));
-  return cams
-    .map((c) => ({
+  const idaho: CamListItem[] = (stored<UdotCamera[]>('idaho/cameras.json')?.data ?? []).map((c): CamListItem => ({
+    id: c.id,
+    name: c.location,
+    roadway: c.roadway,
+    dir: c.direction && !['None', 'Unknown'].includes(c.direction) ? c.direction : '',
+    lat: c.lat,
+    lon: c.lon,
+    img: '',
+    link: c.views.find((v) => v.status === 'Enabled')?.url ?? '',
+    state: 'ID',
+    where: locations.filter((l) => stateOf(l) === 'ID' && nearLocation(l, c.lat, c.lon).hit).map((l) => l.slug),
+  })).filter((c) => c.link);
+  const cams = stored<UdotCamera[]>('udot/cameras.json')?.data ?? [];
+  return [...cams
+    .map((c): CamListItem => ({
       id: c.id,
       name: c.location.replace(/,\s*[A-Z]{2,3}$/, ''),
       roadway: c.roadway === 'Unknown' ? '' : c.roadway,
@@ -405,9 +483,11 @@ export function allUdotCams(): CamListItem[] {
       lat: c.lat,
       lon: c.lon,
       img: c.views.find((v) => v.status === 'Enabled')?.url ?? '',
-      where: locations.filter((l) => nearLocation(l, c.lat, c.lon).hit).map((l) => l.slug),
+      link: '',
+      state: 'UT',
+      where: locations.filter((l) => stateOf(l) === 'UT' && nearLocation(l, c.lat, c.lon).hit).map((l) => l.slug),
     }))
-    .filter((c) => c.img)
+    .filter((c) => c.img), ...idaho]
     .sort((a, b) => {
       const oa = a.where.length ? Math.min(...a.where.map((w) => order.get(w)!)) : 999;
       const ob = b.where.length ? Math.min(...b.where.map((w) => order.get(w)!)) : 999;
