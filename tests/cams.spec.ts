@@ -5,7 +5,7 @@ import { youtubeId } from '../site/src/lib/youtube.ts';
 
 const webcams = JSON.parse(readFileSync(new URL('../data/webcams.json', import.meta.url), 'utf8')).webcams;
 
-for (const loc of locations) {
+for (const loc of locations.filter((l) => (l.state ?? 'UT') === 'UT')) {
   test(`cams on ${loc.slug}`, async ({ page }) => {
     await page.goto(`/${loc.slug}/`);
     const cams = page.locator('#cams');

@@ -6,7 +6,7 @@ import RoadStatus from '../components/RoadStatus.astro';
 import Cams from '../components/Cams.astro';
 import Videos from '../components/Videos.astro';
 import TractionChecker from '../components/TractionChecker.astro';
-import { formatTime, getWeather, levelInfo, locationRoads, locations, summaryLine, tractionRules, typeLabel } from '../lib/data';
+import { STATE_NAME, formatTime, getWeather, levelInfo, locationRoads, locations, stateOf, summaryLine, tractionRules, typeLabel } from '../lib/data';
 import type { Location } from '../lib/data';
 
 export function getStaticPaths() {
@@ -25,7 +25,8 @@ const roads = locationRoads(l);
 // First traction-law route for this location (Park City has two; the checker lets people switch).
 const tractionRoute = tractionRules.routes.find((r) => r.location === l.slug);
 const title = `${l.name} Conditions Today | UpCanyon`;
-const description = `${l.name} conditions now: road ${levelInfo[roads.level].short.toLowerCase()}, ${summaryLine(w)}. Road status, 7-day forecast and alerts${
+const roadPart = stateOf(l) === 'UT' ? `road ${levelInfo[roads.level].short.toLowerCase()}, ` : '';
+const description = `${l.name}, ${STATE_NAME[stateOf(l)]} conditions now: ${roadPart}${summaryLine(w)}. Road status, 7-day forecast and alerts${
   l.resorts.length ? ` for ${l.resorts.join(' and ')}` : ''
 }, updated automatically.`;
 
@@ -42,7 +43,7 @@ const severityClass: Record<string, string> = {
 ---
 <Base title={title} description={description}>
   <p class="text-xs uppercase tracking-wide text-slate-500">
-    {typeLabel[l.type]}{l.routes.length > 0 && ` · ${l.routes.join(', ')}`}
+    {STATE_NAME[stateOf(l)]} · {typeLabel[l.type]}{l.routes.length > 0 && ` · ${l.routes.join(', ')}`}
   </p>
   <h1 class="mt-1 text-2xl sm:text-3xl font-bold tracking-tight">{l.name} Conditions</h1>
   {l.resorts.length > 0 && <p class="mt-1 text-slate-600 dark:text-slate-300">{l.resorts.join(' · ')}</p>}

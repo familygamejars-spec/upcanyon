@@ -1,6 +1,6 @@
 ---
 import type { Location } from '../lib/data';
-import { getWeather, locationRoads, summaryLine, typeLabel } from '../lib/data';
+import { STATE_NAME, getWeather, locationRoads, stateOf, summaryLine, typeLabel } from '../lib/data';
 import UpdatedAt from './UpdatedAt.astro';
 import LevelBadge from './LevelBadge.astro';
 
@@ -18,7 +18,7 @@ const temp = roads.passes[0]?.airTempF ?? w?.data.nowForecast?.temperature;
         <a class="hover:text-brand-600 underline-offset-2 hover:underline" href={`/${l.slug}/`}>{l.name}</a>
       </h3>
       <p class="text-xs uppercase tracking-wide text-slate-500 mt-0.5">
-        {typeLabel[l.type]}{l.resorts.length > 0 && ` · ${l.resorts.join(', ')}`}
+        {stateOf(l) !== 'UT' && `${STATE_NAME[stateOf(l)]} · `}{typeLabel[l.type]}{l.resorts.length > 0 && ` · ${l.resorts.join(', ')}`}
       </p>
     </div>
     {temp != null && <p class="text-2xl font-bold tabular-nums">{temp}°</p>}
@@ -31,6 +31,7 @@ const temp = roads.passes[0]?.airTempF ?? w?.data.nowForecast?.temperature;
   )}
   <p class="mt-2 text-sm flex flex-wrap items-center gap-2">
     <span class="text-slate-500">Road:</span> <LevelBadge level={roads.level} />
+    {stateOf(l) === 'ID' && <span class="text-slate-600 dark:text-slate-300">Idaho 511 reports coming soon</span>}
     {roads.events.length > 0 && <span class="text-slate-600 dark:text-slate-300">{roads.events.length} incident/roadwork nearby</span>}
   </p>
   {w && <div class="mt-2"><UpdatedAt updatedAt={w.updatedAt} staleAfterMinutes={w.staleAfterMinutes} lastError={w.lastError} /></div>}

@@ -153,6 +153,19 @@ entry that's there). The important fields:
 UDOT road cams need no setup: each page shows the 6 nearest working UDOT cameras automatically, and
 `/cams/` lists every UDOT camera in Utah (filter by place, search by road) plus every webcams.json cam.
 
+## Idaho
+
+Idaho ski areas are locations with `"state": "ID"` in `data/locations.json` (resorts in
+`data/resorts.json`). They get pages, status cards and map pins with NWS forecasts, snow totals and
+alerts. Road status, cameras and incidents need Idaho 511:
+
+1. Make an account at https://511.idaho.gov/my511 and request a developer key on
+   https://511.idaho.gov/developers/doc.
+2. Add it as the GitHub secret `IDAHO_511_API_KEY` (and in `.env` for local runs).
+
+Until then Idaho pages say road reports are coming and link to Idaho 511. UDOT data never shows on
+an Idaho page. Storm mode only reacts to Utah warnings (it zooms to the Wasatch).
+
 ## Incidents page
 
 `/incidents/` lists every crash, closure and construction zone UDOT is reporting, newest first, with

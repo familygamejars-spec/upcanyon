@@ -56,6 +56,8 @@ export function stored<T>(rel: string): Stored<T> | null {
 
 export const getWeather = (slug: string) => stored<WeatherData>(`weather/${slug}.json`);
 export const getLocation = (slug: string) => locations.find((l) => l.slug === slug);
+export const stateOf = (l: Location): 'UT' | 'ID' => l.state ?? 'UT';
+export const STATE_NAME = { UT: 'Utah', ID: 'Idaho' } as const;
 
 export function formatTime(iso: string | null | undefined, opts: Intl.DateTimeFormatOptions = {}): string {
   if (!iso) return '';
@@ -143,6 +145,8 @@ function distanceToLineKm(lat: number, lon: number, line: [number, number][]): n
 
 /** Does a point belong to this location? Freeways: near its road lines (and inside its clip box). Others: within the radius. */
 export function nearLocation(l: Location, lat: number, lon: number, radiusKm = l.udot?.eventRadiusKm ?? 10): { hit: boolean; distanceKm: number } {
+  // UDOT data is Utah only; Idaho locations get Idaho 511 data later.
+  if (stateOf(l) !== 'UT') return { hit: false, distanceKm: Infinity };
   const u = l.udot;
   if (u?.clip) {
     const c = u.clip;
@@ -158,6 +162,7 @@ export function nearLocation(l: Location, lat: number, lon: number, radiusKm = l
 }
 
 export function locationRoads(l: Location, now = Date.now()): LocationRoads {
+  if (stateOf(l) !== 'UT') return { roadsStored: null, eventsStored: null, roads: [], level: 'unknown', passes: [], events: [] };
   const roadsStored = stored<UdotRoad[]>('udot/roads.json');
   const eventsStored = stored<UdotEvent[]>('udot/events.json');
   const passStored = stored<UdotPass[]>('udot/passes.json');
@@ -218,6 +223,7 @@ export const webcams: Webcam[] = (webcamsFile as unknown as { webcams: Webcam[] 
 
 /** Nearest enabled UDOT cameras within the location's radius (images allowed per owner, see SOURCES.md). */
 export function nearbyUdotCams(l: Location, max = 6): (UdotCamera & { distanceKm: number; imageUrl: string })[] {
+  if (stateOf(l) !== 'UT') return [];
   const cams = stored<UdotCamera[]>('udot/cameras.json')?.data ?? [];
   return cams
     .map((c) => ({ ...c, near: nearLocation(l, c.lat, c.lon) }))
@@ -249,7 +255,8 @@ const stamp = (rel: string): LayerStamp | null => {
 
 /** Winter Storm Warning at any of our locations turns on storm mode. */
 export function stormAlert(): { event: string; locations: string[] } | null {
-  const hits = locations.filter((l) => getWeather(l.slug)?.data.alerts.some((a) => a.event === 'Winter Storm Warning'));
+  // Storm mode zooms to the Wasatch, so only Utah warnings trigger it.
+  const hits = locations.filter((l) => stateOf(l) === 'UT').filter((l) => getWeather(l.slug)?.data.alerts.some((a) => a.event === 'Winter Storm Warning'));
   return hits.length ? { event: 'Winter Storm Warning', locations: hits.map((l) => l.shortName) } : null;
 }
 
@@ -262,6 +269,7 @@ export function mapData() {
       slug: l.slug,
       name: l.name,
       shortName: l.shortName,
+      state: stateOf(l),
       lat: l.lat,
       lon: l.lon,
       url: `/${l.slug}/`,
@@ -309,7 +317,7 @@ export function mapData() {
   const alerts = (stored<MapAlert[]>('nws/alerts-ut.json')?.data ?? []).map((a) => ({ ...a }));
 
   // Ski resorts (data/resorts.json), with the road status of the canyon/area they're reached by.
-  const resorts = (resortsFile as unknown as { resorts: { id: string; name: string; lat: number; lon: number; location: string | null; website: string; hours: string | null; hoursSource: string | null; hoursVerified: string | null }[] }).resorts
+  const resorts = (resortsFile as unknown as { resorts: { id: string; name: string; state: 'UT' | 'ID'; lat: number; lon: number; location: string | null; website: string; hours: string | null; hoursSource: string | null; hoursVerified: string | null }[] }).resorts
     .map((r) => {
       const pin = r.location ? pins.find((p) => p.slug === r.location) : undefined;
       return { ...r, url: pin?.url ?? null, area: pin?.name ?? null, level: pin?.level ?? 'unknown', levelLabel: pin?.levelLabel ?? 'No report', snow: pin?.snow ?? null };

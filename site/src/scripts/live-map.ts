@@ -294,20 +294,24 @@ async function start() {
   const FRONT = new Cesium.Cartesian3(0, 0, -3000); // draw canyon labels over cams and incidents
   for (const p of data.pins) {
     const snow = p.snow?.next24In ? ` · ❄ ${p.snow.next24In}" 24h` : '';
+    // Idaho areas (no road report yet) show as one pin from far away; up close the resort pins take over.
+    const idaho = p.state === 'ID';
+    const far = idaho ? { distanceDisplayCondition: new Cesium.DistanceDisplayCondition(32000, Number.MAX_VALUE) } : {};
     const e = sources.pins.entities.add({
       position: Cesium.Cartesian3.fromDegrees(p.lon, p.lat),
-      point: { pixelSize: 18, color: Cesium.Color.fromCssColorString(LEVEL_COLOR[p.level]), outlineColor: Cesium.Color.WHITE, outlineWidth: 3, ...ground },
+      point: { pixelSize: 18, color: Cesium.Color.fromCssColorString(idaho ? '#0ea5e9' : LEVEL_COLOR[p.level]), outlineColor: Cesium.Color.WHITE, outlineWidth: 3, ...far, ...ground },
       label: {
         eyeOffset: FRONT,
         // One line, to the right of the dot: the Cottonwoods and Park City sit close together on
         // screen, and stacked two-line labels covered each other's dots.
-        text: narrow ? `${p.shortName}${snow}` : `${p.shortName} · ${LEVEL_SHORT[p.level]}${snow}`,
+        text: narrow || idaho ? `${p.shortName}${snow}` : `${p.shortName} · ${LEVEL_SHORT[p.level]}${snow}`,
         font: '600 13px system-ui, sans-serif',
         fillColor: Cesium.Color.WHITE,
         showBackground: true,
         backgroundColor: Cesium.Color.fromCssColorString('rgba(16,35,61,0.85)'),
         backgroundPadding: new Cesium.Cartesian2(7, 4),
         ...labelPlacement(p.lon),
+        ...far,
         ...ground,
       },
     });
@@ -458,7 +462,8 @@ async function start() {
   // 2. Animated radar, past 2 hours: one frame every 15 minutes (9 frames).
   // Each frame is ONE image of all of Utah (not tiles), so a visitor costs NOAA 9 requests total.
   // Tiled WMS (12 frames x dozens of tiles) got us rate-limited by nowCOAST's firewall in testing.
-  const UTAH = { west: -114.2, south: 36.8, east: -108.8, north: 42.2 };
+  // Utah + Idaho in one image per frame (1408x2048 keeps about the same sharpness Utah alone had).
+  const REGION = { west: -117.3, south: 36.8, east: -108.8, north: 49.1 };
   const RADAR_FRAMES = 9;
   const RADAR_STEP_MS = 15 * 60000;
   let radarFrames: { layer: CesiumNS.ImageryLayer; time: Date }[] = [];
@@ -468,15 +473,15 @@ async function start() {
   function radarUrl(time: Date) {
     const q = new URLSearchParams({
       service: 'WMS', version: '1.3.0', request: 'GetMap', layers: 'conus_base_reflectivity_mosaic', styles: '',
-      crs: 'EPSG:4326', bbox: `${UTAH.south},${UTAH.west},${UTAH.north},${UTAH.east}`, // 1.3.0 + EPSG:4326 = lat,lon order
-      width: '1024', height: '1024', format: 'image/png', transparent: 'true', time: time.toISOString().replace('.000', ''),
+      crs: 'EPSG:4326', bbox: `${REGION.south},${REGION.west},${REGION.north},${REGION.east}`, // 1.3.0 + EPSG:4326 = lat,lon order
+      width: '1408', height: '2048', format: 'image/png', transparent: 'true', time: time.toISOString().replace('.000', ''),
     });
     return `${RADAR_WMS}?${q}`;
   }
   function radarStart() {
     if (!radarFrames.length) {
       const latest = Math.floor((Date.now() - 5 * 60000) / RADAR_STEP_MS) * RADAR_STEP_MS;
-      const rect = Cesium.Rectangle.fromDegrees(UTAH.west, UTAH.south, UTAH.east, UTAH.north);
+      const rect = Cesium.Rectangle.fromDegrees(REGION.west, REGION.south, REGION.east, REGION.north);
       for (let k = RADAR_FRAMES - 1; k >= 0; k--) {
         const time = new Date(latest - k * RADAR_STEP_MS);
         const layer = Cesium.ImageryLayer.fromProviderAsync(
@@ -514,8 +519,8 @@ async function start() {
   let snowDay = '1';
   function snowUrl(day: string) {
     const q = new URLSearchParams({
-      bbox: `${UTAH.west},${UTAH.south},${UTAH.east},${UTAH.north}`, bboxSR: '4326', imageSR: '4326',
-      size: '1024,1024', layers: `show:${WPC_DAY_LAYER[day]}`, transparent: 'true', format: 'png32', f: 'image',
+      bbox: `${REGION.west},${REGION.south},${REGION.east},${REGION.north}`, bboxSR: '4326', imageSR: '4326',
+      size: '1408,2048', layers: `show:${WPC_DAY_LAYER[day]}`, transparent: 'true', format: 'png32', f: 'image',
     });
     return `${WPC_WINTER}/export?${q}`;
   }
@@ -523,7 +528,7 @@ async function start() {
     if (on && !snowLayer) {
       snowLayer = Cesium.ImageryLayer.fromProviderAsync(
         Cesium.SingleTileImageryProvider.fromUrl(snowUrl(snowDay), {
-          rectangle: Cesium.Rectangle.fromDegrees(UTAH.west, UTAH.south, UTAH.east, UTAH.north),
+          rectangle: Cesium.Rectangle.fromDegrees(REGION.west, REGION.south, REGION.east, REGION.north),
           credit: 'Snowfall: NOAA Weather Prediction Center',
         }),
         { alpha: 0.55 },
@@ -605,8 +610,11 @@ async function start() {
           .map((s) => `<li class="flex items-start justify-between gap-2"><span>${esc(s.name)}<br><span class="text-slate-500">${esc(s.condition || 'No condition reported')}${s.restriction && s.restriction.toLowerCase() !== 'none' ? ` · ${esc(s.restriction)}` : ''}</span></span>${badge(s.level)}</li>`)
           .join('');
         const alerts = l.alerts.length ? `<p class="mt-2 text-sm font-semibold text-rose-700 dark:text-rose-300">${l.alerts.map(esc).join(', ')}</p>` : '';
+        const roadLine = l.state === 'ID'
+          ? `<p class="mt-1 text-sm">Idaho road reports are coming soon. Check <a class="underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>.</p>`
+          : `<p class="mt-1">${badge(l.level)}${l.levelLabel !== LEVEL_SHORT[l.level] ? ` <span class="text-sm">${esc(l.levelLabel)}</span>` : ''}</p>`;
         return `<h3 class="text-lg font-bold">${esc(l.name)}</h3>
-          <p class="mt-1">${badge(l.level)}${l.levelLabel !== LEVEL_SHORT[l.level] ? ` <span class="text-sm">${esc(l.levelLabel)}</span>` : ''}</p>
+          ${roadLine}
           ${alerts}
           <p class="mt-2 text-sm">${esc(l.summary)}</p>${snow}
           ${segs ? `<ul class="mt-3 space-y-2 text-sm">${segs}</ul>` : ''}
@@ -642,7 +650,9 @@ async function start() {
           : `<p class="mt-2 text-sm"><strong>Lift hours:</strong> <a class="text-brand-600 underline" href="${esc(r.website)}" target="_blank" rel="noopener">see ${esc(r.name)}'s website</a></p>`;
         const snow = r.snow ? `<p class="mt-1 text-sm"><strong>Forecast snow:</strong> ${r.snow.next24In}" next 24 h · ${r.snow.next48In}" 48 h · ${r.snow.next72In}" 72 h <span class="text-slate-500">(NWS, ${esc(r.area)})</span></p>` : '';
         return `<h3 class="text-lg font-bold">${esc(r.name)}</h3>
-          ${r.area ? `<p class="mt-1 text-sm">Road via ${esc(r.area)}: ${badge(r.level)}</p>` : ''}
+          ${r.state === 'ID'
+            ? `<p class="mt-1 text-sm">Idaho · road reports coming soon (<a class="underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>)</p>`
+            : r.area ? `<p class="mt-1 text-sm">Road via ${esc(r.area)}: ${badge(r.level)}</p>` : ''}
           ${hours}${snow}
           <div class="mt-4 flex flex-wrap gap-2">
             ${r.url ? `<a href="${esc(r.url)}" data-full-details class="rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Conditions &amp; cams →</a>` : ''}
@@ -816,7 +826,7 @@ async function start() {
   document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && root.dataset.expanded === 'true') setExpanded(false); });
 
   // Go to: fly to any canyon area or resort and open its panel.
-  $<HTMLSelectElement>('#goto').addEventListener('change', (ev) => {
+  root.querySelectorAll<HTMLSelectElement>('select[data-goto]').forEach((g) => g.addEventListener('change', (ev) => {
     const sel = ev.target as HTMLSelectElement;
     const [kind, id] = sel.value.split(':');
     sel.value = '';
@@ -830,7 +840,7 @@ async function start() {
       duration: 1.5,
     });
     openPanel(kind === 'resort' ? { kind: 'resort', item: item as Resort } : { kind: 'pin', item: item as Pin });
-  });
+  }));
   ctrl('north', () => orbit(-Cesium.Math.toDegrees(viewer.camera.heading), 0, 0.6));
   // Compass needle follows the camera heading.
   const needle = $('[data-compass-needle]');

@@ -26,6 +26,8 @@ export interface Location {
   name: string;
   shortName: string;
   type: LocationType;
+  /** UT (default) or ID. Idaho locations have no UDOT data; Idaho 511 road data comes later. */
+  state?: 'UT' | 'ID';
   lat: number;
   lon: number;
   routes: string[];

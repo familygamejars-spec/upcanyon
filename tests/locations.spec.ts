@@ -18,10 +18,19 @@ for (const loc of locations) {
     await expect(attribution).toBeVisible();
     await expect(attribution).toContainText('National Weather Service');
 
-    // UDOT road status card: overall level, its own "Updated" time and UDOT attribution.
     const road = page.locator('#road-status');
     await expect(road).toBeVisible();
     await expect(road.locator('.road-level').first()).toHaveAttribute('data-level', /^(closed|traction|caution|open|unknown)$/);
+    if (loc.state === 'ID') {
+      // No Idaho road feed yet: say so and send people to Idaho 511. Never show UDOT data in Idaho.
+      await expect(road.getByRole('link', { name: 'Idaho 511' })).toHaveAttribute('href', 'https://511.idaho.gov/');
+      await expect(road.locator('.attribution[data-source="udot"]')).toHaveCount(0);
+      await expect(page.locator('.udot-cam')).toHaveCount(0);
+      await expect(page.getByText(loc.intro)).toBeVisible();
+      await expect(page.getByRole('heading', { name: '7-day forecast' })).toBeVisible();
+      return;
+    }
+    // UDOT road status card: overall level, its own "Updated" time and UDOT attribution.
     await expect(road.locator('.updated')).toContainText('Updated');
     await expect(road.locator('.attribution[data-source="udot"]')).toContainText('UDOT Traffic');
     const segments = await road.locator('.road-segment').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.name));

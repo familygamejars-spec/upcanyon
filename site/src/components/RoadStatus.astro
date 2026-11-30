@@ -4,7 +4,7 @@
 import UpdatedAt from './UpdatedAt.astro';
 import Attribution from './Attribution.astro';
 import LevelBadge from './LevelBadge.astro';
-import { formatTime, locationRoads, minutesAgo } from '../lib/data';
+import { formatTime, locationRoads, minutesAgo, stateOf } from '../lib/data';
 import type { Location } from '../lib/data';
 
 interface Props { location: Location }
@@ -12,7 +12,20 @@ const { location: l } = Astro.props;
 const r = locationRoads(l);
 const shownEvents = r.events.slice(0, 6);
 const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
+const idaho = stateOf(l) === 'ID';
 ---
+{idaho ? (
+<section id="road-status" class="road-status rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" aria-labelledby="road-h" data-state="ID">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <h2 id="road-h" class="font-bold text-lg">Road status</h2>
+    <LevelBadge level="unknown" size="lg" />
+  </div>
+  <p class="mt-3 text-sm">
+    Live Idaho road reports from Idaho 511 are coming soon. For now, check{' '}
+    <a class="underline" href="https://511.idaho.gov/" rel="noopener" target="_blank">Idaho 511</a>{' '}or call 511 before you drive.
+  </p>
+</section>
+) : (
 <section id="road-status" class="road-status rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" aria-labelledby="road-h">
   <div class="flex flex-wrap items-center justify-between gap-2">
     <h2 id="road-h" class="font-bold text-lg">Road status</h2>
@@ -91,3 +104,4 @@ const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
   </p>
   <div class="mt-3"><Attribution source="udot" /></div>
 </section>
+)}

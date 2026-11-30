@@ -1,7 +1,8 @@
 // NWS weather collector (api.weather.gov, no key; User-Agent required).
 // For each location: 7-day forecast, hourly forecast, nearest observation, active alerts.
 // Output: data/weather/<slug>.json (last-good envelope, see lib/store.ts).
-//        data/nws/alerts-ut.json: every active Utah alert with its outline, for the map.
+//        data/nws/alerts-ut.json: every active Utah and Idaho alert with its outline, for the map
+//        (file name kept from when it was Utah only).
 //        data/nws/zones.json: cached, simplified NWS zone outlines (zones almost never change).
 //
 // Calls per location: forecast + hourly + gridpoint (snow) + alerts + stations + 1-3 observations.
@@ -271,7 +272,7 @@ function outerRings(geometry: any): Ring[] {
 
 async function statewideAlerts(): Promise<{ alerts: MapAlert[]; zonesFetched: number }> {
   const zoneCache = (await readJson<Record<string, Ring[]>>('nws/zones.json')) ?? {};
-  const features = (await getJson(`${API}/alerts/active?area=${process.env.NWS_ALERT_AREA ?? 'UT'}`, { headers: GEO })).features ?? [];
+  const features = (await getJson(`${API}/alerts/active?area=${process.env.NWS_ALERT_AREA ?? 'UT,ID'}`, { headers: GEO })).features ?? [];
   let zonesFetched = 0;
   const alerts: MapAlert[] = [];
   for (const f of features) {

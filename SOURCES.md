@@ -86,6 +86,25 @@ our use, list it under "Skipped" with the reason and don't use it.
 ### Owner videos (locations.json `videos`)
 - The owner's own GoPro videos, uploaded to YouTube. Same click-to-load, no-cookie player.
 
+### Ski resorts (data/resorts.json)
+
+- Base-area coordinates: OpenStreetMap Nominatim search (one request per second, our User-Agent),
+  2026-11-29 (Utah) and 2026-11-30 (Idaho). Approximate ones say so in `coordNote`.
+- Websites: each resort's official site; every link was checked to load on the day it was added.
+- Lift hours: not published yet. They come only from each resort's own site, with the source URL and
+  the date checked; until then the map links to the resort's site.
+
+### Idaho
+
+- Weather, snow totals and alerts: the same NWS API as Utah (it covers Idaho). The statewide alert
+  request is now `area=UT,ID` (one call).
+- Radar and snowfall shading: the same NOAA images, now one Utah + Idaho image per frame
+  (1408x2048), so visitors' browsers make the same number of requests as before.
+- Road conditions, cameras, incidents: **Idaho 511 (511.idaho.gov), not yet in use.** Same platform
+  as UDOT's API: developer key required (needs a registered account), "Ten calls every 60 seconds"
+  (docs, checked 2026-11-30). Waiting on `IDAHO_511_API_KEY`. Camera image terms still to check
+  before showing any Idaho camera image.
+
 ## Traction law rules (data/traction-rules.json)
 
 - **Used for:** the traction / chain checker (`/traction-checker` and the widget on each canyon
@@ -171,6 +190,7 @@ one screenshot run.
 | USGS earthquakes | 7 | Public domain. |
 | TomTom traffic flow | 7 | Optional `TOMTOM_API_KEY`; check terms for display and attribution. |
 | Utah Avalanche Center | later | Check terms first; always link back. |
+| Idaho 511 (511.idaho.gov) | when key arrives | Developer key (`IDAHO_511_API_KEY`), 10 calls / 60 s. Check camera image terms. |
 
 ## Skipped
 

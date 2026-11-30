@@ -1,5 +1,5 @@
 {
-  "about": "Ski resorts shown on the 3D Live Map and in its Go to menu. Hand-edited. To add a resort anywhere in Utah, add an entry: id, name, lat/lon of the base area, its official website, and `location` (the slug in locations.json whose road status applies, or null if there's no location page for it yet). Coordinates: OpenStreetMap (Nominatim) on 2026-11-29 unless noted. Hours: `hours` is a short text like \"9:00 AM - 4:00 PM daily\" copied from the resort's official site, with `hoursSource` (URL) and `hoursVerified` (date). Leave null until verified; the map then links to the resort's site instead of guessing.",
+  "about": "Ski resorts shown on the 3D Live Map and in its Go to menu. Hand-edited. To add a resort in Utah or Idaho, add an entry: id, name, lat/lon of the base area, its official website, `state` (UT or ID), and `location` (the slug in locations.json whose road status applies, or null if there's no location page for it yet). Coordinates: OpenStreetMap (Nominatim) on 2026-11-29 unless noted. Hours: `hours` is a short text like \"9:00 AM - 4:00 PM daily\" copied from the resort's official site, with `hoursSource` (URL) and `hoursVerified` (date). Leave null until verified; the map then links to the resort's site instead of guessing.",
   "resorts": [
     {
       "id": "snowbird",
@@ -11,7 +11,8 @@
       "coordNote": "Snowbird Center (Wikipedia); OSM search returned the company office",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "alta",
@@ -22,7 +23,8 @@
       "website": "https://www.alta.com/",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "solitude",
@@ -33,7 +35,8 @@
       "website": "https://www.solitudemountain.com/",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "brighton",
@@ -44,7 +47,8 @@
       "website": "https://www.brightonresort.com/",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "park-city-mountain",
@@ -56,7 +60,8 @@
       "coordNote": "Park City Mountain Village base area",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "deer-valley",
@@ -68,7 +73,8 @@
       "coordNote": "Snow Park Lodge base area",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "sundance",
@@ -79,7 +85,8 @@
       "website": "https://www.sundanceresort.com/",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "snowbasin",
@@ -90,7 +97,8 @@
       "website": "https://www.snowbasin.com/",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "powder-mountain",
@@ -101,7 +109,8 @@
       "website": "https://powdermountain.com/",
       "hours": null,
       "hoursSource": null,
-      "hoursVerified": null
+      "hoursVerified": null,
+      "state": "UT"
     },
     {
       "id": "nordic-valley",
@@ -111,6 +120,152 @@
       "location": "ogden-valley",
       "website": "https://www.nordicvalley.ski/",
       "coordNote": "approximate base area; OSM search returned a nearby subdivision",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null,
+      "state": "UT"
+    },
+    {
+      "id": "sun-valley",
+      "name": "Sun Valley",
+      "state": "ID",
+      "lat": 43.67,
+      "lon": -114.374,
+      "location": "sun-valley",
+      "website": "https://www.sunvalley.com/",
+      "coordNote": "approximate River Run base area; Bald Mountain summit is 43.6549,-114.4092 (OSM)",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "bogus-basin",
+      "name": "Bogus Basin",
+      "state": "ID",
+      "lat": 43.7706,
+      "lon": -116.0908,
+      "location": "bogus-basin",
+      "website": "https://bogusbasin.org/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "brundage",
+      "name": "Brundage Mountain",
+      "state": "ID",
+      "lat": 45.0048,
+      "lon": -116.1553,
+      "location": "mccall-idaho-55",
+      "website": "https://brundage.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "tamarack",
+      "name": "Tamarack",
+      "state": "ID",
+      "lat": 44.6846,
+      "lon": -116.1434,
+      "location": "mccall-idaho-55",
+      "website": "https://tamarackidaho.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "schweitzer",
+      "name": "Schweitzer",
+      "state": "ID",
+      "lat": 48.3787,
+      "lon": -116.613,
+      "location": "sandpoint-schweitzer",
+      "website": "https://www.schweitzer.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "silver-mountain",
+      "name": "Silver Mountain",
+      "state": "ID",
+      "lat": 47.5209,
+      "lon": -116.1262,
+      "location": "silver-valley-i-90",
+      "website": "https://silvermt.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "lookout-pass",
+      "name": "Lookout Pass",
+      "state": "ID",
+      "lat": 47.4508,
+      "lon": -115.7127,
+      "location": "silver-valley-i-90",
+      "website": "https://skilookout.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "pebble-creek",
+      "name": "Pebble Creek",
+      "state": "ID",
+      "lat": 42.7735,
+      "lon": -112.1527,
+      "location": "pebble-creek",
+      "website": "https://pebblecreekskiarea.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "kelly-canyon",
+      "name": "Kelly Canyon",
+      "state": "ID",
+      "lat": 43.6391,
+      "lon": -111.6216,
+      "location": "kelly-canyon",
+      "website": "https://kellycanyonresort.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "pomerelle",
+      "name": "Pomerelle",
+      "state": "ID",
+      "lat": 42.3138,
+      "lon": -113.6142,
+      "location": "pomerelle",
+      "website": "https://pomerelle.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "magic-mountain",
+      "name": "Magic Mountain",
+      "state": "ID",
+      "lat": 42.1865,
+      "lon": -114.2901,
+      "location": "magic-mountain",
+      "website": "https://magicmountainresort.com/",
+      "hours": null,
+      "hoursSource": null,
+      "hoursVerified": null
+    },
+    {
+      "id": "soldier-mountain",
+      "name": "Soldier Mountain",
+      "state": "ID",
+      "lat": 43.4897,
+      "lon": -114.8405,
+      "location": "soldier-mountain",
+      "website": "https://soldiermountain.com/",
       "hours": null,
       "hoursSource": null,
       "hoursVerified": null
