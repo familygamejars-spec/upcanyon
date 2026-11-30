@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-11-30T06:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T09:00:00-07:00",
+      "startTime": "2026-11-30T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 46,
-      "windSpeed": "17 mph",
+      "precipChance": 81,
+      "windSpeed": "12 mph",
       "windDirection": "SSW",
-      "shortForecast": "Chance Rain And Snow",
+      "shortForecast": "Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 46,
-        "windSpeed": "17 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 98,
-        "windSpeed": "15 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T11:00:00-07:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 49,
+        "windSpeed": "9 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 33,
+        "windSpeed": "9 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-11-30T09:00:00-07:00",
+        "startTime": "2026-11-30T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 98,
-        "windSpeed": "7 to 17 mph",
+        "precipChance": 81,
+        "windSpeed": "7 to 12 mph",
         "windDirection": "SSW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Mostly cloudy. High near 38, with temperatures falling to around 30 in the afternoon. South southwest wind 7 to 17 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,70?size=medium"
+        "detailedForecast": "Rain and snow. Mostly cloudy. High near 38, with temperatures falling to around 30 in the afternoon. South southwest wind 7 to 12 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,70?size=medium"
       },
       {
         "name": "Tonight",

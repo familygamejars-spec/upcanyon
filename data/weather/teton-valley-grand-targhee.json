@@ -9,47 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-11-30T15:47:10+00:00",
+    "forecastUpdated": "2026-11-30T17:47:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T09:00:00-07:00",
+      "startTime": "2026-11-30T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 93,
-      "windSpeed": "12 mph",
-      "windDirection": "SSW",
+      "precipChance": 96,
+      "windSpeed": "14 mph",
+      "windDirection": "SW",
       "shortForecast": "Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 93,
-        "windSpeed": "12 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 91,
-        "windSpeed": "13 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T11:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Isolated Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "13 mph",
+        "windDirection": "SW",
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-11-30T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "12 mph",
+        "windDirection": "SW",
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-11-30T09:00:00-07:00",
+        "startTime": "2026-11-30T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 96,
-        "windSpeed": "12 to 16 mph",
+        "windSpeed": "16 mph",
         "windDirection": "SW",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers. Mostly cloudy, with a high near 28. Southwest wind 12 to 16 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow showers. Mostly cloudy, with a high near 28. Southwest wind around 16 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -382,10 +382,10 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 1.3,
-      "next48In": 2.7,
-      "next72In": 2.7,
-      "gridUpdated": "2026-11-30T15:47:10+00:00"
+      "next24In": 1.2,
+      "next48In": 2.6,
+      "next72In": 2.6,
+      "gridUpdated": "2026-11-30T17:01:30+00:00"
     }
   }
 }
