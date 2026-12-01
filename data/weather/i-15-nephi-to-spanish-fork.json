@@ -12,8 +12,8 @@
     "forecastUpdated": "2026-11-30T18:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T17:00:00-07:00",
-      "isDaytime": true,
+      "startTime": "2026-11-30T19:00:00-07:00",
+      "isDaytime": false,
       "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 2,
@@ -21,35 +21,9 @@
       "windDirection": "SSW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "9 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "9 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T19:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "12 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "12 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-11-30T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "9 to 14 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. Southwest wind 9 to 14 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
-      },
-      {
         "name": "Tonight",
-        "startTime": "2026-11-30T18:00:00-07:00",
+        "startTime": "2026-11-30T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -231,7 +218,7 @@
         "windSpeed": "6 to 12 mph",
         "windDirection": "ESE",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a low around 31. East southeast wind 6 to 12 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of rain and snow. Mostly cloudy. Low around 31, with temperatures rising to around 34 overnight. East southeast wind 6 to 12 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,30?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "1 to 5 mph",
         "windDirection": "W",
         "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 31. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 31. West wind 1 to 5 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 22. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+      },
+      {
+        "name": "Monday",
+        "startTime": "2026-12-07T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 45,
+        "windSpeed": "2 to 6 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 28. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-01T00:00:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 50,
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-01T01:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 45,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 54,
+      "windDirection": 130,
+      "humidity": 70,
       "representative": false
     },
     "alerts": [],
