@@ -42,3 +42,25 @@ test('a row unfolds to the road-by-road detail', async ({ page }) => {
   await expect(row.locator('details')).toHaveAttribute('open', '');
   await expect(row).toContainText('SR-210');
 });
+
+test('search: resort, highway (with or without dash) and tool pages', async ({ page }) => {
+  await page.goto('/');
+  const box = page.getByRole('combobox', { name: 'Search canyons, resorts and roads' });
+  await box.fill('alta');
+  const results = page.locator('#site-search-results');
+  await expect(results.getByRole('link').first()).toContainText('Alta');
+  await expect(results.getByRole('link').first()).toHaveAttribute('href', '/little-cottonwood-canyon/');
+  await box.fill('i80');
+  await expect(results.getByRole('link', { name: /I-80/ }).first()).toBeVisible();
+  await box.fill('ikon');
+  await expect(results.getByRole('link', { name: /Ski passes/ })).toHaveAttribute('href', '/passes/');
+  await box.fill('big cotton');
+  await box.press('Enter');
+  await expect(page).toHaveURL(/\/big-cottonwood-canyon\/$/);
+});
+
+test('search: no match says so', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('combobox', { name: 'Search canyons, resorts and roads' }).fill('zzzz');
+  await expect(page.locator('#site-search-results')).toContainText('No match');
+});

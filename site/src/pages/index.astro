@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import LiveMap from '../components/LiveMap.astro';
 import ConditionsList from '../components/ConditionsList.astro';
+import SiteSearch from '../components/SiteSearch.astro';
 ---
 <Base
   title="UpCanyon: Live Utah and Idaho Canyon, Ski and Road Conditions"
@@ -11,6 +12,8 @@ import ConditionsList from '../components/ConditionsList.astro';
   <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
     Road status, weather and alerts for the Wasatch canyons, Utah freeways and Idaho ski areas, refreshed automatically from UDOT and the National Weather Service.
   </p>
+
+  <SiteSearch />
 
   <div class="mt-6"><LiveMap /></div>
 

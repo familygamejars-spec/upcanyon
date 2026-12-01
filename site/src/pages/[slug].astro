@@ -8,6 +8,8 @@ import Videos from '../components/Videos.astro';
 import TractionChecker from '../components/TractionChecker.astro';
 import PassBox from '../components/PassBox.astro';
 import AvalancheCard from '../components/AvalancheCard.astro';
+import WeatherIcon from '../components/WeatherIcon.astro';
+import { wxKind, wxRank } from '../lib/wxicon';
 import AdSlot from '../components/AdSlot.astro';
 import AffiliateBox from '../components/AffiliateBox.astro';
 import Faq from '../components/Faq.astro';
@@ -57,6 +59,15 @@ const jsonLd = {
     ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
   ],
 };
+// 7-day forecast, one row per day: NWS gives day and night periods separately ("Tuesday",
+// "Tuesday Night"); pair them so the list is 7 short rows instead of 14 long ones.
+type Period = NonNullable<typeof d>['periods'][number];
+const days: { name: string; day?: Period; night?: Period }[] = [];
+for (const p of d?.periods ?? []) {
+  const last = days[days.length - 1];
+  if (!p.isDaytime && last?.day && !last.night) last.night = p;
+  else days.push(p.isDaytime ? { name: p.name, day: p } : { name: p.name, night: p });
+}
 const severityClass: Record<string, string> = {
   Extreme: 'border-red-600 bg-red-50 dark:bg-red-950/50',
   Severe: 'border-red-500 bg-red-50 dark:bg-red-950/50',
@@ -144,7 +155,10 @@ const severityClass: Record<string, string> = {
         <h2 id="now-h" class="font-bold text-lg">Right now</h2>
         {measured ? (
           <>
-            <p class="mt-2 text-4xl font-bold tabular-nums">{measured.airTempF}°F</p>
+            <div class="mt-2 flex items-center gap-3">
+              {now && <WeatherIcon kind={wxKind(now.icon, now.shortForecast)} night={!now.isDaytime} size={56} />}
+              <p class="text-4xl font-bold tabular-nums">{measured.airTempF}°F</p>
+            </div>
             {now && <p class="mt-1">{now.shortForecast} (NWS)</p>}
             <dl class="mt-3 grid grid-cols-2 gap-2 text-sm max-w-md">
               {measured.windMph != null && <><dt class="text-slate-500">Wind</dt><dd>{measured.windDirection} {measured.windMph} mph{measured.gustMph ? `, gusts ${measured.gustMph}` : ''}</dd></>}
@@ -158,7 +172,10 @@ const severityClass: Record<string, string> = {
           </>
         ) : obs?.representative ? (
           <>
-            <p class="mt-2 text-4xl font-bold tabular-nums">{obs.temperatureF}°F</p>
+            <div class="mt-2 flex items-center gap-3">
+              <WeatherIcon kind={wxKind(now?.icon, obs.textDescription ?? '')} night={now ? !now.isDaytime : false} size={56} />
+              <p class="text-4xl font-bold tabular-nums">{obs.temperatureF}°F</p>
+            </div>
             <p class="mt-1">{obs.textDescription}</p>
             <dl class="mt-3 grid grid-cols-2 gap-2 text-sm max-w-md">
               {obs.windMph != null && <><dt class="text-slate-500">Wind</dt><dd>{obs.windMph} mph{obs.windGustMph ? `, gusts ${obs.windGustMph}` : ''}</dd></>}
@@ -168,7 +185,10 @@ const severityClass: Record<string, string> = {
           </>
         ) : now ? (
           <>
-            <p class="mt-2 text-4xl font-bold tabular-nums">{now.temperature}°{now.temperatureUnit}</p>
+            <div class="mt-2 flex items-center gap-3">
+              <WeatherIcon kind={wxKind(now.icon, now.shortForecast)} night={!now.isDaytime} size={56} />
+              <p class="text-4xl font-bold tabular-nums">{now.temperature}°{now.temperatureUnit}</p>
+            </div>
             <p class="mt-1">{now.shortForecast}</p>
             <dl class="mt-3 grid grid-cols-2 gap-2 text-sm max-w-md">
               <dt class="text-slate-500">Wind</dt><dd>{now.windDirection} {now.windSpeed}</dd>
@@ -189,6 +209,7 @@ const severityClass: Record<string, string> = {
             {d.hourly.map((h) => (
               <li class="min-w-20 shrink-0 rounded-lg border border-slate-200 bg-white p-2 text-center text-sm dark:border-slate-800 dark:bg-slate-900">
                 <p class="text-xs text-slate-500">{hourLabel(h.startTime)}</p>
+                <WeatherIcon kind={wxKind(h.icon, h.shortForecast)} night={!h.isDaytime} size={32} class="mx-auto my-0.5" />
                 <p class="text-lg font-semibold tabular-nums">{h.temperature}°</p>
                 <p class="text-xs">{h.precipChance ?? 0}% precip</p>
               </li>
@@ -199,21 +220,43 @@ const severityClass: Record<string, string> = {
 
       <section class="mt-6" aria-labelledby="forecast-h">
         <h2 id="forecast-h" class="font-bold text-lg">7-day forecast</h2>
-        <ol class="mt-3 divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
-          {d.periods.map((p) => (
-            <li class="flex gap-3 p-3 sm:p-4">
-              <div class="w-24 shrink-0">
-                <p class="font-semibold">{p.name}</p>
-                <p class:list={['text-lg tabular-nums', p.isDaytime ? 'text-slate-900 dark:text-white' : 'text-slate-500']}>
-                  {p.isDaytime ? 'High' : 'Low'} {p.temperature}°
-                </p>
-              </div>
-              <div class="text-sm">
-                <p class="font-medium">{p.shortForecast}{p.precipChance ? ` · ${p.precipChance}%` : ''}</p>
-                <p class="mt-1 text-slate-600 dark:text-slate-300">{p.detailedForecast}</p>
-              </div>
-            </li>
-          ))}
+        <p class="mt-1 text-sm text-slate-500">Tap a day for the full forecast.</p>
+        <ol class="mt-2 divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900" data-forecast>
+          {days.map(({ name, day, night }) => {
+            // Icon = the bigger weather of day and night (a sunny day with a snowy night shows snow),
+            // and the night is named when it's the stormier half.
+            const dk = day && wxKind(day.icon, day.shortForecast);
+            const nk = night && wxKind(night.icon, night.shortForecast);
+            const nightWorse = !!(day && night && nk && dk && wxRank(nk) < wxRank(dk));
+            const main = nightWorse || !day ? night! : day;
+            const text = day ? `${day.shortForecast}${nightWorse ? ` · Night: ${night!.shortForecast}` : ''}` : night!.shortForecast;
+            const chance = Math.max(day?.precipChance ?? 0, night?.precipChance ?? 0);
+            return (
+              <li data-forecast-day>
+                <details class="group">
+                  <summary class="flex cursor-pointer list-none items-center gap-3 px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-800/60">
+                    <WeatherIcon kind={wxKind(main.icon, main.shortForecast)} night={!main.isDaytime} size={38} />
+                    <span class="min-w-0 flex-1">
+                      <span class="block font-semibold">{name}</span>
+                      <span class="block truncate text-xs text-slate-600 dark:text-slate-400">{text}</span>
+                    </span>
+                    {chance > 0 && <span class="w-10 shrink-0 text-right text-xs font-semibold tabular-nums text-sky-700 dark:text-sky-300" title="Chance of precipitation">{chance}%</span>}
+                    <span class="shrink-0 whitespace-nowrap text-right tabular-nums">
+                      {day && <span class="font-bold">{day.temperature}°</span>}
+                      {day && night && <span class="text-slate-400"> / </span>}
+                      {night && <span class="text-slate-500">{night.temperature}°</span>}
+                    </span>
+                    <span aria-hidden="true" class="text-slate-400 transition-transform group-open:rotate-90">›</span>
+                  </summary>
+                  <div class="space-y-2 px-3 pb-3 text-sm text-slate-600 dark:text-slate-300">
+                    {[day, night].filter((p): p is Period => !!p).map((p) => (
+                      <p><span class="font-semibold text-slate-900 dark:text-white">{p.name}:</span> {p.detailedForecast}</p>
+                    ))}
+                  </div>
+                </details>
+              </li>
+            );
+          })}
         </ol>
         {d.forecastUpdated && <p class="mt-2 text-xs text-slate-500">NWS forecast issued {formatTime(d.forecastUpdated)}.</p>}
       </section>

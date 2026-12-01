@@ -1,0 +1,31 @@
+---
+// Small hand-drawn weather pictures (no images loaded from other sites). Pick `kind` with wxKind().
+import type { WxKind } from '../lib/wxicon';
+import { WX_LABEL } from '../lib/wxicon';
+interface Props { kind: WxKind; night?: boolean; size?: number; class?: string }
+const { kind, night = false, size = 36, class: cls = '' } = Astro.props;
+const SUN = '#f59e0b', MOON = '#cbd5e1', CLOUD = '#94a3b8', CLOUD_LIGHT = '#e2e8f0', RAIN = '#3b82f6', SNOW = '#38bdf8', BOLT = '#facc15';
+const cloud = (fill: string, dy = 0) => `<path d="M14 ${30 + dy}h20a7 7 0 0 0 0-14 10 10 0 0 0-19-2 7.5 7.5 0 0 0-1 16Z" fill="${fill}" stroke="#64748b" stroke-width="1.2"/>`;
+const sunOrMoon = (cx: number, cy: number, r: number) => night
+  ? `<path d="M${cx + r * 0.3} ${cy - r} a${r} ${r} 0 1 0 ${r * 0.9} ${r * 1.6} ${r * 0.8} ${r * 0.8} 0 0 1 -${r * 0.9} -${r * 1.6}Z" fill="${MOON}" stroke="#94a3b8" stroke-width="1"/>`
+  : `<g stroke="${SUN}" stroke-width="2.2" stroke-linecap="round">${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => {
+      const r1 = r + 3, r2 = r + 7, rad = (a * Math.PI) / 180;
+      return `<line x1="${cx + r1 * Math.cos(rad)}" y1="${cy + r1 * Math.sin(rad)}" x2="${cx + r2 * Math.cos(rad)}" y2="${cy + r2 * Math.sin(rad)}"/>`;
+    }).join('')}</g><circle cx="${cx}" cy="${cy}" r="${r}" fill="${SUN}"/>`;
+const drops = (color: string) => [16, 24, 32].map((x) => `<line x1="${x}" y1="35" x2="${x - 3}" y2="43" stroke="${color}" stroke-width="2.4" stroke-linecap="round"/>`).join('');
+const flake = (x: number, y: number) => `<g stroke="${SNOW}" stroke-width="1.8" stroke-linecap="round" transform="translate(${x} ${y})"><line x1="-3.5" y1="0" x2="3.5" y2="0"/><line x1="-1.75" y1="-3" x2="1.75" y2="3"/><line x1="-1.75" y1="3" x2="1.75" y2="-3"/></g>`;
+const flakes = [15, 24, 33].map((x, i) => flake(x, 39 + (i % 2) * 3)).join('');
+const body: Record<WxKind, string> = {
+  clear: sunOrMoon(24, 24, night ? 11 : 9),
+  partly: sunOrMoon(17, 16, 7) + cloud(CLOUD_LIGHT, 6),
+  cloudy: `<g opacity=".7">${cloud(CLOUD, -4).replace('M14', 'M20')}</g>` + cloud(CLOUD_LIGHT, 4),
+  rain: cloud(CLOUD) + drops(RAIN),
+  snow: cloud(CLOUD_LIGHT) + flakes,
+  mix: cloud(CLOUD_LIGHT) + `<line x1="16" y1="35" x2="13" y2="43" stroke="${RAIN}" stroke-width="2.4" stroke-linecap="round"/>` + flake(25, 41) + `<line x1="34" y1="35" x2="31" y2="43" stroke="${RAIN}" stroke-width="2.4" stroke-linecap="round"/>`,
+  thunder: cloud(CLOUD) + `<path d="M25 31l-6 9h5l-3 7 8-10h-5l3-6Z" fill="${BOLT}" stroke="#a16207" stroke-width=".8"/>`,
+  fog: `<g stroke="${CLOUD}" stroke-width="3" stroke-linecap="round"><line x1="9" y1="18" x2="39" y2="18"/><line x1="13" y1="25" x2="35" y2="25"/><line x1="9" y1="32" x2="39" y2="32"/></g>`,
+  wind: `<g fill="none" stroke="${CLOUD}" stroke-width="2.6" stroke-linecap="round"><path d="M8 18h22a4 4 0 1 0-4-4"/><path d="M8 26h28a4 4 0 1 1-4 4"/><path d="M8 34h14"/></g>`,
+};
+const label = night && kind === 'clear' ? 'Clear night' : WX_LABEL[kind];
+---
+<svg viewBox="0 0 48 48" width={size} height={size} role="img" aria-label={label} class={`wx-icon shrink-0 ${cls}`} data-wx={kind} set:html={`<title>${label}</title>${body[kind]}`}></svg>

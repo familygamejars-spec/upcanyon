@@ -88,3 +88,15 @@ test('jump bar: links only to sections the page has, and jumps there', async ({ 
   await expect(page.locator('[data-jump]').getByRole('link', { name: 'Avalanche' })).toHaveCount(0);
   await expect(page.locator('[data-jump]').getByRole('link', { name: 'Passes' })).toHaveCount(0);
 });
+
+test('7-day forecast: one short row per day with a weather picture, details on tap', async ({ page }) => {
+  await page.goto('/little-cottonwood-canyon/');
+  const rows = page.locator('[data-forecast-day]');
+  expect(await rows.count()).toBeGreaterThanOrEqual(6);
+  expect(await rows.count()).toBeLessThanOrEqual(8);
+  await expect(rows.first().locator('svg.wx-icon')).toHaveAttribute('aria-label', /\S/);
+  await expect(page.locator('#now-h').locator('..').locator('svg.wx-icon')).toHaveCount(1);
+  await rows.first().locator('summary').click({ position: { x: 5, y: 5 } });
+  await expect(rows.first().locator('details')).toHaveAttribute('open', '');
+  await expect(rows.first().locator('details p').first()).toContainText(/\w{10}/);
+});
