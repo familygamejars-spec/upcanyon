@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-11-30T18:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T19:00:00-07:00",
+      "startTime": "2026-11-30T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 37,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 1,
+      "precipChance": 3,
       "windSpeed": "5 mph",
-      "windDirection": "SW",
+      "windDirection": "SSW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "5 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T21:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 73,
+        "windSpeed": "3 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 64,
+        "windSpeed": "3 mph",
+        "windDirection": "SE",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-11-30T19:00:00-07:00",
+        "startTime": "2026-11-30T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 28.8,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-01T04:30:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 43,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 150,
+      "humidity": 81,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {

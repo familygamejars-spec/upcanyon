@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-11-30T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T19:00:00-07:00",
+      "startTime": "2026-11-30T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 9,
-      "windSpeed": "10 mph",
+      "precipChance": 30,
+      "windSpeed": "12 mph",
       "windDirection": "SE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Chance Rain And Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "10 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-11-30T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 17,
-        "windSpeed": "12 mph",
-        "windDirection": "SE",
-        "shortForecast": "Slight Chance Rain And Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T21:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Slight Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 21,
+        "windSpeed": "7 mph",
+        "windDirection": "SW",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 20,
+        "windSpeed": "7 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-11-30T19:00:00-07:00",
+        "startTime": "2026-11-30T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 62,
         "windSpeed": "6 to 12 mph",
-        "windDirection": "WSW",
+        "windDirection": "W",
         "shortForecast": "Rain And Snow Showers Likely",
-        "detailedForecast": "Rain and snow showers likely after 8pm. Mostly cloudy, with a low around 32. West southwest wind 6 to 12 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
+        "detailedForecast": "Rain and snow showers likely. Mostly cloudy, with a low around 32. West wind 6 to 12 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,60?size=medium"
       },
       {
@@ -370,9 +370,9 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-01T00:00:00+00:00",
+      "timestamp": "2026-12-01T03:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
+      "temperatureF": 34,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
