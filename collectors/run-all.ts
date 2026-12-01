@@ -6,7 +6,7 @@
 //   udot          every run (10 min); cameras + weather stations hourly
 //   idaho         every run (10 min); cameras hourly
 //   nws-weather   every 30 min
-//   extras        every 30 min (USGS earthquakes, WFIGS fire perimeters)
+//   extras        every 30 min (WFIGS fire perimeters)
 //
 // Usage: node collectors/run-all.ts [collector-name] [--force]
 

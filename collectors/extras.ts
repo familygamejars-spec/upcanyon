@@ -1,7 +1,8 @@
-// Extra map layers (build step 7). Keyless public sources, every 30 minutes:
-//   USGS earthquakes, last 24 h, magnitude 1+    = 1 call  -> data/extras/quakes.json
+// Extra map layers (build step 7). Keyless public source, every 30 minutes:
 //   WFIGS current wildfire perimeters (NIFC)     = 1 call  -> data/extras/fires.json
-// Both cover the radar/snow REGION (Utah + Idaho) in one request each.
+// Covers the radar/snow REGION (Utah + Idaho) in one request.
+// Earthquakes (USGS) were built and then removed 2026-12-01 at the owner's request: not useful for
+// Utah/Idaho skiers. Bring back from git history (commit b340f1c) if the site expands to California.
 //
 // Not collected here, on purpose:
 //   wind       drawn from data we already have (UDOT weather stations + NWS forecast per location),
@@ -11,16 +12,14 @@
 
 import { getJson } from './lib/http.ts';
 import { minutesSinceAttempt, saveFailure, saveGood } from './lib/store.ts';
-import type { Fire, Quake } from './lib/types.ts';
+import type { Fire } from './lib/types.ts';
 
 /** Utah + Idaho, same box the radar and snowfall images use (site/src/scripts/live-map.ts). */
 export const REGION = { west: -117.3, south: 36.8, east: -108.8, north: 49.1 };
 const STALE_MIN = 120;
 const EVERY_MIN = 25;
 
-const USGS_SOURCE = 'USGS Earthquake Hazards Program (earthquake.usgs.gov)';
 const FIRE_SOURCE = 'NIFC WFIGS Interagency Fire Perimeters (data-nifc.opendata.arcgis.com)';
-const USGS_URL = 'https://earthquake.usgs.gov/fdsnws/event/1/query';
 const WFIGS_URL =
   'https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Interagency_Perimeters_Current/FeatureServer/0/query';
 
@@ -28,31 +27,6 @@ export interface CollectorResult { name: string; ok: number; failed: number; ski
 
 const round = (n: number, d: number) => Math.round(n * 10 ** d) / 10 ** d;
 const str = (v: unknown) => (v == null ? '' : String(v).trim());
-
-async function quakes(): Promise<Quake[]> {
-  const q = new URLSearchParams({
-    format: 'geojson',
-    starttime: new Date(Date.now() - 24 * 3600 * 1000).toISOString().slice(0, 16),
-    minlatitude: String(REGION.south), maxlatitude: String(REGION.north),
-    minlongitude: String(REGION.west), maxlongitude: String(REGION.east),
-    minmagnitude: '1',
-    orderby: 'time',
-  });
-  const raw = await getJson<any>(`${USGS_URL}?${q}`);
-  if (!Array.isArray(raw?.features)) throw new Error('USGS: no features list in the response');
-  return raw.features
-    .filter((f: any) => Array.isArray(f.geometry?.coordinates) && f.properties?.mag != null)
-    .map((f: any) => ({
-      id: str(f.id),
-      mag: round(Number(f.properties.mag), 1),
-      place: str(f.properties.place),
-      time: new Date(Number(f.properties.time)).toISOString(),
-      lon: round(f.geometry.coordinates[0], 4),
-      lat: round(f.geometry.coordinates[1], 4),
-      depthKm: round(Number(f.geometry.coordinates[2] ?? 0), 1),
-      url: str(f.properties.url),
-    }));
-}
 
 async function fires(): Promise<Fire[]> {
   const q = new URLSearchParams({
@@ -89,7 +63,6 @@ async function fires(): Promise<Fire[]> {
 }
 
 const jobs: { rel: string; source: string; fetch: () => Promise<unknown[]> }[] = [
-  { rel: 'extras/quakes.json', source: USGS_SOURCE, fetch: quakes },
   { rel: 'extras/fires.json', source: FIRE_SOURCE, fetch: fires },
 ];
 
@@ -104,7 +77,7 @@ export async function run(opts: { force?: boolean } = {}): Promise<CollectorResu
     if (!opts.force && (await minutesSinceAttempt(j.rel)) < EVERY_MIN) continue;
     try {
       const rows = await j.fetch();
-      // "No earthquakes / no fires right now" is a real answer, so empty lists are saved.
+      // "No fires right now" is a real answer, so empty lists are saved.
       const changed = await saveGood(j.rel, j.source, rows, STALE_MIN, { allowEmpty: true });
       console.log(`  ${j.rel}: ${rows.length} ${changed ? '(changed)' : '(same)'}`);
       result.ok++;

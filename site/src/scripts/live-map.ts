@@ -19,7 +19,7 @@ import type { MapData } from '../lib/data';
 
 type C = typeof CesiumNS;
 type LayerId = 'pins' | 'resorts' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs'
-  | 'wind' | 'lightning' | 'fires' | 'quakes' | 'traffic';
+  | 'wind' | 'lightning' | 'fires' | 'traffic';
 type Pin = MapData['pins'][number];
 type Road = MapData['roads'][number];
 type Cam = MapData['cams'][number];
@@ -29,7 +29,6 @@ type Sign = MapData['signs'][number];
 type Alert = MapData['alerts'][number];
 type Resort = MapData['resorts'][number];
 type Wind = MapData['wind'][number];
-type Quake = MapData['quakes'][number];
 type Fire = MapData['fires'][number];
 type Picked =
   | { kind: 'pin'; item: Pin }
@@ -41,7 +40,6 @@ type Picked =
   | { kind: 'alert'; item: Alert }
   | { kind: 'resort'; item: Resort }
   | { kind: 'wind'; item: Wind }
-  | { kind: 'quake'; item: Quake }
   | { kind: 'fire'; item: Fire };
 
 export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
@@ -49,7 +47,7 @@ export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
   roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts', 'traffic'],
 };
 // 'traffic' only has a toggle when a TomTom key was set at build; missing toggles count as off.
-const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'quakes', 'traffic'];
+const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'traffic'];
 
 const narrow = matchMedia('(max-width: 640px)').matches;
 const VIEWS = narrow
@@ -273,7 +271,7 @@ async function start() {
   // ---------- entity layers ----------
   const picked = new Map<CesiumNS.Entity, Picked>();
   const sources = {} as Record<Exclude<LayerId, 'radar' | 'snow' | 'lightning' | 'traffic'>, CesiumNS.CustomDataSource>;
-  for (const id of ['fires', 'alerts', 'roads', 'quakes', 'wind', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
+  for (const id of ['fires', 'alerts', 'roads', 'wind', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
     sources[id] = new Cesium.CustomDataSource(id);
     sources[id].show = false;
     await viewer.dataSources.add(sources[id]);
@@ -559,22 +557,6 @@ async function start() {
     picked.set(e, { kind: 'fire', item: f });
   }
 
-  // 10c. Earthquakes, last 24 hours: dot size by magnitude, darker = more recent.
-  for (const q of data.quakes) {
-    const hours = (Date.now() - Date.parse(q.time)) / 3600e3;
-    const e = sources.quakes.entities.add({
-      position: Cesium.Cartesian3.fromDegrees(q.lon, q.lat),
-      point: {
-        pixelSize: Math.round(8 + Math.max(0, q.mag) * 4),
-        color: Cesium.Color.fromCssColorString(hours < 1 ? '#7c2d12' : hours < 6 ? '#c2410c' : '#fb923c').withAlpha(0.85),
-        outlineColor: Cesium.Color.WHITE,
-        outlineWidth: 2,
-        ...ground,
-      },
-    });
-    picked.set(e, { kind: 'quake', item: q });
-  }
-
   // ---------- imagery overlays (loaded only when turned on) ----------
 
   // 2. Animated radar, past 2 hours: one frame every 15 minutes (9 frames).
@@ -832,13 +814,6 @@ async function start() {
           <p class="mt-1 text-sm">${esc(w.name)}</p>
           <p class="mt-1 text-sm text-slate-500">${when} · ${esc(w.source)}</p>
           <p class="mt-2 text-xs text-slate-500">Arrows point the way the wind is blowing. Solid = measured, hollow = forecast.</p>`;
-      }
-      case 'quake': {
-        const q = p.item;
-        return `<h3 class="text-lg font-bold">Magnitude ${q.mag} earthquake</h3>
-          <p class="mt-1 text-sm">${esc(q.place)}</p>
-          <p class="mt-1 text-sm text-slate-500">${esc(ago(q.time))} · ${q.depthKm} km deep</p>
-          ${q.url ? `<a class="mt-2 inline-block text-sm text-brand-600 underline" href="${esc(q.url)}" target="_blank" rel="noopener">Details on USGS</a>` : ''}`;
       }
       case 'fire': {
         const f = p.item;

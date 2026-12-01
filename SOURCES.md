@@ -202,10 +202,9 @@ one screenshot run.
   `ldn_lightning_strike_density` (15-minute steps; we ask for the latest). Public domain (NOAA).
 - Same rule as radar: **one Utah + Idaho image**, requested only when a visitor turns the layer on.
 
-### USGS earthquakes (collector: extras.ts -> data/extras/quakes.json)
-- `earthquake.usgs.gov/fdsnws/event/1/query`, GeoJSON, last 24 hours, magnitude 1+, one call for the
-  Utah + Idaho box. Every 30 minutes. US government, public domain; credited as USGS.
-- Rate limit: none published for this volume (48 calls a day). Polite User-Agent sent.
+### USGS earthquakes (removed)
+- Built in step 7, then removed 2026-12-01 at the owner's request (not useful for Utah/Idaho ski
+  traffic). Public domain; restore from git history (commit b340f1c) if the site expands to California.
 
 ### NIFC WFIGS current fire perimeters (collector: extras.ts -> data/extras/fires.json)
 - ArcGIS FeatureServer `WFIGS_Interagency_Perimeters_Current` (NIFC Open Data), one query for the

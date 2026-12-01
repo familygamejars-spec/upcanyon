@@ -17,7 +17,6 @@ import type {
   UdotRoad,
   UdotStation,
   WeatherData,
-  Quake,
   Fire,
 } from '../../../collectors/lib/types.ts';
 import locationsFile from '../../../data/locations.json';
@@ -429,7 +428,6 @@ export function mapData() {
   });
   const wind = [...stationWind, ...forecastWind];
 
-  const quakes = stored<Quake[]>('extras/quakes.json')?.data ?? [];
   const fires = stored<Fire[]>('extras/fires.json')?.data ?? [];
 
   return {
@@ -445,7 +443,6 @@ export function mapData() {
     alerts,
     resorts,
     wind,
-    quakes,
     fires,
     stamps: {
       roads: stamp('udot/roads.json'),
@@ -457,7 +454,6 @@ export function mapData() {
       signs: stamp('udot/signs.json'),
       alerts: stamp('nws/alerts-ut.json'),
       stations: stamp('udot/stations.json'),
-      quakes: stamp('extras/quakes.json'),
       fires: stamp('extras/fires.json'),
     },
   };

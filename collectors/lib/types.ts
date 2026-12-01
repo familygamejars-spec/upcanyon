@@ -323,18 +323,6 @@ export interface LocationVideo {
 
 // ---------- generated: data/extras/ (collectors/extras.ts) ----------
 
-/** USGS earthquake, last 24 h. */
-export interface Quake {
-  id: string;
-  mag: number;
-  place: string;
-  time: string;
-  lat: number;
-  lon: number;
-  depthKm: number;
-  url: string;
-}
-
 /** NIFC WFIGS current wildfire perimeter. Rings are [lon, lat] pairs. */
 export interface Fire {
   id: string;

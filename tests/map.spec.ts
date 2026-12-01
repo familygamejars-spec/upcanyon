@@ -137,8 +137,8 @@ test('every map layer shows its source and when it was updated', async ({ page }
   const map = await openMap(page);
   await map.getByRole('button', { name: 'Layers' }).click();
   const rows = map.locator('.layer-row');
-  // 14 without a TomTom key (the traffic row only exists when one is set at build).
-  await expect(rows).toHaveCount(14);
+  // 13 without a TomTom key (the traffic row only exists when one is set at build).
+  await expect(rows).toHaveCount(13);
   for (const row of await rows.all()) {
     await expect(row.locator('.attribution')).toContainText('Source:');
     await expect(row).toContainText(/Updated|Live, straight from (NOAA|TomTom)/);
@@ -186,11 +186,11 @@ test('plain-text status summary lists every location under the map', async ({ pa
   }
 });
 
-test('extra layers: wind, lightning, wildfires and earthquakes toggle with source + updated time', async ({ page }) => {
+test('extra layers: wind, lightning and wildfires toggle with source + updated time', async ({ page }) => {
   const map = await openMap(page);
   await map.getByRole('button', { name: 'Layers' }).click();
   const sheet = map.getByRole('dialog', { name: 'Map layers' });
-  for (const id of ['wind', 'lightning', 'fires', 'quakes']) {
+  for (const id of ['wind', 'lightning', 'fires']) {
     const row = sheet.locator(`[data-layer-row="${id}"]`);
     await expect(row.locator('.attribution')).toHaveAttribute('data-source', /\S/);
     await expect(row).toContainText(/Updated|Live, straight from/);
@@ -209,7 +209,6 @@ test('extra layers: wind, lightning, wildfires and earthquakes toggle with sourc
   expect(layers.wind.show).toBe(true);
   expect(layers.wind.n).toBeGreaterThan(0);
   expect(layers.fires.show).toBe(true);
-  expect(layers.quakes.show).toBe(true);
   // No TomTom key in tests: no traffic toggle at all.
   await expect(sheet.locator('[data-layer-row="traffic"]')).toHaveCount(0);
 });
