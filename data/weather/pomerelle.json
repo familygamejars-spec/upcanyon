@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-01T18:31:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-01T12:00:00-07:00",
+      "startTime": "2026-12-01T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 11,
+      "precipChance": 0,
       "windSpeed": "6 mph",
       "windDirection": "S",
-      "shortForecast": "Partly Sunny",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-01T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-01T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-01T14:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 29,
+        "windSpeed": "6 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "6 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-01T12:00:00-07:00",
+        "startTime": "2026-12-01T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-01T18:45:00+00:00",
+      "stationId": "RCKI1",
+      "stationName": "CITY OF ROCKS",
+      "distanceKm": 24.8,
+      "elevationM": 1623.06,
+      "timestamp": "2026-12-01T19:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 46,
-      "windMph": 11,
-      "windGustMph": 17,
-      "windDirection": 108,
-      "humidity": 65,
+      "temperatureF": 49,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 250,
+      "humidity": null,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0.3,
       "next48In": 0.3,
-      "next72In": 2.2,
+      "next72In": 2.5,
       "gridUpdated": "2026-12-01T18:31:14+00:00"
     }
   }
