@@ -15,7 +15,8 @@ test('home page lists every location once, in tabs', async ({ page }) => {
     await expect(page.locator(`[data-slug="${loc.slug}"]`)).toHaveCount(1);
     const card = page.locator(`.status-card[data-slug="${loc.slug}"]`);
     const group = await card.evaluate((el) => el.closest('[data-group]')!.getAttribute('data-group'));
-    await page.locator(`[data-tab="${group}"]`).click();
+    const tab = page.locator(`[data-tab="${group}"]`);
+    if ((await tab.getAttribute('aria-selected')) !== 'true') await tab.click();
     await expect(card).toBeVisible();
     await expect(card.getByRole('link', { name: loc.name })).toHaveAttribute('href', `/${loc.slug}/`);
     await expect(card.locator('.road-level')).toHaveCount(1);
