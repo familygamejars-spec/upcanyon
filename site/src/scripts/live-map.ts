@@ -46,9 +46,13 @@ type Picked =
   | { kind: 'avalanche'; item: Avy }
   | { kind: 'skiway'; item: SkiWay };
 
-export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
+type PresetName = 'ski' | 'roads' | 'storm' | 'backcountry';
+export const PRESETS: Record<PresetName, LayerId[]> = {
   ski: ['pins', 'resorts', 'skiruns', 'radar', 'snow', 'alerts'],
   roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts', 'traffic'],
+  // Storm and Backcountry buttons only show in the "presets" layer-toggle design (?ui=presets).
+  storm: ['pins', 'roads', 'radar', 'snow', 'alerts', 'wind', 'lightning', 'plows'],
+  backcountry: ['pins', 'resorts', 'avalanche', 'skiruns', 'snow', 'alerts'],
 };
 // 'traffic' only has a toggle when a TomTom key was set at build; missing toggles count as off.
 const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'avalanche', 'skiruns', 'traffic'];
@@ -810,9 +814,19 @@ async function start() {
       else sources[id].show = on;
     }
     root.dataset.layers = ALL_LAYERS.filter(layerOn).join(' ');
+    // Quick toggles (chips / panel designs) and the chips legend mirror the checkboxes.
+    document.querySelectorAll<HTMLElement>('[data-toggle]').forEach((t) => t.setAttribute('aria-pressed', String(layerOn(t.dataset.toggle as LayerId))));
+    document.querySelectorAll<HTMLElement>('[data-legend]').forEach((l) => (l.hidden = !layerOn(l.dataset.legend as LayerId)));
     render();
   }
-  function setPreset(name: 'ski' | 'roads', extra: LayerId[] = []) {
+  // A quick toggle just flips the layer's checkbox; the checkbox's change handler does the rest.
+  document.querySelectorAll<HTMLButtonElement>('[data-toggle]').forEach((t) => t.addEventListener('click', () => {
+    const b = box(t.dataset.toggle as LayerId);
+    if (!b) return;
+    b.checked = !b.checked;
+    b.dispatchEvent(new Event('change'));
+  }));
+  function setPreset(name: PresetName, extra: LayerId[] = []) {
     for (const id of ALL_LAYERS) {
       const b = box(id);
       if (b) b.checked = PRESETS[name].includes(id) || extra.includes(id);
@@ -824,7 +838,7 @@ async function start() {
     apply();
   }
   root.querySelectorAll<HTMLButtonElement>('[data-preset-btn]').forEach((b) =>
-    b.addEventListener('click', () => setPreset(b.dataset.presetBtn as 'ski' | 'roads')),
+    b.addEventListener('click', () => setPreset(b.dataset.presetBtn as PresetName)),
   );
   for (const id of ALL_LAYERS)
     box(id)?.addEventListener('change', () => {

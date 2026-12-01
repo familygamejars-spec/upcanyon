@@ -229,3 +229,46 @@ test('ski runs and lifts: on in Ski & Snow, OSM credit, loaded from /ski-runs.js
     return 0;
   })).toBeGreaterThan(100);
 });
+
+// Three layer-toggle designs being compared (?ui=chips default | panel | presets).
+test('chips design (default): one tap turns a layer on, legend appears, checkbox stays in sync', async ({ page }) => {
+  const map = await openMap(page);
+  const chip = map.locator('[data-ui-only="chips"] [data-toggle="avalanche"]');
+  await expect(chip).toBeVisible();
+  await expect(chip).toHaveAttribute('aria-pressed', 'false');
+  await chip.click();
+  await expect(chip).toHaveAttribute('aria-pressed', 'true');
+  await expect(map).toHaveAttribute('data-layers', /\bavalanche\b/);
+  await expect(map.locator('[data-legend="avalanche"]')).toBeVisible();
+  await expect(map.locator('input[data-layer="avalanche"]')).toBeChecked();
+  // Presets update the chips too.
+  await map.getByRole('button', { name: 'Roads & Traffic' }).click();
+  await expect(map.locator('[data-ui-only="chips"] [data-toggle="roads"]')).toHaveAttribute('aria-pressed', 'true');
+  await expect(chip).toHaveAttribute('aria-pressed', 'false');
+});
+
+test('panel design: grouped one-line toggles', async ({ page }, info) => {
+  await page.goto('/?ui=panel');
+  const map = await openMap(page);
+  const phone = info.project.name === 'phone';
+  const list = page.locator(phone ? 'nav.grid[data-ui-only="panel"]' : 'nav.hidden[data-ui-only="panel"]');
+  await expect(list).toBeVisible();
+  await expect(page.locator(phone ? 'nav.hidden[data-ui-only="panel"]' : 'nav.grid[data-ui-only="panel"]')).toBeHidden();
+  await expect(map.locator('[data-ui-only="chips"]')).toBeHidden();
+  await list.locator('[data-toggle="cams"]').click();
+  await expect(map).toHaveAttribute('data-layers', /\bcams\b/);
+  await expect(list.locator('[data-toggle="cams"]')).toHaveAttribute('aria-pressed', 'true');
+  await page.goto('/?ui=chips'); // the choice is remembered; put it back for other tests
+});
+
+test('presets design: Storm and Backcountry presets', async ({ page }) => {
+  await page.goto('/?ui=presets');
+  const map = await openMap(page);
+  await map.getByRole('button', { name: 'Backcountry' }).click();
+  await expect(map).toHaveAttribute('data-preset', 'backcountry');
+  await expect(map).toHaveAttribute('data-layers', /\bavalanche\b.*\bskiruns\b/);
+  await map.getByRole('button', { name: 'Storm' }).click();
+  await expect(map).toHaveAttribute('data-layers', /\bradar\b.*\blightning\b/);
+  await expect(map.locator('#layers-btn')).toBeInViewport();
+  await page.goto('/?ui=chips');
+});
