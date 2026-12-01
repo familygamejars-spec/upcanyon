@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-11-30T23:30:59+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-11-30T21:00:00-07:00",
+      "startTime": "2026-11-30T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "10 mph",
+      "precipChance": 8,
+      "windSpeed": "9 mph",
       "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-11-30T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-11-30T22:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 24,
+        "windSpeed": "10 mph",
+        "windDirection": "SE",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-11-30T21:00:00-07:00",
+        "startTime": "2026-11-30T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "10 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 31, with temperatures rising to around 33 overnight. South southeast wind around 10 mph, with gusts as high as 23 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 31, with temperatures rising to around 33 overnight. South southeast wind around 10 mph, with gusts as high as 21 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
       "timestamp": "2026-12-01T04:30:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 39,
-      "windMph": 7,
-      "windGustMph": null,
-      "windDirection": 200,
+      "textDescription": "",
+      "temperatureF": 38,
+      "windMph": 14,
+      "windGustMph": 17,
+      "windDirection": 140,
       "humidity": 81,
-      "representative": false
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
