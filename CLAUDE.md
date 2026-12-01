@@ -2,7 +2,7 @@
 
 UpCanyon is a free, auto-updating website showing live Utah canyon, ski and freeway conditions on a 3D map. It runs with no server and almost no upkeep, and earns money later from ads and affiliate links.
 
-- Name: **UpCanyon** (domain TBD, likely upcanyon.com). Use it in the site title, header, page titles ("Little Cottonwood Canyon Conditions Today | UpCanyon"), README and package name.
+- Name: **UpCanyon** (domain: goupcanyon.com). Use it in the site title, header, page titles ("Little Cottonwood Canyon Conditions Today | UpCanyon"), README and package name.
 - Never use the phrase "God's Eye View" anywhere (it's trademarked). Our feature is the "3D Live Map".
 
 ---

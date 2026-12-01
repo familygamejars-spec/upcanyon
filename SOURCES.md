@@ -14,7 +14,7 @@ our use, list it under "Skipped" with the reason and don't use it.
 - **Collector:** `collectors/nws-weather.ts`, every 30 minutes (GitHub Actions `collect.yml` runs every
   10 minutes and `collectors/run-all.ts` skips weather until it's due).
 - **Key:** none. NWS requires an identifying `User-Agent` with contact info. We send
-  `UpCanyon/0.1 (+https://upcanyon.com; $CONTACT_EMAIL)`.
+  `UpCanyon/0.1 (+https://goupcanyon.com; $CONTACT_EMAIL)`.
 - **Terms:** NWS data is a US government work and in the public domain. NWS asks for
   attribution and says not to imply endorsement. Docs: https://www.weather.gov/documentation/services-web-api
 - **Rate limit:** not published; NWS says "reasonable" use and may return 429 for abuse.

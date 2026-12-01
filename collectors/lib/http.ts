@@ -7,7 +7,7 @@
 import { redact } from './store.ts';
 
 const CONTACT = process.env.CONTACT_EMAIL || 'contact@example.com';
-export const USER_AGENT = `UpCanyon/0.1 (+https://upcanyon.com; ${CONTACT})`;
+export const USER_AGENT = `UpCanyon/0.1 (+https://goupcanyon.com; ${CONTACT})`;
 
 /** Minimum milliseconds between requests per host. UDOT allows 10 calls / 60 s; we use 1 per 7 s. */
 const HOST_GAP_MS: Record<string, number> = {

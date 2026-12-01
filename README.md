@@ -233,11 +233,16 @@ At https://github.com/familygamejars-spec/upcanyon/actions click **Deploy** → 
 After about a minute the site is live at https://upcanyon.pages.dev. **Collect data** then runs by
 itself every 30 minutes (GitHub sometimes starts scheduled runs a few minutes late, which is normal).
 
-### Later: your own domain
+### Domain
 
-When you buy `upcanyon.com`: in Cloudflare open **Workers & Pages** → `upcanyon` → **Custom domains**
-and follow the steps. Then in GitHub, under **Settings → Secrets and variables → Actions → Variables**,
-add `SITE_URL` = `https://upcanyon.com` and run **Deploy** again.
+The site lives at **https://goupcanyon.com** (registered on Cloudflare, same account).
+
+- Pages project `upcanyon` → **Custom domains**: `goupcanyon.com` and `www.goupcanyon.com`.
+- Zone Redirect Rule: `www` → root (301, keeps path and query).
+- Account Bulk Redirect: `upcanyon.pages.dev` → `https://goupcanyon.com` (301, keeps path and query).
+  Preview URLs (`<hash>.upcanyon.pages.dev`) are not redirected.
+- GitHub Actions variable `SITE_URL` = `https://goupcanyon.com` (canonical links, sitemap, robots).
+- Email Routing: `contact@goupcanyon.com` → the owner's inbox. `CONTACT_EMAIL` secret uses it.
 
 ### Limits
 
