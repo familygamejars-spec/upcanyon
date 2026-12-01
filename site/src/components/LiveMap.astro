@@ -1,4 +1,5 @@
 ---
+import { adsEnabled } from '../lib/google';
 // 3D Live Map shell. The map itself is drawn by src/scripts/live-map.ts (CesiumJS, self-hosted).
 // Each layer row carries its source and its own "Updated X ago" + stale badge (hard rule 5).
 import UpdatedAt from './UpdatedAt.astro';
@@ -12,6 +13,9 @@ const ionToken = process.env.CESIUM_ION_TOKEN ?? '';
 // Optional, off by default. TomTom map tiles are fetched by the browser, so the key is visible in
 // the page by design: restrict it to the site's domain in the TomTom developer portal.
 const tomtomKey = process.env.TOMTOM_API_KEY?.trim() ?? '';
+// Esri's free imagery terms don't cover ad-supported sites (SOURCES.md), so with ads on the map
+// uses public-domain USGS imagery and drops the Esri place-name labels.
+const adsOn = adsEnabled;
 
 type Row = {
   id: string;
@@ -75,7 +79,7 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
     document.documentElement.dataset.mapUi = allowed.includes(ui) ? ui : 'chips';
   })();
 </script>
-<section id="live-map" aria-label="3D Live Map" data-ready="false" data-ion-token={ionToken || undefined} data-tomtom-key={tomtomKey || undefined}
+<section id="live-map" aria-label="3D Live Map" data-ready="false" data-esri={adsOn ? undefined : "true"} data-ion-token={ionToken || undefined} data-tomtom-key={tomtomKey || undefined}
          class="relative -mx-4 h-[72vh] min-h-[440px] overflow-hidden bg-slate-900 sm:mx-0 sm:h-[600px] sm:rounded-2xl">
   <div id="cesium" class="absolute inset-0"></div>
 
@@ -231,8 +235,10 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
     <label class="mt-2 flex items-center gap-2 border-t border-slate-200 pt-3 text-sm font-semibold dark:border-slate-800">
       Base map
       <select id="base-map" class="rounded-md border border-slate-300 bg-white px-2 py-1 font-normal dark:border-slate-700 dark:bg-slate-800">
-        <option value="satellite">Satellite (Esri)</option>
-        <option value="usgs">Satellite (USGS, public domain)</option>
+        {adsOn ? <option value="satellite">Satellite (USGS, public domain)</option> : <>
+          <option value="satellite">Satellite (Esri)</option>
+          <option value="usgs">Satellite (USGS, public domain)</option>
+        </>}
         <option value="streets">Streets (OpenStreetMap)</option>
         {ionToken && <option value="google3d">Photorealistic 3D (Google)</option>}
       </select>
@@ -263,7 +269,7 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
   ))}
 </nav>
 <p class="mt-2 text-xs text-slate-500">
-  Map: Esri World Imagery, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar and lightning: NOAA nowCOAST. Snowfall: NOAA WPC.
+  Map: {adsOn ? 'USGS National Map imagery' : 'Esri World Imagery'}, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar and lightning: NOAA nowCOAST. Snowfall: NOAA WPC.
   Roads, cameras, plows, incidents, signs and wind stations: UDOT and Idaho 511. Alerts and forecasts: National Weather Service.
   Wildfire perimeters: NIFC WFIGS. Avalanche danger: avalanche centers via avalanche.org. Ski runs and lifts: © OpenStreetMap contributors (ODbL).{tomtomKey && ' Traffic: TomTom.'}
 </p>

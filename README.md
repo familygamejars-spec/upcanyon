@@ -183,7 +183,7 @@ Each Idaho location has an `idaho` block:
 Idaho cameras are link cards to Idaho 511 (no image terms published; see SOURCES.md). UDOT data
 never shows on an Idaho page and vice versa. Storm mode only reacts to Utah warnings.
 
-## Live walls (`/live/`)
+## Mountain TV (`/live/`)
 
 Every resort with YouTube live cams gets a wall at `/live/<resort-id>/`: all its cams on one screen
 for a spare monitor, TV or phone. Views: **Wall** (every cam at once, sized to fit the screen),
@@ -198,11 +198,34 @@ Clicking any camera on the site (resort live cams, UDOT and Idaho 511 road cams)
 window with zoom (scroll, pinch, double-click, + / −) and a small link to the source
 (`site/src/scripts/cam-lightbox.ts`).
 
-## Incidents page
+## Traffic page (`/incidents/`)
 
 `/incidents/` lists every crash, closure and construction zone UDOT is reporting, newest first, with
 UDOT's statewide alerts on top. Filter by freeway/canyon and by type; location pages link to it with
 `?where=<slug>` when they have more than 6. Official UDOT data only: no user reports.
+
+## Google: Search Console and ads
+
+Everything is built and switched off. To turn it on:
+
+**Search Console (free, do this first).** search.google.com/search-console → Add property →
+*Domain* → `goupcanyon.com`. Google shows a TXT record; add it in Cloudflare → goupcanyon.com →
+DNS → Add record (Type TXT, Name `@`). Click Verify, then Sitemaps → submit `sitemap.xml`.
+(Or use the *URL prefix* + *HTML tag* method: paste only the `content="..."` value into
+`searchConsoleVerification` in `data/google.json` and push.)
+
+**AdSense.** adsense.google.com → sign up with the site `goupcanyon.com`. Then:
+1. Put the publisher ID (`ca-pub-…`) in `data/google.json` → `adsenseClient`. That also fills
+   `/ads.txt`, which AdSense checks.
+2. In AdSense create one *Display ad* unit per space and paste each numeric ID into `adSlots`:
+   `home-after-list`, `location-after-roads`, `location-bottom`, `passes-middle`, `traffic-bottom`.
+3. GitHub → Settings → Secrets and variables → Actions → *Variables* → `PUBLIC_ADS_ENABLED` = `true`.
+
+With ads on: ads are **non-personalized** by default (`nonPersonalizedOnly`), `/privacy` and
+`/disclosure` switch to the ads wording automatically, and the map's satellite layer switches from
+Esri to public-domain USGS imagery (Esri's free terms exclude ad-supported sites; see SOURCES.md).
+Before step 3 you can preview where ads go: set the variable with no `adsenseClient` and dashed
+"Advertisement" boxes show instead.
 
 ## Set up Cloudflare Pages (one time, about 5 minutes)
 

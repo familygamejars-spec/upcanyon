@@ -109,3 +109,15 @@ test('resort cards link to the official trail map (a link, never a copied image)
   await page.goto('/big-cottonwood-canyon/');
   await expect(page.locator('[data-pass-resort="brighton"] [data-trail-map]')).toHaveCount(0);
 });
+
+test('ad spaces use name=, never slot= (Astro would silently drop them)', async () => {
+  const { execSync } = await import('node:child_process');
+  const hits = execSync("grep -rn '<AdSlot slot=' site/src || true", { encoding: 'utf8' }).trim();
+  expect(hits).toBe('');
+});
+
+test('ads.txt exists and says no sellers until an AdSense ID is set', async ({ request }) => {
+  const res = await request.get('/ads.txt');
+  expect(res.status()).toBe(200);
+  expect(await res.text()).toMatch(/does not sell ads yet|google\.com, pub-\d+, DIRECT, f08c47fec0942fa0/);
+});

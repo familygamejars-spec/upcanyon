@@ -1,0 +1,13 @@
+{
+  "_readme": "Hand-edited. Google AdSense and Search Console IDs. These are public, not secrets (they appear in every page's HTML). Ads still need PUBLIC_ADS_ENABLED=true (GitHub repo variable) to show. adsenseClient looks like 'ca-pub-1234567890123456'. adSlots: the numeric ad unit ID AdSense gives for each place on the site (Ads > By ad unit > Display ad); a slot left null shows nothing. searchConsoleVerification: only the content=\"...\" value of Search Console's HTML-tag method (not needed if you verify by DNS in Cloudflare).",
+  "adsenseClient": null,
+  "nonPersonalizedOnly": true,
+  "searchConsoleVerification": null,
+  "adSlots": {
+    "home-after-list": null,
+    "location-after-roads": null,
+    "location-bottom": null,
+    "passes-middle": null,
+    "traffic-bottom": null
+  }
+}

@@ -1,14 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import { adsLive, nonPersonalizedOnly } from '../lib/google';
 ---
 <Base title="Privacy | UpCanyon" description="UpCanyon has no accounts, no cookies and no visitor tracking. What your browser loads from other sites when you use the map, cameras and videos.">
   <article class="prose-sm max-w-3xl space-y-4">
     <h1 class="text-2xl font-bold">Privacy</h1>
-    <p><strong>Short version:</strong> UpCanyon has no accounts, sets no cookies, and runs no analytics or tracking scripts. We don't collect your name, email or location.</p>
+    <p><strong>Short version:</strong> UpCanyon has no accounts, sets no cookies, and runs no analytics or tracking scripts{adsLive ? ' (Google ads, when shown, are the exception: see Ads below)' : ''}. We don't collect your name, email or location.</p>
     <h2 class="text-lg font-bold">What we don't do</h2>
     <ul class="list-disc space-y-1 pl-5">
       <li>No sign-ups or logins.</li>
-      <li>No cookies, and no advertising or analytics trackers.</li>
+      <li>{adsLive ? 'UpCanyon sets no cookies and runs no analytics. Google ads can set their own cookies (see Ads below).' : 'No cookies, and no advertising or analytics trackers.'}</li>
       <li>No location requests. The map shows the whole region; it never asks where you are.</li>
       <li>The traction checker and pass helper run entirely in your browser. Your answers are never sent anywhere.</li>
     </ul>
@@ -22,7 +23,17 @@ import Base from '../layouts/Base.astro';
     <h2 class="text-lg font-bold">Hosting</h2>
     <p>The site is hosted on Cloudflare Pages. Like any host, Cloudflare processes requests to deliver the pages and protect against abuse; see <a class="underline" href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>.</p>
     <h2 class="text-lg font-bold">If this changes</h2>
-    <p>If we add ads or an email alert list, this page will say so first, and an email list will only ever be opt-in.</p>
+    {adsLive ? (
+      <>
+        <h2 class="text-lg font-bold">Ads</h2>
+        <p>UpCanyon shows ads from Google AdSense to pay for itself. The ad boxes load from Google, so Google receives your IP address and browser details{nonPersonalizedOnly ? ', and may set cookies to limit how often you see an ad and to stop ad fraud' : ' and may use cookies to show ads based on your interests'}.</p>
+        {nonPersonalizedOnly && <p>We ask Google for <strong>non-personalized ads only</strong>: ads chosen from the page you're on and your rough location, not from a profile of your browsing.</p>}
+        <p>How Google uses this data: <a class="underline" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>. Opt out of personalized ads anywhere: <a class="underline" href="https://adssettings.google.com/" target="_blank" rel="noopener">Google Ad Settings</a>.</p>
+        <p>UpCanyon itself still sets no cookies and runs no analytics.</p>
+      </>
+    ) : (
+      <p>If we add ads or an email alert list, this page will say so first, and an email list will only ever be opt-in.</p>
+    )}
     <p>Questions: <a class="underline" href="mailto:contact@goupcanyon.com">contact@goupcanyon.com</a></p>
   </article>
 </Base>

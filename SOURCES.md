@@ -158,6 +158,10 @@ one screenshot run.
 ### Esri World Imagery (default satellite) + World Boundaries and Places (labels)
 - `services.arcgisonline.com`, keyless tile service. Esri requires attribution (shown in the map
   credits and under the map).
+- **Checked 2026-12-01 (secondary source, OSM wiki 'Esri'):** free use requires a free ArcGIS developer
+  account and *no* revenue from ads or subscriptions. Esri's own item page and E300 terms couldn't be
+  read automatically. So the site now switches to USGS imagery and drops the Esri labels whenever
+  `PUBLIC_ADS_ENABLED=true` (LiveMap.astro `data-esri`). Earlier note:
 - **Open question before ads go on:** Esri's free-use terms for this service are unclear for
   ad-supported sites. A secondary source (OSM wiki, "Esri" page) lists the free-use conditions as:
   a free ArcGIS account, no ad or subscription revenue, and under 1 million tiles/month. Check

@@ -140,7 +140,7 @@ const severityClass: Record<string, string> = {
 
       <div class="mt-6"><RoadStatus location={l} /></div>
       <AvalancheCard location={l} />
-      <AdSlot slot="location-after-roads" />
+      <AdSlot name="location-after-roads" />
       {tractionRoute && (
         <div class="mt-6" id="traction">
           <TractionChecker route={tractionRoute.id} heading={`Do I need chains or snow tires for ${l.shortName}?`} />
@@ -266,7 +266,7 @@ const severityClass: Record<string, string> = {
   <PassBox resortIds={resortIds} />
   <AffiliateBox slug={l.slug} />
   <Faq items={faq} />
-  <AdSlot slot="location-bottom" />
+  <AdSlot name="location-bottom" />
   <Newsletter />
 
   <div class="mt-8 space-y-1">

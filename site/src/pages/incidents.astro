@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import UpdatedAt from '../components/UpdatedAt.astro';
 import Attribution from '../components/Attribution.astro';
+import AdSlot from '../components/AdSlot.astro';
 import { formatTime, locations, minutesAgo, nearLocation, stateOf, stored } from '../lib/data';
 import type { UdotEvent } from '../lib/data';
 import type { UdotAlert } from '../../../collectors/lib/types.ts';
@@ -133,6 +134,8 @@ const alerts = (alertsStored?.data ?? []).filter((a) => !a.end || Date.parse(a.e
     </ul>
   )}
   <p class="mt-4 hidden rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" data-incident-empty>Nothing matches these filters right now.</p>
+
+  <AdSlot name="traffic-bottom" />
 
   <p class="mt-6 text-sm">
     Conditions change fast. For the latest, check{' '}<a class="underline" href="https://udottraffic.utah.gov/" target="_blank" rel="noopener">UDOT Traffic</a>{' '}or{' '}<a class="underline" href="https://511.idaho.gov/" target="_blank" rel="noopener">Idaho 511</a>, or call 511.

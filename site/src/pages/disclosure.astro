@@ -1,7 +1,8 @@
 ---
+import { adsEnabled } from '../lib/google';
 import Base from '../layouts/Base.astro';
 import { affiliates } from '../lib/data';
-const adsOn = (import.meta.env.PUBLIC_ADS_ENABLED ?? process.env.PUBLIC_ADS_ENABLED) === 'true';
+const adsOn = adsEnabled;
 ---
 <Base title="Disclosure | UpCanyon" description="How UpCanyon makes money: ads and affiliate links, and what is never paid for.">
   <article class="max-w-3xl space-y-4">

@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import LiveMap from '../components/LiveMap.astro';
 import ConditionsList from '../components/ConditionsList.astro';
+import AdSlot from '../components/AdSlot.astro';
 ---
 <Base
   title="UpCanyon: Live Utah and Idaho Canyon, Ski and Road Conditions"
@@ -15,4 +16,5 @@ import ConditionsList from '../components/ConditionsList.astro';
   <div class="mt-6"><LiveMap /></div>
 
   <ConditionsList />
+  <AdSlot name="home-after-list" />
 </Base>

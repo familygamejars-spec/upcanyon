@@ -205,8 +205,10 @@ async function start() {
     ? await Cesium.CesiumTerrainProvider.fromIonAssetId(1)
     : terrariumTerrain(Cesium);
 
+  // Ads on -> no Esri (its free terms exclude ad-supported sites); USGS imagery is the base instead.
+  const esriOk = root.dataset.esri === 'true';
   const viewer = new Cesium.Viewer($('#cesium'), {
-    baseLayer: Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(ESRI_IMAGERY), {}),
+    baseLayer: Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(esriOk ? ESRI_IMAGERY : USGS_IMAGERY), {}),
     terrainProvider,
     animation: false,
     timeline: false,
@@ -248,8 +250,8 @@ async function start() {
   const render = () => scene.requestRender();
 
   // Base layers: satellite (+ place names) or streets.
-  const places = Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(ESRI_PLACES), {});
-  viewer.imageryLayers.add(places);
+  const places = esriOk ? Cesium.ImageryLayer.fromProviderAsync(Cesium.ArcGisMapServerImageryProvider.fromUrl(ESRI_PLACES), {}) : null;
+  if (places) viewer.imageryLayers.add(places);
   const streets = viewer.imageryLayers.addImageryProvider(
     new Cesium.OpenStreetMapImageryProvider({ url: 'https://tile.openstreetmap.org/' }),
   );
@@ -265,7 +267,7 @@ async function start() {
       viewer.imageryLayers.add(usgs, 1);
     }
     if (usgs) usgs.show = base === 'usgs';
-    places.show = base === 'satellite' || base === 'usgs';
+    if (places) places.show = base === 'satellite' || base === 'usgs';
     streets.show = base === 'streets';
     if (base === 'google3d' && ionToken && !google3d) {
       google3d = await Cesium.createGooglePhotorealistic3DTileset();
