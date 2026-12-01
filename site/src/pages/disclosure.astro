@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { affiliates } from '../lib/data';
+const adsOn = (import.meta.env.PUBLIC_ADS_ENABLED ?? process.env.PUBLIC_ADS_ENABLED) === 'true';
+---
+<Base title="Disclosure | UpCanyon" description="How UpCanyon makes money: ads and affiliate links, and what is never paid for.">
+  <article class="max-w-3xl space-y-4">
+    <h1 class="text-2xl font-bold">Disclosure</h1>
+    <p>UpCanyon is free to use. To pay for itself it may show ads and use affiliate links. Here's exactly how.</p>
+    <h2 class="text-lg font-bold">Right now</h2>
+    <ul class="list-disc space-y-1 pl-5">
+      <li>Ads: <strong>{adsOn ? 'on' : 'off'}</strong>.</li>
+      <li>Affiliate links: <strong>{affiliates.length ? `${affiliates.length} in use` : 'none'}</strong>.</li>
+    </ul>
+    <h2 class="text-lg font-bold">Affiliate links</h2>
+    <p>If we link to gear, rentals, lodging or traction devices through an affiliate program, we may earn a commission when you buy, at no extra cost to you. Those links are marked "sponsored" and always sit next to a link to this page.</p>
+    <h2 class="text-lg font-bold">What is never paid for</h2>
+    <ul class="list-disc space-y-1 pl-5">
+      <li>Road status, weather, alerts and the traction checker come straight from UDOT, Idaho 511 and the National Weather Service. Nobody can pay to change them.</li>
+      <li>Links to ski pass websites are plain links. We don't earn anything from them, and passes are listed by what they cover, not by who pays.</li>
+    </ul>
+    <p>Questions: <a class="underline" href="mailto:contact@goupcanyon.com">contact@goupcanyon.com</a></p>
+  </article>
+</Base>

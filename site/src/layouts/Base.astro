@@ -5,8 +5,12 @@ import { locations } from '../lib/data';
 interface Props {
   title: string;
   description: string;
+  /** Schema.org structured data for this page (one object or an @graph). */
+  jsonLd?: Record<string, unknown>;
 }
-const { title, description } = Astro.props;
+const { title, description, jsonLd } = Astro.props;
+// Escape "<" so text from data files can never close the script tag early.
+const ldJson = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : '';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname.replace(/\/$/, '');
 ---
@@ -25,6 +29,7 @@ const path = Astro.url.pathname.replace(/\/$/, '');
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="UpCanyon" />
+    {ldJson && <script type="application/ld+json" set:html={ldJson} />}
   </head>
   <body class="min-h-screen font-sans antialiased">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900">Skip to content</a>
@@ -67,6 +72,12 @@ const path = Astro.url.pathname.replace(/\/$/, '');
           National Weather Service. Conditions change fast in the mountains: check official sources before you drive.
         </p>
         <p>No accounts and no visitor tracking.</p>
+        <nav aria-label="Site" class="flex flex-wrap gap-x-4 gap-y-1">
+          <a class="underline" href="/passes/">Ski passes</a>
+          <a class="underline" href="/sources/">Data sources</a>
+          <a class="underline" href="/privacy/">Privacy</a>
+          <a class="underline" href="/disclosure/">Disclosure</a>
+        </nav>
         <p>&copy; {new Date().getFullYear()} UpCanyon</p>
       </div>
     </footer>

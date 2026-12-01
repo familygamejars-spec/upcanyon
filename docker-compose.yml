@@ -1,0 +1,12 @@
+# docker compose up -d   -> collectors run every 10 minutes, data in ./data on the host.
+# Secrets come from .env (copy .env.example). Never commit .env.
+services:
+  collectors:
+    build: .
+    image: upcanyon-collectors
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - ./data:/data

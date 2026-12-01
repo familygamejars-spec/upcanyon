@@ -1,0 +1,38 @@
+---
+// Public list of data sources, their terms and how often we fetch them (full notes: SOURCES.md).
+import Base from '../layouts/Base.astro';
+const sources: { name: string; url: string; what: string; terms: string; how: string }[] = [
+  { name: 'UDOT Traffic API', url: 'https://www.udottraffic.utah.gov/developers/doc', what: 'Utah road conditions, traction law, cameras, plows, incidents, signs, weather stations', terms: 'Free developer key; camera stills shown, never stored', how: 'Every 10 minutes (cameras and stations hourly), within UDOT\'s 10 calls a minute' },
+  { name: 'Idaho 511', url: 'https://511.idaho.gov/developers/doc', what: 'Idaho road conditions, incidents, cameras', terms: 'Free developer key', how: 'Every 10 minutes (cameras hourly)' },
+  { name: 'National Weather Service', url: 'https://www.weather.gov/documentation/services-web-api', what: 'Forecasts, current conditions, snow totals, warnings and advisories', terms: 'US government, public domain', how: 'Every 30 minutes' },
+  { name: 'NOAA nowCOAST', url: 'https://nowcoast.noaa.gov/', what: 'Radar loop and lightning on the map', terms: 'US government, public domain', how: 'Loaded by your browser when the layer is on' },
+  { name: 'NOAA Weather Prediction Center', url: 'https://www.wpc.ncep.noaa.gov/', what: 'Snowfall forecast shading on the map', terms: 'US government, public domain', how: 'Loaded by your browser when the layer is on' },
+  { name: 'NIFC WFIGS', url: 'https://data-nifc.opendata.arcgis.com/', what: 'Current wildfire perimeters', terms: 'US interagency government data', how: 'Every 30 minutes' },
+  { name: 'Esri World Imagery, USGS, OpenStreetMap', url: 'https://www.openstreetmap.org/copyright', what: 'Base maps', terms: 'Credited on the map', how: 'Loaded by your browser' },
+  { name: 'Mapzen Terrain Tiles on AWS', url: 'https://registry.opendata.aws/terrain-tiles/', what: '3D terrain', terms: 'Open data, credited', how: 'Loaded by your browser' },
+  { name: 'Ski pass and resort websites', url: '/passes/', what: 'Which passes work where, resort links', terms: 'Checked by hand each season; plain links', how: 'Hand-edited' },
+  { name: 'Resort YouTube live cams', url: '/live/', what: 'Live lift and snow cams', terms: 'YouTube embeds the owners allow', how: 'Loaded only when you press play' },
+];
+---
+<Base title="Data Sources | UpCanyon" description="Where every number on UpCanyon comes from: UDOT, Idaho 511, the National Weather Service, NOAA and more, with terms and update times.">
+  <h1 class="text-2xl font-bold">Data sources</h1>
+  <p class="mt-2 max-w-3xl">Everything on UpCanyon comes from official public sources, collected automatically. If a source is down we keep its last good data and show a "may be stale" badge instead of an empty page.</p>
+  <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+    <table class="min-w-full text-sm">
+      <thead class="bg-slate-100 text-left dark:bg-slate-800">
+        <tr><th scope="col" class="px-3 py-2">Source</th><th scope="col" class="px-3 py-2">What we use</th><th scope="col" class="px-3 py-2">Terms</th><th scope="col" class="px-3 py-2">How often</th></tr>
+      </thead>
+      <tbody>
+        {sources.map((s) => (
+          <tr class="border-t border-slate-200 align-top dark:border-slate-800">
+            <th scope="row" class="px-3 py-2 text-left font-semibold"><a class="underline" href={s.url} rel="noopener">{s.name}</a></th>
+            <td class="px-3 py-2">{s.what}</td>
+            <td class="px-3 py-2">{s.terms}</td>
+            <td class="px-3 py-2">{s.how}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-4 text-sm text-slate-600 dark:text-slate-400">UpCanyon isn't affiliated with any of these organizations. Full technical notes, rate limits and open questions are in <a class="underline" href="https://github.com/familygamejars-spec/upcanyon/blob/main/SOURCES.md" rel="noopener">SOURCES.md</a>.</p>
+</Base>

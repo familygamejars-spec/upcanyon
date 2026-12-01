@@ -6,7 +6,13 @@ import RoadStatus from '../components/RoadStatus.astro';
 import Cams from '../components/Cams.astro';
 import Videos from '../components/Videos.astro';
 import TractionChecker from '../components/TractionChecker.astro';
-import { STATE_NAME, formatTime, getWeather, levelInfo, locationRoads, locations, stateOf, summaryLine, tractionRules, typeLabel } from '../lib/data';
+import PassBox from '../components/PassBox.astro';
+import AdSlot from '../components/AdSlot.astro';
+import AffiliateBox from '../components/AffiliateBox.astro';
+import Faq from '../components/Faq.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { locationFaq } from '../lib/faq';
+import { STATE_NAME, formatTime, resortInfo, getWeather, levelInfo, locationRoads, locations, stateOf, summaryLine, tractionRules, typeLabel } from '../lib/data';
 import type { Location } from '../lib/data';
 
 export function getStaticPaths() {
@@ -35,13 +41,28 @@ const description = `${l.name}, ${STATE_NAME[stateOf(l)]} conditions now: ${road
 const measured = roads.passes[0] ?? null;
 const obs = d?.observation ?? null;
 const now = d?.nowForecast ?? null;
+// Ski resorts reached through this location (data/resorts.json), for the pass box.
+const resortIds = resortInfo.filter((r) => r.location === l.slug).map((r) => r.id);
+const faq = locationFaq(l);
+const pageUrl = new URL(`/${l.slug}/`, Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', '@id': pageUrl, url: pageUrl, name: title, description, inLanguage: 'en-US', about: { '@id': `${pageUrl}#place` },
+      isPartOf: { '@type': 'WebSite', name: 'UpCanyon', url: new URL('/', Astro.site).href } },
+    { '@type': 'Place', '@id': `${pageUrl}#place`, name: l.name,
+      geo: { '@type': 'GeoCoordinates', latitude: l.lat, longitude: l.lon },
+      address: { '@type': 'PostalAddress', addressRegion: stateOf(l), addressCountry: 'US' } },
+    ...(faq.length ? [{ '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+  ],
+};
 const severityClass: Record<string, string> = {
   Extreme: 'border-red-600 bg-red-50 dark:bg-red-950/50',
   Severe: 'border-red-500 bg-red-50 dark:bg-red-950/50',
   Moderate: 'border-amber-500 bg-amber-50 dark:bg-amber-950/40',
 };
 ---
-<Base title={title} description={description}>
+<Base title={title} description={description} jsonLd={jsonLd}>
   <p class="text-xs uppercase tracking-wide text-slate-500">
     {STATE_NAME[stateOf(l)]} · {typeLabel[l.type]}{l.routes.length > 0 && ` · ${l.routes.join(', ')}`}
   </p>
@@ -84,6 +105,7 @@ const severityClass: Record<string, string> = {
       </section>
 
       <div class="mt-6"><RoadStatus location={l} /></div>
+      <AdSlot slot="location-after-roads" />
       {tractionRoute && (
         <div class="mt-6" id="traction">
           <TractionChecker route={tractionRoute.id} heading={`Do I need chains or snow tires for ${l.shortName}?`} />
@@ -173,6 +195,12 @@ const severityClass: Record<string, string> = {
       </section>
     </>
   )}
+
+  <PassBox resortIds={resortIds} />
+  <AffiliateBox slug={l.slug} />
+  <Faq items={faq} />
+  <AdSlot slot="location-bottom" />
+  <Newsletter />
 
   <div class="mt-8 space-y-1">
     <Attribution source="nws" href={d?.forecastPageUrl} />

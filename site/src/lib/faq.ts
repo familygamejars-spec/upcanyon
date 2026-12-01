@@ -1,0 +1,62 @@
+// FAQ for a location page: hand-written entries from data/locations.json (`faq`) first, then
+// answers built from live data at build time (refreshed on every data deploy). The same list feeds
+// the visible FAQ section and the FAQPage JSON-LD, so they can never disagree.
+import {
+  formatTime, getWeather, levelInfo, locationRoads, stateOf, tractionRouteStatus, tractionRules,
+} from './data';
+import type { Location } from './data';
+
+export interface Faq { q: string; a: string }
+
+export function locationFaq(l: Location): Faq[] {
+  const out: Faq[] = [];
+  for (const f of l.faq ?? []) if (f.q && f.a) out.push({ q: f.q, a: f.a });
+  const roads = locationRoads(l);
+  const w = getWeather(l.slug);
+  const updated = roads.roadsStored?.updatedAt;
+  const asOf = updated ? ` (as of ${formatTime(updated)})` : '';
+  const roadSource = stateOf(l) === 'ID' ? 'Idaho 511' : 'UDOT';
+
+  // Chains / 4WD: only where a traction-law route is defined (Utah canyons).
+  const route = tractionRules.routes.find((r) => r.location === l.slug);
+  if (route) {
+    const t = tractionRouteStatus(route.id);
+    const now =
+      t.status === 'in-effect' ? `Yes, right now UDOT reports traction law restrictions on ${route.name}${asOf}.`
+      : t.status === 'closed' ? `The road is closed right now${asOf}, so no one can drive up.`
+      : t.status === 'not-in-effect' ? `Not right now: UDOT isn't reporting traction law restrictions on ${route.name}${asOf}.`
+      : `UDOT hasn't reported a status for ${route.name} in the latest update.`;
+    out.push({
+      q: `Do I need chains or 4WD for ${l.name} today?`,
+      a: `${now} When the traction law is on, AWD and 4WD vehicles need M+S or snowflake (3PMSF) tires, and 2WD vehicles need snowflake tires or chains. Our chain checker on this page tells you whether your car meets it. Requirements can change during storms, so check UDOT before you go.`,
+    });
+  }
+
+  out.push({
+    q: `Is ${l.name} open right now?`,
+    a: roads.roads.length
+      ? `${levelInfo[roads.level].label}${asOf}, based on ${roadSource} road reports for ${roads.roads.length === 1 ? 'the road' : `${roads.roads.length} road segments`} in this area. The status updates about every 10 minutes.`
+      : `${roadSource} isn't reporting road conditions for this area at the moment. Check the cameras and forecast on this page.`,
+  });
+
+  const snow = w?.data.snow;
+  if (snow) {
+    out.push({
+      q: `How much snow is forecast for ${l.name}?`,
+      a: `The National Weather Service forecasts ${snow.next24In}" in the next 24 hours, ${snow.next48In}" in 48 hours and ${snow.next72In}" in 72 hours for this spot. The forecast refreshes about every 30 minutes.`,
+    });
+  }
+
+  if (l.resorts.length) {
+    out.push({
+      q: `Which ski resorts are reached through ${l.name}?`,
+      a: `${l.resorts.join(', ')}. See "Which passes work here?" on this page for the season passes each one takes.`,
+    });
+  }
+
+  out.push({
+    q: 'Where does this information come from?',
+    a: `Road conditions, cameras and incidents come from ${roadSource}; weather, alerts and snow forecasts from the National Weather Service. UpCanyon collects them automatically and isn't affiliated with either. Always check official sources before you drive.`,
+  });
+  return out;
+}

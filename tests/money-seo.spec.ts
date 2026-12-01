@@ -1,0 +1,86 @@
+// Build step 8: FAQ + JSON-LD, passes, money hooks (off by default) and the legal pages.
+import { expect, test } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+import { stubMapTiles } from './stub-tiles.ts';
+import { locations } from './helpers.ts';
+
+test.beforeEach(({ page }) => stubMapTiles(page));
+const passes = JSON.parse(readFileSync('data/passes.json', 'utf8'));
+
+async function jsonLd(page: import('@playwright/test').Page) {
+  const raw = await page.locator('script[type="application/ld+json"]').textContent();
+  return JSON.parse(raw!) as { '@graph': any[] };
+}
+
+for (const loc of locations) {
+  test(`FAQ and JSON-LD agree: ${loc.slug}`, async ({ page }) => {
+    await page.goto(`/${loc.slug}/`);
+    const graph = (await jsonLd(page))['@graph'];
+    expect(graph.map((g) => g['@type'])).toEqual(expect.arrayContaining(['WebPage', 'Place', 'FAQPage']));
+    const place = graph.find((g) => g['@type'] === 'Place');
+    expect(typeof place.geo.latitude).toBe('number');
+    const faq = graph.find((g) => g['@type'] === 'FAQPage');
+    const shown = await page.locator('[data-faq] summary').allTextContents();
+    expect(shown.length).toBeGreaterThanOrEqual(2);
+    expect(faq.mainEntity.map((q: any) => q.name)).toEqual(shown.map((s) => s.trim()));
+  });
+}
+
+test('pass box on a resort area: official links only, with disclaimer', async ({ page }) => {
+  await page.goto('/little-cottonwood-canyon/');
+  const box = page.locator('[data-pass-box]');
+  await expect(box).toContainText('Check the official site before buying');
+  await expect(box.locator('[data-pass-resort="alta"]')).toContainText('Mountain Collective');
+  await expect(box.locator('[data-pass-resort="snowbird"]')).toContainText('Ikon');
+  for (const a of await box.locator('[data-pass-link]').all()) {
+    expect(await a.getAttribute('rel')).not.toContain('sponsored');
+  }
+});
+
+test('no pass box on a freeway page', async ({ page }) => {
+  const freeway = locations.find((l) => l.type === 'freeway')!;
+  await page.goto(`/${freeway.slug}/`);
+  await expect(page.locator('[data-pass-box]')).toHaveCount(0);
+});
+
+test('passes page: table and helper', async ({ page }) => {
+  await page.goto('/passes/');
+  await expect(page.locator('h1')).toContainText('Ski passes');
+  await expect(page.locator('[data-pass-table] thead th')).toHaveCount(passes.passes.length + 1);
+  await page.getByLabel('Alta').check();
+  await page.getByLabel('Snowbasin').check();
+  const out = page.locator('#helper-out');
+  await expect(out.locator('[data-helper-result="mountain-collective"]')).toContainText('covers 2 of 2');
+  // Kids' pass hidden unless the kid box is ticked.
+  await expect(out.locator('[data-helper-result="ski-utah-passport"]')).toHaveCount(0);
+  await page.getByLabel('A kid in 4th, 5th or 6th grade').check();
+  await expect(out.locator('[data-helper-result="ski-utah-passport"]')).toBeVisible();
+});
+
+test('money hooks are off by default', async ({ page }) => {
+  await page.goto('/little-cottonwood-canyon/');
+  await expect(page.locator('[data-ad-slot]')).toHaveCount(0);
+  await expect(page.locator('[data-affiliate-box]')).toHaveCount(0);
+  await expect(page.locator('[data-newsletter]')).toBeVisible();
+  await expect(page.locator('[data-newsletter] form, [data-newsletter] input')).toHaveCount(0);
+});
+
+for (const path of ['/privacy/', '/disclosure/', '/sources/', '/passes/']) {
+  test(`footer links to ${path}`, async ({ page }) => {
+    // Follow the href rather than clicking: clicks far down a long page hang the local phone emulator.
+    await page.goto('/traction-checker/');
+    const href = await page.locator(`footer a[href="${path}"]`).getAttribute('href');
+    expect((await page.goto(href!))?.status()).toBe(200);
+    await expect(page.locator('h1')).toHaveCount(1);
+  });
+}
+
+test('home page footer has the legal links', async ({ page }) => {
+  await page.goto('/');
+  for (const p of ['/privacy/', '/disclosure/', '/sources/', '/passes/']) await expect(page.locator(`footer a[href="${p}"]`)).toHaveCount(1);
+});
+
+test('sitemap lists the new pages', async ({ request }) => {
+  const xml = await (await request.get('/sitemap.xml')).text();
+  for (const p of ['/passes/', '/privacy/', '/disclosure/', '/sources/']) expect(xml).toContain(`${p}</loc>`);
+});

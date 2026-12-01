@@ -1,0 +1,13 @@
+---
+// Ad placeholder. Renders NOTHING until PUBLIC_ADS_ENABLED=true at build (see README, "Money").
+// When ads go on, put the ad network's tag inside this component, and check SOURCES.md first
+// (Esri imagery terms may not allow an ad-supported site; switch the default to USGS).
+interface Props { slot: string }
+const { slot } = Astro.props;
+const enabled = (import.meta.env.PUBLIC_ADS_ENABLED ?? process.env.PUBLIC_ADS_ENABLED) === 'true';
+---
+{enabled && (
+  <aside class="my-8 flex min-h-[100px] items-center justify-center rounded-xl border border-dashed border-slate-300 text-xs text-slate-400 dark:border-slate-700" data-ad-slot={slot} aria-label="Advertisement">
+    Advertisement
+  </aside>
+)}

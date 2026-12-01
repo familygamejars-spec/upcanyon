@@ -1,0 +1,200 @@
+{
+  "_readme": "Hand-edited. Ski passes and which of our resorts (data/resorts.json ids) they cover. Checked against each pass's official site on lastVerified. A resort entry with \"verified\": false means the pass's site listed it but the access detail (days) came from a page summary, not text we read word for word: the site shows 'Check the official site'. Re-check every fall when passes go on sale. Official pass links are plain links: never affiliate links here (those go in data/affiliates.json).",
+  "lastVerified": "2026-11-30",
+  "notFound": [
+    "\"Power Pass\": no pass by this name on skiutah.com, powdermountain.com or snowbasin.com (checked 2026-11-30). Owner to confirm what it refers to before adding it.",
+    "Epic Local Pass: epicpass.com sent us to a waiting-room queue on 2026-11-30, so its coverage couldn't be read. Added without resort details."
+  ],
+  "passes": [
+    {
+      "id": "ikon",
+      "name": "Ikon Pass",
+      "group": "National multi-resort",
+      "season": "2026/27",
+      "price": "From $1,529 adult",
+      "summary": "Every Ikon destination, no blackout dates.",
+      "restrictions": "Lift reservations are required at Deer Valley for 2026/27.",
+      "buyUrl": "https://www.ikonpass.com/en/shop-passes",
+      "sources": ["https://www.ikonpass.com/en/shop-passes", "https://www.ikonpass.com/en/destinations"],
+      "resorts": {
+        "alta": { "access": "7 days", "verified": false },
+        "snowbird": { "access": "7 days", "verified": false },
+        "brighton": { "access": "7 days", "verified": false },
+        "solitude": { "access": "Unlimited", "verified": false },
+        "deer-valley": { "access": "7 days, reservations required", "verified": false },
+        "snowbasin": { "access": "7 days", "verified": false },
+        "sun-valley": { "access": "7 days", "verified": false },
+        "schweitzer": { "access": "Unlimited", "verified": false }
+      }
+    },
+    {
+      "id": "ikon-base",
+      "name": "Ikon Base Pass",
+      "group": "National multi-resort",
+      "season": "2026/27",
+      "price": null,
+      "summary": "Most Ikon destinations, with limited blackout dates.",
+      "restrictions": "Blackout dates: Dec 26–30, 2026; Jan 16–17, 2027; Feb 13–14, 2027. Deer Valley needs lift reservations. No access to Alta, Snowbasin or Sun Valley.",
+      "buyUrl": "https://www.ikonpass.com/en/shop-passes/ikon-base-pass",
+      "sources": ["https://www.ikonpass.com/en/shop-passes/ikon-base-pass", "https://www.ikonpass.com/en/shop-passes"],
+      "resorts": {
+        "solitude": { "access": "Unlimited", "verified": true },
+        "deer-valley": { "access": "3 days, reservations required", "verified": true },
+        "snowbird": { "access": "5 days", "verified": false },
+        "brighton": { "access": "5 days", "verified": false },
+        "schweitzer": { "access": "5 days", "verified": false }
+      }
+    },
+    {
+      "id": "epic",
+      "name": "Epic Pass",
+      "group": "National multi-resort",
+      "season": null,
+      "price": null,
+      "summary": "Vail Resorts' pass. Park City Mountain is the Utah resort on it.",
+      "restrictions": "Epicpass.com was behind a waiting-room queue when we checked, so access details aren't confirmed here. Not accepted at Powder Mountain.",
+      "buyUrl": "https://www.epicpass.com/passes/epic-pass.aspx",
+      "sources": ["https://www.epicpass.com/"],
+      "resorts": {
+        "park-city-mountain": { "access": "Listed on epicpass.com", "verified": false }
+      }
+    },
+    {
+      "id": "epic-local",
+      "name": "Epic Local Pass",
+      "group": "National multi-resort",
+      "season": null,
+      "price": null,
+      "summary": "Lower-priced Epic pass with holiday restrictions.",
+      "restrictions": "Couldn't read epicpass.com when we checked (waiting-room queue). Check Park City coverage and blackout dates there.",
+      "buyUrl": "https://www.epicpass.com/passes/epic-local-pass.aspx",
+      "sources": [],
+      "resorts": {}
+    },
+    {
+      "id": "mountain-collective",
+      "name": "Mountain Collective",
+      "group": "National multi-resort",
+      "season": "2026/27",
+      "price": null,
+      "summary": "2 days at each resort, 50% off more days, no blackout days.",
+      "restrictions": "Some resorts require advance reservations.",
+      "buyUrl": "https://mountaincollective.com/",
+      "sources": ["https://mountaincollective.com/"],
+      "resorts": {
+        "alta": { "access": "2 days", "verified": true },
+        "snowbird": { "access": "2 days", "verified": true },
+        "snowbasin": { "access": "2 days", "verified": true },
+        "sun-valley": { "access": "2 days", "verified": true },
+        "grand-targhee": { "access": "2 days", "verified": true }
+      }
+    },
+    {
+      "id": "indy",
+      "name": "Indy Pass (Base and Indy+)",
+      "group": "National multi-resort",
+      "season": null,
+      "price": null,
+      "summary": "Two all-day or night lift tickets at each partner resort. Indy+ has no blackout dates.",
+      "restrictions": "Indy Base has blackout dates; Indy+ has none. Not accepted at Powder Mountain since 2023/24. In Utah also covers Beaver Mountain, Cherry Peak and Eagle Point (not on our map yet).",
+      "buyUrl": "https://www.indyskipass.com/our-resorts",
+      "sources": ["https://www.indyskipass.com/our-resorts"],
+      "resorts": {
+        "brundage": { "access": "2 days", "verified": true },
+        "kelly-canyon": { "access": "2 days", "verified": true },
+        "magic-mountain": { "access": "2 days", "verified": true }
+      }
+    },
+    {
+      "id": "ski-utah-gold",
+      "name": "Ski Utah Gold Pass",
+      "group": "Utah",
+      "season": "2026/27",
+      "price": "$12,500",
+      "summary": "Unlimited days at every participating Utah resort, no blackouts, transferable. Very limited numbers.",
+      "restrictions": "No holiday or peak-day blackouts.",
+      "buyUrl": "https://www.skiutah.com/passes/gold-and-silver-passes",
+      "sources": ["https://www.skiutah.com/passes/gold-and-silver-passes"],
+      "resorts": {
+        "alta": { "access": "Unlimited", "verified": true },
+        "snowbird": { "access": "Unlimited", "verified": true },
+        "brighton": { "access": "Unlimited", "verified": true },
+        "solitude": { "access": "Unlimited", "verified": true },
+        "park-city-mountain": { "access": "Unlimited", "verified": true },
+        "deer-valley": { "access": "Unlimited", "verified": true },
+        "sundance": { "access": "Unlimited", "verified": true },
+        "snowbasin": { "access": "Unlimited", "verified": true },
+        "powder-mountain": { "access": "Unlimited", "verified": true },
+        "nordic-valley": { "access": "Unlimited", "verified": true }
+      }
+    },
+    {
+      "id": "ski-utah-yeti",
+      "name": "Ski Utah Yeti Pass",
+      "group": "Utah",
+      "season": "2026/27",
+      "price": "$899",
+      "summary": "One lift ticket at each participating Utah resort, no blackout dates. Limited quantities.",
+      "restrictions": "No blackout dates.",
+      "buyUrl": "https://www.skiutah.com/yeti-pass",
+      "sources": ["https://www.skiutah.com/yeti-pass"],
+      "resorts": {
+        "alta": { "access": "1 day", "verified": true },
+        "snowbird": { "access": "1 day", "verified": true },
+        "brighton": { "access": "1 day", "verified": true },
+        "solitude": { "access": "1 day", "verified": true },
+        "park-city-mountain": { "access": "1 day", "verified": true },
+        "deer-valley": { "access": "1 day", "verified": true },
+        "sundance": { "access": "1 day", "verified": true },
+        "snowbasin": { "access": "1 day", "verified": true },
+        "powder-mountain": { "access": "1 day", "verified": true },
+        "nordic-valley": { "access": "1 day", "verified": true }
+      }
+    },
+    {
+      "id": "ski-utah-passport",
+      "name": "Ski Utah Passport (4th, 5th and 6th graders)",
+      "group": "Utah",
+      "season": "2026/27",
+      "price": "$99 from Dec 1, 2026 ($79 before)",
+      "summary": "For kids in 4th, 5th or 6th grade: 3 days at each participating Utah resort.",
+      "restrictions": "Blackout dates and usage rules are in Ski Utah's Passport FAQ.",
+      "buyUrl": "https://www.skiutah.com/passes/passports",
+      "sources": ["https://www.skiutah.com/passes/passports"],
+      "kids": true,
+      "resorts": {
+        "alta": { "access": "3 days", "verified": true },
+        "snowbird": { "access": "3 days", "verified": true },
+        "brighton": { "access": "3 days", "verified": true },
+        "solitude": { "access": "3 days", "verified": true },
+        "park-city-mountain": { "access": "3 days", "verified": true },
+        "deer-valley": { "access": "3 days", "verified": true },
+        "sundance": { "access": "3 days", "verified": true },
+        "snowbasin": { "access": "3 days", "verified": true },
+        "powder-mountain": { "access": "3 days", "verified": true },
+        "nordic-valley": { "access": "3 days", "verified": true }
+      }
+    },
+    {
+      "id": "salt-lake-super-pass",
+      "name": "Salt Lake Ski Super Pass",
+      "group": "Utah",
+      "season": "2026/27",
+      "price": null,
+      "summary": "Build a 3 to 10 day ticket for the four Cottonwood resorts, one resort per day, used within 14 days.",
+      "restrictions": "No blackout dates and no reservations. Non-refundable. Alta and Snowbird may cost extra. Using two resorts on the same day uses a day at each.",
+      "buyUrl": "https://www.visitsaltlake.com/blog/stories/post/salt-lake-ski-super-pass-guide/",
+      "sources": ["https://www.visitsaltlake.com/blog/stories/post/salt-lake-ski-super-pass-guide/"],
+      "resorts": {
+        "alta": { "access": "1 resort per day", "verified": true },
+        "snowbird": { "access": "1 resort per day", "verified": true },
+        "brighton": { "access": "1 resort per day", "verified": true },
+        "solitude": { "access": "1 resort per day", "verified": true }
+      }
+    }
+  ],
+  "resortNotes": {
+    "powder-mountain": "Epic and Ikon passes are not accepted at Powder Mountain, and the Indy Pass hasn't been since 2023/24. It sells its own Unlimited, Midweek and Flex passes.",
+    "snowbasin": "Snowbasin's own Premier Platinum pass includes your choice of an Ikon Pass or Ikon Base Pass, and Premier passes include five days at Sun Valley."
+  }
+}

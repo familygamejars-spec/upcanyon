@@ -261,6 +261,19 @@ The site lives at **https://goupcanyon.com** (registered on Cloudflare, same acc
 
 ## Move to a new server
 
-Docker and `docker-compose.yml` come in build step 8. The collectors already only need
-Node and the variables in `.env`, and write to `/data` (override with `DATA_DIR`), so they
-run the same from GitHub Actions, a laptop or a container.
+The collectors need only Node and the variables in `.env`, and write to `/data` (override with
+`DATA_DIR`), so they run the same from GitHub Actions, a laptop or a container. The site stays on
+Cloudflare Pages either way.
+
+To run the collectors on your own machine (any x86_64 or arm64 box with Docker, e.g. a Raspberry Pi):
+
+1. `git clone` the repo and `cd` into it.
+2. `cp .env.example .env` and fill in `CONTACT_EMAIL`, `UDOT_API_KEY`, `IDAHO_511_API_KEY`.
+3. `docker compose up -d`. Collectors run every 10 minutes and write into `./data`.
+4. `docker compose logs -f` to watch a run.
+5. Turn off the schedule in `.github/workflows/collect.yml` so the two don't both call UDOT
+   (their rate limit is shared per key).
+6. To publish, either commit and push `data/` from that machine (the deploy workflow rebuilds the
+   site), or add `CLOUDFLARE_API_TOKEN`/`CLOUDFLARE_ACCOUNT_ID` to `.env` and run `npm ci && npm run build && npm run deploy` on a timer.
+
+The `docker` workflow builds the image for both CPU types on every collector change, so this keeps working.

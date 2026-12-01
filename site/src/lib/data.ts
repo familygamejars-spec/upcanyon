@@ -24,6 +24,8 @@ import webcamsFile from '../../../data/webcams.json';
 import tractionFile from '../../../data/traction-rules.json';
 import resortsFile from '../../../data/resorts.json';
 import cameraPermissionsFile from '../../../data/camera-permissions.json';
+import passesFile from '../../../data/passes.json';
+import affiliatesFile from '../../../data/affiliates.json';
 import type { Rules as TractionRules } from './traction';
 import { decodePolyline } from './polyline';
 
@@ -574,3 +576,35 @@ export function liveWalls(): LiveWall[] {
     })
     .filter((w) => w.cams.length > 0);
 }
+
+// ---------- passes & tickets (data/passes.json, hand-edited) ----------
+
+export interface PassAccess { access: string; verified: boolean }
+export interface SkiPass {
+  id: string;
+  name: string;
+  group: string;
+  season: string | null;
+  price: string | null;
+  summary: string;
+  restrictions: string;
+  buyUrl: string;
+  sources: string[];
+  kids?: boolean;
+  resorts: Record<string, PassAccess>;
+}
+export const passData = passesFile as unknown as { lastVerified: string; notFound: string[]; passes: SkiPass[]; resortNotes: Record<string, string> };
+
+export interface ResortInfo { id: string; name: string; state: 'UT' | 'ID' | 'WY'; location: string | null; website: string }
+export const resortInfo = (resortsFile as unknown as { resorts: ResortInfo[] }).resorts;
+
+/** Passes that work at one resort (data/resorts.json id), in the order of passes.json. */
+export function passesForResort(id: string) {
+  return passData.passes.filter((p) => p.resorts[id]).map((p) => ({ pass: p, access: p.resorts[id] }));
+}
+
+// ---------- affiliate links (data/affiliates.json, hand-edited; empty until the owner joins a program) ----------
+
+export interface Affiliate { id: string; title: string; text: string; url: string; program: string; category: string; locations: string[] }
+export const affiliates = (affiliatesFile as unknown as { items: Affiliate[] }).items;
+export const affiliatesFor = (slug?: string) => affiliates.filter((a) => !a.locations.length || (slug && a.locations.includes(slug)));

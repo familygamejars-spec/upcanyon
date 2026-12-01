@@ -1,0 +1,170 @@
+---
+// Ski passes vs resorts (data/passes.json + data/resorts.json), plus a small "which pass fits me"
+// helper that runs in the browser. Official links are plain links, never affiliate links.
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { formatTime, passData, resortInfo } from '../lib/data';
+
+const verified = formatTime(`${passData.lastVerified}T12:00:00-07:00`, { hour: undefined, minute: undefined, timeZoneName: undefined });
+const groups: { state: string; label: string }[] = [
+  { state: 'UT', label: 'Utah' },
+  { state: 'ID', label: 'Idaho' },
+  { state: 'WY', label: 'Wyoming' },
+];
+const passes = passData.passes;
+const title = 'Utah and Idaho Ski Passes Compared: Ikon, Epic, Indy, Yeti | UpCanyon';
+const description = `Which ski passes work at Alta, Snowbird, Park City, Snowbasin, Sun Valley and ${resortInfo.length - 5} more Utah and Idaho resorts. Checked against each pass's official site, ${verified}.`;
+const helperData = JSON.stringify({
+  passes: passes.map((p) => ({ id: p.id, name: p.name, kids: !!p.kids, buyUrl: p.buyUrl, resorts: p.resorts })),
+  resorts: resortInfo.map((r) => ({ id: r.id, name: r.name })),
+}).replace(/</g, '\\u003c');
+---
+<Base title={title} description={description}>
+  <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">Ski passes for Utah and Idaho</h1>
+  <p class="mt-2 max-w-3xl">Which season passes work at each resort we cover, and how many days they give you. Pick your resorts below to see which passes cover them.</p>
+  <p class="mt-2 max-w-3xl rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">
+    Prices and coverage change every season. Check the official site before buying. Last verified {verified}.
+    "Check the official site" next to a day count means the pass's site lists the resort but we couldn't confirm the number of days word for word.
+  </p>
+
+  <section class="mt-8" aria-labelledby="helper-h" id="pass-helper">
+    <h2 id="helper-h" class="text-xl font-bold">Which pass fits me?</h2>
+    <form class="mt-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" onsubmit="return false">
+      <fieldset>
+        <legend class="font-semibold">Where do you want to ski?</legend>
+        {groups.map((g) => (
+          <div class="mt-2">
+            <p class="text-xs uppercase tracking-wide text-slate-500">{g.label}</p>
+            <div class="mt-1 flex flex-wrap gap-2">
+              {resortInfo.filter((r) => r.state === g.state).map((r) => (
+                <label class="flex items-center gap-1.5 rounded-full border border-slate-300 px-3 py-1 text-sm dark:border-slate-700">
+                  <input type="checkbox" name="resort" value={r.id} class="accent-brand-600" /> {r.name}
+                </label>
+              ))}
+            </div>
+          </div>
+        ))}
+      </fieldset>
+      <div class="mt-4 flex flex-wrap items-center gap-4">
+        <label class="text-sm font-semibold">Days per season
+          <input type="number" name="days" min="1" max="150" value="10" class="ml-2 w-20 rounded-md border border-slate-300 px-2 py-1 font-normal dark:border-slate-700 dark:bg-slate-800" />
+        </label>
+        <label class="flex items-center gap-2 text-sm font-semibold">
+          <input type="checkbox" name="kid" class="accent-brand-600" /> A kid in 4th, 5th or 6th grade
+        </label>
+      </div>
+    </form>
+    <div id="helper-out" class="mt-3 space-y-2" aria-live="polite">
+      <p class="text-sm text-slate-600 dark:text-slate-400">Pick at least one resort.</p>
+    </div>
+  </section>
+
+  <AdSlot slot="passes-middle" />
+
+  <section class="mt-10" aria-labelledby="table-h">
+    <h2 id="table-h" class="text-xl font-bold">Every pass, every resort</h2>
+    <div class="mt-3 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+      <table class="min-w-full text-sm" data-pass-table>
+        <thead class="bg-slate-100 dark:bg-slate-800">
+          <tr>
+            <th scope="col" class="sticky left-0 bg-slate-100 px-3 py-2 text-left dark:bg-slate-800">Resort</th>
+            {passes.map((p) => <th scope="col" class="px-3 py-2 text-left align-bottom"><a href={`#pass-${p.id}`} class="underline">{p.name}</a></th>)}
+          </tr>
+        </thead>
+        {groups.map((g) => (
+          <tbody>
+            <tr><th colspan={passes.length + 1} scope="colgroup" class="bg-slate-50 px-3 py-1.5 text-left text-xs uppercase tracking-wide text-slate-500 dark:bg-slate-900">{g.label}</th></tr>
+            {resortInfo.filter((r) => r.state === g.state).map((r) => (
+              <tr class="border-t border-slate-200 dark:border-slate-800">
+                <th scope="row" class="sticky left-0 bg-white px-3 py-2 text-left font-medium dark:bg-slate-950">{r.name}</th>
+                {passes.map((p) => {
+                  const a = p.resorts[r.id];
+                  return (
+                    <td class="px-3 py-2 align-top">
+                      {a ? <span>{a.access}{!a.verified && <span class="block text-xs text-amber-700 dark:text-amber-300">check official site</span>}</span> : <span class="text-slate-400" aria-label="Not included">—</span>}
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        ))}
+      </table>
+    </div>
+  </section>
+
+  <section class="mt-10" aria-labelledby="details-h">
+    <h2 id="details-h" class="text-xl font-bold">Pass details</h2>
+    <div class="mt-3 grid gap-4 sm:grid-cols-2">
+      {passes.map((p) => (
+        <article id={`pass-${p.id}`} class="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+          <p class="text-xs uppercase tracking-wide text-slate-500">{p.group}{p.season && ` · ${p.season}`}</p>
+          <h3 class="text-lg font-bold">{p.name}</h3>
+          {p.price && <p class="text-sm font-semibold">{p.price}</p>}
+          <p class="mt-1 text-sm">{p.summary}</p>
+          <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">{p.restrictions}</p>
+          <a href={p.buyUrl} target="_blank" rel="noopener" data-pass-link
+             class="mt-3 inline-block rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Official site ↗</a>
+        </article>
+      ))}
+    </div>
+    {passData.notFound.length > 0 && (
+      <div class="mt-4 text-sm text-slate-600 dark:text-slate-400">
+        <p class="font-semibold">Not listed yet</p>
+        <ul class="mt-1 list-disc pl-5">{passData.notFound.map((n) => <li>{n}</li>)}</ul>
+      </div>
+    )}
+    <p class="mt-4 text-sm">Single-day lift tickets are sold on each resort's own website; the "Which passes work here?" box on each area page links to it.</p>
+  </section>
+
+  <script type="application/json" id="pass-data" set:html={helperData}></script>
+  <script>
+    type Access = { access: string; verified: boolean };
+    type P = { id: string; name: string; kids: boolean; buyUrl: string; resorts: Record<string, Access> };
+    const data = JSON.parse(document.getElementById('pass-data')!.textContent!) as { passes: P[]; resorts: { id: string; name: string }[] };
+    const form = document.querySelector<HTMLFormElement>('#pass-helper form')!;
+    const out = document.getElementById('helper-out')!;
+    const nameOf = (id: string) => data.resorts.find((r) => r.id === id)?.name ?? id;
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    /** Days a pass gives at the picked resorts: Infinity if any is unlimited, null if unknown. */
+    function daysAt(p: P, picked: string[]): number | null {
+      let total = 0;
+      for (const id of picked) {
+        const a = p.resorts[id];
+        if (!a) continue;
+        if (/unlimited/i.test(a.access)) return Infinity;
+        const n = a.access.match(/^(\d+)\s*day/i);
+        if (!n) return null;
+        total += Number(n[1]);
+      }
+      return total;
+    }
+    function update() {
+      const picked = [...form.querySelectorAll<HTMLInputElement>('input[name=resort]:checked')].map((i) => i.value);
+      const days = Number((form.elements.namedItem('days') as HTMLInputElement).value) || 0;
+      const kid = (form.elements.namedItem('kid') as HTMLInputElement).checked;
+      if (!picked.length) { out.innerHTML = '<p class="text-sm text-slate-600 dark:text-slate-400">Pick at least one resort.</p>'; return; }
+      const rows = data.passes
+        .filter((p) => kid || !p.kids)
+        .map((p) => ({ p, covered: picked.filter((id) => p.resorts[id]), days: daysAt(p, picked) }))
+        .filter((r) => r.covered.length)
+        .sort((a, b) => b.covered.length - a.covered.length || (a.p.kids === b.p.kids ? 0 : a.p.kids ? -1 : 1));
+      if (!rows.length) { out.innerHTML = '<p class="text-sm">None of the passes we track cover those resorts. Check each resort\'s own season pass.</p>'; return; }
+      out.innerHTML = rows.map(({ p, covered, days: d }) => {
+        const all = covered.length === picked.length;
+        const missing = picked.filter((id) => !p.resorts[id]).map(nameOf);
+        const dayNote = d === Infinity ? 'Unlimited days at one or more of your picks.'
+          : d == null ? 'Day limits vary; see the official site.'
+          : d < days ? `About ${d} days total at your picks, fewer than the ${days} you plan.`
+          : `About ${d} days total at your picks.`;
+        return `<div class="rounded-xl border ${all ? 'border-emerald-400' : 'border-slate-200 dark:border-slate-800'} bg-white p-3 text-sm dark:bg-slate-900" data-helper-result="${esc(p.id)}">
+          <p class="font-semibold">${esc(p.name)} <span class="font-normal text-slate-600 dark:text-slate-400">· covers ${covered.length} of ${picked.length}</span></p>
+          <p>${esc(dayNote)}${missing.length ? ` Doesn't include: ${esc(missing.join(', '))}.` : ''}</p>
+          <a class="text-brand-600 underline" href="${esc(p.buyUrl)}" target="_blank" rel="noopener">Official site ↗</a>
+        </div>`;
+      }).join('');
+    }
+    form.addEventListener('change', update);
+    form.addEventListener('input', update);
+  </script>
+</Base>

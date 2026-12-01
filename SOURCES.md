@@ -229,6 +229,19 @@ one screenshot run.
 - Owner to check before turning on: TomTom's free tier limits (tile requests per day) and their
   attribution and display terms for a public, ad-supported site.
 
+## Ski passes (data/passes.json, hand-edited, build step 8)
+
+- Read by hand from each pass's official site on 2026-11-30: ikonpass.com (shop-passes, ikon-base-pass,
+  destinations), mountaincollective.com, indyskipass.com/our-resorts, skiutah.com (Gold, Yeti, Passport),
+  visitsaltlake.com (Salt Lake Ski Super Pass guide), plus powdermountain.com and snowbasin.com pass pages.
+- Not read: epicpass.com pass pages (sent to a waiting-room queue), so Epic and Epic Local show no day
+  counts. Indy's list was only read up to "Mt. Abram", so Indy resorts after M are unknown, not absent.
+- Ikon day counts per resort came from a summary of the destinations page, not word-for-word text:
+  those entries are `"verified": false` and the site says "check the official site".
+- "Power Pass" was asked for but no pass by that name exists on the Utah sites we checked. Owner to say
+  what it is.
+- Pass links are plain links (no affiliate). Re-check every fall when passes go on sale.
+
 ## Planned (not used yet)
 
 | Source | Build step | Notes to check before use |

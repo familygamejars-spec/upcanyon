@@ -10,6 +10,10 @@ export function GET({ site }: APIContext) {
     '/incidents/',
     '/traction-checker/',
     '/live/',
+    '/passes/',
+    '/sources/',
+    '/privacy/',
+    '/disclosure/',
     ...locations.map((l) => `/${l.slug}/`),
     ...liveWalls().map((w) => `/live/${w.id}/`),
   ];
