@@ -80,13 +80,16 @@ const alerts = (alertsStored?.data ?? []).filter((a) => !a.end || Date.parse(a.e
         <option value="state:UT">All of Utah ({events.filter((e) => e.state === 'UT').length})</option>
         <option value="state:ID">All of Idaho ({events.filter((e) => e.state === 'ID').length})</option>
         <optgroup label="Utah freeways">
-          {whereOptions.filter((l) => l.type === 'freeway').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
+          {whereOptions.filter((l) => l.type === 'freeway' && stateOf(l) === 'UT').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
         </optgroup>
         <optgroup label="Utah canyons and ski areas">
           {whereOptions.filter((l) => l.type !== 'freeway' && stateOf(l) === 'UT').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
         </optgroup>
+        <optgroup label="Idaho freeways">
+          {whereOptions.filter((l) => l.type === 'freeway' && stateOf(l) === 'ID').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
+        </optgroup>
         <optgroup label="Idaho ski areas">
-          {whereOptions.filter((l) => stateOf(l) === 'ID').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
+          {whereOptions.filter((l) => stateOf(l) === 'ID' && l.type !== 'freeway').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
         </optgroup>
       </select>
     </label>

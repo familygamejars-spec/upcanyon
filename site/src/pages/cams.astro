@@ -49,10 +49,13 @@ const countIn = (slug: string) => cams.filter((c) => c.where.includes(slug)).len
             {whereOptions.filter((l) => l.type !== 'freeway' && stateOf(l) === 'UT').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
           </optgroup>
           <optgroup label="Utah freeways">
-            {whereOptions.filter((l) => l.type === 'freeway').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
+            {whereOptions.filter((l) => l.type === 'freeway' && stateOf(l) === 'UT').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
+          </optgroup>
+          <optgroup label="Idaho freeways">
+            {whereOptions.filter((l) => l.type === 'freeway' && stateOf(l) === 'ID').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
           </optgroup>
           <optgroup label="Idaho ski areas">
-            {whereOptions.filter((l) => stateOf(l) === 'ID').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
+            {whereOptions.filter((l) => stateOf(l) === 'ID' && l.type !== 'freeway').map((l) => <option value={l.slug}>{l.name} ({countIn(l.slug)})</option>)}
           </optgroup>
         </select>
       </label>

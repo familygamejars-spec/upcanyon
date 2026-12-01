@@ -70,7 +70,7 @@ const src = idaho
     <h3 class="font-semibold text-sm">Incidents &amp; roadwork nearby</h3>
     {r.events.length > shownEvents.length && <p class="text-xs text-slate-500">Newest {shownEvents.length} of {r.events.length}. <a class="underline" href={`/incidents/?where=${l.slug}`}>See all</a></p>}
     {shownEvents.length === 0 ? (
-      <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">{l.udot?.corridorKm ? 'None reported by UDOT on this stretch.' : `None reported by ${idaho ? 'Idaho 511' : 'UDOT'} within ${(idaho ? l.idaho?.radiusKm : l.udot?.eventRadiusKm) ?? 10} km.`}</p>
+      <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">{l.udot?.corridorKm || l.idaho?.segments ? `None reported by ${idaho ? 'Idaho 511' : 'UDOT'} on this stretch.` : `None reported by ${idaho ? 'Idaho 511' : 'UDOT'} within ${(idaho ? l.idaho?.radiusKm : l.udot?.eventRadiusKm) ?? 10} km.`}</p>
     ) : (
       <ul class="mt-2 space-y-2">
         {shownEvents.map((e) => (

@@ -29,7 +29,14 @@ export interface Location {
   /** UT (default) or ID. Utah locations use `udot`, Idaho locations use `idaho`. */
   state?: 'UT' | 'ID';
   /** Idaho 511: road segments on these routes (ITD names, e.g. "SH-75") within radiusKm, and events/cams within radiusKm. */
-  idaho?: { routes: string[]; radiusKm: number };
+  idaho?: {
+    routes: string[];
+    radiusKm: number;
+    /** Freeways: the exact Idaho 511 winter-road segment names that make up this stretch (like udot.roads).
+     *  When set, roads are these segments and events/cams must be within corridorKm of their lines. */
+    segments?: string[];
+    corridorKm?: number;
+  };
   lat: number;
   lon: number;
   routes: string[];

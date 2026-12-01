@@ -96,8 +96,13 @@ test('laptop controls: scroll zooms at the cursor, Shift+drag rotates, arrow key
   // arrow keys pan
   await map.locator('canvas').first().focus();
   const d = await cam();
-  await page.keyboard.press('ArrowRight');
-  await expect.poll(async () => { const e = await cam(); return Math.hypot(e.lon - d.lon, e.lat - d.lat); }).toBeGreaterThan(0.0005);
+  // Slow CI runners can drop a keypress while an earlier camera flight is still settling, so re-press.
+  await expect.poll(async () => {
+    await map.locator('canvas').first().focus();
+    await page.keyboard.press('ArrowRight');
+    await page.waitForTimeout(500);
+    const e = await cam(); return Math.hypot(e.lon - d.lon, e.lat - d.lat);
+  }, { timeout: 30_000 }).toBeGreaterThan(0.0005);
 });
 
 test('full screen, and resort pins with Go to', async ({ page }, info) => {

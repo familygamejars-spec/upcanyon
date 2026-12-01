@@ -11,8 +11,8 @@ import type { Location } from '../lib/data';
 
 const groups: { id: string; label: string; tab: string; items: Location[] }[] = [
   { id: 'canyons', label: 'Utah canyons and ski areas', tab: 'Canyons', items: locations.filter((l) => stateOf(l) === 'UT' && l.type !== 'freeway') },
-  { id: 'freeways', label: 'Utah freeways', tab: 'Freeways', items: locations.filter((l) => l.type === 'freeway') },
-  { id: 'idaho', label: 'Idaho ski areas', tab: 'Idaho', items: locations.filter((l) => stateOf(l) === 'ID') },
+  { id: 'freeways', label: 'Utah and Idaho freeways', tab: 'Freeways', items: locations.filter((l) => l.type === 'freeway') },
+  { id: 'idaho', label: 'Idaho ski areas', tab: 'Idaho', items: locations.filter((l) => stateOf(l) === 'ID' && l.type !== 'freeway') },
 ];
 ---
 <section id="status-text" class="mt-8" aria-labelledby="summary-heading">

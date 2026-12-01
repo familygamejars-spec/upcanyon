@@ -315,7 +315,9 @@ async function statewideAlerts(): Promise<{ alerts: MapAlert[]; zonesFetched: nu
 export interface CollectorResult { name: string; ok: number; failed: number; errors: string[] }
 
 export async function run(): Promise<CollectorResult> {
-  const locations = await loadLocations();
+  // ONLY=slug,slug fetches just those locations (e.g. right after adding new ones).
+  const only = process.env.ONLY?.split(',').map((x) => x.trim()).filter(Boolean);
+  const locations = (await loadLocations()).filter((l) => !only?.length || only.includes(l.slug));
   const pointCache = (await readJson<Record<string, PointInfo>>('nws/points.json')) ?? {};
   const result: CollectorResult = { name: 'nws-weather', ok: 0, failed: 0, errors: [] };
 

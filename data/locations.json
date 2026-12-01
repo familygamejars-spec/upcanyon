@@ -800,6 +800,218 @@
         ],
         "radiusKm": 30
       }
+    },
+    {
+      "slug": "i-84-treasure-valley",
+      "name": "I-84 Treasure Valley (Oregon line to Boise)",
+      "shortName": "I-84 Boise",
+      "type": "freeway",
+      "state": "ID",
+      "lat": 43.62,
+      "lon": -116.45,
+      "routes": [
+        "I-84",
+        "I-184"
+      ],
+      "resorts": [],
+      "intro": "This stretch of I-84 runs from the Oregon line through Caldwell, Nampa and Meridian into Boise, plus the I-184 connector downtown. It's Idaho's busiest freeway; fog in the valley and winter wind east of Boise are the usual hazards.",
+      "faq": [],
+      "videos": [],
+      "idaho": {
+        "routes": [
+          "I-84",
+          "I-184"
+        ],
+        "radiusKm": 40,
+        "segments": [
+          "Oregon Line/Black Canyon MP 0 to MP 13",
+          "Black Canyon IC/SH-44 IC from MP 13 to MP 25",
+          "Caldwell (SH-44 IC)/Karcher IC from MP 25 to MP 33",
+          "Karcher IC/Meridian IC from MP 33 to MP 44",
+          "Meridian IC/Broadway IC from MP 44 to MP 54",
+          "Boise, Broadway IC/Simco IC MP 54 to MP 71",
+          "I-184 Jct I-84/Boise from MP 0 to MP 4"
+        ],
+        "corridorKm": 1
+      }
+    },
+    {
+      "slug": "i-84-mountain-home-to-twin-falls",
+      "name": "I-84 Boise to Twin Falls (Mountain Home)",
+      "shortName": "I-84 Mountain Home",
+      "type": "freeway",
+      "state": "ID",
+      "lat": 43.0,
+      "lon": -115.3,
+      "routes": [
+        "I-84"
+      ],
+      "resorts": [],
+      "intro": "I-84 between Boise and Twin Falls crosses open high desert past Mountain Home, Glenns Ferry and Bliss. Strong crosswinds and blowing snow are common in winter, and the US-93 interchange is the turn for Twin Falls and Sun Valley.",
+      "faq": [],
+      "videos": [],
+      "idaho": {
+        "routes": [
+          "I-84"
+        ],
+        "radiusKm": 40,
+        "segments": [
+          "Broadway IC/ Mayfield-Orchard From MP 54 to MP 71",
+          "Mountain Home/Glenns Ferry From MP 95 to MP 121",
+          "Glenns Ferry/Bliss from MP 121 to MP 141",
+          "Bliss/Wendell from MP 141 to MP 157",
+          "Wendell/US-93 IC from MP 157 to MP 173"
+        ],
+        "corridorKm": 1
+      }
+    },
+    {
+      "slug": "i-84-twin-falls-to-utah",
+      "name": "I-84 Twin Falls to the Utah line (Burley)",
+      "shortName": "I-84 Burley",
+      "type": "freeway",
+      "state": "ID",
+      "lat": 42.5,
+      "lon": -113.6,
+      "routes": [
+        "I-84"
+      ],
+      "resorts": [],
+      "intro": "This part of I-84 runs east from Twin Falls past Burley and Heyburn, then splits from I-86 and climbs over Sweetzer Summit to the Utah line. Sweetzer Summit is the stretch most likely to have snow and ice.",
+      "faq": [],
+      "videos": [],
+      "idaho": {
+        "routes": [
+          "I-84"
+        ],
+        "radiusKm": 40,
+        "segments": [
+          "US-93 IC/Ridgeway Road from MP 173 to MP 194",
+          "Ridgeway Road/Heyburn from MP 194 to MP 211",
+          "Heyburn/Jct I-84 & I-86 from MP 211 to MP 222",
+          "Jct I-84 & I-86/Sublett Road IC from MP 222 to MP 245",
+          "Sublett Rd IC/Utah line (Sweetzer Summit) from MP 245 to MP 276"
+        ],
+        "corridorKm": 1
+      }
+    },
+    {
+      "slug": "i-86-american-falls",
+      "name": "I-86 Burley to Pocatello (American Falls)",
+      "shortName": "I-86",
+      "type": "freeway",
+      "state": "ID",
+      "lat": 42.78,
+      "lon": -112.95,
+      "routes": [
+        "I-86"
+      ],
+      "resorts": [],
+      "intro": "I-86 links I-84 near Burley with I-15 at Pocatello, passing Raft River and American Falls. It's open and exposed, so wind and drifting snow are the main winter problems.",
+      "faq": [],
+      "videos": [],
+      "idaho": {
+        "routes": [
+          "I-86"
+        ],
+        "radiusKm": 40,
+        "segments": [
+          "Jct I-84 & I-86/ Raft River from MP 0 to MP 15",
+          "Raft River/American Falls from MP 14 to MP 32",
+          "American Falls/Rainbow Road from MP 32 to MP 49",
+          "Rainbow Road/Pocatello from MP 49 to MP 63"
+        ],
+        "corridorKm": 1
+      }
+    },
+    {
+      "slug": "i-15-utah-line-to-blackfoot",
+      "name": "I-15 Utah line to Blackfoot (Pocatello)",
+      "shortName": "I-15 Pocatello",
+      "type": "freeway",
+      "state": "ID",
+      "lat": 42.6,
+      "lon": -112.3,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "I-15 in southeast Idaho runs from the Utah line past Malad over Malad Summit, through Downey and Inkom to Pocatello and on to Blackfoot. Malad Summit is the stretch to watch in a storm.",
+      "faq": [],
+      "videos": [],
+      "idaho": {
+        "routes": [
+          "I-15"
+        ],
+        "radiusKm": 40,
+        "segments": [
+          "Utah Line/Jct SH-36 from MP 0 to MP 17",
+          "Jct SH-36/Downey (Malad Summit) from MP 17 to MP 27",
+          "Downey/Inkom from MP 27 to MP 58",
+          "Inkom/Pocatello from MP 58 to MP 72",
+          "Pocatello/South Blackfoot IC from MP 72 to MP 89"
+        ],
+        "corridorKm": 1
+      }
+    },
+    {
+      "slug": "i-15-blackfoot-to-montana",
+      "name": "I-15 Blackfoot to Montana (Idaho Falls)",
+      "shortName": "I-15 Idaho Falls",
+      "type": "freeway",
+      "state": "ID",
+      "lat": 43.8,
+      "lon": -112.2,
+      "routes": [
+        "I-15"
+      ],
+      "resorts": [],
+      "intro": "This stretch of I-15 runs north from Blackfoot through Idaho Falls, Roberts and Dubois to Monida Pass on the Montana line. North of Dubois it's remote, high and prone to blowing snow and closures.",
+      "faq": [],
+      "videos": [],
+      "idaho": {
+        "routes": [
+          "I-15"
+        ],
+        "radiusKm": 40,
+        "segments": [
+          "South Blackfoot IC/Bonneville Co Line from MP 89 to MP 112",
+          "Bonneville Co Line/Roberts from MP 112 to MP 134",
+          "Roberts/Dubois from MP 134 to MP 167",
+          "Dubois/Montana Line (Monida Pass) from MP 167 to MP 196"
+        ],
+        "corridorKm": 1
+      }
+    },
+    {
+      "slug": "i-90-coeur-d-alene",
+      "name": "I-90 Coeur d'Alene to Lookout Pass",
+      "shortName": "I-90 Coeur d'Alene",
+      "type": "freeway",
+      "state": "ID",
+      "lat": 47.6,
+      "lon": -116.4,
+      "routes": [
+        "I-90"
+      ],
+      "resorts": [],
+      "intro": "I-90 crosses the Idaho Panhandle from the Washington line through Coeur d'Alene, over Fourth of July Pass and through the Silver Valley to Lookout Pass on the Montana line. Fourth of July and Lookout passes get heavy snow.",
+      "faq": [],
+      "videos": [],
+      "idaho": {
+        "routes": [
+          "I-90"
+        ],
+        "radiusKm": 40,
+        "segments": [
+          "Washington Line/US-95 from MP 0 to MP 12",
+          "US-95/Wolf Lodge from MP 12 to MP 22",
+          "Wolf Lodge/Kingston from MP 22 to MP 43",
+          "Kingston/Wallace MP 43 to MP 62",
+          "Wallace/Montana Line (Lookout Pass) from MP 62 to MP 74"
+        ],
+        "corridorKm": 1
+      }
     }
   ]
 }

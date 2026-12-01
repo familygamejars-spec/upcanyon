@@ -423,7 +423,7 @@ async function start() {
     picked.set(e, { kind: 'plow', item: p });
   }
 
-  // 7. Incidents: crashes, closures, construction
+  // 7. Incidents: closures, crashes, roadwork
   for (const ev of data.incidents) {
     const [maki, color] = ev.fullClosure
       ? ['roadblock', '#b91c1c']
@@ -526,15 +526,17 @@ async function start() {
         ...ground,
       },
       label: {
-        text: `${w.mph}`,
-        font: '600 11px system-ui, sans-serif',
+        text: `${w.mph} mph`,
+        font: '600 12px system-ui, sans-serif',
         fillColor: Cesium.Color.WHITE,
         showBackground: true,
         backgroundColor: Cesium.Color.fromCssColorString('rgba(15,23,42,0.75)'),
         backgroundPadding: new Cesium.Cartesian2(4, 2),
         pixelOffset: new Cesium.Cartesian2(15, 0),
         horizontalOrigin: Cesium.HorizontalOrigin.LEFT,
-        distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 45000),
+        // Speeds show at the normal map zoom too (was close-up only); they shrink a little as you zoom out.
+        distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 150000),
+        scaleByDistance: new Cesium.NearFarScalar(20000, 1, 150000, 0.8),
         ...ground,
       },
     });

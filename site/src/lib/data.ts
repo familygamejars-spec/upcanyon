@@ -149,11 +149,27 @@ function distanceToLineKm(lat: number, lon: number, line: [number, number][]): n
   return best;
 }
 
+/** Idaho freeways: the decoded lines of the location's named Idaho 511 segments (cached). */
+const idahoLineCache = new Map<string, [number, number][][]>();
+function idahoSegmentLines(l: Location): [number, number][][] {
+  if (!l.idaho?.segments) return [];
+  let lines = idahoLineCache.get(l.slug);
+  if (!lines) {
+    const roads = stored<UdotRoad[]>('idaho/roads.json')?.data ?? [];
+    const geometry = stored<Record<string, string[]>>('idaho/road-geometry.json')?.data ?? {};
+    lines = roads.filter((r) => l.idaho!.segments!.includes(r.name)).flatMap((r) => (geometry[String(r.id)] ?? []).map(decodePolyline));
+    idahoLineCache.set(l.slug, lines);
+  }
+  return lines;
+}
+
 /** Does a point belong to this location? Freeways: near its road lines (and inside its clip box). Others: within the radius. */
 export function nearLocation(l: Location, lat: number, lon: number, radiusKm = l.udot?.eventRadiusKm ?? 10): { hit: boolean; distanceKm: number } {
   if (stateOf(l) === 'ID') {
-    // Idaho 511 events and cameras: within the location's radius.
+    // Idaho 511 events and cameras: freeways within corridorKm of their segments, others within the radius.
     const d = distanceKm(l.lat, l.lon, lat, lon);
+    const lines = idahoSegmentLines(l);
+    if (lines.length) return { hit: Math.min(...lines.map((line) => distanceToLineKm(lat, lon, line))) <= (l.idaho!.corridorKm ?? 1), distanceKm: d };
     return { hit: !!l.idaho && d <= l.idaho.radiusKm, distanceKm: d };
   }
   const u = l.udot;
@@ -176,8 +192,10 @@ function idahoRoads(l: Location, now: number): LocationRoads {
   const eventsStored = stored<UdotEvent[]>('idaho/events.json');
   const geometry = stored<Record<string, string[]>>('idaho/road-geometry.json')?.data ?? {};
   const cfg = l.idaho;
-  const roads = !cfg ? [] : (roadsStored?.data ?? []).filter((r) => cfg.routes.includes(r.roadway ?? '') &&
-    (geometry[String(r.id)] ?? []).some((enc) => distanceToLineKm(l.lat, l.lon, decodePolyline(enc)) <= cfg.radiusKm));
+  const roads = !cfg ? [] : cfg.segments
+    ? cfg.segments.map((n) => roadsStored?.data.find((r) => r.name === n)).filter((r): r is UdotRoad => !!r)
+    : (roadsStored?.data ?? []).filter((r) => cfg.routes.includes(r.roadway ?? '') &&
+      (geometry[String(r.id)] ?? []).some((enc) => distanceToLineKm(l.lat, l.lon, decodePolyline(enc)) <= cfg.radiusKm));
   const events = (eventsStored?.data ?? [])
     .map((e) => ({ ...e, near: nearLocation(l, e.lat, e.lon) }))
     .filter((e) => e.near.hit && (!e.start || Date.parse(e.start) <= now))
