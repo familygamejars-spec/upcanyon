@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-01T14:47:24+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-01T08:00:00-07:00",
+      "startTime": "2026-12-01T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 27,
+      "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 3,
+      "precipChance": 4,
       "windSpeed": "9 mph",
-      "windDirection": "SE",
-      "shortForecast": "Cloudy",
+      "windDirection": "SSE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-01T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "9 mph",
-        "windDirection": "SE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-01T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "9 mph",
-        "windDirection": "SE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-01T10:00:00-07:00",
@@ -179,6 +153,32 @@
         "shortForecast": "Snow Showers Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 64,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Snow Showers Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 75,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
       }
     ],
     "periods": [
@@ -366,23 +366,23 @@
       }
     ],
     "observation": {
-      "stationId": "KJAC",
-      "stationName": "Jackson, Jackson Hole Airport",
-      "distanceKm": 26.8,
-      "elevationM": 1965.96,
-      "timestamp": "2026-12-01T13:35:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 28,
+      "stationId": "D0414",
+      "stationName": "DW0414 Moran",
+      "distanceKm": 35.8,
+      "elevationM": 2057.0952,
+      "timestamp": "2026-12-01T17:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
       "windMph": 0,
-      "windGustMph": null,
+      "windGustMph": 0,
       "windDirection": 0,
-      "humidity": 93,
+      "humidity": 97,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 3.6,
+      "next24In": 3.7,
       "next48In": 3.7,
       "next72In": 3.8,
       "gridUpdated": "2026-12-01T14:47:24+00:00"

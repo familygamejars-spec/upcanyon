@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-01T08:47:37+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-01T08:00:00-07:00",
+      "startTime": "2026-12-01T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 10,
-      "windSpeed": "6 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 29,
+      "windSpeed": "3 mph",
+      "windDirection": "NNW",
+      "shortForecast": "Chance Rain And Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-01T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "6 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-01T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 20,
-        "windSpeed": "5 mph",
-        "windDirection": "NW",
-        "shortForecast": "Slight Chance Rain And Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-01T10:00:00-07:00",
@@ -176,6 +150,32 @@
         "precipChance": 70,
         "windSpeed": "3 mph",
         "windDirection": "NNE",
+        "shortForecast": "Rain Showers Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 73,
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Rain Showers Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 68,
+        "windSpeed": "2 mph",
+        "windDirection": "NE",
         "shortForecast": "Rain Showers Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,70?size=small"
@@ -370,12 +370,12 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-01T15:00:00+00:00",
+      "timestamp": "2026-12-01T16:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 29,
-      "windMph": 2,
-      "windGustMph": 3,
-      "windDirection": 247.2,
+      "temperatureF": 31,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 230.5,
       "humidity": 98,
       "representative": false
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.4,
+      "next72In": 0.6,
       "gridUpdated": "2026-12-01T08:47:37+00:00"
     }
   }

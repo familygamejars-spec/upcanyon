@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-01T06:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-01T08:00:00-07:00",
+      "startTime": "2026-12-01T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 31,
+      "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 26,
       "windSpeed": "8 mph",
@@ -24,32 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-01T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 26,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-01T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 26,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-01T10:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-01T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-01T08:00:00-07:00",
+        "startTime": "2026-12-01T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -370,21 +370,21 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-01T15:00:00+00:00",
+      "timestamp": "2026-12-01T16:40:00+00:00",
       "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 8,
-      "windGustMph": 11,
-      "windDirection": 122.8,
-      "humidity": 75,
+      "temperatureF": 41,
+      "windMph": 9,
+      "windGustMph": 12,
+      "windDirection": 119.1,
+      "humidity": 66,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 1.1,
-      "next72In": 2.7,
+      "next24In": 0.9,
+      "next48In": 0.9,
+      "next72In": 2.8,
       "gridUpdated": "2026-12-01T06:31:26+00:00"
     }
   }
