@@ -26,26 +26,25 @@ type Row = {
   live?: string;
   swatch?: string[];
 };
-// Short names, groups and legends for the quick toggles (chips / panel designs). Keyed by layer id.
-const QUICK: Record<string, { short: string; group: 'Ski' | 'Roads' | 'Weather' | 'Hazards'; legend?: [string, string][] }> = {
-  pins: { short: 'Canyon status', group: 'Ski', legend: [['#16a34a', 'Open'], ['#facc15', 'Snow/ice'], ['#f59e0b', 'Traction law'], ['#dc2626', 'Closed']] },
-  resorts: { short: 'Resorts', group: 'Ski' },
-  skiruns: { short: 'Runs & lifts', group: 'Ski', legend: [['#16a34a', 'Easier'], ['#2563eb', 'More difficult'], ['#0f172a', 'Most difficult'], ['#dc2626', 'Lift']] },
-  snow: { short: 'Snow forecast', group: 'Ski' },
-  roads: { short: 'Roads', group: 'Roads', legend: [['#16a34a', 'Open'], ['#facc15', 'Snow/ice'], ['#f59e0b', 'Traction law'], ['#dc2626', 'Closed']] },
-  cams: { short: 'Road cams', group: 'Roads' },
-  plows: { short: 'Plows', group: 'Roads' },
-  incidents: { short: 'Closures & roadwork', group: 'Roads', legend: [['#b91c1c', 'Closed'], ['#dc2626', 'Crash'], ['#ea580c', 'Roadwork'], ['#64748b', 'Other']] },
-  signs: { short: 'Signs', group: 'Roads' },
-  traffic: { short: 'Traffic speed', group: 'Roads' },
-  radar: { short: 'Radar', group: 'Weather' },
-  alerts: { short: 'Warnings', group: 'Weather' },
-  wind: { short: 'Wind', group: 'Weather', legend: [['#e2e8f0', 'Under 10 mph'], ['#facc15', '10–19'], ['#f97316', '20–34'], ['#dc2626', '35+ mph']] },
-  lightning: { short: 'Lightning', group: 'Weather' },
-  avalanche: { short: 'Avalanche', group: 'Hazards', legend: [['#55b64f', 'Low'], ['#f4e500', 'Moderate'], ['#f7941e', 'Considerable'], ['#ed1c24', 'High'], ['#231f20', 'Extreme']] },
-  fires: { short: 'Fires', group: 'Hazards' },
+// Short names and legends for the quick toggles (chips). Keyed by layer id.
+const QUICK: Record<string, { short: string; legend?: [string, string][] }> = {
+  pins: { short: 'Canyon status', legend: [['#16a34a', 'Open'], ['#facc15', 'Snow/ice'], ['#f59e0b', 'Traction law'], ['#dc2626', 'Closed']] },
+  resorts: { short: 'Resorts' },
+  skiruns: { short: 'Runs & lifts', legend: [['#16a34a', 'Easier'], ['#2563eb', 'More difficult'], ['#0f172a', 'Most difficult'], ['#dc2626', 'Lift']] },
+  snow: { short: 'Snow forecast' },
+  roads: { short: 'Roads', legend: [['#16a34a', 'Open'], ['#facc15', 'Snow/ice'], ['#f59e0b', 'Traction law'], ['#dc2626', 'Closed']] },
+  cams: { short: 'Road cams' },
+  plows: { short: 'Plows' },
+  incidents: { short: 'Closures & roadwork', legend: [['#b91c1c', 'Closed'], ['#dc2626', 'Crash'], ['#ea580c', 'Roadwork'], ['#64748b', 'Other']] },
+  signs: { short: 'Signs' },
+  traffic: { short: 'Traffic speed' },
+  radar: { short: 'Radar' },
+  alerts: { short: 'Warnings' },
+  wind: { short: 'Wind', legend: [['#e2e8f0', 'Under 10 mph'], ['#facc15', '10–19'], ['#f97316', '20–34'], ['#dc2626', '35+ mph']] },
+  lightning: { short: 'Lightning' },
+  avalanche: { short: 'Avalanche', legend: [['#55b64f', 'Low'], ['#f4e500', 'Moderate'], ['#f7941e', 'Considerable'], ['#ed1c24', 'High'], ['#231f20', 'Extreme']] },
+  fires: { short: 'Fires' },
 };
-const GROUPS = ['Ski', 'Roads', 'Weather', 'Hazards'] as const;
 
 const rows: Row[] = [
   { id: 'pins', name: 'Canyon and resort status', note: 'Pin color is the worst road status in that area. Snow is the NWS forecast for the next 24 hours.', source: 'UDOT, NWS', stamp: s.roads, swatch: ['#16a34a', '#facc15', '#f59e0b', '#dc2626', '#94a3b8'] },
@@ -67,18 +66,7 @@ const rows: Row[] = [
 ];
 const quick = (ids: string[]) => ids.map((id) => rows.find((r) => r.id === id)).filter((r): r is Row => !!r);
 const chipOrder = quick(['pins', 'resorts', 'skiruns', 'snow', 'radar', 'alerts', 'avalanche', 'roads', 'cams', 'plows', 'incidents', 'signs', 'traffic', 'wind', 'lightning', 'fires']);
-const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id]?.group === g) }));
 ---
-<script is:inline>
-  // Which layer-toggle design to show (comparing three): ?ui=chips (default) | panel | presets.
-  // Remembered per visitor so it survives clicking around the site.
-  (() => {
-    const allowed = ['chips', 'panel', 'presets'];
-    let ui = new URLSearchParams(location.search).get('ui');
-    try { if (allowed.includes(ui)) localStorage.setItem('mapUi', ui); else ui = localStorage.getItem('mapUi'); } catch {}
-    document.documentElement.dataset.mapUi = allowed.includes(ui) ? ui : 'chips';
-  })();
-</script>
 <section id="live-map" aria-label="3D Live Map" data-ready="false" data-esri={adsOn ? undefined : "true"} data-ion-token={ionToken || undefined} data-tomtom-key={tomtomKey || undefined}
          class="relative -mx-4 h-[72vh] min-h-[440px] overflow-hidden bg-slate-900 sm:mx-0 sm:h-[600px] sm:rounded-2xl">
   <div id="cesium" class="absolute inset-0"></div>
@@ -95,10 +83,6 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
               class="whitespace-nowrap rounded-full px-2.5 py-1.5 aria-pressed:bg-brand-600 aria-pressed:text-white sm:px-3">Ski &amp; Snow</button>
       <button type="button" data-preset-btn="roads" aria-pressed="false"
               class="whitespace-nowrap rounded-full px-2.5 py-1.5 aria-pressed:bg-brand-600 aria-pressed:text-white sm:px-3">Roads &amp; Traffic</button>
-      <button type="button" data-preset-btn="storm" aria-pressed="false" data-ui-only="presets"
-              class="whitespace-nowrap rounded-full px-2.5 py-1.5 aria-pressed:bg-brand-600 aria-pressed:text-white sm:px-3">Storm</button>
-      <button type="button" data-preset-btn="backcountry" aria-pressed="false" data-ui-only="presets"
-              class="whitespace-nowrap rounded-full px-2.5 py-1.5 aria-pressed:bg-brand-600 aria-pressed:text-white sm:px-3">Backcountry</button>
     </div>
     <div class="ml-auto flex shrink-0 gap-1.5 sm:gap-2">
       <label class="relative hidden h-10 shrink-0 items-center rounded-full bg-white/95 text-sm font-semibold text-slate-900 shadow-lg md:flex dark:bg-slate-900/95 dark:text-slate-100">
@@ -145,8 +129,8 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
   <p id="radar-time" hidden aria-live="off"
      class="absolute bottom-10 left-2 z-10 rounded-full bg-slate-900/85 px-3 py-1 text-xs font-semibold text-white"></p>
 
-  <!-- Design 1 (chips): one-tap layer chips along the bottom + a legend for layers that are on -->
-  <div data-ui-only="chips" class="pointer-events-none absolute inset-x-0 bottom-5 z-20 space-y-1.5 px-2">
+  <!-- One-tap layer chips along the bottom + a legend for layers that are on -->
+  <div data-quick-chips class="pointer-events-none absolute inset-x-0 bottom-5 z-20 space-y-1.5 px-2">
     <div class="flex flex-wrap gap-1.5" data-legend-bar>
       {chipOrder.filter((r) => QUICK[r.id]?.legend).map((r) => (
         <p hidden data-legend={r.id} class="flex flex-wrap items-center gap-x-2 gap-y-0.5 rounded-lg bg-slate-900/80 px-2 py-1 text-[11px] text-white">
@@ -165,22 +149,6 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
       ))}
     </div>
   </div>
-
-  <!-- Design 2 (panel), wide screens: a slim always-open list of one-line toggles, grouped -->
-  <nav data-ui-only="panel" aria-label="Quick layers" class="absolute bottom-10 left-2 top-14 z-20 hidden w-44 overflow-y-auto rounded-2xl bg-white/95 p-3 text-slate-900 shadow-lg sm:block dark:bg-slate-900/95 dark:text-slate-100">
-    {grouped.map(({ g, rows: rs }) => rs.length > 0 && (
-      <div class="mb-2">
-        <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">{g}</p>
-        {rs.map((r) => (
-          <button type="button" data-toggle={r.id} aria-pressed="false" class="quick-row flex w-full items-center gap-2 rounded-md px-1 py-1 text-left text-sm hover:bg-slate-100 dark:hover:bg-slate-800">
-            <span aria-hidden="true" class="quick-box grid h-4 w-4 shrink-0 place-items-center rounded border border-slate-400 text-[11px] leading-none"></span>
-            <span class="flex-1 truncate">{QUICK[r.id]?.short ?? r.name}</span>
-            {r.swatch && <span aria-hidden="true" class="h-2 w-2 rounded-full" style={`background:${r.swatch[0]}`}></span>}
-          </button>
-        ))}
-      </div>
-    ))}
-  </nav>
 
   <!-- Layer toggles: bottom sheet on phones, left panel on wider screens -->
   <div id="layer-sheet" hidden role="dialog" aria-label="Map layers"
@@ -255,19 +223,6 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
 
   <div id="map-credits" class="absolute bottom-0 right-0 z-10 max-w-full bg-slate-900/60 px-2 text-[10px] text-white/90"></div>
 </section>
-<nav data-ui-only="panel" aria-label="Quick layers" class="mt-3 grid grid-cols-2 gap-x-4 gap-y-3 sm:hidden">
-  {grouped.map(({ g, rows: rs }) => rs.length > 0 && (
-    <div>
-      <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">{g}</p>
-      {rs.map((r) => (
-        <button type="button" data-toggle={r.id} aria-pressed="false" class="quick-row flex w-full items-center gap-2 py-1.5 text-left text-sm">
-          <span aria-hidden="true" class="quick-box grid h-4 w-4 shrink-0 place-items-center rounded border border-slate-400 text-[11px] leading-none"></span>
-          <span class="flex-1 truncate">{QUICK[r.id]?.short ?? r.name}</span>
-        </button>
-      ))}
-    </div>
-  ))}
-</nav>
 <p class="mt-2 text-xs text-slate-500">
   Map: {adsOn ? 'USGS National Map imagery' : 'Esri World Imagery'}, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar and lightning: NOAA nowCOAST. Snowfall: NOAA WPC.
   Roads, cameras, plows, incidents, signs and wind stations: UDOT and Idaho 511. Alerts and forecasts: National Weather Service.
@@ -275,26 +230,11 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
 </p>
 
 <style is:global>
-  /* Only the chosen layer-toggle design shows (html[data-map-ui], set by the inline script above). */
-  [data-ui-only] { display: none !important; }
-  html[data-map-ui='chips'] [data-ui-only='chips'],
-  html[data-map-ui='presets'] [data-ui-only='presets'] { display: revert !important; }
-  html[data-map-ui='chips'] div[data-ui-only='chips'] { display: block !important; }
-  /* Panel design: list under the map on phones, slim overlay beside it on wider screens. */
-  html[data-map-ui='panel'] nav.grid[data-ui-only='panel'] { display: grid !important; }
-  @media (min-width: 640px) {
-    html[data-map-ui='panel'] nav.hidden[data-ui-only='panel'] { display: block !important; }
-    html[data-map-ui='panel'] nav.grid[data-ui-only='panel'] { display: none !important; }
-  }
-  html[data-map-ui='presets'] button[data-ui-only='presets'] { display: inline-block !important; }
   /* Chips sit at the bottom: lift the radar time, compass and hint above them. */
-  html[data-map-ui='chips'] #radar-time { bottom: auto; }
-  html[data-map-ui='chips'] #live-map .map-controls { bottom: auto; top: 3.5rem; }
-  html[data-map-ui='chips'] #radar-time { top: 3.5rem; left: 0.5rem; right: auto; }
-  html[data-map-ui='chips'] #live-map .map-hint { display: none; }
-  .quick-row[aria-pressed='true'] .quick-box { background: #2563eb; border-color: #2563eb; color: #fff; }
-  .quick-row[aria-pressed='true'] .quick-box::after { content: '✓'; }
-  @media (min-width: 640px) { html[data-map-ui='panel'] #radar-time { left: 12.5rem; } }
+  #radar-time { bottom: auto; }
+  #live-map .map-controls { bottom: auto; top: 3.5rem; }
+  #radar-time { top: 3.5rem; left: 0.5rem; right: auto; }
+  #live-map .map-hint { display: none; }
 </style>
 <style>
   #live-map[data-expanded='true'] { position: fixed; inset: 0; z-index: 100; height: 100dvh; min-height: 0; margin: 0; border-radius: 0; }

@@ -46,13 +46,10 @@ type Picked =
   | { kind: 'avalanche'; item: Avy }
   | { kind: 'skiway'; item: SkiWay };
 
-type PresetName = 'ski' | 'roads' | 'storm' | 'backcountry';
+type PresetName = 'ski' | 'roads';
 export const PRESETS: Record<PresetName, LayerId[]> = {
   ski: ['pins', 'resorts', 'skiruns', 'radar', 'snow', 'alerts'],
   roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts', 'traffic'],
-  // Storm and Backcountry buttons only show in the "presets" layer-toggle design (?ui=presets).
-  storm: ['pins', 'roads', 'radar', 'snow', 'alerts', 'wind', 'lightning', 'plows'],
-  backcountry: ['pins', 'resorts', 'avalanche', 'skiruns', 'snow', 'alerts'],
 };
 // 'traffic' only has a toggle when a TomTom key was set at build; missing toggles count as off.
 const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'avalanche', 'skiruns', 'traffic'];
@@ -819,7 +816,7 @@ async function start() {
       else sources[id].show = on;
     }
     root.dataset.layers = ALL_LAYERS.filter(layerOn).join(' ');
-    // Quick toggles (chips / panel designs) and the chips legend mirror the checkboxes.
+    // Quick toggles (chips) and the legend mirror the checkboxes.
     document.querySelectorAll<HTMLElement>('[data-toggle]').forEach((t) => t.setAttribute('aria-pressed', String(layerOn(t.dataset.toggle as LayerId))));
     // One color key at a time: the layer turned on most recently, else the first one that's on.
     const legends = [...document.querySelectorAll<HTMLElement>('[data-legend]')];
