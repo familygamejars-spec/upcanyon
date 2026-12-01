@@ -36,6 +36,7 @@ const rows: Row[] = [
   ...(tomtomKey ? [{ id: 'traffic', name: 'Traffic speeds', note: 'Green is moving at the speed limit; orange and red are slow.', source: 'TomTom', live: 'Live, straight from TomTom', swatch: ['#16a34a', '#f97316', '#dc2626'] }] : []),
   { id: 'wind', name: 'Wind', note: `${d.wind.length} readings. Arrows point the way the wind blows; solid = measured by UDOT stations, hollow = NWS forecast. Shown when zoomed in.`, source: 'UDOT weather stations, NWS', stamp: s.stations, swatch: ['#e2e8f0', '#facc15', '#f97316', '#dc2626'] },
   { id: 'lightning', name: 'Lightning', note: 'Strikes in the latest 15 minutes, shaded by density.', source: 'NOAA nowCOAST', live: 'Live, straight from NOAA' },
+  { id: 'skiruns', name: 'Ski runs and lifts', note: !s.skiruns ? 'Waiting for the first download.' : 'Shown when zoomed in to a resort. Green easier, blue more difficult, black most difficult, dashed black experts only; red lines are lifts. Mapped by OpenStreetMap volunteers: use the resort\'s official trail map on the mountain.', source: '© OpenStreetMap contributors (ODbL)', stamp: s.skiruns, swatch: ['#16a34a', '#2563eb', '#0f172a', '#dc2626'] },
   { id: 'avalanche', name: 'Avalanche danger', note: !s.avalanche ? 'Waiting for the first download.' : `Backcountry danger by forecast zone, ${d.avalanche.filter((z) => !z.offSeason && z.level >= 1 && z.end && Date.parse(z.end) > Date.now()).length} of ${d.avalanche.length} zones rated now. Grey outline = no current rating. Tap a zone for the full forecast.`, source: 'Utah, Sawtooth, Payette, Idaho Panhandle and Bridger-Teton avalanche centers via avalanche.org', stamp: s.avalanche, swatch: ['#55b64f', '#f4e500', '#f7941e', '#ed1c24', '#231f20'] },
   { id: 'fires', name: 'Wildfire perimeters', note: !s.fires ? 'Waiting for the first download.' : d.fires.length ? `${d.fires.length} current fire perimeters in Utah and Idaho.` : 'No current fire perimeters in Utah or Idaho.', source: 'NIFC WFIGS', stamp: s.fires, swatch: ['#dc2626'] },
 ];
@@ -176,7 +177,7 @@ const rows: Row[] = [
 <p class="mt-2 text-xs text-slate-500">
   Map: Esri World Imagery, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar and lightning: NOAA nowCOAST. Snowfall: NOAA WPC.
   Roads, cameras, plows, incidents, signs and wind stations: UDOT and Idaho 511. Alerts and forecasts: National Weather Service.
-  Wildfire perimeters: NIFC WFIGS. Avalanche danger: avalanche centers via avalanche.org.{tomtomKey && ' Traffic: TomTom.'}
+  Wildfire perimeters: NIFC WFIGS. Avalanche danger: avalanche centers via avalanche.org. Ski runs and lifts: © OpenStreetMap contributors (ODbL).{tomtomKey && ' Traffic: TomTom.'}
 </p>
 
 <style>

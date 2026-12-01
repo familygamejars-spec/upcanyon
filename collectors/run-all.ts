@@ -6,7 +6,8 @@
 //   udot          every run (10 min); cameras + weather stations hourly
 //   idaho         every run (10 min); cameras hourly
 //   nws-weather   every 30 min
-//   extras        every 30 min (WFIGS fire perimeters)
+//   extras        every 30 min (WFIGS fire perimeters, avalanche.org danger)
+//   osm-ski       weekly (OpenStreetMap ski runs + lifts)
 //
 // Usage: node collectors/run-all.ts [collector-name] [--force]
 
@@ -17,6 +18,7 @@ import * as nwsWeather from './nws-weather.ts';
 import * as udot from './udot.ts';
 import * as idaho from './idaho.ts';
 import * as extras from './extras.ts';
+import * as osmSki from './osm-ski.ts';
 
 interface Result { name: string; ok: number; failed: number; skipped?: boolean; errors: string[]; warnings?: string[] }
 
@@ -37,6 +39,7 @@ const collectors: { name: string; due: () => Promise<boolean>; run: () => Promis
   { name: 'idaho', due: async () => true, run: () => idaho.run({ force }) },
   { name: 'nws-weather', due: weatherDue, run: nwsWeather.run },
   { name: 'extras', due: extras.due, run: () => extras.run({ force }) },
+  { name: 'osm-ski', due: osmSki.due, run: () => osmSki.run({ force }) },
 ];
 
 const results: Result[] = [];

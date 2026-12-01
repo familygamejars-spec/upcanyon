@@ -19,6 +19,7 @@ import type {
   WeatherData,
   Fire,
   AvalancheZone,
+  SkiWay,
 } from '../../../collectors/lib/types.ts';
 import locationsFile from '../../../data/locations.json';
 import webcamsFile from '../../../data/webcams.json';
@@ -37,7 +38,7 @@ export const TIME_ZONE = 'America/Denver';
 export const locations: Location[] = (locationsFile as unknown as { locations: Location[] }).locations;
 
 const files = import.meta.glob<{ source: string; staleAfterMinutes: number; data: unknown }>(
-  ['../../../data/weather/*.json', '../../../data/udot/*.json', '../../../data/idaho/*.json', '../../../data/extras/*.json', '../../../data/nws/alerts-ut.json'],
+  ['../../../data/weather/*.json', '../../../data/udot/*.json', '../../../data/idaho/*.json', '../../../data/extras/*.json', '../../../data/osm/*.json', '../../../data/nws/alerts-ut.json'],
   { eager: true, import: 'default' },
 );
 const metaFiles = import.meta.glob<Meta>('../../../data/meta.json', { eager: true, import: 'default' });
@@ -408,7 +409,7 @@ export function mapData() {
   const alerts = (stored<MapAlert[]>('nws/alerts-ut.json')?.data ?? []).map((a) => ({ ...a }));
 
   // Ski resorts (data/resorts.json), with the road status of the canyon/area they're reached by.
-  const resorts = (resortsFile as unknown as { resorts: { id: string; name: string; state: 'UT' | 'ID' | 'WY'; lat: number; lon: number; location: string | null; website: string; hours: string | null; hoursSource: string | null; hoursVerified: string | null }[] }).resorts
+  const resorts = (resortsFile as unknown as { resorts: { id: string; name: string; state: 'UT' | 'ID' | 'WY'; lat: number; lon: number; location: string | null; website: string; trailMapUrl: string | null; hours: string | null; hoursSource: string | null; hoursVerified: string | null }[] }).resorts
     .map((r) => {
       const pin = r.location ? pins.find((p) => p.slug === r.location) : undefined;
       return { ...r, url: pin?.url ?? null, area: pin?.name ?? null, level: pin?.level ?? 'unknown', levelLabel: pin?.levelLabel ?? 'No report', snow: pin?.snow ?? null };
@@ -461,6 +462,7 @@ export function mapData() {
       stations: stamp('udot/stations.json'),
       fires: stamp('extras/fires.json'),
       avalanche: stamp('extras/avalanche.json'),
+      skiruns: stamp('osm/ski.json'),
     },
   };
 }
@@ -599,7 +601,7 @@ export interface SkiPass {
 }
 export const passData = passesFile as unknown as { lastVerified: string; notFound: string[]; passes: SkiPass[]; resortNotes: Record<string, string> };
 
-export interface ResortInfo { id: string; name: string; state: 'UT' | 'ID' | 'WY'; location: string | null; website: string }
+export interface ResortInfo { id: string; name: string; state: 'UT' | 'ID' | 'WY'; location: string | null; website: string; trailMapUrl: string | null }
 export const resortInfo = (resortsFile as unknown as { resorts: ResortInfo[] }).resorts;
 
 /** Passes that work at one resort (data/resorts.json id), in the order of passes.json. */
@@ -665,4 +667,10 @@ export function avalancheFor(l: Location): { zone: AvalancheZone; near: boolean 
     }
   }
   return best ? { zone: best.zone, near: true } : null;
+}
+
+// ---------- ski runs + lifts (data/osm/ski.json, OpenStreetMap, ODbL) ----------
+
+export function skiWays(): SkiWay[] {
+  return stored<SkiWay[]>('osm/ski.json')?.data ?? [];
 }

@@ -359,3 +359,16 @@ export interface AvalancheZone {
   warning: boolean;
   polygons: [number, number][][][];
 }
+
+// ---------- generated: data/osm/ski.json (collectors/osm-ski.ts) ----------
+
+/** A ski run or lift from OpenStreetMap (ODbL). line = [lon, lat] pairs. */
+export interface SkiWay {
+  id: number;
+  kind: 'run' | 'lift';
+  /** run: novice | easy | intermediate | advanced | expert | freeride | extreme | '' ; lift: OSM aerialway value */
+  type: string;
+  name: string;
+  resort: string;
+  line: [number, number][];
+}

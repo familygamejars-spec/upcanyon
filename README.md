@@ -82,6 +82,10 @@ last collector run. Radar and snowfall shading load live from NOAA only while th
   avalanche centers via avalanche.org). Fires and avalanche zones come from `collectors/extras.ts`
   every 30 minutes into `data/extras/`. Mountain location pages also get a "Backcountry avalanche
   danger" card linking to the center's full forecast.
+- **Ski runs and lifts (on in Ski & Snow):** OpenStreetMap runs colored by difficulty and lifts in red,
+  drawn when zoomed in to a resort. `collectors/osm-ski.ts` refreshes `data/osm/ski.json` weekly; the
+  map fetches `/ski-runs.json` only when the layer is on. Resort cards link to each resort's own
+  trail map (`trailMapUrl` in `data/resorts.json`).
 - **Traffic speeds (optional, TomTom):** create a free key at developer.tomtom.com, restrict it to
   `goupcanyon.com`, and add it as the GitHub secret `TOMTOM_API_KEY`. The next deploy adds a
   *Traffic speeds* layer and includes it in the *Roads & Traffic* preset. Without the secret the

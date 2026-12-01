@@ -99,3 +99,13 @@ test('no avalanche card on freeway pages', async ({ page }) => {
   await page.goto('/i-15-salt-lake-county/');
   await expect(page.locator('[data-avalanche]')).toHaveCount(0);
 });
+
+test('resort cards link to the official trail map (a link, never a copied image)', async ({ page }) => {
+  await page.goto('/little-cottonwood-canyon/');
+  const link = page.locator('[data-pass-resort="snowbird"] [data-trail-map]');
+  await expect(link).toHaveText(/View official trail map/);
+  await expect(link).toHaveAttribute('href', /^https:\/\/www\.snowbird\.com\//);
+  // Resorts without a confirmed trail map page get no button rather than a guess.
+  await page.goto('/big-cottonwood-canyon/');
+  await expect(page.locator('[data-pass-resort="brighton"] [data-trail-map]')).toHaveCount(0);
+});

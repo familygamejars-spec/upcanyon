@@ -18,7 +18,7 @@ test('map loads with a WebGL canvas and the Ski & Snow preset', async ({ page })
   const map = await openMap(page);
   await expect(map.locator('canvas').first()).toBeVisible();
   await expect(map).toHaveAttribute('data-preset', 'ski');
-  await expect(map).toHaveAttribute('data-layers', 'pins resorts radar snow alerts');
+  await expect(map).toHaveAttribute('data-layers', 'pins resorts radar snow alerts skiruns');
 });
 
 test('presets switch layers, and any layer can still be toggled', async ({ page }) => {
@@ -38,7 +38,7 @@ test('presets switch layers, and any layer can still be toggled', async ({ page 
 
   await sheet.getByRole('button', { name: 'Done' }).click();
   await map.getByRole('button', { name: 'Ski & Snow' }).click();
-  await expect(map).toHaveAttribute('data-layers', 'pins resorts radar snow alerts');
+  await expect(map).toHaveAttribute('data-layers', 'pins resorts radar snow alerts skiruns');
 });
 
 test('no on-screen arrow/zoom buttons; compass rotates the view back to north', async ({ page }, info) => {
@@ -137,8 +137,8 @@ test('every map layer shows its source and when it was updated', async ({ page }
   const map = await openMap(page);
   await map.getByRole('button', { name: 'Layers' }).click();
   const rows = map.locator('.layer-row');
-  // 14 without a TomTom key (the traffic row only exists when one is set at build).
-  await expect(rows).toHaveCount(14);
+  // 15 without a TomTom key (the traffic row only exists when one is set at build).
+  await expect(rows).toHaveCount(15);
   for (const row of await rows.all()) {
     await expect(row.locator('.attribution')).toContainText('Source:');
     await expect(row).toContainText(/Updated|Live, straight from (NOAA|TomTom)/);
@@ -213,4 +213,19 @@ test('extra layers: wind, lightning, wildfires and avalanche toggle with source 
   expect(layers.avalanche.n).toBeGreaterThan(0);
   // No TomTom key in tests: no traffic toggle at all.
   await expect(sheet.locator('[data-layer-row="traffic"]')).toHaveCount(0);
+});
+
+test('ski runs and lifts: on in Ski & Snow, OSM credit, loaded from /ski-runs.json', async ({ page }) => {
+  const runs = page.waitForResponse((r) => r.url().endsWith('/ski-runs.json'));
+  const map = await openMap(page);
+  expect((await runs).status()).toBe(200);
+  await expect(map).toHaveAttribute('data-layers', /\bskiruns\b/);
+  await map.getByRole('button', { name: 'Layers' }).click();
+  const row = map.getByRole('dialog', { name: 'Map layers' }).locator('[data-layer-row="skiruns"]');
+  await expect(row).toContainText('OpenStreetMap contributors');
+  await expect.poll(() => page.evaluate(() => {
+    const v = (window as any).__upcanyonMap.viewer;
+    for (let i = 0; i < v.dataSources.length; i++) if (v.dataSources.get(i).name === 'skiruns') return v.dataSources.get(i).entities.values.length;
+    return 0;
+  })).toBeGreaterThan(100);
 });

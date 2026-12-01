@@ -19,7 +19,7 @@ import type { MapData } from '../lib/data';
 
 type C = typeof CesiumNS;
 type LayerId = 'pins' | 'resorts' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs'
-  | 'wind' | 'lightning' | 'fires' | 'avalanche' | 'traffic';
+  | 'wind' | 'lightning' | 'fires' | 'avalanche' | 'skiruns' | 'traffic';
 type Pin = MapData['pins'][number];
 type Road = MapData['roads'][number];
 type Cam = MapData['cams'][number];
@@ -31,6 +31,7 @@ type Resort = MapData['resorts'][number];
 type Wind = MapData['wind'][number];
 type Fire = MapData['fires'][number];
 type Avy = MapData['avalanche'][number];
+type SkiWay = { id: number; kind: 'run' | 'lift'; type: string; name: string; resort: string; line: [number, number][] };
 type Picked =
   | { kind: 'pin'; item: Pin }
   | { kind: 'road'; item: Road }
@@ -42,14 +43,15 @@ type Picked =
   | { kind: 'resort'; item: Resort }
   | { kind: 'wind'; item: Wind }
   | { kind: 'fire'; item: Fire }
-  | { kind: 'avalanche'; item: Avy };
+  | { kind: 'avalanche'; item: Avy }
+  | { kind: 'skiway'; item: SkiWay };
 
 export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
-  ski: ['pins', 'resorts', 'radar', 'snow', 'alerts'],
+  ski: ['pins', 'resorts', 'skiruns', 'radar', 'snow', 'alerts'],
   roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts', 'traffic'],
 };
 // 'traffic' only has a toggle when a TomTom key was set at build; missing toggles count as off.
-const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'avalanche', 'traffic'];
+const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'avalanche', 'skiruns', 'traffic'];
 
 const narrow = matchMedia('(max-width: 640px)').matches;
 const VIEWS = narrow
@@ -273,7 +275,7 @@ async function start() {
   // ---------- entity layers ----------
   const picked = new Map<CesiumNS.Entity, Picked>();
   const sources = {} as Record<Exclude<LayerId, 'radar' | 'snow' | 'lightning' | 'traffic'>, CesiumNS.CustomDataSource>;
-  for (const id of ['avalanche', 'fires', 'alerts', 'roads', 'wind', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
+  for (const id of ['avalanche', 'fires', 'skiruns', 'alerts', 'roads', 'wind', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
     sources[id] = new Cesium.CustomDataSource(id);
     sources[id].show = false;
     await viewer.dataSources.add(sources[id]);
@@ -599,6 +601,72 @@ async function start() {
     picked.set(e, { kind: 'avalanche', item: z });
   }
 
+  // 10d. Ski runs and lifts (OpenStreetMap). Fetched from /ski-runs.json the first time the layer is
+  // shown; drawn only when zoomed in to a resort (thousands of lines would be noise at state scale).
+  // Colors follow US trail signs; OSM is volunteer-mapped, so the panel always points to the
+  // resort's own trail map.
+  const RUN_STYLE: Record<string, { color: string; label: string; width: number; dash?: boolean }> = {
+    novice: { color: '#16a34a', label: 'Easiest (green circle)', width: 2.5 },
+    easy: { color: '#16a34a', label: 'Easier (green circle)', width: 2.5 },
+    intermediate: { color: '#2563eb', label: 'More difficult (blue square)', width: 2.5 },
+    advanced: { color: '#0f172a', label: 'Most difficult (black diamond)', width: 2.5 },
+    expert: { color: '#0f172a', label: 'Experts only (double black)', width: 3.5, dash: true },
+    freeride: { color: '#f97316', label: 'Freeride / ungroomed', width: 2, dash: true },
+    extreme: { color: '#dc2626', label: 'Extreme', width: 2, dash: true },
+    '': { color: '#94a3b8', label: 'Difficulty not mapped', width: 2 },
+  };
+  const LIFT_LABEL: Record<string, string> = {
+    chair_lift: 'Chairlift', gondola: 'Gondola', cable_car: 'Tram', mixed_lift: 'Chondola', drag_lift: 'Surface lift',
+    't-bar': 'T-bar', 'j-bar': 'J-bar', platter: 'Platter lift', rope_tow: 'Rope tow', magic_carpet: 'Magic carpet',
+  };
+  const SKI_NEAR = new Cesium.DistanceDisplayCondition(0, 30000);
+  let skiLoad: Promise<void> | null = null;
+  function skiRunsLoad() {
+    skiLoad ??= (async () => {
+      const ways = decodeSkiWays(await fetch('/ski-runs.json').then((r) => r.json()).catch(() => []));
+      for (const w of ways) {
+        const positions = Cesium.Cartesian3.fromDegreesArray(w.line.flatMap(([lo, la]) => [lo, la]));
+        let e: CesiumNS.Entity;
+        if (w.kind === 'lift') {
+          const mid = w.line[Math.floor(w.line.length / 2)];
+          e = sources.skiruns.entities.add({
+            polyline: { positions, width: 2.5, material: Cesium.Color.fromCssColorString('#dc2626'), clampToGround: true, distanceDisplayCondition: SKI_NEAR },
+            ...(w.name ? { position: Cesium.Cartesian3.fromDegrees(mid[0], mid[1]), label: {
+              text: w.name, font: '600 12px system-ui, sans-serif', fillColor: Cesium.Color.WHITE, outlineColor: Cesium.Color.fromCssColorString('#7f1d1d'),
+              outlineWidth: 3, style: Cesium.LabelStyle.FILL_AND_OUTLINE, distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 9000), ...ground,
+            } } : {}),
+          });
+        } else {
+          const st = RUN_STYLE[w.type] ?? RUN_STYLE[''];
+          const color = Cesium.Color.fromCssColorString(st.color);
+          e = sources.skiruns.entities.add({
+            polyline: {
+              positions, width: st.width, clampToGround: true, distanceDisplayCondition: SKI_NEAR,
+              material: st.dash ? new Cesium.PolylineDashMaterialProperty({ color, dashLength: 12 }) : color,
+            },
+          });
+        }
+        picked.set(e, { kind: 'skiway', item: w });
+      }
+      render();
+    })();
+    return skiLoad;
+  }
+  /** Undo the compact format written by site/src/pages/ski-runs.json.ts. */
+  function decodeSkiWays(rows: unknown[][]): SkiWay[] {
+    return rows.map((r, i) => {
+      const [k, type, name, resort, ...d] = r as [string, string, string, string, ...number[]];
+      const line: [number, number][] = [];
+      let x = 0, y = 0;
+      for (let j = 0; j + 1 < d.length; j += 2) { x += d[j]; y += d[j + 1]; line.push([x / 1e5, y / 1e5]); }
+      return { id: i, kind: k === 'l' ? 'lift' : 'run', type, name, resort, line };
+    });
+  }
+  function skiRunsShow(on: boolean) {
+    sources.skiruns.show = on;
+    if (on) void skiRunsLoad();
+  }
+
   // ---------- imagery overlays (loaded only when turned on) ----------
 
   // 2. Animated radar, past 2 hours: one frame every 15 minutes (9 frames).
@@ -738,6 +806,7 @@ async function start() {
       else if (id === 'snow') snowShow(on);
       else if (id === 'lightning') lightningShow(on);
       else if (id === 'traffic') trafficShow(on);
+      else if (id === 'skiruns') skiRunsShow(on);
       else sources[id].show = on;
     }
     root.dataset.layers = ALL_LAYERS.filter(layerOn).join(' ');
@@ -845,6 +914,7 @@ async function start() {
           ${hours}${snow}
           <div class="mt-4 flex flex-wrap gap-2">
             ${r.url ? `<a href="${esc(r.url)}" data-full-details class="rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Conditions &amp; cams →</a>` : ''}
+            ${r.trailMapUrl ? `<a href="${esc(r.trailMapUrl)}" target="_blank" rel="noopener" data-trail-map class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold dark:border-slate-700">Official trail map ↗</a>` : ''}
             <a href="${esc(r.website)}" target="_blank" rel="noopener" class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold dark:border-slate-700">Official site ↗</a>
           </div>`;
       }
@@ -866,6 +936,19 @@ async function start() {
           ${f.updated ? `<p class="mt-1 text-sm text-slate-500">Perimeter updated ${esc(ago(f.updated))}</p>` : ''}
           <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://www.nifc.gov/fire-information" target="_blank" rel="noopener">NIFC fire information</a>
           <p class="mt-2 text-xs text-slate-500">Source: NIFC WFIGS interagency perimeters</p>`;
+      }
+      case 'skiway': {
+        const w = p.item;
+        const resort = data.resorts.find((r) => r.id === w.resort);
+        const what = w.kind === 'lift' ? (LIFT_LABEL[w.type] ?? 'Lift') : (RUN_STYLE[w.type] ?? RUN_STYLE['']).label;
+        const map = resort?.trailMapUrl
+          ? `<a class="mt-3 inline-block rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white" href="${esc(resort.trailMapUrl)}" target="_blank" rel="noopener" data-trail-map>View official trail map ↗</a>`
+          : resort ? `<a class="mt-3 inline-block text-sm text-brand-600 underline" href="${esc(resort.website)}" target="_blank" rel="noopener">${esc(resort.name)} website ↗</a>` : '';
+        return `<h3 class="text-lg font-bold">${esc(w.name || (w.kind === 'lift' ? 'Unnamed lift' : 'Unnamed run'))}</h3>
+          <p class="mt-1 text-sm">${esc(what)}${resort ? ` · ${esc(resort.name)}` : ''}</p>
+          <p class="mt-2 text-xs text-slate-500">Mapped by OpenStreetMap volunteers, not the resort: it can be incomplete or out of date, and it doesn't show whether a run or lift is open today.</p>
+          ${map}
+          <p class="mt-2 text-xs text-slate-500">© OpenStreetMap contributors (ODbL)</p>`;
       }
       case 'avalanche': {
         const z = p.item;

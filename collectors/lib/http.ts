@@ -15,6 +15,7 @@ const HOST_GAP_MS: Record<string, number> = {
   'www.udottraffic.utah.gov': 7000,
   'udottraffic.utah.gov': 7000,
   '511.idaho.gov': 7000, // Idaho 511: also 10 calls / 60 s
+  'overpass-api.de': 5000, // OpenStreetMap Overpass: shared free server, keep it gentle
 };
 const DEFAULT_GAP_MS = 1000;
 

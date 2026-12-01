@@ -248,6 +248,21 @@ one screenshot run.
   before ads go on. If they say no, drop the job from `collectors/extras.ts` and the card and layer go
   away on the next deploy (they render nothing without data).
 
+## Ski runs and lifts (data/osm/ski.json, collectors/osm-ski.ts)
+
+- **Source:** OpenStreetMap via the public Overpass API (`overpass-api.de`): ways tagged
+  `piste:type=downhill` (runs, colored by `piste:difficulty`) and `aerialway=*` lift types, in a
+  ~13 x 13 km box around each resort in `data/resorts.json`. **One combined query a week**
+  (~40–60 s, ~4 MB), with our User-Agent. Overpass is a free shared server: never query it from tests
+  or the browser.
+- **License: ODbL.** The map credits "© OpenStreetMap contributors" in the layer row, the map
+  credits line and every run/lift panel. Our extract is a derived database, so it stays available
+  under the ODbL (it's in this public repo).
+- **Accuracy:** volunteer-mapped, can be incomplete or outdated, and says nothing about what's open
+  today. Panels say so and send people to the resort's official trail map.
+- **Trail maps:** `trailMapUrl` in `data/resorts.json` links to each resort's own trail map page
+  (found on their sites 2026-11-30). We never copy or host resort trail map images.
+
 ## Ski passes (data/passes.json, hand-edited, build step 8)
 
 - Read by hand from each pass's official site on 2026-11-30: ikonpass.com (shop-passes, ikon-base-pass,
