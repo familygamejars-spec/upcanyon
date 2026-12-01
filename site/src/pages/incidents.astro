@@ -86,7 +86,7 @@ const alerts = (alertsStored?.data ?? []).filter((a) => !a.end || Date.parse(a.e
         <optgroup label="Utah canyons and ski areas">
           {whereOptions.filter((l) => l.type !== 'freeway' && stateOf(l) === 'UT').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
         </optgroup>
-        <optgroup label="Idaho freeways">
+        <optgroup label="Idaho highways">
           {whereOptions.filter((l) => l.type === 'freeway' && stateOf(l) === 'ID').map((l) => <option value={l.slug}>{l.name} ({events.filter((e) => e.where.includes(l.slug)).length})</option>)}
         </optgroup>
         <optgroup label="Idaho ski areas">

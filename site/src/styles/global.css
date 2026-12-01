@@ -17,6 +17,9 @@ html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4rem; }
 body { background: var(--color-slate-50); color: var(--color-slate-900); }
 @media (prefers-color-scheme: dark) {
   body { background: var(--color-slate-950); color: var(--color-slate-100); }
+  /* Readable contrast on dark backgrounds (WCAG AA) for grey notes and blue links that have no dark: color of their own. */
+  .text-slate-500:not([class*="dark:text-"]) { color: var(--color-slate-400); }
+  .text-brand-600:not([class*="dark:text-"]), .text-brand-700:not([class*="dark:text-"]) { color: #8ec2f5; }
 }
 
 /* Camera lightbox (scripts/cam-lightbox.ts) */

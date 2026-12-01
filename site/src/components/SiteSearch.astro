@@ -56,7 +56,7 @@ const json = JSON.stringify(items).replace(/</g, '\\u003c');
   // Also match "i80" / "sr210" without the dash.
   const squash = (s: string) => norm(s).replace(/\b([a-z]{1,2}) (\d+)\b/g, '$1$2');
   const index = items.map((it) => ({ it, name: norm(it.t), hay: `${norm(it.t)} ${norm(it.kw)} ${squash(it.kw)}` }));
-  const TONE: Record<string, string> = { red: 'bg-red-600 text-white', amber: 'bg-amber-500 text-slate-950', yellow: 'bg-yellow-200 text-yellow-950', green: 'bg-emerald-600 text-white', gray: 'bg-slate-200 text-slate-700' };
+  const TONE: Record<string, string> = { red: 'bg-red-600 text-white', amber: 'bg-amber-500 text-slate-950', yellow: 'bg-yellow-200 text-yellow-950', green: 'bg-emerald-700 text-white', gray: 'bg-slate-200 text-slate-700' };
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   let results: Item[] = [];
   let active = -1;
