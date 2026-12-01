@@ -7,6 +7,8 @@
 //   terrain  Mapzen Terrain Tiles on AWS Open Data (terrarium PNGs), decoded in the browser
 //   radar    NOAA nowCOAST WMS, past 2 hours
 //   snow     NOAA WPC chance of 4+ inches, day 1/2/3
+//   lightning NOAA nowCOAST strike density, latest 15 minutes (one image)
+//   traffic  TomTom flow tiles, only when TOMTOM_API_KEY was set at build (off by default)
 // Everything else comes from /map-data.json, built from /data at deploy time.
 // With a Cesium ion token (CESIUM_ION_TOKEN at build), ion world terrain and Google Photorealistic
 // 3D Tiles become available. Off by default.
@@ -16,7 +18,8 @@ import { decodePolyline } from '../lib/polyline';
 import type { MapData } from '../lib/data';
 
 type C = typeof CesiumNS;
-type LayerId = 'pins' | 'resorts' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs';
+type LayerId = 'pins' | 'resorts' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs'
+  | 'wind' | 'lightning' | 'fires' | 'quakes' | 'traffic';
 type Pin = MapData['pins'][number];
 type Road = MapData['roads'][number];
 type Cam = MapData['cams'][number];
@@ -25,6 +28,9 @@ type Incident = MapData['incidents'][number];
 type Sign = MapData['signs'][number];
 type Alert = MapData['alerts'][number];
 type Resort = MapData['resorts'][number];
+type Wind = MapData['wind'][number];
+type Quake = MapData['quakes'][number];
+type Fire = MapData['fires'][number];
 type Picked =
   | { kind: 'pin'; item: Pin }
   | { kind: 'road'; item: Road }
@@ -33,13 +39,17 @@ type Picked =
   | { kind: 'incident'; item: Incident }
   | { kind: 'sign'; item: Sign }
   | { kind: 'alert'; item: Alert }
-  | { kind: 'resort'; item: Resort };
+  | { kind: 'resort'; item: Resort }
+  | { kind: 'wind'; item: Wind }
+  | { kind: 'quake'; item: Quake }
+  | { kind: 'fire'; item: Fire };
 
 export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
   ski: ['pins', 'resorts', 'radar', 'snow', 'alerts'],
-  roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts'],
+  roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts', 'traffic'],
 };
-const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs'];
+// 'traffic' only has a toggle when a TomTom key was set at build; missing toggles count as off.
+const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'quakes', 'traffic'];
 
 const narrow = matchMedia('(max-width: 640px)').matches;
 const VIEWS = narrow
@@ -75,6 +85,8 @@ const USGS_IMAGERY = 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSI
 const ESRI_PLACES = 'https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer';
 const TERRARIUM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium';
 const RADAR_WMS = 'https://nowcoast.noaa.gov/geoserver/observations/weather_radar/wms';
+const LIGHTNING_WMS = 'https://nowcoast.noaa.gov/geoserver/observations/lightning_detection/wms';
+const TOMTOM_FLOW = 'https://api.tomtom.com/traffic/map/4/tile/flow/relative0/{z}/{x}/{y}.png';
 const WPC_WINTER = 'https://mapservices.weather.noaa.gov/vector/rest/services/precip/wpc_prob_winter_precip/MapServer';
 /** WPC layer ids: chance of at least 4 inches of snow on day 1, 2, 3. */
 const WPC_DAY_LAYER: Record<string, string> = { '1': '1', '2': '6', '3': '11' };
@@ -260,8 +272,8 @@ async function start() {
 
   // ---------- entity layers ----------
   const picked = new Map<CesiumNS.Entity, Picked>();
-  const sources = {} as Record<Exclude<LayerId, 'radar' | 'snow'>, CesiumNS.CustomDataSource>;
-  for (const id of ['alerts', 'roads', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
+  const sources = {} as Record<Exclude<LayerId, 'radar' | 'snow' | 'lightning' | 'traffic'>, CesiumNS.CustomDataSource>;
+  for (const id of ['fires', 'alerts', 'roads', 'quakes', 'wind', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
     sources[id] = new Cesium.CustomDataSource(id);
     sources[id].show = false;
     await viewer.dataSources.add(sources[id]);
@@ -457,6 +469,112 @@ async function start() {
     resortEntities.set(r.id, e);
   }
 
+  // 10a. Wind: an arrow pointing the way the wind blows, colored by speed, mph beside it up close.
+  const windColor = (mph: number) => (mph >= 35 ? '#dc2626' : mph >= 20 ? '#f97316' : mph >= 10 ? '#facc15' : '#e2e8f0');
+  const arrows = new Map<string, HTMLCanvasElement>();
+  // Measured = solid arrow; forecast = hollow arrow in the same color.
+  const arrow = (color: string, hollow: boolean) => {
+    const key = `${color}|${hollow}`;
+    if (!arrows.has(key)) {
+      const c = document.createElement('canvas');
+      c.width = c.height = 32;
+      const g = c.getContext('2d')!;
+      g.translate(16, 16);
+      g.lineJoin = 'round';
+      g.beginPath();
+      g.moveTo(0, -13); g.lineTo(8, -2); g.lineTo(3, -2); g.lineTo(3, 13); g.lineTo(-3, 13); g.lineTo(-3, -2); g.lineTo(-8, -2); g.closePath();
+      if (hollow) {
+        g.lineWidth = 4.5;
+        g.strokeStyle = 'rgba(15,23,42,0.9)';
+        g.stroke();
+        g.lineWidth = 2.5;
+        g.strokeStyle = color;
+        g.stroke();
+      } else {
+        g.fillStyle = color;
+        g.fill();
+        g.lineWidth = 2;
+        g.strokeStyle = 'rgba(15,23,42,0.9)';
+        g.stroke();
+      }
+      arrows.set(key, c);
+    }
+    return arrows.get(key)!;
+  };
+  // ~250 arrows: hidden when zoomed far out, where they'd pile into one blob along I-15.
+  const windRange = new Cesium.DistanceDisplayCondition(0, 220000);
+  for (const w of data.wind) {
+    const position = Cesium.Cartesian3.fromDegrees(w.lon, w.lat);
+    // Local north at this spot, so "rotation" is a compass bearing (counter-clockwise, hence minus).
+    const north = Cesium.Matrix4.multiplyByPointAsVector(
+      Cesium.Transforms.eastNorthUpToFixedFrame(position), Cesium.Cartesian3.UNIT_Y, new Cesium.Cartesian3(),
+    );
+    const e = sources.wind.entities.add({
+      position,
+      billboard: {
+        image: arrow(windColor(w.mph), w.kind === 'forecast'),
+        scale: 0.8,
+        rotation: -Cesium.Math.toRadians((w.fromDeg + 180) % 360), // points downwind
+        alignedAxis: Cesium.Cartesian3.normalize(north, north),
+        distanceDisplayCondition: windRange,
+        ...ground,
+      },
+      label: {
+        text: `${w.mph}`,
+        font: '600 11px system-ui, sans-serif',
+        fillColor: Cesium.Color.WHITE,
+        showBackground: true,
+        backgroundColor: Cesium.Color.fromCssColorString('rgba(15,23,42,0.75)'),
+        backgroundPadding: new Cesium.Cartesian2(4, 2),
+        pixelOffset: new Cesium.Cartesian2(15, 0),
+        horizontalOrigin: Cesium.HorizontalOrigin.LEFT,
+        distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 45000),
+        ...ground,
+      },
+    });
+    picked.set(e, { kind: 'wind', item: w });
+  }
+
+  // 10b. Wildfire perimeters (mostly summer; the layer is empty-but-honest in winter).
+  const fireIcon = await icon('fire-station', '', '#dc2626', 32);
+  for (const f of data.fires) {
+    let sumLon = 0, sumLat = 0, n = 0;
+    for (const ring of f.rings) {
+      const flat = ring.flatMap(([lo, la]) => [lo, la]);
+      for (const [lo, la] of ring) { sumLon += lo; sumLat += la; n++; }
+      const fill = sources.fires.entities.add({
+        polygon: { hierarchy: Cesium.Cartesian3.fromDegreesArray(flat), material: Cesium.Color.fromCssColorString('#dc2626').withAlpha(0.28), classificationType: Cesium.ClassificationType.TERRAIN },
+      });
+      const line = sources.fires.entities.add({
+        polyline: { positions: Cesium.Cartesian3.fromDegreesArray(flat), width: 2, material: Cesium.Color.fromCssColorString('#b91c1c'), clampToGround: true },
+      });
+      picked.set(fill, { kind: 'fire', item: f });
+      picked.set(line, { kind: 'fire', item: f });
+    }
+    if (!n) continue;
+    const e = sources.fires.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(sumLon / n, sumLat / n),
+      billboard: { image: fireIcon, verticalOrigin: Cesium.VerticalOrigin.BOTTOM, ...ground },
+    });
+    picked.set(e, { kind: 'fire', item: f });
+  }
+
+  // 10c. Earthquakes, last 24 hours: dot size by magnitude, darker = more recent.
+  for (const q of data.quakes) {
+    const hours = (Date.now() - Date.parse(q.time)) / 3600e3;
+    const e = sources.quakes.entities.add({
+      position: Cesium.Cartesian3.fromDegrees(q.lon, q.lat),
+      point: {
+        pixelSize: Math.round(8 + Math.max(0, q.mag) * 4),
+        color: Cesium.Color.fromCssColorString(hours < 1 ? '#7c2d12' : hours < 6 ? '#c2410c' : '#fb923c').withAlpha(0.85),
+        outlineColor: Cesium.Color.WHITE,
+        outlineWidth: 2,
+        ...ground,
+      },
+    });
+    picked.set(e, { kind: 'quake', item: q });
+  }
+
   // ---------- imagery overlays (loaded only when turned on) ----------
 
   // 2. Animated radar, past 2 hours: one frame every 15 minutes (9 frames).
@@ -545,22 +663,67 @@ async function start() {
     snowShow(layerOn('snow'));
   });
 
+  // 10d. Lightning: NOAA strike density, latest 15 minutes. One Utah + Idaho image, like radar.
+  let lightningLayer: CesiumNS.ImageryLayer | null = null;
+  function lightningShow(on: boolean) {
+    if (on && !lightningLayer) {
+      const q = new URLSearchParams({
+        service: 'WMS', version: '1.3.0', request: 'GetMap', layers: 'ldn_lightning_strike_density', styles: '',
+        crs: 'EPSG:4326', bbox: `${REGION.south},${REGION.west},${REGION.north},${REGION.east}`,
+        width: '1408', height: '2048', format: 'image/png', transparent: 'true',
+      });
+      lightningLayer = Cesium.ImageryLayer.fromProviderAsync(
+        Cesium.SingleTileImageryProvider.fromUrl(`${LIGHTNING_WMS}?${q}`, {
+          rectangle: Cesium.Rectangle.fromDegrees(REGION.west, REGION.south, REGION.east, REGION.north),
+          credit: 'Lightning: NOAA nowCOAST',
+        }),
+        { alpha: 0.85 },
+      );
+      viewer.imageryLayers.add(lightningLayer);
+    }
+    if (lightningLayer) lightningLayer.show = on;
+    render();
+  }
+
+  // 9. Traffic flow speeds (TomTom), only when a key was built in. Tiles load only when shown.
+  const tomtomKey = root.dataset.tomtomKey ?? '';
+  let trafficLayer: CesiumNS.ImageryLayer | null = null;
+  function trafficShow(on: boolean) {
+    if (!tomtomKey) return;
+    if (on && !trafficLayer) {
+      trafficLayer = viewer.imageryLayers.addImageryProvider(
+        new Cesium.UrlTemplateImageryProvider({
+          url: `${TOMTOM_FLOW}?key=${encodeURIComponent(tomtomKey)}&tileSize=256`,
+          maximumLevel: 18,
+          credit: 'Traffic: TomTom',
+        }),
+      );
+    }
+    if (trafficLayer) trafficLayer.show = on;
+    render();
+  }
+
   // ---------- layer toggles + presets ----------
 
-  const box = (id: LayerId) => $<HTMLInputElement>(`input[data-layer="${id}"]`);
-  const layerOn = (id: LayerId) => box(id).checked;
+  const box = (id: LayerId) => root.querySelector<HTMLInputElement>(`input[data-layer="${id}"]`);
+  const layerOn = (id: LayerId) => !!box(id)?.checked;
   function apply() {
     for (const id of ALL_LAYERS) {
       const on = layerOn(id);
       if (id === 'radar') on ? radarStart() : radarStop();
       else if (id === 'snow') snowShow(on);
+      else if (id === 'lightning') lightningShow(on);
+      else if (id === 'traffic') trafficShow(on);
       else sources[id].show = on;
     }
     root.dataset.layers = ALL_LAYERS.filter(layerOn).join(' ');
     render();
   }
   function setPreset(name: 'ski' | 'roads', extra: LayerId[] = []) {
-    for (const id of ALL_LAYERS) box(id).checked = PRESETS[name].includes(id) || extra.includes(id);
+    for (const id of ALL_LAYERS) {
+      const b = box(id);
+      if (b) b.checked = PRESETS[name].includes(id) || extra.includes(id);
+    }
     root.dataset.preset = name;
     root.querySelectorAll<HTMLButtonElement>('[data-preset-btn]').forEach((b) =>
       b.setAttribute('aria-pressed', String(b.dataset.presetBtn === name)),
@@ -571,7 +734,7 @@ async function start() {
     b.addEventListener('click', () => setPreset(b.dataset.presetBtn as 'ski' | 'roads')),
   );
   for (const id of ALL_LAYERS)
-    box(id).addEventListener('change', () => {
+    box(id)?.addEventListener('change', () => {
       root.dataset.preset = 'custom';
       root.querySelectorAll('[data-preset-btn]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
       apply();
@@ -660,6 +823,32 @@ async function start() {
             ${r.url ? `<a href="${esc(r.url)}" data-full-details class="rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-700">Conditions &amp; cams →</a>` : ''}
             <a href="${esc(r.website)}" target="_blank" rel="noopener" class="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold dark:border-slate-700">Official site ↗</a>
           </div>`;
+      }
+      case 'wind': {
+        const w = p.item;
+        const gust = w.gustMph && w.gustMph > w.mph ? `, gusts ${w.gustMph} mph` : '';
+        const when = w.kind === 'measured' ? `Measured ${esc(ago(w.time))}` : 'Forecast for this hour';
+        return `<h3 class="text-lg font-bold">Wind ${w.mph} mph from the ${esc(w.from)}${esc(gust)}</h3>
+          <p class="mt-1 text-sm">${esc(w.name)}</p>
+          <p class="mt-1 text-sm text-slate-500">${when} · ${esc(w.source)}</p>
+          <p class="mt-2 text-xs text-slate-500">Arrows point the way the wind is blowing. Solid = measured, hollow = forecast.</p>`;
+      }
+      case 'quake': {
+        const q = p.item;
+        return `<h3 class="text-lg font-bold">Magnitude ${q.mag} earthquake</h3>
+          <p class="mt-1 text-sm">${esc(q.place)}</p>
+          <p class="mt-1 text-sm text-slate-500">${esc(ago(q.time))} · ${q.depthKm} km deep</p>
+          ${q.url ? `<a class="mt-2 inline-block text-sm text-brand-600 underline" href="${esc(q.url)}" target="_blank" rel="noopener">Details on USGS</a>` : ''}`;
+      }
+      case 'fire': {
+        const f = p.item;
+        const size = f.acres != null ? `${f.acres.toLocaleString('en-US')} acres` : 'Size not reported';
+        const cont = f.containedPct != null ? ` · ${f.containedPct}% contained` : '';
+        return `<h3 class="text-lg font-bold">${esc(f.name)} Fire</h3>
+          <p class="mt-1 text-sm">${esc(size)}${esc(cont)}${f.state ? ` · ${esc(f.state)}` : ''}</p>
+          ${f.updated ? `<p class="mt-1 text-sm text-slate-500">Perimeter updated ${esc(ago(f.updated))}</p>` : ''}
+          <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://www.nifc.gov/fire-information" target="_blank" rel="noopener">NIFC fire information</a>
+          <p class="mt-2 text-xs text-slate-500">Source: NIFC WFIGS interagency perimeters</p>`;
       }
       case 'alert':
         return `<h3 class="text-lg font-bold">${esc(p.item.event)}</h3><p class="mt-1 text-sm">${esc(p.item.headline)}</p>
@@ -834,7 +1023,7 @@ async function start() {
     sel.value = '';
     const item = kind === 'resort' ? data.resorts.find((r) => r.id === id) : data.pins.find((p) => p.slug === id);
     if (!item) return;
-    if (kind === 'resort' && !layerOn('resorts')) { box('resorts').checked = true; apply(); }
+    if (kind === 'resort' && !layerOn('resorts')) { box('resorts')!.checked = true; apply(); }
     // Aim at the mountain, not sea level under it (the base areas sit 1,500-2,700 m up).
     const groundH = scene.globe.getHeight(Cesium.Cartographic.fromDegrees(item.lon, item.lat)) ?? 2200;
     viewer.camera.flyToBoundingSphere(new Cesium.BoundingSphere(Cesium.Cartesian3.fromDegrees(item.lon, item.lat, groundH), 0), {

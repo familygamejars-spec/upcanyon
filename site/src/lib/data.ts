@@ -17,6 +17,8 @@ import type {
   UdotRoad,
   UdotStation,
   WeatherData,
+  Quake,
+  Fire,
 } from '../../../collectors/lib/types.ts';
 import locationsFile from '../../../data/locations.json';
 import webcamsFile from '../../../data/webcams.json';
@@ -33,7 +35,7 @@ export const TIME_ZONE = 'America/Denver';
 export const locations: Location[] = (locationsFile as unknown as { locations: Location[] }).locations;
 
 const files = import.meta.glob<{ source: string; staleAfterMinutes: number; data: unknown }>(
-  ['../../../data/weather/*.json', '../../../data/udot/*.json', '../../../data/idaho/*.json', '../../../data/nws/alerts-ut.json'],
+  ['../../../data/weather/*.json', '../../../data/udot/*.json', '../../../data/idaho/*.json', '../../../data/extras/*.json', '../../../data/nws/alerts-ut.json'],
   { eager: true, import: 'default' },
 );
 const metaFiles = import.meta.glob<Meta>('../../../data/meta.json', { eager: true, import: 'default' });
@@ -293,6 +295,13 @@ export const MAP_BOUNDS = { south: 39.7, north: 41.75, west: -112.45, east: -110
 const inBounds = (lat: number, lon: number) =>
   lat >= MAP_BOUNDS.south && lat <= MAP_BOUNDS.north && lon >= MAP_BOUNDS.west && lon <= MAP_BOUNDS.east;
 
+const COMPASS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+/** "SSW" -> 202.5 (the direction the wind blows FROM). Null for calm/variable/unknown. */
+export function compassDeg(dir: string | null | undefined): number | null {
+  const i = COMPASS.indexOf(String(dir ?? '').trim().toUpperCase());
+  return i < 0 ? null : i * 22.5;
+}
+
 export interface LayerStamp { source: string; updatedAt: string; staleAfterMinutes: number; lastError: string | null }
 const stamp = (rel: string): LayerStamp | null => {
   const s = stored<unknown>(rel);
@@ -403,6 +412,26 @@ export function mapData() {
       return { ...r, url: pin?.url ?? null, area: pin?.name ?? null, level: pin?.level ?? 'unknown', levelLabel: pin?.levelLabel ?? 'No report', snow: pin?.snow ?? null };
     });
 
+  // Wind: UDOT road weather stations (measured, Utah) + the NWS forecast for this hour at every
+  // location (covers Idaho too). Stations silent for 3+ hours are left off.
+  const stationWind = (stored<UdotStation[]>('udot/stations.json')?.data ?? [])
+    .filter((st) => st.windMph != null && compassDeg(st.windDirection) != null && st.lastUpdated && Date.now() - Date.parse(st.lastUpdated) < 3 * 3600e3)
+    .map((st) => ({
+      id: `udot-${st.id}`, name: st.name, lat: st.lat, lon: st.lon, mph: Math.round(st.windMph!), gustMph: st.gustMph == null ? null : Math.round(st.gustMph),
+      fromDeg: compassDeg(st.windDirection)!, from: st.windDirection!, time: st.lastUpdated, kind: 'measured' as const, source: 'UDOT weather station',
+    }));
+  const forecastWind = locations.flatMap((l) => {
+    const f = getWeather(l.slug)?.data.nowForecast;
+    const mph = f ? Math.max(...(String(f.windSpeed ?? '').match(/\d+/g) ?? []).map(Number)) : NaN;
+    const deg = compassDeg(f?.windDirection);
+    if (!f || !Number.isFinite(mph) || deg == null) return [];
+    return [{ id: `nws-${l.slug}`, name: l.name, lat: l.lat, lon: l.lon, mph, gustMph: null, fromDeg: deg, from: f.windDirection, time: f.startTime, kind: 'forecast' as const, source: 'NWS forecast' }];
+  });
+  const wind = [...stationWind, ...forecastWind];
+
+  const quakes = stored<Quake[]>('extras/quakes.json')?.data ?? [];
+  const fires = stored<Fire[]>('extras/fires.json')?.data ?? [];
+
   return {
     generatedAt: new Date().toISOString(),
     bounds: MAP_BOUNDS,
@@ -415,6 +444,9 @@ export function mapData() {
     signs,
     alerts,
     resorts,
+    wind,
+    quakes,
+    fires,
     stamps: {
       roads: stamp('udot/roads.json'),
       idahoRoads: stamp('idaho/roads.json'),
@@ -424,6 +456,9 @@ export function mapData() {
       incidents: stamp('udot/events.json'),
       signs: stamp('udot/signs.json'),
       alerts: stamp('nws/alerts-ut.json'),
+      stations: stamp('udot/stations.json'),
+      quakes: stamp('extras/quakes.json'),
+      fires: stamp('extras/fires.json'),
     },
   };
 }

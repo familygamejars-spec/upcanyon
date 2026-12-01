@@ -197,15 +197,44 @@ one screenshot run.
   offer gridded snowfall *amounts*; WPC's day 1/2/3 probability is the closest. Exact
   24/48/72-hour amounts are on each pin and in each location's panel (NWS gridpoints).
 
+### NOAA nowCOAST lightning (map layer "Lightning")
+- `nowcoast.noaa.gov/geoserver/observations/lightning_detection/wms`, layer
+  `ldn_lightning_strike_density` (15-minute steps; we ask for the latest). Public domain (NOAA).
+- Same rule as radar: **one Utah + Idaho image**, requested only when a visitor turns the layer on.
+
+### USGS earthquakes (collector: extras.ts -> data/extras/quakes.json)
+- `earthquake.usgs.gov/fdsnws/event/1/query`, GeoJSON, last 24 hours, magnitude 1+, one call for the
+  Utah + Idaho box. Every 30 minutes. US government, public domain; credited as USGS.
+- Rate limit: none published for this volume (48 calls a day). Polite User-Agent sent.
+
+### NIFC WFIGS current fire perimeters (collector: extras.ts -> data/extras/fires.json)
+- ArcGIS FeatureServer `WFIGS_Interagency_Perimeters_Current` (NIFC Open Data), one query for the
+  Utah + Idaho box, shapes simplified to ~200 m. Every 30 minutes.
+- License: the service publishes no license or copyright text (checked 2026-12-01). It is US
+  interagency government data; we credit "NIFC WFIGS" and link to nifc.gov. **Owner to confirm**
+  on the NIFC Open Data item page before ads go on.
+- Includes fires that are 100% contained but still listed as current; the panel shows % contained.
+
+### Wind (no new source)
+- The spec lists NOAA GFS for wind. GFS is GRIB2 model data (large binary files) that would need a
+  decoder in the collector, so instead the wind layer uses data we already collect:
+  **UDOT road weather stations** (measured wind, Utah, hourly; readings older than 3 hours dropped)
+  and the **NWS forecast wind for the current hour** at each location (covers Idaho).
+  Revisit GFS only if a gridded wind field is wanted later.
+
+### TomTom traffic flow (optional, off until a key is set)
+- Raster flow tiles `api.tomtom.com/traffic/map/4/tile/flow/relative0/{z}/{x}/{y}.png`, loaded by
+  the visitor's browser only while the "Traffic speeds" layer is on. Needs `TOMTOM_API_KEY` as a
+  GitHub secret; the build puts it in the page (browser tiles can't hide a key), so **restrict the key
+  to goupcanyon.com** in the TomTom developer portal.
+- Owner to check before turning on: TomTom's free tier limits (tile requests per day) and their
+  attribution and display terms for a public, ad-supported site.
+
 ## Planned (not used yet)
 
 | Source | Build step | Notes to check before use |
 |---|---|---|
-| NOAA nowCOAST (satellite, lightning) | 7 | Radar already in use (see above). Same one-image-per-frame approach. |
-| NOAA GFS (wind) | 7 | Public domain. |
-| WFIGS / NIFC (fire perimeters) | 7 | Check terms. |
-| USGS earthquakes | 7 | Public domain. |
-| TomTom traffic flow | 7 | Optional `TOMTOM_API_KEY`; check terms for display and attribution. |
+| NOAA nowCOAST (satellite clouds) | later | Same one-image approach as radar. |
 | Utah Avalanche Center | later | Check terms first; always link back. |
 
 ## Skipped

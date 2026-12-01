@@ -6,6 +6,7 @@
 //   udot          every run (10 min); cameras + weather stations hourly
 //   idaho         every run (10 min); cameras hourly
 //   nws-weather   every 30 min
+//   extras        every 30 min (USGS earthquakes, WFIGS fire perimeters)
 //
 // Usage: node collectors/run-all.ts [collector-name] [--force]
 
@@ -15,6 +16,7 @@ import type { Location } from './lib/types.ts';
 import * as nwsWeather from './nws-weather.ts';
 import * as udot from './udot.ts';
 import * as idaho from './idaho.ts';
+import * as extras from './extras.ts';
 
 interface Result { name: string; ok: number; failed: number; skipped?: boolean; errors: string[]; warnings?: string[] }
 
@@ -29,11 +31,12 @@ async function weatherDue(): Promise<boolean> {
   return false;
 }
 
-// Add new collectors here (extras.ts in build step 7).
+// Add new collectors here.
 const collectors: { name: string; due: () => Promise<boolean>; run: () => Promise<Result> }[] = [
   { name: 'udot', due: async () => true, run: () => udot.run({ force }) },
   { name: 'idaho', due: async () => true, run: () => idaho.run({ force }) },
   { name: 'nws-weather', due: weatherDue, run: nwsWeather.run },
+  { name: 'extras', due: extras.due, run: () => extras.run({ force }) },
 ];
 
 const results: Result[] = [];

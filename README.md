@@ -76,6 +76,15 @@ last collector run. Radar and snowfall shading load live from NOAA only while th
   map opens closer on the canyons with radar and plows on, and a red banner says why.
 - **Base map:** Esri satellite by default; USGS satellite (public domain) and OpenStreetMap are in
   the Layers menu. See SOURCES.md before turning on ads.
+- **Extra layers (off until turned on in Layers):** *Wind* (arrows from UDOT weather stations,
+  solid = measured, hollow = NWS forecast; shown when zoomed in), *Lightning* (NOAA, latest 15 min),
+  *Wildfire perimeters* (NIFC) and *Earthquakes, last 24 hours* (USGS). Fires and quakes come from
+  `collectors/extras.ts` every 30 minutes into `data/extras/`.
+- **Traffic speeds (optional, TomTom):** create a free key at developer.tomtom.com, restrict it to
+  `goupcanyon.com`, and add it as the GitHub secret `TOMTOM_API_KEY`. The next deploy adds a
+  *Traffic speeds* layer and includes it in the *Roads & Traffic* preset. Without the secret the
+  layer simply doesn't appear. The key is visible in the page (browser map tiles need it), which is
+  why the domain restriction matters.
 - **Optional:** set `CESIUM_ION_TOKEN` (GitHub secret + pass it to the build) to add ion terrain
   and Google Photorealistic 3D Tiles. Off by default; the free keyless terrain works without it.
 - **Camera views** (where the map opens on desktop and phone) are `VIEWS` at the top of

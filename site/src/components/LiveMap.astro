@@ -9,6 +9,10 @@ const s = d.stamps;
 // Optional, off by default. An ion token is a public browser token by design: restrict it to the
 // site's domain in the Cesium ion dashboard.
 const ionToken = process.env.CESIUM_ION_TOKEN ?? '';
+// Optional, off by default. TomTom map tiles are fetched by the browser, so the key is visible in
+// the page by design: restrict it to the site's domain in the TomTom developer portal.
+const tomtomKey = process.env.TOMTOM_API_KEY?.trim() ?? '';
+const quakeMax = d.quakes.reduce((m, q) => Math.max(m, q.mag), 0);
 
 type Row = {
   id: string;
@@ -30,9 +34,14 @@ const rows: Row[] = [
   { id: 'plows', name: 'Snow plows, last hour', note: `${d.plows.length} out right now. Trails fade over 60 minutes.`, source: 'UDOT', stamp: s.plows, swatch: ['#f97316'] },
   { id: 'incidents', name: 'Crashes, closures, construction', note: `${d.incidents.length} on the map.`, source: 'UDOT, Idaho 511', stamp: s.incidents, swatch: ['#dc2626', '#b91c1c', '#ea580c'] },
   { id: 'signs', name: 'Overhead sign messages', note: `${d.signs.length} signs with a message.`, source: 'UDOT', stamp: s.signs, swatch: ['#7c3aed'] },
+  ...(tomtomKey ? [{ id: 'traffic', name: 'Traffic speeds', note: 'Green is moving at the speed limit; orange and red are slow.', source: 'TomTom', live: 'Live, straight from TomTom', swatch: ['#16a34a', '#f97316', '#dc2626'] }] : []),
+  { id: 'wind', name: 'Wind', note: `${d.wind.length} readings. Arrows point the way the wind blows; solid = measured by UDOT stations, hollow = NWS forecast. Shown when zoomed in.`, source: 'UDOT weather stations, NWS', stamp: s.stations, swatch: ['#e2e8f0', '#facc15', '#f97316', '#dc2626'] },
+  { id: 'lightning', name: 'Lightning', note: 'Strikes in the latest 15 minutes, shaded by density.', source: 'NOAA nowCOAST', live: 'Live, straight from NOAA' },
+  { id: 'fires', name: 'Wildfire perimeters', note: d.fires.length ? `${d.fires.length} active fire perimeters in Utah and Idaho.` : 'No active fire perimeters in Utah or Idaho right now.', source: 'NIFC WFIGS', stamp: s.fires, swatch: ['#dc2626'] },
+  { id: 'quakes', name: 'Earthquakes, last 24 hours', note: d.quakes.length ? `${d.quakes.length} of magnitude 1 or more, largest ${quakeMax.toFixed(1)}. Bigger dot = stronger.` : 'None of magnitude 1 or more in the last 24 hours.', source: 'USGS', stamp: s.quakes, swatch: ['#7c2d12', '#c2410c', '#fb923c'] },
 ];
 ---
-<section id="live-map" aria-label="3D Live Map" data-ready="false" data-ion-token={ionToken || undefined}
+<section id="live-map" aria-label="3D Live Map" data-ready="false" data-ion-token={ionToken || undefined} data-tomtom-key={tomtomKey || undefined}
          class="relative -mx-4 h-[72vh] min-h-[440px] overflow-hidden bg-slate-900 sm:mx-0 sm:h-[600px] sm:rounded-2xl">
   <div id="cesium" class="absolute inset-0"></div>
 
@@ -166,8 +175,9 @@ const rows: Row[] = [
   <div id="map-credits" class="absolute bottom-0 right-0 z-10 max-w-full bg-slate-900/60 px-2 text-[10px] text-white/90"></div>
 </section>
 <p class="mt-2 text-xs text-slate-500">
-  Map: Esri World Imagery, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar: NOAA nowCOAST. Snowfall: NOAA WPC.
-  Roads, cameras, plows, incidents and signs: UDOT. Alerts and forecasts: National Weather Service.
+  Map: Esri World Imagery, OpenStreetMap contributors. Terrain: Mapzen Terrain Tiles on AWS. Radar and lightning: NOAA nowCOAST. Snowfall: NOAA WPC.
+  Roads, cameras, plows, incidents, signs and wind stations: UDOT and Idaho 511. Alerts and forecasts: National Weather Service.
+  Earthquakes: USGS. Wildfire perimeters: NIFC WFIGS.{tomtomKey && ' Traffic: TomTom.'}
 </p>
 
 <style>
