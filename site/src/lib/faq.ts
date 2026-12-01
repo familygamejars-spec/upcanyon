@@ -2,7 +2,7 @@
 // answers built from live data at build time (refreshed on every data deploy). The same list feeds
 // the visible FAQ section and the FAQPage JSON-LD, so they can never disagree.
 import {
-  formatTime, getWeather, levelInfo, locationRoads, stateOf, tractionRouteStatus, tractionRules,
+  DANGER_LABEL, avalancheCurrent, avalancheFor, formatTime, getWeather, levelInfo, locationRoads, stateOf, tractionRouteStatus, tractionRules,
 } from './data';
 import type { Location } from './data';
 
@@ -44,6 +44,18 @@ export function locationFaq(l: Location): Faq[] {
     out.push({
       q: `How much snow is forecast for ${l.name}?`,
       a: `The National Weather Service forecasts ${snow.next24In}" in the next 24 hours, ${snow.next48In}" in 48 hours and ${snow.next72In}" in 72 hours for this spot. The forecast refreshes about every 30 minutes.`,
+    });
+  }
+
+  const avy = avalancheFor(l);
+  if (avy) {
+    const z = avy.zone;
+    const where = `the ${z.name} zone (${z.center})`;
+    out.push({
+      q: `What is the avalanche danger near ${l.name}?`,
+      a: avalancheCurrent(z)
+        ? `${DANGER_LABEL[z.level]} (${z.level} of 5) in ${where}, valid until ${formatTime(z.end)}. That rating is for the backcountry; open ski resorts do their own avalanche control. Read the full forecast at ${z.link} before heading out.`
+        : `${z.center} has no current rating for ${where}. Check ${z.link} before heading into the backcountry.`,
     });
   }
 

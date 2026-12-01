@@ -333,3 +333,29 @@ export interface Fire {
   updated: string | null;
   rings: [number, number][][];
 }
+
+/** One avalanche forecast zone from avalanche.org (the centers' shared public map feed).
+ *  polygons = list of polygons, each a list of rings ([lon, lat] pairs); the first ring is the outline. */
+export interface AvalancheZone {
+  id: string;
+  name: string;
+  center: string;
+  centerId: string;
+  centerLink: string;
+  state: string;
+  /** "low" | "moderate" | "considerable" | "high" | "extreme" | "no rating" */
+  danger: string;
+  /** 1-5, or -1 for no rating */
+  level: number;
+  color: string;
+  /** The center's own one-line travel advice for this danger level, verbatim. */
+  travelAdvice: string;
+  /** The center's full forecast for this zone. */
+  link: string;
+  start: string | null;
+  end: string | null;
+  offSeason: boolean;
+  /** True when the center has an avalanche warning or watch out for this zone. */
+  warning: boolean;
+  polygons: [number, number][][][];
+}

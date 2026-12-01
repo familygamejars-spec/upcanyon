@@ -78,8 +78,10 @@ last collector run. Radar and snowfall shading load live from NOAA only while th
   the Layers menu. See SOURCES.md before turning on ads.
 - **Extra layers (off until turned on in Layers):** *Wind* (arrows from UDOT weather stations,
   solid = measured, hollow = NWS forecast; shown when zoomed in), *Lightning* (NOAA, latest 15 min),
-  and *Wildfire perimeters* (NIFC). Fires come from `collectors/extras.ts` every 30 minutes into
-  `data/extras/`.
+  *Wildfire perimeters* (NIFC) and *Avalanche danger* (zones colored by today's rating from the
+  avalanche centers via avalanche.org). Fires and avalanche zones come from `collectors/extras.ts`
+  every 30 minutes into `data/extras/`. Mountain location pages also get a "Backcountry avalanche
+  danger" card linking to the center's full forecast.
 - **Traffic speeds (optional, TomTom):** create a free key at developer.tomtom.com, restrict it to
   `goupcanyon.com`, and add it as the GitHub secret `TOMTOM_API_KEY`. The next deploy adds a
   *Traffic speeds* layer and includes it in the *Roads & Traffic* preset. Without the secret the

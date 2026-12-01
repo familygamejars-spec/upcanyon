@@ -18,6 +18,7 @@ import type {
   UdotStation,
   WeatherData,
   Fire,
+  AvalancheZone,
 } from '../../../collectors/lib/types.ts';
 import locationsFile from '../../../data/locations.json';
 import webcamsFile from '../../../data/webcams.json';
@@ -431,6 +432,7 @@ export function mapData() {
   const wind = [...stationWind, ...forecastWind];
 
   const fires = stored<Fire[]>('extras/fires.json')?.data ?? [];
+  const avalanche = avalancheZones();
 
   return {
     generatedAt: new Date().toISOString(),
@@ -446,6 +448,7 @@ export function mapData() {
     resorts,
     wind,
     fires,
+    avalanche,
     stamps: {
       roads: stamp('udot/roads.json'),
       idahoRoads: stamp('idaho/roads.json'),
@@ -457,6 +460,7 @@ export function mapData() {
       alerts: stamp('nws/alerts-ut.json'),
       stations: stamp('udot/stations.json'),
       fires: stamp('extras/fires.json'),
+      avalanche: stamp('extras/avalanche.json'),
     },
   };
 }
@@ -608,3 +612,57 @@ export function passesForResort(id: string) {
 export interface Affiliate { id: string; title: string; text: string; url: string; program: string; category: string; locations: string[] }
 export const affiliates = (affiliatesFile as unknown as { items: Affiliate[] }).items;
 export const affiliatesFor = (slug?: string) => affiliates.filter((a) => !a.locations.length || (slug && a.locations.includes(slug)));
+
+// ---------- avalanche danger (data/extras/avalanche.json, from avalanche.org) ----------
+
+/** North American Avalanche Danger Scale names, for labels. */
+export const DANGER_LABEL: Record<number, string> = { 1: 'Low', 2: 'Moderate', 3: 'Considerable', 4: 'High', 5: 'Extreme' };
+
+export function avalancheZones(): AvalancheZone[] {
+  return stored<AvalancheZone[]>('extras/avalanche.json')?.data ?? [];
+}
+
+/** Ray-casting point-in-ring test. Ring is [lon, lat] pairs. */
+function inRing(lon: number, lat: number, ring: [number, number][]) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > lat) !== (yj > lat) && lon < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+
+/** The avalanche forecast zone a point is in (outer ring in, not inside a hole), or null. */
+export function avalancheZoneAt(lat: number, lon: number): AvalancheZone | null {
+  for (const z of avalancheZones()) {
+    for (const [outer, ...holes] of z.polygons) {
+      if (inRing(lon, lat, outer) && !holes.some((h) => inRing(lon, lat, h))) return z;
+    }
+  }
+  return null;
+}
+
+/** Does this zone have a rating that hasn't expired yet (at build time)? */
+export function avalancheCurrent(z: AvalancheZone, now = Date.now()) {
+  if (z.offSeason || z.level < 1 || !z.end) return false;
+  const end = Date.parse(z.end);
+  return Number.isFinite(end) && end > now;
+}
+
+/** Avalanche zone for a mountain location: the zone it's in, else one within 5 km (e.g. Park City, just
+ *  below the Wasatch Crest). Freeways get none: the card is for people heading into the mountains. */
+export function avalancheFor(l: Location): { zone: AvalancheZone; near: boolean } | null {
+  if (l.type === 'freeway') return null;
+  const inside = avalancheZoneAt(l.lat, l.lon);
+  if (inside) return { zone: inside, near: false };
+  let best: { zone: AvalancheZone; km: number } | null = null;
+  for (const z of avalancheZones()) {
+    for (const [outer] of z.polygons) {
+      for (const [lo, la] of outer) {
+        const km = Math.hypot((lo - l.lon) * 85, (la - l.lat) * 111);
+        if (km <= 5 && (!best || km < best.km)) best = { zone: z, km };
+      }
+    }
+  }
+  return best ? { zone: best.zone, near: true } : null;
+}

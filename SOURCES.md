@@ -229,6 +229,25 @@ one screenshot run.
 - Owner to check before turning on: TomTom's free tier limits (tile requests per day) and their
   attribution and display terms for a public, ad-supported site.
 
+## Avalanche danger (data/extras/avalanche.json, collectors/extras.ts)
+
+- **Feed:** `https://api.avalanche.org/v2/public/products/map-layer`, the public map feed avalanche.org
+  builds from the US avalanche centers' forecasts. GeoJSON, about 320 KB for the whole US, one call every
+  ~25 minutes. We keep UAC (Utah), SNFAC (Sawtooth), PAC (Payette), IPAC (Idaho Panhandle) and BTAC
+  (Bridger-Teton, for Grand Targhee). Per-state URLs (`/map-layer/UT`) return nothing; per-center
+  (`/map-layer/UAC`) works.
+- **Terms: not published.** Checked 2026-11-30: avalanche.org has no terms-of-use page (404); its
+  purpose statement calls the site "a public service to promote avalanche safety and education".
+  utahavalanchecenter.org refused automated reads (403), and its JSON forecast URL needs a login (401),
+  so we don't use it. Nothing found allows or forbids showing ratings elsewhere.
+- **What we show, to stay on the safe side:** only the zone's danger level (1–5, standard North American
+  Avalanche Danger Scale), the center's own one-line travel advice word for word, the valid-until time,
+  the center's name, and a link to its full forecast. Never the forecast text, problems or photos.
+  Expired or missing ratings show as "no current rating", never as Low.
+- **Owner to do:** email avalanche.org (or the Utah Avalanche Center) to ask for written OK, especially
+  before ads go on. If they say no, drop the job from `collectors/extras.ts` and the card and layer go
+  away on the next deploy (they render nothing without data).
+
 ## Ski passes (data/passes.json, hand-edited, build step 8)
 
 - Read by hand from each pass's official site on 2026-11-30: ikonpass.com (shop-passes, ikon-base-pass,
@@ -247,7 +266,6 @@ one screenshot run.
 | Source | Build step | Notes to check before use |
 |---|---|---|
 | NOAA nowCOAST (satellite clouds) | later | Same one-image approach as radar. |
-| Utah Avalanche Center | later | Check terms first; always link back. |
 
 ## Skipped
 

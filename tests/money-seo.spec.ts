@@ -84,3 +84,18 @@ test('sitemap lists the new pages', async ({ request }) => {
   const xml = await (await request.get('/sitemap.xml')).text();
   for (const p of ['/passes/', '/privacy/', '/disclosure/', '/sources/']) expect(xml).toContain(`${p}</loc>`);
 });
+
+test('avalanche card: rating or honest "no rating", always linking to the center', async ({ page }) => {
+  await page.goto('/little-cottonwood-canyon/');
+  const card = page.locator('[data-avalanche]');
+  await expect(card).toContainText('Salt Lake');
+  await expect(card.locator('[data-danger-level]')).toHaveCount(1);
+  await expect(card.locator('[data-avy-link]')).toHaveAttribute('href', /^https:\/\/utahavalanchecenter\.org\//);
+  await expect(card).toContainText('backcountry');
+  await expect(card.locator('.updated')).toContainText('Updated');
+});
+
+test('no avalanche card on freeway pages', async ({ page }) => {
+  await page.goto('/i-15-salt-lake-county/');
+  await expect(page.locator('[data-avalanche]')).toHaveCount(0);
+});

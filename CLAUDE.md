@@ -39,7 +39,7 @@ UpCanyon is a free, auto-updating website showing live Utah canyon, ski and free
 | WFIGS / NIFC | Wildfire perimeters (summer) | None |
 | USGS | Earthquakes, last 24h | None |
 | TomTom | Live traffic flow speeds | Optional `TOMTOM_API_KEY` |
-| Utah Avalanche Center | Avalanche danger | Check terms first; link back always |
+| avalanche.org (UAC, SNFAC, PAC, IPAC, BTAC) | Avalanche danger (added 2026-11-30, see SOURCES.md) | Terms unpublished; rating + link back only |
 | Resort/trail webcams | Images | Only with owner permission (see data/webcams.json) |
 
 Record every source, its terms and its rate limit in SOURCES.md.

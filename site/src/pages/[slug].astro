@@ -7,6 +7,7 @@ import Cams from '../components/Cams.astro';
 import Videos from '../components/Videos.astro';
 import TractionChecker from '../components/TractionChecker.astro';
 import PassBox from '../components/PassBox.astro';
+import AvalancheCard from '../components/AvalancheCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import AffiliateBox from '../components/AffiliateBox.astro';
 import Faq from '../components/Faq.astro';
@@ -105,6 +106,7 @@ const severityClass: Record<string, string> = {
       </section>
 
       <div class="mt-6"><RoadStatus location={l} /></div>
+      <AvalancheCard location={l} />
       <AdSlot slot="location-after-roads" />
       {tractionRoute && (
         <div class="mt-6" id="traction">

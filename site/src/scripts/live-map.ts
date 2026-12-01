@@ -19,7 +19,7 @@ import type { MapData } from '../lib/data';
 
 type C = typeof CesiumNS;
 type LayerId = 'pins' | 'resorts' | 'roads' | 'radar' | 'snow' | 'alerts' | 'cams' | 'plows' | 'incidents' | 'signs'
-  | 'wind' | 'lightning' | 'fires' | 'traffic';
+  | 'wind' | 'lightning' | 'fires' | 'avalanche' | 'traffic';
 type Pin = MapData['pins'][number];
 type Road = MapData['roads'][number];
 type Cam = MapData['cams'][number];
@@ -30,6 +30,7 @@ type Alert = MapData['alerts'][number];
 type Resort = MapData['resorts'][number];
 type Wind = MapData['wind'][number];
 type Fire = MapData['fires'][number];
+type Avy = MapData['avalanche'][number];
 type Picked =
   | { kind: 'pin'; item: Pin }
   | { kind: 'road'; item: Road }
@@ -40,14 +41,15 @@ type Picked =
   | { kind: 'alert'; item: Alert }
   | { kind: 'resort'; item: Resort }
   | { kind: 'wind'; item: Wind }
-  | { kind: 'fire'; item: Fire };
+  | { kind: 'fire'; item: Fire }
+  | { kind: 'avalanche'; item: Avy };
 
 export const PRESETS: Record<'ski' | 'roads', LayerId[]> = {
   ski: ['pins', 'resorts', 'radar', 'snow', 'alerts'],
   roads: ['pins', 'roads', 'cams', 'plows', 'incidents', 'signs', 'alerts', 'traffic'],
 };
 // 'traffic' only has a toggle when a TomTom key was set at build; missing toggles count as off.
-const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'traffic'];
+const ALL_LAYERS: LayerId[] = ['pins', 'resorts', 'roads', 'radar', 'snow', 'alerts', 'cams', 'plows', 'incidents', 'signs', 'wind', 'lightning', 'fires', 'avalanche', 'traffic'];
 
 const narrow = matchMedia('(max-width: 640px)').matches;
 const VIEWS = narrow
@@ -271,7 +273,7 @@ async function start() {
   // ---------- entity layers ----------
   const picked = new Map<CesiumNS.Entity, Picked>();
   const sources = {} as Record<Exclude<LayerId, 'radar' | 'snow' | 'lightning' | 'traffic'>, CesiumNS.CustomDataSource>;
-  for (const id of ['fires', 'alerts', 'roads', 'wind', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
+  for (const id of ['avalanche', 'fires', 'alerts', 'roads', 'wind', 'plows', 'signs', 'cams', 'incidents', 'resorts', 'pins'] as const) {
     sources[id] = new Cesium.CustomDataSource(id);
     sources[id].show = false;
     await viewer.dataSources.add(sources[id]);
@@ -557,6 +559,46 @@ async function start() {
     picked.set(e, { kind: 'fire', item: f });
   }
 
+  // 10c. Avalanche danger by forecast zone (avalanche.org). Fill = the danger color; zones with no
+  // current rating get a grey outline only, so the map never implies a rating that isn't there.
+  const DANGER = ['', 'Low', 'Moderate', 'Considerable', 'High', 'Extreme'];
+  const avyRated = (z: Avy) => !z.offSeason && z.level >= 1 && !!z.end && Date.parse(z.end) > Date.now();
+  for (const z of data.avalanche) {
+    const rated = avyRated(z);
+    const color = Cesium.Color.fromCssColorString(rated ? z.color : '#888888');
+    let best: [number, number][] = [];
+    for (const [outer, ...holes] of z.polygons) {
+      if (outer.length > best.length) best = outer;
+      const flat = (r: [number, number][]) => Cesium.Cartesian3.fromDegreesArray(r.flatMap(([lo, la]) => [lo, la]));
+      if (rated) {
+        const fill = sources.avalanche.entities.add({
+          polygon: {
+            hierarchy: new Cesium.PolygonHierarchy(flat(outer), holes.map((h) => new Cesium.PolygonHierarchy(flat(h)))),
+            material: color.withAlpha(0.35), classificationType: Cesium.ClassificationType.TERRAIN,
+          },
+        });
+        picked.set(fill, { kind: 'avalanche', item: z });
+      }
+      const line = sources.avalanche.entities.add({
+        polyline: { positions: flat(outer), width: rated ? 2 : 1.5, material: color.withAlpha(rated ? 0.95 : 0.7), clampToGround: true },
+      });
+      picked.set(line, { kind: 'avalanche', item: z });
+    }
+    if (!best.length) continue;
+    // Label at the middle of the largest outline's bounding box.
+    const lons = best.map((p) => p[0]), lats = best.map((p) => p[1]);
+    const e = sources.avalanche.entities.add({
+      position: Cesium.Cartesian3.fromDegrees((Math.min(...lons) + Math.max(...lons)) / 2, (Math.min(...lats) + Math.max(...lats)) / 2),
+      label: {
+        text: rated ? `${z.name}: ${DANGER[z.level]}` : z.name,
+        font: '600 13px system-ui, sans-serif', fillColor: Cesium.Color.WHITE, outlineColor: Cesium.Color.BLACK, outlineWidth: 3,
+        style: Cesium.LabelStyle.FILL_AND_OUTLINE, distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 400000),
+        ...ground,
+      },
+    });
+    picked.set(e, { kind: 'avalanche', item: z });
+  }
+
   // ---------- imagery overlays (loaded only when turned on) ----------
 
   // 2. Animated radar, past 2 hours: one frame every 15 minutes (9 frames).
@@ -824,6 +866,21 @@ async function start() {
           ${f.updated ? `<p class="mt-1 text-sm text-slate-500">Perimeter updated ${esc(ago(f.updated))}</p>` : ''}
           <a class="mt-2 inline-block text-sm text-brand-600 underline" href="https://www.nifc.gov/fire-information" target="_blank" rel="noopener">NIFC fire information</a>
           <p class="mt-2 text-xs text-slate-500">Source: NIFC WFIGS interagency perimeters</p>`;
+      }
+      case 'avalanche': {
+        const z = p.item;
+        const rated = avyRated(z);
+        const until = z.end ? new Date(z.end).toLocaleString('en-US', { timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', minute: '2-digit' }) : '';
+        return `<h3 class="text-lg font-bold">${esc(z.name)}</h3>
+          <p class="mt-1 text-sm">${esc(z.center)}</p>
+          ${rated
+            ? `<p class="mt-2"><span class="rounded px-2 py-1 font-bold" style="background:${esc(z.color)};color:${z.level === 2 ? '#141b21' : '#fff'}">${z.level} · ${DANGER[z.level]}</span>${z.warning ? ' <span class="rounded bg-red-700 px-2 py-1 text-sm font-bold text-white">Warning</span>' : ''}</p>
+               ${z.travelAdvice ? `<p class="mt-2 text-sm">"${esc(z.travelAdvice)}"</p>` : ''}
+               ${until ? `<p class="mt-1 text-sm text-slate-500">Valid until ${esc(until)} (Mountain time)</p>` : ''}`
+            : `<p class="mt-2 text-sm">${z.offSeason ? 'Off season: no daily rating yet.' : 'No current rating for this zone.'}</p>`}
+          <p class="mt-2 text-xs text-slate-500">Backcountry only. Open ski resorts do their own avalanche control.</p>
+          <a class="mt-2 inline-block rounded-lg bg-brand-600 px-3 py-2 text-sm font-semibold text-white" href="${esc(z.link)}" target="_blank" rel="noopener">Full forecast ↗</a>
+          <p class="mt-2 text-xs text-slate-500">Source: ${esc(z.center)} via avalanche.org</p>`;
       }
       case 'alert':
         return `<h3 class="text-lg font-bold">${esc(p.item.event)}</h3><p class="mt-1 text-sm">${esc(p.item.headline)}</p>
