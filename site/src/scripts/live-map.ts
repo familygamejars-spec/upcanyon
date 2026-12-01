@@ -912,7 +912,7 @@ async function start() {
           <p class="mt-1 text-sm text-slate-500">The orange trail fades over the last hour.</p>`;
       case 'incident': {
         const e = p.item;
-        const what = e.fullClosure ? 'Road closed' : e.type === 'incident' ? 'Incident' : e.type === 'roadwork' ? 'Construction' : 'Road event';
+        const what = e.fullClosure ? 'Road closed' : e.type === 'incident' ? 'Crash or incident' : e.type === 'roadwork' ? 'Roadwork' : 'Road event';
         return `<h3 class="text-lg font-bold">${esc(what)}${e.subType ? `: ${esc(e.subType)}` : ''}</h3>
           <p class="text-sm text-slate-500">${esc(e.roadway)} ${esc(e.direction)}${e.reported ? ` · reported ${esc(ago(e.reported))}` : ''}</p>
           <p class="mt-2 text-sm">${esc(e.description)}</p>${e.location ? `<p class="mt-1 text-sm text-slate-500">${esc(e.location)}</p>` : ''}

@@ -1,5 +1,5 @@
 ---
-// Statewide crashes, closures and roadwork from UDOT's events and alerts feeds. Official data only
+// Statewide traffic: closures, crashes and roadwork from UDOT's events and alerts feeds. Official data only
 // (no user reports). Built at each deploy; the filter runs in the browser.
 import Base from '../layouts/Base.astro';
 import UpdatedAt from '../components/UpdatedAt.astro';
@@ -13,12 +13,16 @@ const idahoStored = stored<UdotEvent[]>('idaho/events.json');
 const alertsStored = stored<UdotAlert[]>('udot/alerts.json');
 const now = Date.now();
 
-type Kind = 'closure' | 'incident' | 'roadwork';
-const kindOf = (e: UdotEvent): Kind => (e.fullClosure ? 'closure' : e.type === 'incident' ? 'incident' : 'roadwork');
+// Labelled by what the feed actually says. Most items are roadwork; Idaho's "other" (e.g. weight
+// limits, events) used to be lumped in with construction. Closures and crashes sort to the top.
+type Kind = 'closure' | 'incident' | 'roadwork' | 'other';
+const kindOf = (e: UdotEvent): Kind => (e.fullClosure ? 'closure' : e.type === 'incident' ? 'incident' : e.type === 'roadwork' ? 'roadwork' : 'other');
+const PRIORITY: Record<Kind, number> = { closure: 0, incident: 1, roadwork: 2, other: 2 };
 const KIND = {
   closure: { label: 'Closure', cls: 'bg-red-600 text-white' },
-  incident: { label: 'Crash / incident', cls: 'bg-red-100 text-red-900 dark:bg-red-900/50 dark:text-red-100' },
-  roadwork: { label: 'Construction', cls: 'bg-orange-100 text-orange-900 dark:bg-orange-900/50 dark:text-orange-100' },
+  incident: { label: 'Crash or incident', cls: 'bg-red-100 text-red-900 dark:bg-red-900/50 dark:text-red-100' },
+  roadwork: { label: 'Roadwork', cls: 'bg-orange-100 text-orange-900 dark:bg-orange-900/50 dark:text-orange-100' },
+  other: { label: 'Other', cls: 'bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-100' },
 } as const;
 
 // Current events only (planned ones that haven't started are left out), newest first.
@@ -31,21 +35,27 @@ const events = [...tag(eventsStored?.data, 'UT'), ...tag(idahoStored?.data, 'ID'
     // Each state's events only match that state's locations.
     where: locations.filter((l) => stateOf(l) === e.state && nearLocation(l, e.lat, e.lon).hit).map((l) => l.slug),
   }))
-  .sort((a, b) => (b.reported ?? b.start ?? '').localeCompare(a.reported ?? a.start ?? ''));
+  .sort((a, b) => PRIORITY[a.kind] - PRIORITY[b.kind] || (b.reported ?? b.start ?? '').localeCompare(a.reported ?? a.start ?? ''));
 
-const counts = { closure: 0, incident: 0, roadwork: 0 } as Record<Kind, number>;
+const counts = { closure: 0, incident: 0, roadwork: 0, other: 0 } as Record<Kind, number>;
 for (const e of events) counts[e.kind]++;
 // Only offer locations that have something to show.
 const whereOptions = locations.filter((l) => events.some((e) => e.where.includes(l.slug)));
 const alerts = (alertsStored?.data ?? []).filter((a) => !a.end || Date.parse(a.end) > now);
 ---
 <Base
-  title="Utah and Idaho Road Closures, Crashes and Construction Now | UpCanyon"
-  description={`Current Utah and Idaho road closures, crashes and construction from UDOT, newest first: ${counts.closure} closures, ${counts.incident} incidents and ${counts.roadwork} construction zones right now. Filter by freeway or canyon.`}
+  title="Utah and Idaho Traffic Now: Closures, Crashes and Roadwork | UpCanyon"
+  description={`Utah and Idaho traffic right now from UDOT and Idaho 511: ${counts.closure} closures, ${counts.incident} crashes or incidents and ${counts.roadwork} roadwork zones. Closures and crashes first. Filter by freeway or canyon.`}
 >
-  <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah and Idaho road closures, crashes and construction</h1>
+  <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Utah and Idaho traffic: closures, crashes and roadwork</h1>
   <p class="mt-2 max-w-2xl text-slate-600 dark:text-slate-300">
-    Everything UDOT and Idaho 511 are reporting right now, newest first. Official data only.
+    Everything UDOT and Idaho 511 are reporting right now. Closures and crashes come first, then roadwork, newest first. Official data only.
+  </p>
+  <p class="mt-3 flex flex-wrap gap-2 text-sm font-semibold" data-traffic-summary>
+    <span class:list={['rounded-full px-3 py-1', counts.closure ? 'bg-red-600 text-white' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300']}>{counts.closure} closure{counts.closure === 1 ? '' : 's'}</span>
+    <span class:list={['rounded-full px-3 py-1', counts.incident ? 'bg-red-100 text-red-900 dark:bg-red-900/50 dark:text-red-100' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300']}>{counts.incident} crash{counts.incident === 1 ? '' : 'es'} or incident{counts.incident === 1 ? '' : 's'}</span>
+    <span class="rounded-full bg-orange-100 px-3 py-1 text-orange-900 dark:bg-orange-900/50 dark:text-orange-100">{counts.roadwork} roadwork</span>
+    {counts.other > 0 && <span class="rounded-full bg-slate-200 px-3 py-1 text-slate-800 dark:bg-slate-700 dark:text-slate-100">{counts.other} other</span>}
   </p>
   {eventsStored && <div class="mt-2"><UpdatedAt updatedAt={eventsStored.updatedAt} staleAfterMinutes={eventsStored.staleAfterMinutes} lastError={eventsStored.lastError} label="UDOT events updated" /></div>}
   {idahoStored && <div class="mt-1"><UpdatedAt updatedAt={idahoStored.updatedAt} staleAfterMinutes={idahoStored.staleAfterMinutes} lastError={idahoStored.lastError} label="Idaho 511 events updated" /></div>}
@@ -82,7 +92,7 @@ const alerts = (alertsStored?.data ?? []).filter((a) => !a.end || Date.parse(a.e
     </label>
     <fieldset class="flex flex-wrap gap-2">
       <legend class="sr-only">Type</legend>
-      {(Object.keys(KIND) as Kind[]).map((k) => (
+      {(Object.keys(KIND) as Kind[]).filter((k) => k !== 'other' || counts.other > 0).map((k) => (
         <label class="flex cursor-pointer items-center gap-2 rounded-full border border-slate-300 px-3 py-2 text-sm has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50 dark:border-slate-700 dark:has-[:checked]:bg-brand-900/40">
           <input type="checkbox" name="kind" value={k} checked class="h-4 w-4 accent-brand-600" />
           {KIND[k].label} ({counts[k]})
@@ -94,7 +104,7 @@ const alerts = (alertsStored?.data ?? []).filter((a) => !a.end || Date.parse(a.e
   <p class="mt-4 text-sm text-slate-600 dark:text-slate-400" data-incident-count aria-live="polite">Showing {events.length}.</p>
 
   {events.length === 0 ? (
-    <p class="mt-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">Neither UDOT nor Idaho 511 is reporting any crashes, closures or construction right now.</p>
+    <p class="mt-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">Neither UDOT nor Idaho 511 is reporting any closures, crashes or roadwork right now.</p>
   ) : (
     <ul class="mt-3 space-y-3" data-incident-list>
       {events.map((e) => (

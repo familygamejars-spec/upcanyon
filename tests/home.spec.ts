@@ -45,6 +45,8 @@ test('a row unfolds to the road-by-road detail', async ({ page }) => {
 
 test('search: resort, highway (with or without dash) and tool pages', async ({ page }) => {
   await page.goto('/');
+  const toggle = page.locator('[data-search-toggle]');
+  if (await toggle.isVisible()) await toggle.click();
   const box = page.getByRole('combobox', { name: 'Search canyons, resorts and roads' });
   await box.fill('alta');
   const results = page.locator('#site-search-results');
@@ -59,8 +61,10 @@ test('search: resort, highway (with or without dash) and tool pages', async ({ p
   await expect(page).toHaveURL(/\/big-cottonwood-canyon\/$/);
 });
 
-test('search: no match says so', async ({ page }) => {
-  await page.goto('/');
+test('search (in the header on every page): no match says so', async ({ page }) => {
+  await page.goto('/passes/');
+  const toggle = page.locator('[data-search-toggle]');
+  if (await toggle.isVisible()) await toggle.click();
   await page.getByRole('combobox', { name: 'Search canyons, resorts and roads' }).fill('zzzz');
   await expect(page.locator('#site-search-results')).toContainText('No match');
 });

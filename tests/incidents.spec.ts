@@ -7,15 +7,19 @@ const current = events.filter((e) => !e.start || Date.parse(e.start) <= Date.now
 
 test('incidents page lists UDOT events newest first, with source and Updated time', async ({ page }) => {
   await page.goto('/incidents/');
-  await expect(page).toHaveTitle(/Closures, Crashes and Construction/);
-  await expect(page.locator('h1')).toHaveText(/closures, crashes and construction/i);
+  await expect(page).toHaveTitle(/Traffic Now: Closures, Crashes and Roadwork/);
+  await expect(page.locator('h1')).toHaveText(/traffic: closures, crashes and roadwork/i);
   await expect(page.locator('[data-updated]').first()).toBeVisible();
   await expect(page.locator('.attribution[data-source="udot"]')).toBeVisible();
   const items = page.locator('.incident');
   // Built at deploy time, so allow for events that started between the build and this test.
   expect(await items.count()).toBeGreaterThanOrEqual(Math.max(0, current.length - 5));
-  const times = await items.evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.reported ?? ''));
-  expect([...times].sort().reverse()).toEqual(times);
+  // Closures, then crashes, then everything else; newest first inside each group.
+  const rows = await items.evaluateAll((els) => els.map((e) => [(e as HTMLElement).dataset.kind!, (e as HTMLElement).dataset.reported ?? '']));
+  const pri = (k: string) => ({ closure: 0, incident: 1 } as Record<string, number>)[k] ?? 2;
+  const sorted = [...rows].sort((a, b) => pri(a[0]) - pri(b[0]) || b[1].localeCompare(a[1]));
+  expect(rows.map((r) => pri(r[0]))).toEqual(sorted.map((r) => pri(r[0])));
+  for (const p of [0, 1, 2]) { const t = rows.filter((r) => pri(r[0]) === p).map((r) => r[1]); expect([...t].sort().reverse()).toEqual(t); }
   await expect(page.locator('.incident [data-ago]').first()).not.toHaveText(/^\s*$/);
 });
 

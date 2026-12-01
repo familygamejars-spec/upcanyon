@@ -26,7 +26,7 @@ for (const w of walls) {
     // Nothing from YouTube until Start.
     await expect(page.locator('iframe')).toHaveCount(0);
     await expect(page.locator('.credits')).toContainText('on YouTube');
-    await page.getByRole('button', { name: /Start live wall/ }).click();
+    await page.getByRole('button', { name: /Start Mountain TV/ }).click();
     const view = await page.evaluate(() => document.body.dataset.view);
     await expect(page.locator('iframe')).toHaveCount(view === 'one' ? 1 : w.n);
     for (const src of await page.locator('iframe').evaluateAll((els) => els.map((e) => (e as HTMLIFrameElement).src))) {
@@ -37,7 +37,7 @@ for (const w of walls) {
 
 test('live wall views: wall fits the screen, one-at-a-time plays a single cam, picker switches', async ({ page }) => {
   await page.goto('/live/solitude/');
-  await page.getByRole('button', { name: /Start live wall/ }).click();
+  await page.getByRole('button', { name: /Start Mountain TV/ }).click();
   await page.mouse.move(10, 10);
   await page.locator('[data-view-btn="wall"]').click();
   const bottom = await page.evaluate(() => Math.max(...[...document.querySelectorAll('.tile')].map((e) => e.getBoundingClientRect().bottom)));

@@ -28,23 +28,23 @@ for (const r of resortInfo) {
 for (const [t, sub, url, kw] of [
   ['Ski passes', 'Which passes work at each resort', '/passes/', 'ikon epic indy yeti mountain collective season pass ticket'],
   ['Chain checker', 'Do I need chains or snow tires?', '/traction-checker/', 'traction law chains tires 4wd awd snow tires'],
-  ['Traffic cams', 'Every UDOT and Idaho 511 camera', '/cams/', 'cameras webcams cams'],
-  ['Crashes and closures', 'Incidents and roadwork', '/incidents/', 'incidents crash accident closure roadwork construction'],
-  ['Live walls', 'Resort live cams on one screen', '/live/', 'live video youtube webcams wall'],
+  ['Road Cams', 'Every UDOT and Idaho 511 camera', '/cams/', 'traffic cameras webcams cams'],
+  ['Traffic', 'Closures, crashes and roadwork', '/incidents/', 'incidents crash accident closure roadwork construction'],
+  ['Mountain TV', 'Resort live cams on one screen', '/live/', 'live walls video youtube webcams tv'],
 ] as const) items.push({ t, sub, url, kw: `${t} ${kw}` });
 const json = JSON.stringify(items).replace(/</g, '\\u003c');
 ---
-<div class="relative mt-4 max-w-xl" data-search>
+<div class:list={['relative', Astro.props.class]} data-search>
   <label for="site-search" class="sr-only">Search canyons, resorts and roads</label>
-  <div class="flex items-center gap-2 rounded-full border border-slate-300 bg-white px-4 shadow-sm focus-within:border-brand-600 focus-within:ring-2 focus-within:ring-brand-600/30 dark:border-slate-700 dark:bg-slate-900">
+  <div class="flex items-center gap-2 rounded-full bg-white px-3 text-slate-900 shadow-sm focus-within:ring-2 focus-within:ring-brand-100 dark:bg-slate-800 dark:text-slate-100">
     <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="site-search" type="search" autocomplete="off" spellcheck="false" enterkeyhint="go"
            role="combobox" aria-expanded="false" aria-controls="site-search-results" aria-autocomplete="list"
-           placeholder="Search a canyon, resort or road (e.g. Alta, I-80)"
-           class="h-12 w-full bg-transparent text-base outline-none placeholder:text-slate-400" />
+           placeholder="Search canyons, resorts, roads"
+           class="h-10 w-full min-w-0 bg-transparent text-base outline-none placeholder:text-slate-400" />
   </div>
   <ul id="site-search-results" role="listbox" hidden
-      class="absolute inset-x-0 top-full z-40 mt-1 max-h-96 overflow-y-auto rounded-xl border border-slate-200 bg-white py-1 shadow-xl dark:border-slate-700 dark:bg-slate-900"></ul>
+      class="absolute inset-x-0 top-full z-50 mt-1 max-h-96 min-w-72 overflow-y-auto rounded-xl border border-slate-200 bg-white py-1 text-slate-900 shadow-xl dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"></ul>
 </div>
 <script type="application/json" id="site-search-data" set:html={json}></script>
 <script>
@@ -79,6 +79,7 @@ const json = JSON.stringify(items).replace(/</g, '\\u003c');
           </a></li>`).join('')
       : `<li class="px-4 py-3 text-sm text-slate-500">No match. Try a canyon, resort or highway name.</li>`;
     list.hidden = !input.value.trim();
+    document.dispatchEvent(new CustomEvent('site-search-render'));
     input.setAttribute('aria-expanded', String(!list.hidden));
     input.setAttribute('aria-activedescendant', active >= 0 ? `ss-${active}` : '');
   }

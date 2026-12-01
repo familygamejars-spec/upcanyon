@@ -38,7 +38,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 </head>
 <body class="live-body" data-view="wall" data-started="false" data-n={wall.cams.length}>
   <header class="bar" data-chrome>
-    <a href="/live/" class="back" aria-label="All live walls">‹</a>
+    <a href="/live/" class="back" aria-label="All of Mountain TV">‹</a>
     <div class="who">
       <h1><span class="dot" aria-hidden="true"></span>{wall.name} <span class="live-word">LIVE</span></h1>
       <p class="facts">
@@ -83,10 +83,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 
     <div class="start" data-start-panel>
       <div class="start-card">
-        <p class="kicker">UpCanyon Live Wall</p>
+        <p class="kicker">UpCanyon Mountain TV</p>
         <h2>{wall.name}</h2>
         <p class="sub">{wall.cams.length} live cam{wall.cams.length > 1 ? 's' : ''}{wall.cams.length > 1 ? ', rotating on their own' : ''}. Muted. Made for a spare monitor, TV or phone.</p>
-        <button type="button" class="go" data-start>▶ Start live wall</button>
+        <button type="button" class="go" data-start>▶ Start Mountain TV</button>
         <p class="fine">Plays the resort's own YouTube live streams through YouTube's player, so YouTube loads when you press Start. The Wall view plays every cam at once and uses a lot of data; on a phone, One at a time is lighter.</p>
         <p class="fine">Tip for a TV or kiosk: bookmark <code>{Astro.url.pathname}?autostart=1</code></p>
       </div>
@@ -96,7 +96,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <footer class="credits" data-chrome>
     Streams: {sources.map(([n, u], i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{n}</a></>)} on YouTube.
     {road && <> Road status: {roadSource}.</>}{w && <> Weather: NWS.</>} Conditions as of the last site update.
-    {l && <> <a href={`/${l.slug}/`}>Full {l.shortName} conditions</a> ·</>} <a href="/live/">All live walls</a> · <a href="/">UpCanyon</a>
+    {l && <> <a href={`/${l.slug}/`}>Full {l.shortName} conditions</a> ·</>} <a href="/live/">All Mountain TV</a> · <a href="/">UpCanyon</a>
     <span class="keys">Keys: ← → switch · Space pause · F full screen · 1 2 3 views</span>
   </footer>
   <script src="../../scripts/cam-lightbox.ts"></script>

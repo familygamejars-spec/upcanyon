@@ -52,7 +52,7 @@ const rows: Row[] = [
   { id: 'alerts', name: 'NWS warnings and advisories', note: `${d.alerts.length} active in Utah and Idaho right now.`, source: 'NWS', stamp: s.alerts, swatch: ['#e11d48', '#ea580c', '#9333ea'] },
   { id: 'cams', name: 'Traffic cameras', note: `${d.cams.length} cameras. Tap one for the live image.`, source: 'UDOT, Idaho 511', stamp: s.cams },
   { id: 'plows', name: 'Snow plows, last hour', note: `${d.plows.length} out right now. Trails fade over 60 minutes.`, source: 'UDOT', stamp: s.plows, swatch: ['#f97316'] },
-  { id: 'incidents', name: 'Crashes, closures, construction', note: `${d.incidents.length} on the map.`, source: 'UDOT, Idaho 511', stamp: s.incidents, swatch: ['#dc2626', '#b91c1c', '#ea580c'] },
+  { id: 'incidents', name: 'Traffic: closures, crashes, roadwork', note: `${d.incidents.length} on the map.`, source: 'UDOT, Idaho 511', stamp: s.incidents, swatch: ['#dc2626', '#b91c1c', '#ea580c'] },
   { id: 'signs', name: 'Overhead sign messages', note: `${d.signs.length} signs with a message.`, source: 'UDOT', stamp: s.signs, swatch: ['#7c3aed'] },
   ...(tomtomKey ? [{ id: 'traffic', name: 'Traffic speeds', note: 'Green is moving at the speed limit; orange and red are slow.', source: 'TomTom', live: 'Live, straight from TomTom', swatch: ['#16a34a', '#f97316', '#dc2626'] }] : []),
   { id: 'wind', name: 'Wind', note: `${d.wind.length} readings. Arrows point the way the wind blows; solid = measured by UDOT stations, hollow = NWS forecast. Shown when zoomed in.`, source: 'UDOT weather stations, NWS', stamp: s.stations, swatch: ['#e2e8f0', '#facc15', '#f97316', '#dc2626'] },

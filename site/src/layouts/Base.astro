@@ -13,6 +13,7 @@ const { title, description, jsonLd } = Astro.props;
 const ldJson = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\\u003c') : '';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname.replace(/\/$/, '');
+import SiteSearch from '../components/SiteSearch.astro';
 ---
 <!doctype html>
 <html lang="en">
@@ -34,13 +35,19 @@ const path = Astro.url.pathname.replace(/\/$/, '');
   <body class="min-h-screen font-sans antialiased">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900">Skip to content</a>
     <header class="bg-brand-900 text-white">
-      <div class="mx-auto max-w-5xl px-4 py-3 flex items-center justify-between gap-4">
+      <div class="mx-auto max-w-5xl px-4 py-3 flex flex-wrap items-center gap-x-3 gap-y-2 sm:flex-nowrap sm:gap-4">
         <a href="/" class="flex items-center gap-2 text-lg font-bold tracking-tight">
           <svg aria-hidden="true" viewBox="0 0 32 32" class="h-7 w-7"><path d="M2 26 L11 10 L16 18 L21 8 L30 26 Z" fill="#dbeefe"/><path d="M11 10 L13.5 14.5 L11 13.5 L8.7 14.2 Z M21 8 L24 13.6 L21 12.4 L18.4 13.4 Z" fill="#fff"/></svg>
           UpCanyon
         </a>
-        <nav aria-label="Tools" class="flex gap-1 sm:gap-2">
-          {[['/live/', 'Live walls'], ['/incidents/', 'Incidents'], ['/cams/', 'Cams'], ['/traction-checker/', 'Chain checker']].map(([href, label]) => (
+        <button type="button" class="ml-auto rounded-full p-2 hover:bg-white/10 sm:hidden" aria-label="Search" aria-expanded="false" aria-controls="header-search" data-search-toggle>
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <div id="header-search" class="order-last hidden w-full sm:order-none sm:block sm:w-auto sm:max-w-xs sm:flex-1" data-header-search>
+          <SiteSearch />
+        </div>
+        <nav aria-label="Tools" class="-mx-4 flex w-[calc(100%+2rem)] gap-1 overflow-x-auto px-4 sm:mx-0 sm:ml-auto sm:w-auto sm:gap-2 sm:overflow-visible sm:px-0">
+          {[['/live/', 'Mountain TV'], ['/incidents/', 'Traffic'], ['/cams/', 'Road Cams'], ['/traction-checker/', 'Chain checker']].map(([href, label]) => (
             <a href={href} class:list={['whitespace-nowrap rounded-full border border-white/30 px-2.5 py-1 text-xs font-semibold hover:bg-white/10 sm:px-3 sm:text-sm', path === href.slice(0, -1) && 'bg-white/15']}
                aria-current={path === href.slice(0, -1) ? 'page' : undefined}>{label}</a>
           ))}
@@ -95,5 +102,14 @@ const path = Astro.url.pathname.replace(/\/$/, '');
       setInterval(ago, 60000);
     </script>
     <script src="../scripts/cam-lightbox.ts"></script>
+  <script>
+      const btn = document.querySelector<HTMLButtonElement>('[data-search-toggle]');
+      const box = document.querySelector<HTMLElement>('[data-header-search]');
+      btn?.addEventListener('click', () => {
+        const open = box!.classList.toggle('hidden') === false;
+        btn.setAttribute('aria-expanded', String(open));
+        if (open) box!.querySelector('input')?.focus();
+      });
+    </script>
   </body>
 </html>
