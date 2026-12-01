@@ -74,3 +74,17 @@ test('no broken internal links', async ({ page, request }, testInfo) => {
   }
   expect(broken, `broken links: ${broken.join(', ')}`).toEqual([]);
 });
+
+test('jump bar: links only to sections the page has, and jumps there', async ({ page }) => {
+  await page.goto('/little-cottonwood-canyon/');
+  const bar = page.locator('[data-jump]');
+  await expect(bar.getByRole('link', { name: 'Avalanche' })).toHaveCount(1);
+  await expect(bar.getByRole('link', { name: 'Passes' })).toHaveCount(1);
+  await bar.getByRole('link', { name: 'FAQ' }).click();
+  await expect(page).toHaveURL(/#faq-h$/);
+  await expect(page.locator('#faq-h')).toBeInViewport();
+  // A freeway page has no avalanche or passes section, so no links to them.
+  await page.goto('/i-15-salt-lake-county/');
+  await expect(page.locator('[data-jump]').getByRole('link', { name: 'Avalanche' })).toHaveCount(0);
+  await expect(page.locator('[data-jump]').getByRole('link', { name: 'Passes' })).toHaveCount(0);
+});

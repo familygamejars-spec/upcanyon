@@ -4,14 +4,18 @@ import { stubMapTiles } from './stub-tiles.ts';
 
 test.beforeEach(({ page }) => stubMapTiles(page));
 
-test('home page shows a status card for every location', async ({ page }) => {
+test('home page lists every location once, in tabs', async ({ page }) => {
   test.setTimeout(120_000); // 29 locations and growing
   await page.goto('/');
   await expect(page).toHaveTitle(/UpCanyon/);
   await expect(page.locator('h1')).toHaveCount(1);
   await expect(page.locator('#live-map')).toBeVisible();
   for (const loc of locations) {
+    // One row per location (no duplicate cards + plain-text list).
+    await expect(page.locator(`[data-slug="${loc.slug}"]`)).toHaveCount(1);
     const card = page.locator(`.status-card[data-slug="${loc.slug}"]`);
+    const group = await card.evaluate((el) => el.closest('[data-group]')!.getAttribute('data-group'));
+    await page.locator(`[data-tab="${group}"]`).click();
     await expect(card).toBeVisible();
     await expect(card.getByRole('link', { name: loc.name })).toHaveAttribute('href', `/${loc.slug}/`);
     await expect(card.locator('.road-level')).toHaveCount(1);
@@ -28,4 +32,13 @@ test('no console errors on the home page', async ({ page }) => {
   await expect(page.locator('#live-map')).toHaveAttribute('data-ready', 'true', { timeout: 60_000 });
   await page.waitForLoadState('networkidle');
   expect(errors).toEqual([]);
+});
+
+test('a row unfolds to the road-by-road detail', async ({ page }) => {
+  await page.goto('/');
+  const row = page.locator('.status-card[data-slug="little-cottonwood-canyon"]');
+  await page.locator('[data-tab="canyons"]').click();
+  await row.locator('summary').click({ position: { x: 5, y: 5 } });
+  await expect(row.locator('details')).toHaveAttribute('open', '');
+  await expect(row).toContainText('SR-210');
 });

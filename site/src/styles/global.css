@@ -10,7 +10,10 @@
   --color-brand-900: #10233d;
 }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4rem; }
+/* Horizontal chip rows (map chips, canyon-page jump bar) scroll without a visible scrollbar. */
+.chip-row { scrollbar-width: none; }
+.chip-row::-webkit-scrollbar { display: none; }
 body { background: var(--color-slate-50); color: var(--color-slate-900); }
 @media (prefers-color-scheme: dark) {
   body { background: var(--color-slate-950); color: var(--color-slate-100); }

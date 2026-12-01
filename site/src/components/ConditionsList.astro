@@ -1,0 +1,97 @@
+---
+// "Conditions right now": one compact row per location, in tabs (Utah canyons / freeways / Idaho).
+// Replaces the old status cards + the separate plain-text list, which showed the same things twice.
+// Every row's details (road segment by segment) are in the HTML, folded, so screen readers and
+// search engines still get everything the map shows. Without JavaScript all three groups show.
+import Attribution from './Attribution.astro';
+import LevelBadge from './LevelBadge.astro';
+import UpdatedAt from './UpdatedAt.astro';
+import { getWeather, levelInfo, locationRoads, locations, stateOf, summaryLine } from '../lib/data';
+import type { Location } from '../lib/data';
+
+const groups: { id: string; label: string; tab: string; items: Location[] }[] = [
+  { id: 'canyons', label: 'Utah canyons and ski areas', tab: 'Canyons', items: locations.filter((l) => stateOf(l) === 'UT' && l.type !== 'freeway') },
+  { id: 'freeways', label: 'Utah freeways', tab: 'Freeways', items: locations.filter((l) => l.type === 'freeway') },
+  { id: 'idaho', label: 'Idaho ski areas', tab: 'Idaho', items: locations.filter((l) => stateOf(l) === 'ID') },
+];
+---
+<section id="status-text" class="mt-8" aria-labelledby="summary-heading">
+  <div class="flex flex-wrap items-end justify-between gap-3">
+    <h2 id="summary-heading" class="text-xl font-bold">Conditions right now</h2>
+    <div role="tablist" aria-label="Area" class="flex rounded-full bg-slate-100 p-1 text-sm font-semibold dark:bg-slate-800" data-tabs>
+      {groups.map((g, i) => (
+        <button type="button" role="tab" id={`tab-${g.id}`} aria-controls={`group-${g.id}`} aria-selected={i === 0 ? 'true' : 'false'} data-tab={g.id}
+                class="whitespace-nowrap rounded-full px-3 py-1.5 aria-selected:bg-white aria-selected:shadow dark:aria-selected:bg-slate-950">
+          {g.tab} <span class="text-slate-500">{g.items.length}</span>
+        </button>
+      ))}
+    </div>
+  </div>
+
+  {groups.map((g) => (
+    <div role="tabpanel" id={`group-${g.id}`} aria-labelledby={`tab-${g.id}`} data-group={g.id} class="mt-3">
+      <h3 class="sr-only">{g.label}</h3>
+      <ul class="divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
+        {g.items.map((l) => {
+          const r = locationRoads(l);
+          const w = getWeather(l.slug);
+          const snow = w?.data.snow;
+          const alerts = w?.data.alerts ?? [];
+          const temp = r.passes[0]?.airTempF ?? w?.data.nowForecast?.temperature;
+          return (
+            <li class="status-card status-text-item" data-slug={l.slug}>
+              <details class="group">
+                <summary class="flex cursor-pointer list-none items-center gap-3 px-3 py-2.5 hover:bg-slate-50 dark:hover:bg-slate-800/60">
+                  <a class="min-w-0 flex-1 truncate font-semibold hover:text-brand-600 hover:underline" href={`/${l.slug}/`}>{l.name}</a>
+                  {alerts.length > 0 && <span class="text-sm font-semibold text-red-700 dark:text-red-300" title={alerts.map((a) => a.event).join(', ')}>⚠ {alerts.length}</span>}
+                  {snow && snow.next24In > 0 && <span class="hidden text-sm tabular-nums text-sky-700 sm:inline dark:text-sky-300">❄ {snow.next24In}"</span>}
+                  {temp != null && <span class="w-10 text-right text-sm font-semibold tabular-nums">{temp}°</span>}
+                  <LevelBadge level={r.level} short />
+                  <span aria-hidden="true" class="text-slate-400 transition-transform group-open:rotate-90">›</span>
+                </summary>
+                <div class="space-y-2 px-3 pb-3 text-sm text-slate-700 dark:text-slate-300">
+                  <p>
+                    {levelInfo[r.level].label}. {summaryLine(w)}
+                    {snow && <>. Forecast snow: {snow.next24In}" in 24 hours, {snow.next48In}" in 48, {snow.next72In}" in 72.</>}
+                  </p>
+                  {alerts.length > 0 && <ul>{alerts.map((a) => <li class="font-semibold text-red-700 dark:text-red-300">⚠ {a.event}</li>)}</ul>}
+                  {r.roads.length > 0 && (
+                    <ul class="list-disc pl-5">
+                      {r.roads.map((x) => (
+                        <li>
+                          {x.name}: {levelInfo[x.level].label.toLowerCase()}
+                          {x.roadCondition && <>, {x.roadCondition.toLowerCase()}</>}
+                          {x.restriction && x.restriction.toLowerCase() !== 'none' && <> ({x.restriction})</>}.
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {r.events.length > 0 && <p>{r.events.length} incident or roadwork nearby.</p>}
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    {w && <UpdatedAt updatedAt={w.updatedAt} staleAfterMinutes={w.staleAfterMinutes} lastError={w.lastError} />}
+                    <a href={`/${l.slug}/`} class="font-semibold text-brand-600 underline">Cams, forecast and more →</a>
+                  </div>
+                </div>
+              </details>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  ))}
+  <div class="mt-4 space-y-1"><Attribution source="udot" /><Attribution source="nws" /></div>
+</section>
+
+<script>
+  // Tabs: show one group at a time. Remembers the last tab per visitor.
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[data-tabs] [data-tab]')];
+  const show = (id: string) => {
+    for (const t of tabs) t.setAttribute('aria-selected', String(t.dataset.tab === id));
+    document.querySelectorAll<HTMLElement>('#status-text [data-group]').forEach((g) => (g.hidden = g.dataset.group !== id));
+    try { localStorage.setItem('conditionsTab', id); } catch {}
+  };
+  let saved: string | null = null;
+  try { saved = localStorage.getItem('conditionsTab'); } catch {}
+  show(tabs.some((t) => t.dataset.tab === saved) ? saved! : tabs[0].dataset.tab!);
+  tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab!)));
+</script>

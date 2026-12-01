@@ -145,7 +145,7 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
   <div data-ui-only="chips" class="pointer-events-none absolute inset-x-0 bottom-5 z-20 space-y-1.5 px-2">
     <div class="flex flex-wrap gap-1.5" data-legend-bar>
       {chipOrder.filter((r) => QUICK[r.id]?.legend).map((r) => (
-        <p hidden data-legend={r.id} class="pointer-events-auto flex flex-wrap items-center gap-x-2 gap-y-0.5 rounded-lg bg-slate-900/80 px-2 py-1 text-[11px] text-white">
+        <p hidden data-legend={r.id} class="flex flex-wrap items-center gap-x-2 gap-y-0.5 rounded-lg bg-slate-900/80 px-2 py-1 text-[11px] text-white">
           <span class="font-semibold">{QUICK[r.id].short}</span>
           {QUICK[r.id].legend!.map(([c, label]) => <span class="flex items-center gap-1"><span class="h-2.5 w-2.5 rounded-sm" style={`background:${c}`}></span>{label}</span>)}
         </p>
@@ -282,11 +282,10 @@ const grouped = GROUPS.map((g) => ({ g, rows: chipOrder.filter((r) => QUICK[r.id
   }
   html[data-map-ui='presets'] button[data-ui-only='presets'] { display: inline-block !important; }
   /* Chips sit at the bottom: lift the radar time, compass and hint above them. */
-  html[data-map-ui='chips'] #radar-time { bottom: auto; top: 3.5rem; }
-  html[data-map-ui='chips'] #live-map .map-controls { bottom: 7.5rem; }
+  html[data-map-ui='chips'] #radar-time { bottom: auto; }
+  html[data-map-ui='chips'] #live-map .map-controls { bottom: auto; top: 3.5rem; }
+  html[data-map-ui='chips'] #radar-time { top: 3.5rem; left: 0.5rem; right: auto; }
   html[data-map-ui='chips'] #live-map .map-hint { display: none; }
-  .chip-row { scrollbar-width: none; }
-  .chip-row::-webkit-scrollbar { display: none; }
   .quick-row[aria-pressed='true'] .quick-box { background: #2563eb; border-color: #2563eb; color: #fff; }
   .quick-row[aria-pressed='true'] .quick-box::after { content: '✓'; }
   @media (min-width: 640px) { html[data-map-ui='panel'] #radar-time { left: 12.5rem; } }

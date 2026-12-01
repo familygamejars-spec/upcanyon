@@ -73,6 +73,28 @@ const severityClass: Record<string, string> = {
 
   <p class="mt-4 max-w-3xl">{l.intro}</p>
 
+  <!-- Jump bar: tap to a section instead of scrolling. Links to sections a page doesn't have are removed. -->
+  <nav aria-label="On this page" data-jump
+       class="chip-row sticky top-0 z-30 -mx-4 mt-4 flex gap-1.5 overflow-x-auto border-b border-slate-200 bg-slate-50/95 px-4 py-2 backdrop-blur sm:mx-0 sm:rounded-xl sm:border dark:border-slate-800 dark:bg-slate-950/95">
+    {[['road-h', 'Roads'], ['avy-h', 'Avalanche'], ['tc-heading', 'Chains'], ['cams-h', 'Cams'], ['now-h', 'Weather'], ['forecast-h', '7-day'], ['passes-h', 'Passes'], ['faq-h', 'FAQ']].map(([id, label]) => (
+      <a href={`#${id}`} data-jump-to={id}
+         class="shrink-0 whitespace-nowrap rounded-full border border-slate-300 bg-white px-3 py-1 text-sm font-semibold text-slate-800 aria-[current=true]:border-brand-600 aria-[current=true]:bg-brand-600 aria-[current=true]:text-white dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100">{label}</a>
+    ))}
+  </nav>
+  <script>
+    const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-jump] a[data-jump-to]')];
+    for (const a of links) if (!document.getElementById(a.dataset.jumpTo!)) a.remove();
+    const live = links.filter((a) => a.isConnected);
+    // Highlight the section you're reading.
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) {
+        for (const a of live) a.setAttribute('aria-current', String(a.dataset.jumpTo === e.target.id));
+        live.find((a) => a.dataset.jumpTo === e.target.id)?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      }
+    }, { rootMargin: '-60px 0px -70% 0px' });
+    for (const a of live) io.observe(document.getElementById(a.dataset.jumpTo!)!);
+  </script>
+
   {!d && (
     <div class="mt-6 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <p>Weather data for this location hasn’t been collected yet. Check the{' '}

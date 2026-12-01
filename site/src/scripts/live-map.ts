@@ -803,6 +803,7 @@ async function start() {
 
   const box = (id: LayerId) => root.querySelector<HTMLInputElement>(`input[data-layer="${id}"]`);
   const layerOn = (id: LayerId) => !!box(id)?.checked;
+  let legendFocus: LayerId | null = null;
   function apply() {
     for (const id of ALL_LAYERS) {
       const on = layerOn(id);
@@ -816,7 +817,10 @@ async function start() {
     root.dataset.layers = ALL_LAYERS.filter(layerOn).join(' ');
     // Quick toggles (chips / panel designs) and the chips legend mirror the checkboxes.
     document.querySelectorAll<HTMLElement>('[data-toggle]').forEach((t) => t.setAttribute('aria-pressed', String(layerOn(t.dataset.toggle as LayerId))));
-    document.querySelectorAll<HTMLElement>('[data-legend]').forEach((l) => (l.hidden = !layerOn(l.dataset.legend as LayerId)));
+    // One color key at a time: the layer turned on most recently, else the first one that's on.
+    const legends = [...document.querySelectorAll<HTMLElement>('[data-legend]')];
+    if (!legendFocus || !layerOn(legendFocus)) legendFocus = (legends.map((l) => l.dataset.legend as LayerId).find(layerOn)) ?? null;
+    legends.forEach((l) => (l.hidden = l.dataset.legend !== legendFocus));
     render();
   }
   // A quick toggle just flips the layer's checkbox; the checkbox's change handler does the rest.
@@ -824,6 +828,7 @@ async function start() {
     const b = box(t.dataset.toggle as LayerId);
     if (!b) return;
     b.checked = !b.checked;
+    if (b.checked) legendFocus = t.dataset.toggle as LayerId;
     b.dispatchEvent(new Event('change'));
   }));
   function setPreset(name: PresetName, extra: LayerId[] = []) {
