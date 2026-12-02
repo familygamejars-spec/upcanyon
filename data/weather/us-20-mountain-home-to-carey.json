@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-01T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-01T20:00:00-07:00",
+      "startTime": "2026-12-01T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 38,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 56,
-      "windSpeed": "5 mph",
-      "windDirection": "NNE",
+      "precipChance": 74,
+      "windSpeed": "6 mph",
+      "windDirection": "NE",
       "shortForecast": "Rain Showers Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain_showers,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-01T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 56,
-        "windSpeed": "5 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Rain Showers Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,60?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-01T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 74,
-        "windSpeed": "5 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Rain Showers Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-01T22:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Areas Of Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "5 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-01T20:00:00-07:00",
+        "startTime": "2026-12-01T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "2 to 6 mph",
         "windDirection": "NNE",
         "shortForecast": "Rain Showers Likely",
-        "detailedForecast": "Rain showers likely before 10pm, then rain showers likely and patchy fog between 10pm and 1am, then areas of fog and a chance of rain showers. Mostly cloudy, with a low around 31. North northeast wind 2 to 6 mph. Chance of precipitation is 70%.",
+        "detailedForecast": "Rain showers likely and patchy fog before 1am, then areas of fog and a chance of rain showers. Mostly cloudy, with a low around 31. North northeast wind 2 to 6 mph. Chance of precipitation is 70%.",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,70/rain_showers,50?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-02T02:00:00+00:00",
+      "timestamp": "2026-12-02T04:00:00+00:00",
       "textDescription": "",
       "temperatureF": 37,
-      "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 8.67,
+      "windMph": 2,
+      "windGustMph": 3,
+      "windDirection": 284.2,
       "humidity": 95,
       "representative": false
     },

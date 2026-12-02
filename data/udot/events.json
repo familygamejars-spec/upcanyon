@@ -1314,44 +1314,6 @@
       "plannedEnd": null
     },
     {
-      "id": 39619,
-      "roadway": "I-215 S",
-      "direction": "WB",
-      "type": "incident",
-      "subType": "traffic incident",
-      "category": "Crash",
-      "description": "Crash, WB I-215 S at MP 8 (1600 E, Cottonwood). Right Shoulder Blocked.",
-      "location": "",
-      "county": "Salt Lake",
-      "lanesAffected": "Blocked",
-      "fullClosure": false,
-      "severity": "Minor",
-      "lat": 40.63118,
-      "lon": -111.84209,
-      "reported": "2026-12-02T01:32:39.000Z",
-      "start": "2026-12-02T01:32:39.000Z",
-      "plannedEnd": null
-    },
-    {
-      "id": 39624,
-      "roadway": "I-15",
-      "direction": "SB",
-      "type": "incident",
-      "subType": "traffic incident",
-      "category": "Crash",
-      "description": "Crash, SB I-15 at MP 375 (Elwood). Right Shoulder Blocked.",
-      "location": "",
-      "county": "Box Elder",
-      "lanesAffected": "Blocked",
-      "fullClosure": false,
-      "severity": "Minor",
-      "lat": 41.66177,
-      "lon": -112.12269,
-      "reported": "2026-12-02T02:10:56.000Z",
-      "start": "2026-12-02T02:10:56.000Z",
-      "plannedEnd": null
-    },
-    {
       "id": 39627,
       "roadway": "SR 154",
       "direction": "Unknown",
@@ -1369,6 +1331,25 @@
       "reported": "2026-12-02T02:36:27.000Z",
       "start": "2026-12-02T02:36:27.000Z",
       "plannedEnd": null
+    },
+    {
+      "id": 39630,
+      "roadway": "2100 North",
+      "direction": "Unknown",
+      "type": "roadwork",
+      "subType": "traffic construction",
+      "category": "Road Maintenance",
+      "description": "Lane closure scheduled 12/01/2026 - 12/02/2026 due to Roadworks / License - Roadworks works (Utah DOT)",
+      "location": "Lane Closure 2100 North,2300 West,1450 West,Ashton Boulevard",
+      "county": "Utah",
+      "lanesAffected": "No Data",
+      "fullClosure": false,
+      "severity": "Unknown",
+      "lat": 40.41251,
+      "lon": -111.88078,
+      "reported": "2026-12-02T04:12:23.000Z",
+      "start": "2026-12-02T04:12:23.000Z",
+      "plannedEnd": "2026-12-02T12:00:59.000Z"
     }
   ]
 }
