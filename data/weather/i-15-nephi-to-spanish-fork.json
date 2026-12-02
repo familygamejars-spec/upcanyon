@@ -9,60 +9,21 @@
     "gridX": 100,
     "gridY": 136,
     "elevationM": 2339.0352,
-    "forecastUpdated": "2026-12-02T06:31:25+00:00",
+    "forecastUpdated": "2026-12-02T08:41:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T00:00:00-07:00",
+      "startTime": "2026-12-02T03:00:00-07:00",
       "isDaytime": false,
-      "temperature": 36,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "12 mph",
+      "precipChance": 5,
+      "windSpeed": "10 mph",
       "windDirection": "S",
-      "shortForecast": "Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "12 mph",
-        "windDirection": "S",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "12 mph",
-        "windDirection": "S",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T02:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T03:00:00-07:00",
@@ -80,7 +41,7 @@
         "name": "",
         "startTime": "2026-12-02T04:00:00-07:00",
         "isDaytime": false,
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 5,
         "windSpeed": "10 mph",
@@ -179,20 +140,59 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 39,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 39,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T14:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 66,
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-02T00:00:00-07:00",
+        "startTime": "2026-12-02T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 37,
-        "windSpeed": "12 mph",
+        "windSpeed": "10 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 32, with temperatures rising to around 35 overnight. South wind around 12 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 32, with temperatures rising to around 35 overnight. South wind around 10 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "3 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "A chance of snow before 11am, then rain and snow likely. Cloudy. High near 36, with temperatures falling to around 33 in the afternoon. South wind 3 to 10 mph. Chance of precipitation is 70%.",
+        "detailedForecast": "A chance of snow before 11am, then rain and snow likely. Cloudy. High near 36, with temperatures falling to around 34 in the afternoon. South wind 3 to 10 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,70?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. Southwest wind around 5 mph. Chance of precipitation is 50%.",
+        "detailedForecast": "A chance of rain and snow. Mostly cloudy. Low around 33, with temperatures rising to around 36 overnight. Southwest wind around 5 mph. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,20?size=medium"
       },
       {
@@ -244,7 +244,7 @@
         "windSpeed": "6 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 11pm. Mostly cloudy, with a low around 32. South wind 6 to 10 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Snow after 11pm. Mostly cloudy, with a low around 32. South wind 6 to 10 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,90?size=medium"
       },
       {
@@ -257,7 +257,7 @@
         "windSpeed": "5 to 10 mph",
         "windDirection": "SSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a high near 34. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a high near 34. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -270,7 +270,7 @@
         "windSpeed": "5 to 8 mph",
         "windDirection": "SSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy, with a low around 25. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow. Mostly cloudy, with a low around 25. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,70?size=medium"
       },
       {
@@ -366,26 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-02T07:05:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 52,
-      "windMph": null,
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-02T09:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 41,
+      "windMph": 1,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 40,
+      "windDirection": 220,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
-      "next24In": 0,
-      "next48In": 0,
-      "next72In": 5.1,
-      "gridUpdated": "2026-12-02T06:31:25+00:00"
+      "next24In": 0.2,
+      "next48In": 0.5,
+      "next72In": 7.2,
+      "gridUpdated": "2026-12-02T08:41:36+00:00"
     }
   }
 }
