@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-02T06:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T07:00:00-07:00",
+      "startTime": "2026-12-02T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 31,
       "temperatureUnit": "F",
-      "precipChance": 5,
+      "precipChance": 3,
       "windSpeed": "1 mph",
-      "windDirection": "WSW",
-      "shortForecast": "Areas Of Fog",
+      "windDirection": "W",
+      "shortForecast": "Patchy Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "1 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "1 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T09:00:00-07:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-02T07:00:00-07:00",
+        "startTime": "2026-12-02T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
-        "precipChance": 5,
+        "precipChance": 3,
         "windSpeed": "0 to 5 mph",
         "windDirection": "WSW",
-        "shortForecast": "Areas Of Fog then Mostly Sunny",
-        "detailedForecast": "Areas of fog before 10am. Mostly sunny. High near 45, with temperatures falling to around 39 in the afternoon. West southwest wind 0 to 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/fog/sct?size=medium"
+        "shortForecast": "Patchy Fog then Sunny",
+        "detailedForecast": "Patchy fog before 10am. Sunny. High near 45, with temperatures falling to around 39 in the afternoon. West southwest wind 0 to 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/fog/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,24 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "FAFI",
-      "stationName": "FAIRFIELD",
-      "distanceKm": 10.4,
-      "elevationM": 1535.8872,
-      "timestamp": "2026-12-02T13:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 0,
-      "windGustMph": 2,
-      "windDirection": 40.39,
-      "humidity": 99,
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 78.2,
+      "elevationM": 1225.9056,
+      "timestamp": "2026-12-02T16:00:00+00:00",
+      "textDescription": "Fog",
+      "temperatureF": 37,
+      "windMph": 9,
+      "windGustMph": null,
+      "windDirection": 260,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0,
-      "next48In": 0.1,
+      "next48In": 0.2,
       "next72In": 0.3,
       "gridUpdated": "2026-12-02T06:29:30+00:00"
     }

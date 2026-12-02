@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-02T11:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T07:00:00-07:00",
+      "startTime": "2026-12-02T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 13,
-      "windSpeed": "8 mph",
-      "windDirection": "WNW",
+      "precipChance": 7,
+      "windSpeed": "9 mph",
+      "windDirection": "NW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 13,
-        "windSpeed": "8 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "9 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T09:00:00-07:00",
@@ -179,16 +153,42 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "6 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-02T07:00:00-07:00",
+        "startTime": "2026-12-02T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 13,
+        "precipChance": 8,
         "windSpeed": "6 to 9 mph",
         "windDirection": "NW",
         "shortForecast": "Mostly Cloudy",
@@ -370,12 +370,12 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-02T13:30:00+00:00",
+      "timestamp": "2026-12-02T16:00:00+00:00",
       "textDescription": "",
       "temperatureF": 35,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 304,
+      "windMph": 7,
+      "windGustMph": 9,
+      "windDirection": 308,
       "humidity": 100,
       "representative": false
     },
@@ -383,8 +383,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
       "next24In": 0,
-      "next48In": 2.1,
-      "next72In": 8.6,
+      "next48In": 2.7,
+      "next72In": 9.3,
       "gridUpdated": "2026-12-02T11:31:05+00:00"
     }
   }
