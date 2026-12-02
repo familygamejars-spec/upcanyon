@@ -9,47 +9,21 @@
     "gridX": 113,
     "gridY": 169,
     "elevationM": 2108.9112,
-    "forecastUpdated": "2026-12-02T18:31:22+00:00",
+    "forecastUpdated": "2026-12-02T21:31:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T13:00:00-07:00",
+      "startTime": "2026-12-02T15:00:00-07:00",
       "isDaytime": true,
-      "temperature": 43,
+      "temperature": 44,
       "temperatureUnit": "F",
-      "precipChance": 6,
+      "precipChance": 10,
       "windSpeed": "1 mph",
       "windDirection": "S",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 43,
-        "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "1 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T14:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 43,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "1 mph",
-        "windDirection": "S",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T15:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "1 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T02:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "1 mph",
+        "windDirection": "NW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-02T13:00:00-07:00",
+        "startTime": "2026-12-02T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
         "precipChance": 37,
         "windSpeed": "2 mph",
-        "windDirection": "SSW",
+        "windDirection": "WSW",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow after 5pm. Mostly cloudy. High near 44, with temperatures falling to around 40 in the afternoon. South southwest wind around 2 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of rain and snow after 5pm. Mostly cloudy. High near 44, with temperatures falling to around 40 in the afternoon. West southwest wind around 2 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
@@ -366,26 +366,38 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 3.8,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-02T19:40:00+00:00",
-      "textDescription": "",
-      "temperatureF": 43,
-      "windMph": 7,
-      "windGustMph": 15,
-      "windDirection": 150.7,
-      "humidity": 70,
-      "representative": true
+      "stationId": "KHCR",
+      "stationName": "Heber Valley Airport",
+      "distanceKm": 19.5,
+      "elevationM": 1705.9656,
+      "timestamp": "2026-12-02T20:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 47,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 71,
+      "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.1f8ce48f3671e41ea028ea5de6d9914db8d43a6c.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 2 at 2:26PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 3 and 7\ninches with locally higher amounts in the Park City area.\n\n* WHERE...In Utah, Bear Lake and Bear River Valley and Wasatch Back.\nIn Wyoming, Southwest Wyoming.\n\n* WHEN...From 5 AM Friday to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected. The hazardous\nconditions will impact the Friday morning and evening commutes.",
+        "instruction": "Slow down and use caution while traveling. In Utah, for winter road\nconditions from the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nIn Wyoming, for winter road conditions from the Wyoming Department of\nTransportation, visit http://www.wyoroad.info or dial 511.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
+        "onset": "2026-12-04T05:00:00-07:00",
+        "ends": "2026-12-06T05:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1f8ce48f3671e41ea028ea5de6d9914db8d43a6c.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.646&lon=-111.498",
     "snow": {
       "next24In": 0,
-      "next48In": 1.5,
-      "next72In": 6.2,
-      "gridUpdated": "2026-12-02T18:31:22+00:00"
+      "next48In": 1.8,
+      "next72In": 6.5,
+      "gridUpdated": "2026-12-02T21:31:30+00:00"
     }
   }
 }

@@ -9,47 +9,21 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-02T18:46:58+00:00",
+    "forecastUpdated": "2026-12-02T22:06:24+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T12:00:00-08:00",
+      "startTime": "2026-12-02T14:00:00-08:00",
       "isDaytime": true,
       "temperature": 37,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "5 mph",
+      "windSpeed": "3 mph",
       "windDirection": "SW",
       "shortForecast": "Patchy Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T12:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T13:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T14:00:00-08:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T00:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "NE",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T01:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "NE",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-02T12:00:00-08:00",
+        "startTime": "2026-12-02T14:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "0 to 5 mph",
+        "windSpeed": "0 to 3 mph",
         "windDirection": "W",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog before 4pm. Mostly sunny. High near 39, with temperatures falling to around 36 in the afternoon. West wind 0 to 5 mph.",
+        "detailedForecast": "Patchy fog before 4pm. Mostly sunny. High near 39, with temperatures falling to around 36 in the afternoon. West wind 0 to 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITDB4",
-      "stationName": "Granite Hill",
-      "distanceKm": 32.4,
-      "elevationM": 657.4536,
-      "timestamp": "2026-12-02T19:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 9,
-      "windGustMph": 11,
-      "windDirection": 143,
-      "humidity": 78,
-      "representative": false
+      "stationId": "KSZT",
+      "stationName": "Sandpoint, Sandpoint Airport",
+      "distanceKm": 3.4,
+      "elevationM": 648.0048,
+      "timestamp": "2026-12-02T20:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 41,
+      "windMph": 5,
+      "windGustMph": null,
+      "windDirection": 250,
+      "humidity": 70,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-02T18:46:58+00:00"
+      "gridUpdated": "2026-12-02T22:06:24+00:00"
     }
   }
 }
