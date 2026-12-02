@@ -12,57 +12,18 @@
     "forecastUpdated": "2026-12-01T18:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-01T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 50,
+      "startTime": "2026-12-01T20:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 44,
       "temperatureUnit": "F",
-      "precipChance": 8,
+      "precipChance": 2,
       "windSpeed": "5 mph",
-      "windDirection": "ENE",
+      "windDirection": "E",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-01T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 50,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "5 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-01T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 46,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "5 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-01T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 45,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "5 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-01T20:00:00-07:00",
@@ -179,33 +140,59 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 14,
+        "windSpeed": "2 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 14,
+        "windSpeed": "2 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 14,
+        "windSpeed": "2 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-01T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 53,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "5 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 53, with temperatures falling to around 50 in the afternoon. East northeast wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
-      },
-      {
         "name": "Tonight",
-        "startTime": "2026-12-01T18:00:00-07:00",
+        "startTime": "2026-12-01T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 14,
         "windSpeed": "5 mph",
-        "windDirection": "ENE",
+        "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 38, with temperatures rising to around 40 overnight. East northeast wind around 5 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 38, with temperatures rising to around 40 overnight. East wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -231,7 +218,7 @@
         "windSpeed": "0 to 3 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 36. East wind 0 to 3 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. East wind 0 to 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "2 to 6 mph",
         "windDirection": "ESE",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain after 11pm. Mostly cloudy, with a low around 37. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "Rain after 11pm. Mostly cloudy, with a low around 37. East southeast wind 2 to 6 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/rain,50/rain,90?size=medium"
       },
       {
@@ -270,7 +257,7 @@
         "windSpeed": "6 mph",
         "windDirection": "ESE",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain. Cloudy, with a high near 50. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain. Cloudy, with a high near 50. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium"
       },
       {
@@ -283,7 +270,7 @@
         "windSpeed": "2 to 6 mph",
         "windDirection": "E",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain before 11pm, then rain and snow. Cloudy, with a low around 33.",
+        "detailedForecast": "Rain before 11pm, then rain and snow. Cloudy, with a low around 33. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,80?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "Mostly cloudy, with a low around 24.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+      },
+      {
+        "name": "Tuesday",
+        "startTime": "2026-12-08T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "1 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 40.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 11.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-02T00:25:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 45,
-      "windMph": 5,
+      "timestamp": "2026-12-02T02:50:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 46,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 10,
+      "windDirection": 60,
       "humidity": 76,
       "representative": false
     },
