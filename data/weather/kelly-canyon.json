@@ -9,47 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-02T11:31:05+00:00",
+    "forecastUpdated": "2026-12-02T17:31:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T09:00:00-07:00",
+      "startTime": "2026-12-02T11:00:00-07:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "5 mph",
-      "windDirection": "ESE",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 3,
+      "windSpeed": "3 mph",
+      "windDirection": "E",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "5 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "3 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T11:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "SW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-02T09:00:00-07:00",
+        "startTime": "2026-12-02T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 7,
+        "precipChance": 3,
         "windSpeed": "5 mph",
         "windDirection": "NE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 39, with temperatures falling to around 36 in the afternoon. Northeast wind around 5 mph. Little or no snow accumulation expected.",
+        "detailedForecast": "Partly sunny. High near 39, with temperatures falling to around 36 in the afternoon. Northeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-02T16:00:00+00:00",
+      "timestamp": "2026-12-02T17:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 40,
+      "temperatureF": 41,
       "windMph": 9,
       "windGustMph": 12,
-      "windDirection": 101,
-      "humidity": 92,
+      "windDirection": 96,
+      "humidity": 89,
       "representative": true
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0.3,
       "next72In": 0.8,
-      "gridUpdated": "2026-12-02T11:31:05+00:00"
+      "gridUpdated": "2026-12-02T17:31:07+00:00"
     }
   }
 }
