@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-01T18:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-01T16:00:00-07:00",
+      "startTime": "2026-12-01T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 51,
+      "temperature": 49,
       "temperatureUnit": "F",
-      "precipChance": 10,
-      "windSpeed": "3 mph",
-      "windDirection": "SE",
-      "shortForecast": "Cloudy",
+      "precipChance": 5,
+      "windSpeed": "6 mph",
+      "windDirection": "ESE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-01T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 51,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "3 mph",
-        "windDirection": "SE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-01T17:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-02T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "precipChance": 8,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-01T16:00:00-07:00",
+        "startTime": "2026-12-01T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 53,
         "temperatureUnit": "F",
-        "precipChance": 10,
+        "precipChance": 5,
         "windSpeed": "6 mph",
-        "windDirection": "SE",
+        "windDirection": "ESE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 53, with temperatures falling to around 49 in the afternoon. Southeast wind around 6 mph.",
+        "detailedForecast": "Mostly cloudy. High near 53, with temperatures falling to around 49 in the afternoon. East southeast wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-01T22:45:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 48,
-      "windMph": 0,
+      "timestamp": "2026-12-02T00:25:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 45,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 71,
+      "windDirection": 10,
+      "humidity": 76,
       "representative": false
     },
     "alerts": [],
