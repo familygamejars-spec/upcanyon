@@ -9,47 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-03T18:31:15+00:00",
+    "forecastUpdated": "2026-12-03T20:46:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T11:00:00-07:00",
+      "startTime": "2026-12-03T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 34,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 0,
-      "windSpeed": "7 mph",
-      "windDirection": "SSE",
+      "precipChance": 1,
+      "windSpeed": "6 mph",
+      "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T13:00:00-07:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 23,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 27,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-03T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-03T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "3 to 7 mph",
+        "windSpeed": "6 mph",
         "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South wind 3 to 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "shortForecast": "Cloudy",
+        "detailedForecast": "Cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South wind around 6 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,26 +365,39 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-03T20:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 40,
+      "windMph": 7,
+      "windGustMph": 9,
+      "windDirection": 281,
+      "humidity": 93,
+      "representative": true
+    },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.dd929a9077238efab42ebbf8786235d1a333583f.004.1",
-        "event": "Winter Storm Watch",
-        "severity": "Severe",
-        "headline": "Winter Storm Watch issued December 3 at 12:14AM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Heavy snow possible. Total snow accumulations up to 6 inches\npossible. Winds could gust as high as 30 mph.\n\n* WHERE...Eastern Magic Valley, Lower Snake River Plain, and Upper\nSnake River Plain.\n\n* WHEN...From Friday afternoon through Saturday evening.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions could impact the Friday evening commute.",
-        "instruction": "Monitor the latest forecasts for updates on this situation.",
+        "id": "urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.005.2",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 3 at 1:44PM MST until December 5 at 5:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 1 to 2\ninches.\n\n* WHERE...Upper Snake River Plain.\n\n* WHEN...From 5 PM Friday to 5 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday evening commute.",
+        "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
         "onset": "2026-12-04T17:00:00-07:00",
-        "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dd929a9077238efab42ebbf8786235d1a333583f.004.1"
+        "ends": "2026-12-05T17:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.005.2"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 3.5,
-      "next72In": 3.9,
-      "gridUpdated": "2026-12-03T17:31:06+00:00"
+      "next24In": 0.1,
+      "next48In": 0.8,
+      "next72In": 0.9,
+      "gridUpdated": "2026-12-03T18:31:15+00:00"
     }
   }
 }

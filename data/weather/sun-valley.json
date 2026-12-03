@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-03T18:31:15+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T11:00:00-07:00",
+      "startTime": "2026-12-03T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 0,
-      "windSpeed": "3 mph",
+      "precipChance": 1,
+      "windSpeed": "5 mph",
       "windDirection": "E",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T13:00:00-07:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 76,
+        "windSpeed": "1 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 73,
+        "windSpeed": "1 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-03T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-03T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 35,
         "windSpeed": "5 mph",
         "windDirection": "E",
-        "shortForecast": "Mostly Cloudy then Chance Rain And Snow",
+        "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "A chance of rain and snow after 5pm. Mostly cloudy. High near 39, with temperatures falling to around 37 in the afternoon. East wind around 5 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,22 +370,34 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-03T17:50:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 32,
+      "timestamp": "2026-12-03T19:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
       "windMph": 11,
       "windGustMph": null,
       "windDirection": 300,
-      "humidity": 80,
+      "humidity": 75,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.006.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 3 at 1:44PM MST until December 4 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 1 to 3\ninches.\n\n* WHERE...Sun Valley Region.\n\n* WHEN...From 11 PM this evening to 11 PM MST Friday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning and evening commutes.",
+        "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
+        "onset": "2026-12-03T23:00:00-07:00",
+        "ends": "2026-12-04T23:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.006.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 2.3,
-      "next48In": 2.3,
-      "next72In": 2.3,
-      "gridUpdated": "2026-12-03T17:31:06+00:00"
+      "next24In": 0.6,
+      "next48In": 0.7,
+      "next72In": 0.7,
+      "gridUpdated": "2026-12-03T18:31:15+00:00"
     }
   }
 }

@@ -9,47 +9,21 @@
     "gridX": 89,
     "gridY": 46,
     "elevationM": 1363.98,
-    "forecastUpdated": "2026-12-03T18:31:15+00:00",
+    "forecastUpdated": "2026-12-03T20:46:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T11:00:00-07:00",
+      "startTime": "2026-12-03T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 42,
+      "temperature": 46,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "6 mph",
-      "windDirection": "ENE",
-      "shortForecast": "Partly Sunny",
+      "windSpeed": "7 mph",
+      "windDirection": "SSE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 45,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T13:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 63,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Rain Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 72,
+        "windSpeed": "6 mph",
+        "windDirection": "E",
+        "shortForecast": "Light Rain Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-03T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-03T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 47,
         "temperatureUnit": "F",
         "precipChance": 4,
-        "windSpeed": "6 to 9 mph",
-        "windDirection": "SE",
+        "windSpeed": "9 mph",
+        "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 47, with temperatures falling to around 45 in the afternoon. Southeast wind 6 to 9 mph.",
+        "detailedForecast": "Mostly cloudy. High near 47, with temperatures falling to around 45 in the afternoon. South southeast wind around 9 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,26 +370,26 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-03T17:53:00+00:00",
-      "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 5,
+      "timestamp": "2026-12-03T20:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 43,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 86,
+      "windDirection": 350,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.dd929a9077238efab42ebbf8786235d1a333583f.004.1",
-        "event": "Winter Storm Watch",
+        "id": "urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.003.2",
+        "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Watch issued December 3 at 12:14AM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Heavy snow possible. Total snow accumulations up to 6 inches\npossible. Winds could gust as high as 30 mph.\n\n* WHERE...Eastern Magic Valley, Lower Snake River Plain, and Upper\nSnake River Plain.\n\n* WHEN...From Friday afternoon through Saturday evening.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions could impact the Friday evening commute.",
-        "instruction": "Monitor the latest forecasts for updates on this situation.",
-        "onset": "2026-12-04T17:00:00-07:00",
+        "headline": "Winter Storm Warning issued December 3 at 1:44PM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Heavy snow expected. Total snow accumulations up to 3 to 6\ninches with locally higher amounts possible. 6 to 8 inches possible\nfor the benches outside of Burley and Pocatello.\n\n* WHERE...Eastern Magic Valley and Lower Snake River Plain.\n\n* WHEN...From 8 AM Friday to 11 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning and evening commutes.",
+        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
+        "onset": "2026-12-04T08:00:00-07:00",
         "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dd929a9077238efab42ebbf8786235d1a333583f.004.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.003.2"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",
@@ -397,7 +397,7 @@
       "next24In": 0,
       "next48In": 1.9,
       "next72In": 2.1,
-      "gridUpdated": "2026-12-03T18:31:15+00:00"
+      "gridUpdated": "2026-12-03T20:46:40+00:00"
     }
   }
 }
