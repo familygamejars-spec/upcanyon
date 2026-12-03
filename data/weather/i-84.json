@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-02T21:31:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T15:00:00-07:00",
+      "startTime": "2026-12-02T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 50,
+      "temperature": 46,
       "temperatureUnit": "F",
-      "precipChance": 3,
-      "windSpeed": "3 mph",
-      "windDirection": "NW",
+      "precipChance": 5,
+      "windSpeed": "2 mph",
+      "windDirection": "WNW",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 50,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 48,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T17:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-02T15:00:00-07:00",
+        "startTime": "2026-12-02T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 50,
         "temperatureUnit": "F",
         "precipChance": 5,
-        "windSpeed": "3 mph",
+        "windSpeed": "2 mph",
         "windDirection": "WNW",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 50, with temperatures falling to around 46 in the afternoon. West northwest wind around 3 mph.",
+        "detailedForecast": "Partly sunny. High near 50, with temperatures falling to around 46 in the afternoon. West northwest wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 16.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-02T21:55:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 48,
-      "windMph": 6,
+      "timestamp": "2026-12-02T23:45:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 46,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 220,
+      "windDirection": 170,
       "humidity": 71,
       "representative": false
     },
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 3.9,
+      "next72In": 4,
       "gridUpdated": "2026-12-02T21:31:30+00:00"
     }
   }
