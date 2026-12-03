@@ -1903,25 +1903,6 @@
       "plannedEnd": "2026-12-11T12:00:00.000Z"
     },
     {
-      "id": 62426,
-      "roadway": "US-95",
-      "direction": "North",
-      "type": "roadwork",
-      "subType": "utilityWork",
-      "category": "roadwork",
-      "description": "Minor Utility work on US-95 Northbound from Old White Bird Hill Rd (MP 231) to Old White Bird Hill Rd (MP 231). 12/1/2026 11:00 PM PT to 12/3/2026 9:00 AM PT",
-      "location": "",
-      "county": "",
-      "lanesAffected": "No Data",
-      "fullClosure": false,
-      "severity": "Minor",
-      "lat": 45.83928,
-      "lon": -116.23799,
-      "reported": "2026-12-02T07:00:00.000Z",
-      "start": "2026-12-02T07:00:00.000Z",
-      "plannedEnd": "2026-12-03T17:00:00.000Z"
-    },
-    {
       "id": 62450,
       "roadway": "I-15",
       "direction": "South",
@@ -1977,25 +1958,6 @@
       "reported": "2026-12-02T22:13:00.000Z",
       "start": "2026-12-02T22:13:00.000Z",
       "plannedEnd": "2027-03-31T21:14:00.000Z"
-    },
-    {
-      "id": 62493,
-      "roadway": "SH-21",
-      "direction": "Both",
-      "type": "incident",
-      "subType": "crash",
-      "category": "accidentsAndIncidents",
-      "description": "Crash on SH-21 Both Directions Near Cape Horn Ln (MP 120). Lane Affected. Activities: Expect Delays.",
-      "location": "",
-      "county": "",
-      "lanesAffected": "Lane Affected",
-      "fullClosure": false,
-      "severity": "None",
-      "lat": 44.31472,
-      "lon": -115.08021,
-      "reported": "2026-12-03T12:53:00.000Z",
-      "start": "2026-12-03T12:53:00.000Z",
-      "plannedEnd": null
     },
     {
       "id": 62496,
@@ -2131,25 +2093,6 @@
       "plannedEnd": "2026-12-12T00:00:00.000Z"
     },
     {
-      "id": 62512,
-      "roadway": "US-20 Eastbound",
-      "direction": "Unknown",
-      "type": "other",
-      "subType": "roadConstruction",
-      "category": "closures",
-      "description": "Road Construction on ramp from US-20 Eastbound to N 15th E. All lanes closed. 12/3/2026 8:52 AM MT to 12/3/2026 10:52 AM MT",
-      "location": "",
-      "county": "",
-      "lanesAffected": "All lanes closed",
-      "fullClosure": true,
-      "severity": "None",
-      "lat": 43.53834,
-      "lon": -112.00884,
-      "reported": "2026-12-03T15:52:00.000Z",
-      "start": "2026-12-03T15:52:00.000Z",
-      "plannedEnd": "2026-12-03T17:52:00.000Z"
-    },
-    {
       "id": 62513,
       "roadway": "St. Leon",
       "direction": "Unknown",
@@ -2205,6 +2148,44 @@
       "reported": "2026-12-03T16:15:00.000Z",
       "start": "2026-12-03T16:15:00.000Z",
       "plannedEnd": null
+    },
+    {
+      "id": 62528,
+      "roadway": "US-91",
+      "direction": "Unknown",
+      "type": "roadwork",
+      "subType": "roadConstruction",
+      "category": "roadwork",
+      "description": "Major Road Construction on US-91 Near Kontes Ln (MP 113). 11/4/2026 8:00 AM MT to 12/18/2026 10:42 AM MT Width Restriction: 15ft",
+      "location": "",
+      "county": "",
+      "lanesAffected": "No Data",
+      "fullClosure": false,
+      "severity": "Major",
+      "lat": 43.31832,
+      "lon": -112.17184,
+      "reported": "2026-11-04T15:00:00.000Z",
+      "start": "2026-11-04T15:00:00.000Z",
+      "plannedEnd": "2026-12-18T17:42:00.000Z"
+    },
+    {
+      "id": 62532,
+      "roadway": "E 1200",
+      "direction": "Both",
+      "type": "other",
+      "subType": "bridgeMaintenanceOperations",
+      "category": "closures",
+      "description": "Bridge Work on E 1200 Both Directions from Mountain View Road to E 1200 N. All lanes closed. 12/7/2026 7:00 AM MT to 4/30/2027 5:00 PM MT Activities: Consider Alternative Route.",
+      "location": "",
+      "county": "",
+      "lanesAffected": "All lanes closed",
+      "fullClosure": true,
+      "severity": "None",
+      "lat": 43.36683,
+      "lon": -112.08059,
+      "reported": "2026-12-07T14:00:00.000Z",
+      "start": "2026-12-07T14:00:00.000Z",
+      "plannedEnd": "2027-04-30T23:00:00.000Z"
     }
   ]
 }
