@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-03T09:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T03:00:00-07:00",
+      "startTime": "2026-12-03T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 42,
+      "temperature": 41,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "1 mph",
-      "windDirection": "SE",
+      "windDirection": "SSE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "1 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "1 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T05:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-03T03:00:00-07:00",
+        "startTime": "2026-12-03T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "1 mph",
-        "windDirection": "SE",
+        "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 38, with temperatures rising to around 41 overnight. Southeast wind around 1 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 38, with temperatures rising to around 41 overnight. South southeast wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 21.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-03T09:45:00+00:00",
+      "timestamp": "2026-12-03T11:55:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 45,
-      "windMph": 5,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 300,
+      "windDirection": 20,
       "humidity": 76,
       "representative": false
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.96&lon=-111.9",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
+      "next48In": 0.1,
       "next72In": 1.2,
       "gridUpdated": "2026-12-03T09:31:26+00:00"
     }

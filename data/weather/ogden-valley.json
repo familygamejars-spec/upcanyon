@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-03T09:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T03:00:00-07:00",
+      "startTime": "2026-12-03T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 36,
+      "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 1,
+      "precipChance": 0,
       "windSpeed": "0 mph",
       "windDirection": "",
       "shortForecast": "Patchy Fog",
@@ -24,32 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T05:00:00-07:00",
@@ -179,16 +153,42 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 45,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-03T03:00:00-07:00",
+        "startTime": "2026-12-03T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 0,
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Patchy Fog",
@@ -370,7 +370,7 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-03T09:45:00+00:00",
+      "timestamp": "2026-12-03T11:55:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 43,
       "windMph": 8,
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {
       "next24In": 0,
-      "next48In": 1.5,
+      "next48In": 2.1,
       "next72In": 4.5,
       "gridUpdated": "2026-12-03T09:31:26+00:00"
     }
