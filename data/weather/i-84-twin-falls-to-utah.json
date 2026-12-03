@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-02T23:31:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 41,
+      "startTime": "2026-12-02T19:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "5 mph",
+      "windSpeed": "3 mph",
       "windDirection": "WSW",
-      "shortForecast": "Partly Sunny",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "3 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T19:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "SE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-02T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 41. West southwest wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
-      },
-      {
         "name": "Tonight",
-        "startTime": "2026-12-02T18:00:00-07:00",
+        "startTime": "2026-12-02T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -231,7 +218,7 @@
         "windSpeed": "3 to 18 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain likely before 11pm, then rain and snow between 11pm and 2am, then rain and snow. Cloudy, with a low around 35. Southwest wind 3 to 18 mph, with gusts as high as 29 mph. Chance of precipitation is 100%.",
+        "detailedForecast": "Rain likely before 11pm, then rain and snow between 11pm and 2am, then rain and snow. Cloudy. Low around 35, with temperatures rising to around 37 overnight. Southwest wind 3 to 18 mph, with gusts as high as 29 mph. Chance of precipitation is 100%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "12 to 23 mph",
         "windDirection": "W",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 31. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 31. West wind 12 to 23 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,90?size=medium"
       },
       {
@@ -363,19 +350,32 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 22.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Wednesday",
+        "startTime": "2026-12-09T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "5 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 36.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ],
     "observation": {
-      "stationId": "ITD88",
-      "stationName": "Raft River",
-      "distanceKm": 15.9,
-      "elevationM": 1379.8296,
-      "timestamp": "2026-12-02T23:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 13,
-      "windGustMph": 13,
-      "windDirection": 249,
+      "stationId": "KBYI",
+      "stationName": "Burley Municipal Airport",
+      "distanceKm": 14.7,
+      "elevationM": 1260.9576,
+      "timestamp": "2026-12-03T02:15:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 37,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 270,
       "humidity": 100,
       "representative": false
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.5&lon=-113.6",
     "snow": {
       "next24In": 0,
-      "next48In": 1.2,
+      "next48In": 1.7,
       "next72In": 4.9,
       "gridUpdated": "2026-12-02T23:31:03+00:00"
     }
