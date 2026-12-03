@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-02T23:31:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T19:00:00-07:00",
+      "startTime": "2026-12-02T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "1 mph",
-      "windDirection": "NNW",
-      "shortForecast": "Partly Cloudy",
+      "windSpeed": "3 mph",
+      "windDirection": "NW",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T21:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-02T19:00:00-07:00",
+        "startTime": "2026-12-02T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "1 to 5 mph",
+        "windSpeed": "5 mph",
         "windDirection": "NNW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 23. North northwest wind 1 to 5 mph.",
+        "detailedForecast": "Mostly clear, with a low around 23. North northwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -366,24 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-03T00:51:00+00:00",
-      "textDescription": "",
-      "temperatureF": 31,
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-03T03:50:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 39,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 330,
-      "humidity": 85,
+      "windDirection": 280,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 1.5,
+      "next24In": 0.3,
+      "next48In": 1.6,
       "next72In": 1.6,
       "gridUpdated": "2026-12-02T23:31:03+00:00"
     }

@@ -12,57 +12,18 @@
     "forecastUpdated": "2026-12-02T18:29:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-02T19:00:00-07:00",
+      "startTime": "2026-12-02T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 29,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "1 mph",
-      "windDirection": "N",
+      "windSpeed": "2 mph",
+      "windDirection": "E",
       "shortForecast": "Areas Of Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-02T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "N",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-02T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-02T22:00:00-07:00",
@@ -179,20 +140,59 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "14 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "15 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-03T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "18 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-02T19:00:00-07:00",
+        "startTime": "2026-12-02T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "1 to 10 mph",
-        "windDirection": "SE",
+        "windSpeed": "2 to 10 mph",
+        "windDirection": "S",
         "shortForecast": "Areas Of Fog then Partly Cloudy",
-        "detailedForecast": "Areas of fog before midnight. Partly cloudy, with a low around 26. Southeast wind 1 to 10 mph.",
+        "detailedForecast": "Areas of fog before midnight. Partly cloudy, with a low around 26. South wind 2 to 10 mph.",
         "icon": "https://api.weather.gov/icons/land/night/fog/sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 58.5,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-03T02:15:00+00:00",
+      "timestamp": "2026-12-03T03:53:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 3,
+      "temperatureF": 39,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 270,
-      "humidity": 100,
+      "windDirection": 250,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 8.1,
+      "next24In": 0.3,
+      "next48In": 8.8,
       "next72In": 14.8,
       "gridUpdated": "2026-12-02T18:29:26+00:00"
     }
