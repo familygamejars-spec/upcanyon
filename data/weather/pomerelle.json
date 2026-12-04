@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T12:36:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T08:00:00-07:00",
+      "startTime": "2026-12-04T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 26,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 69,
-      "windSpeed": "15 mph",
-      "windDirection": "SSW",
+      "windSpeed": "14 mph",
+      "windDirection": "SW",
       "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 69,
-        "windSpeed": "15 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T09:00:00-07:00",
@@ -175,6 +162,19 @@
         "temperatureUnit": "F",
         "precipChance": 81,
         "windSpeed": "13 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 76,
+        "windSpeed": "14 mph",
         "windDirection": "W",
         "shortForecast": "Light Snow",
         "detailedForecast": "",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 28.7,
-      "elevationM": 1260.9576,
-      "timestamp": "2026-12-04T14:40:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 34,
-      "windMph": 9,
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-04T15:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 250,
-      "humidity": 93,
+      "windDirection": 314,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
       "next24In": 8.1,
-      "next48In": 10.2,
-      "next72In": 10.2,
+      "next48In": 9.8,
+      "next72In": 9.8,
       "gridUpdated": "2026-12-04T12:36:19+00:00"
     }
   }

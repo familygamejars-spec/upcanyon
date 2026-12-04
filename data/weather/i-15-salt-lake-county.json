@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-04T06:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T08:00:00-07:00",
+      "startTime": "2026-12-04T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 42,
+      "temperature": 45,
       "temperatureUnit": "F",
       "precipChance": 45,
       "windSpeed": "8 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 45,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T09:00:00-07:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 66,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 13.5,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-04T14:40:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 45,
-      "windMph": 11,
+      "timestamp": "2026-12-04T16:05:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 46,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 160,
+      "windDirection": 130,
       "humidity": 76,
       "representative": false
     },

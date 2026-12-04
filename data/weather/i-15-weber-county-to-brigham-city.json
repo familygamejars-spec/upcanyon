@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-04T06:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T08:00:00-07:00",
+      "startTime": "2026-12-04T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 41,
+      "temperature": 42,
       "temperatureUnit": "F",
       "precipChance": 31,
       "windSpeed": "6 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 31,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T09:00:00-07:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 77,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
       }
     ],
     "periods": [
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 11.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-04T14:40:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 43,
-      "windMph": 3,
+      "timestamp": "2026-12-04T16:05:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 45,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 87,
+      "windDirection": 350,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [],

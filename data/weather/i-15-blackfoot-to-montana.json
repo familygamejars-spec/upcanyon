@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T12:36:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T08:00:00-07:00",
+      "startTime": "2026-12-04T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 97,
+      "precipChance": 93,
       "windSpeed": "10 mph",
       "windDirection": "NE",
       "shortForecast": "Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 97,
-        "windSpeed": "10 mph",
-        "windDirection": "NE",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T09:00:00-07:00",
@@ -176,6 +163,19 @@
         "precipChance": 39,
         "windSpeed": "18 mph",
         "windDirection": "N",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 39,
+        "windSpeed": "20 mph",
+        "windDirection": "NNW",
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
@@ -370,10 +370,10 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-04T14:40:00+00:00",
+      "timestamp": "2026-12-04T16:05:00+00:00",
       "textDescription": "Light Rain",
       "temperatureF": 37,
-      "windMph": 5,
+      "windMph": 6,
       "windGustMph": null,
       "windDirection": 40,
       "humidity": 93,
