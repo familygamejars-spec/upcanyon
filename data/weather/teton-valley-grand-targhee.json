@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T16:17:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T09:00:00-07:00",
+      "startTime": "2026-12-04T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 56,
-      "windSpeed": "6 mph",
+      "precipChance": 61,
+      "windSpeed": "5 mph",
       "windDirection": "ESE",
       "shortForecast": "Snow Showers Likely",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 56,
-        "windSpeed": "6 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Snow Showers Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "14 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-04T09:00:00-07:00",
+        "startTime": "2026-12-04T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -370,10 +370,10 @@
       "stationName": "Jackson, Jackson Hole Airport",
       "distanceKm": 26.8,
       "elevationM": 1965.96,
-      "timestamp": "2026-12-04T14:56:00+00:00",
-      "textDescription": "Light Snow",
+      "timestamp": "2026-12-04T15:56:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 32,
-      "windMph": 6,
+      "windMph": 9,
       "windGustMph": null,
       "windDirection": 350,
       "humidity": 93,
@@ -395,9 +395,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
       "next24In": 2.1,
-      "next48In": 2.8,
-      "next72In": 2.8,
-      "gridUpdated": "2026-12-04T14:47:24+00:00"
+      "next48In": 2.7,
+      "next72In": 2.7,
+      "gridUpdated": "2026-12-04T16:17:23+00:00"
     }
   }
 }

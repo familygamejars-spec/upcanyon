@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-04T06:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T09:00:00-07:00",
+      "startTime": "2026-12-04T10:00:00-07:00",
       "isDaytime": true,
       "temperature": 31,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 98,
-        "windSpeed": "14 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 75,
+        "windSpeed": "13 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-04T09:00:00-07:00",
+        "startTime": "2026-12-04T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Nephi Municipal Airport",
       "distanceKm": 20,
       "elevationM": 1530.7056,
-      "timestamp": "2026-12-04T15:15:00+00:00",
-      "textDescription": "Light Rain",
+      "timestamp": "2026-12-04T16:15:00+00:00",
+      "textDescription": "",
       "temperatureF": 39,
-      "windMph": 11,
-      "windGustMph": 22,
-      "windDirection": 230,
+      "windMph": 10,
+      "windGustMph": null,
+      "windDirection": 190,
       "humidity": 93,
       "representative": false
     },
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 2.7,
-      "next48In": 5.8,
-      "next72In": 5.8,
+      "next48In": 5.6,
+      "next72In": 5.6,
       "gridUpdated": "2026-12-04T06:31:27+00:00"
     }
   }

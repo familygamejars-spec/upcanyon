@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T10:29:43+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T09:00:00-07:00",
+      "startTime": "2026-12-04T10:00:00-07:00",
       "isDaytime": true,
       "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 76,
+      "precipChance": 63,
       "windSpeed": "3 mph",
       "windDirection": "WNW",
       "shortForecast": "Areas Of Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 76,
-        "windSpeed": "3 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T10:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Isolated Rain And Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Isolated Rain And Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-04T09:00:00-07:00",
+        "startTime": "2026-12-04T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 90,
         "windSpeed": "5 mph",
         "windDirection": "WNW",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog and widespread rain and snow showers before 11am, then patchy fog and scattered rain and snow showers between 11am and noon, then patchy fog and widespread rain and snow showers. Cloudy, with a high near 38. West northwest wind around 5 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,90?size=medium"
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "Areas of fog and a chance of rain and snow showers before 11am, then patchy fog and scattered rain and snow showers between 11am and noon, then patchy fog and widespread rain and snow showers. Cloudy, with a high near 38. West northwest wind around 5 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,90?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,11 +370,11 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-04T15:00:00+00:00",
+      "timestamp": "2026-12-04T16:00:00+00:00",
       "textDescription": "",
       "temperatureF": 32,
       "windMph": 0,
-      "windGustMph": 0,
+      "windGustMph": null,
       "windDirection": 0,
       "humidity": 100,
       "representative": false
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 0.1,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
       "gridUpdated": "2026-12-04T10:29:43+00:00"
     }
   }
