@@ -9,34 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-04T18:31:16+00:00",
+    "forecastUpdated": "2026-12-04T20:26:10+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T13:00:00-07:00",
+      "startTime": "2026-12-04T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 61,
+      "precipChance": 48,
       "windSpeed": "5 mph",
       "windDirection": "ENE",
-      "shortForecast": "Rain And Snow Likely",
+      "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 61,
-        "windSpeed": "5 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T14:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 36,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-04T13:00:00-07:00",
+        "startTime": "2026-12-04T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 61,
+        "precipChance": 48,
         "windSpeed": "6 mph",
         "windDirection": "ENE",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain and snow likely. Mostly cloudy, with a high near 36. East northeast wind around 6 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain before 4pm, then a chance of rain and snow. Mostly cloudy, with a high near 36. East northeast wind around 6 mph. Chance of precipitation is 50%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,26 +370,26 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-04T19:45:00+00:00",
+      "timestamp": "2026-12-04T20:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 42,
-      "windMph": 5,
-      "windGustMph": 9,
+      "temperatureF": 43,
+      "windMph": 6,
+      "windGustMph": 11,
       "windDirection": 358,
-      "humidity": 86,
+      "humidity": 82,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.9e253691da74cb4f7e18fd75884568e8675a0f92.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 4 at 5:30AM MST until December 5 at 5:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 3 inches. Winds\ngusting as high as 25 mph.\n\n* WHERE...Upper Snake River Plain.\n\n* WHEN...From 5 PM this afternoon to 5 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday evening commute.",
+        "headline": "Winter Weather Advisory issued December 4 at 1:32PM MST until December 5 at 5:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations up to 3 inches\nespecially on the benches. Winds gusting up to 35 mph.\n\n* WHERE...Upper Snake River Plain.\n\n* WHEN...From 5 PM this afternoon to 5 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday evening commute.",
         "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
         "onset": "2026-12-04T17:00:00-07:00",
         "ends": "2026-12-05T17:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e253691da74cb4f7e18fd75884568e8675a0f92.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
@@ -397,7 +397,7 @@
       "next24In": 0.6,
       "next48In": 0.8,
       "next72In": 0.8,
-      "gridUpdated": "2026-12-04T18:31:16+00:00"
+      "gridUpdated": "2026-12-04T20:26:10+00:00"
     }
   }
 }

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T20:26:10+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T13:00:00-07:00",
+      "startTime": "2026-12-04T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 40,
       "temperatureUnit": "F",
-      "precipChance": 68,
+      "precipChance": 55,
       "windSpeed": "9 mph",
-      "windDirection": "NE",
+      "windDirection": "NNE",
       "shortForecast": "Light Rain Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,70?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 68,
-        "windSpeed": "9 mph",
-        "windDirection": "NE",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T14:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 90,
+        "windSpeed": "12 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-04T13:00:00-07:00",
+        "startTime": "2026-12-04T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
-        "precipChance": 68,
+        "precipChance": 55,
         "windSpeed": "12 mph",
         "windDirection": "NNE",
         "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Mostly cloudy, with a high near 40. North northeast wind around 12 mph, with gusts as high as 20 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,70?size=medium"
+        "detailedForecast": "Rain likely. Mostly cloudy, with a high near 40. North northeast wind around 12 mph, with gusts as high as 20 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,9 +370,9 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-04T20:05:00+00:00",
+      "timestamp": "2026-12-04T20:25:00+00:00",
       "textDescription": "Light Rain",
-      "temperatureF": 41,
+      "temperatureF": 39,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
@@ -381,15 +381,15 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.9e253691da74cb4f7e18fd75884568e8675a0f92.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 4 at 5:30AM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Heavy snow expected. Total snow accumulations between 3 and\n6 inches low elevations and 6 to 12 inches mountains.  Winds\ngusting as high as 30 mph.\n\n* WHERE...Eastern Magic Valley, Bear Lake Valley, Bear River Range,\nBlackfoot Mountains, Caribou Range, Franklin/Eastern Oneida Region,\nMarsh and Arbon Highlands, Raft River Region, and Southern\nHills/Albion Mountains.\n\n* WHEN...Until 11 PM MST Saturday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Friday morning and evening commutes.",
+        "headline": "Winter Storm Warning issued December 4 at 1:32PM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Moderate to heavy snow at times. Total accumulations of 1 to\n4 inches across lower elevations, with 2 to 6 inches across the\nMagic Valley. For higher elevations, 9 to 15 inches, with up to 2\nfeet across the South Hills and Albion Mountains. Winds gusting 30\nto 40 mph especially across higher elevations and Interstate 84\nsouth of the 86 Junction.\n\n* WHERE...Eastern Magic Valley, Bear Lake Valley, Bear River Range,\nBlackfoot Mountains, Caribou Range, Franklin/Eastern Oneida Region,\nMarsh and Arbon Highlands, Raft River Region, and Southern\nHills/Albion Mountains.\n\n* WHEN...Until 11 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact Friday evening and Saturday travel.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
-        "onset": "2026-12-04T08:00:00-07:00",
+        "onset": "2026-12-04T13:32:00-07:00",
         "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e253691da74cb4f7e18fd75884568e8675a0f92.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",

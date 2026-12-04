@@ -9,34 +9,21 @@
     "gridX": 110,
     "gridY": 174,
     "elevationM": 2122.932,
-    "forecastUpdated": "2026-12-04T19:46:32+00:00",
+    "forecastUpdated": "2026-12-04T20:41:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T13:00:00-07:00",
+      "startTime": "2026-12-04T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 84,
+      "precipChance": 50,
       "windSpeed": "5 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Light Snow",
+      "windDirection": "SE",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 84,
-        "windSpeed": "5 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T14:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 39,
+        "windSpeed": "2 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-04T13:00:00-07:00",
+        "startTime": "2026-12-04T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
-        "precipChance": 84,
+        "precipChance": 50,
         "windSpeed": "5 mph",
         "windDirection": "SE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 40, with temperatures falling to around 33 in the afternoon. Southeast wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 40, with temperatures falling to around 33 in the afternoon. Southeast wind around 5 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,38 +366,38 @@
       }
     ],
     "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 28.8,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-04T20:05:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 41,
-      "windMph": 10,
-      "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 87,
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 12.6,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-04T20:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 32,
+      "windMph": 2,
+      "windGustMph": 5,
+      "windDirection": 54.63,
+      "humidity": 97,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.bedc09d244a8967b92bbf0f816b50016b9f27a36.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.81607f693dc18b74ae5536f160d23ec0ba3be8b8.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 3 at 10:46PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Heavy snow expected. Total snow accumulations of 8 to 16\ninches with locally higher amounts in excess of 20 inches.\n\n* WHERE...The Wasatch Mountains, Western Uinta Mountains, Wasatch\nPlateau/Book Cliffs, and Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected.",
+        "headline": "Winter Weather Advisory issued December 4 at 1:37PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Heavy snow will gradually transition to light to moderate\nsnow overnight through Saturday. Additional snow accumulations of 4\nto 8 inches with locally higher amounts in excess of 10 inches.\n\n* WHERE...The Wasatch Mountains, Western Uinta Mountains, Wasatch\nPlateau/Book Cliffs, and Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-03T23:00:00-07:00",
+        "onset": "2026-12-04T13:37:00-07:00",
         "ends": "2026-12-06T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bedc09d244a8967b92bbf0f816b50016b9f27a36.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.81607f693dc18b74ae5536f160d23ec0ba3be8b8.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
-      "next24In": 2.8,
-      "next48In": 4.9,
-      "next72In": 4.9,
-      "gridUpdated": "2026-12-04T19:46:32+00:00"
+      "next24In": 3,
+      "next48In": 4.8,
+      "next72In": 4.8,
+      "gridUpdated": "2026-12-04T20:41:29+00:00"
     }
   }
 }

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T18:32:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T12:00:00-08:00",
+      "startTime": "2026-12-04T13:00:00-08:00",
       "isDaytime": true,
       "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 26,
       "windSpeed": "3 mph",
       "windDirection": "W",
-      "shortForecast": "Patchy Fog",
+      "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T12:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 26,
-        "windSpeed": "3 mph",
-        "windDirection": "W",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T13:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T00:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 32,
+        "windSpeed": "1 mph",
+        "windDirection": "W",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-04T12:00:00-08:00",
+        "startTime": "2026-12-04T13:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 mph",
         "windDirection": "W",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog and a chance of rain and snow before 4pm, then patchy fog and a slight chance of rain between 4pm and 5pm, then patchy fog and a slight chance of rain and snow. Mostly cloudy, with a high near 37. West wind around 3 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "A chance of rain and patchy fog before 4pm, then patchy fog and a slight chance of rain between 4pm and 5pm, then patchy fog and a slight chance of rain and snow. Mostly cloudy, with a high near 37. West wind around 3 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -370,11 +370,11 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-04T19:11:00+00:00",
+      "timestamp": "2026-12-04T20:11:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
-      "windMph": 4,
-      "windGustMph": null,
+      "windMph": 3,
+      "windGustMph": 8,
       "windDirection": 225,
       "humidity": 100,
       "representative": true
