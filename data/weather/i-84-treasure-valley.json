@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-04T10:29:43+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 36,
+      "startTime": "2026-12-04T07:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 29,
-      "windSpeed": "12 mph",
+      "precipChance": 35,
+      "windSpeed": "14 mph",
       "windDirection": "WNW",
       "shortForecast": "Scattered Rain Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 29,
-        "windSpeed": "12 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Scattered Rain Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-04T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 31,
-        "windSpeed": "13 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Scattered Rain Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T07:00:00-07:00",
@@ -179,37 +153,50 @@
         "shortForecast": "Scattered Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "18 mph",
+        "windDirection": "NW",
+        "shortForecast": "Isolated Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "20 mph",
+        "windDirection": "NW",
+        "shortForecast": "Isolated Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-04T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 29,
-        "windSpeed": "12 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Scattered Rain Showers",
-        "detailedForecast": "Scattered rain showers. Mostly cloudy, with a low around 35. West northwest wind around 12 mph, with gusts as high as 21 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,30?size=medium"
-      },
-      {
-        "name": "Friday",
-        "startTime": "2026-12-04T06:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-04T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
         "precipChance": 70,
-        "windSpeed": "13 to 20 mph",
+        "windSpeed": "14 to 20 mph",
         "windDirection": "NW",
         "shortForecast": "Chance Rain Showers",
-        "detailedForecast": "A chance of rain showers. Mostly cloudy, with a high near 45. Northwest wind 13 to 20 mph, with gusts as high as 31 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "A chance of rain showers. Mostly cloudy, with a high near 45. Northwest wind 14 to 20 mph, with gusts as high as 31 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain_showers,60/rain_showers,70?size=medium"
       },
       {
-        "name": "Friday Night",
+        "name": "Tonight",
         "startTime": "2026-12-04T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 35,
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 42.",
+        "detailedForecast": "Sunny, with a high near 42. Southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "9 to 14 mph",
         "windDirection": "SE",
         "shortForecast": "Rain And Snow Showers Likely",
-        "detailedForecast": "Rain and snow showers likely. Mostly cloudy, with a high near 46.",
+        "detailedForecast": "Rain and snow showers likely. Mostly cloudy, with a high near 46. Chance of precipitation is 70%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,70?size=medium"
+      },
+      {
+        "name": "Thursday Night",
+        "startTime": "2026-12-10T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 69,
+        "windSpeed": "7 to 13 mph",
+        "windDirection": "SW",
+        "shortForecast": "Rain Showers Likely then Chance Rain And Snow Showers",
+        "detailedForecast": "Rain showers likely before 2am, then a chance of rain and snow showers. Mostly cloudy, with a low around 33.",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,70/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Nampa Municipal Airport",
       "distanceKm": 7.3,
       "elevationM": 772.9728,
-      "timestamp": "2026-12-04T11:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 37,
-      "windMph": 9,
-      "windGustMph": null,
-      "windDirection": 300,
-      "humidity": 100,
+      "timestamp": "2026-12-04T13:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 39,
+      "windMph": 17,
+      "windGustMph": 26,
+      "windDirection": 310,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [],

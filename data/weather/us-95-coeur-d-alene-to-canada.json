@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-04T12:01:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T04:00:00-08:00",
-      "isDaytime": false,
+      "startTime": "2026-12-04T06:00:00-08:00",
+      "isDaytime": true,
       "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 16,
-      "windSpeed": "2 mph",
+      "windSpeed": "1 mph",
       "windDirection": "N",
-      "shortForecast": "Areas Of Fog",
+      "shortForecast": "Patchy Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T04:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "2 mph",
-        "windDirection": "N",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-04T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "2 mph",
-        "windDirection": "N",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T06:00:00-08:00",
@@ -179,24 +153,37 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T16:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "2 mph",
+        "windDirection": "W",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T17:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "2 mph",
+        "windDirection": "SW",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-04T04:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "2 mph",
-        "windDirection": "N",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog and a slight chance of rain. Cloudy. Low around 34, with temperatures rising to around 36 overnight. North wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium"
-      },
-      {
-        "name": "Friday",
+        "name": "Today",
         "startTime": "2026-12-04T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 41,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium"
       },
       {
-        "name": "Friday Night",
+        "name": "Tonight",
         "startTime": "2026-12-04T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 32,
@@ -231,7 +218,7 @@
         "windSpeed": "1 mph",
         "windDirection": "SW",
         "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog before 5pm. Mostly sunny, with a high near 37. Southwest wind around 1 mph.",
+        "detailedForecast": "Areas of fog before 5pm. Mostly sunny. High near 37, with temperatures falling to around 35 in the afternoon. Southwest wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "2 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny then Patchy Fog",
-        "detailedForecast": "Patchy fog between 4pm and 5pm, then patchy freezing fog. Partly sunny, with a high near 37.",
+        "detailedForecast": "Patchy fog between 4pm and 5pm, then patchy freezing fog. Partly sunny, with a high near 37. East wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/fog?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Cloudy, with a high near 38. Chance of precipitation is 90%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
+      },
+      {
+        "name": "Thursday Night",
+        "startTime": "2026-12-10T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 71,
+        "windSpeed": "12 to 18 mph",
+        "windDirection": "SW",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "Rain and snow likely. Cloudy, with a low around 31. Chance of precipitation is 70%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       }
     ],
     "observation": {
@@ -370,8 +370,8 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-04T12:15:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-04T13:35:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 34,
       "windMph": 0,
       "windGustMph": null,
