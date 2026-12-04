@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-04T06:31:08+00:00",
+    "forecastUpdated": "2026-12-04T08:31:28+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T00:00:00-07:00",
+      "startTime": "2026-12-04T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "5 mph",
-      "windDirection": "SSE",
+      "precipChance": 12,
+      "windSpeed": "3 mph",
+      "windDirection": "SE",
       "shortForecast": "Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "5 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 60,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-04T00:00:00-07:00",
+        "startTime": "2026-12-04T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
@@ -370,26 +370,26 @@
       "stationName": "DW0414 Moran",
       "distanceKm": 35.8,
       "elevationM": 2057.0952,
-      "timestamp": "2026-12-04T06:45:00+00:00",
+      "timestamp": "2026-12-04T08:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
+      "temperatureF": 30,
       "windMph": 0,
-      "windGustMph": 0,
+      "windGustMph": null,
       "windDirection": 0,
       "humidity": 98,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.753b85d77c6e5edd0b0cc564fcf92b85b717a2d9.005.1",
+        "id": "urn:oid:2.49.0.1.840.0.f3a83a82741a377c271721c36dd202d60e32faeb.011.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 3 at 1:57PM MST until December 5 at 8:00AM MST by NWS Riverton WY",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 4 and 8\ninches with higher amounts around 10 to 12 inches across the\nhighest elevations.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 5 AM Friday to 8 AM MST Saturday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Friday and Saturday commutes across Teton and\nTogwotee Passes.",
+        "headline": "Winter Weather Advisory issued December 4 at 1:31AM MST until December 5 at 8:00AM MST by NWS Riverton WY",
+        "description": "* WHAT...Snow. Total snow accumulations between 3 and 6 inches for\nlower elevations on the northern end of the Gros Ventre and 6 to 10\ninches for higher elevations of the Tetons and southern end of the\nGros Ventre.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 5 AM early this morning to 8 AM MST Saturday.\n\n* IMPACTS...Travel be difficult. The hazardous conditions will impact\nthe Friday morning and evening commutes on Teton Pass and Togwotee\nPass.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2026-12-04T05:00:00-07:00",
         "ends": "2026-12-05T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.753b85d77c6e5edd0b0cc564fcf92b85b717a2d9.005.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3a83a82741a377c271721c36dd202d60e32faeb.011.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
@@ -397,7 +397,7 @@
       "next24In": 1.8,
       "next48In": 3.2,
       "next72In": 3.2,
-      "gridUpdated": "2026-12-04T06:31:08+00:00"
+      "gridUpdated": "2026-12-04T07:46:26+00:00"
     }
   }
 }

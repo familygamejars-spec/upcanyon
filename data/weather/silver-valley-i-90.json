@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-04T06:46:38+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T23:00:00-08:00",
+      "startTime": "2026-12-04T00:00:00-08:00",
       "isDaytime": false,
       "temperature": 36,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 88,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T00:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 14,
+        "windSpeed": "2 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-03T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-04T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-04T06:30:00+00:00",
+      "timestamp": "2026-12-04T08:00:00+00:00",
       "textDescription": "",
       "temperatureF": 35,
       "windMph": 1,
       "windGustMph": 2,
-      "windDirection": 185,
+      "windDirection": 122,
       "humidity": 98,
       "representative": true
     },
