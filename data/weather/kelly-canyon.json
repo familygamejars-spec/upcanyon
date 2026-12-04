@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-03T23:31:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 36,
+      "startTime": "2026-12-03T19:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "3 mph",
+      "precipChance": 4,
+      "windSpeed": "6 mph",
       "windDirection": "SSE",
-      "shortForecast": "Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "3 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "5 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T19:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 87,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 84,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-03T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "3 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South southeast wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=medium"
-      },
-      {
         "name": "Tonight",
-        "startTime": "2026-12-03T18:00:00-07:00",
+        "startTime": "2026-12-03T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -231,7 +218,7 @@
         "windSpeed": "3 to 7 mph",
         "windDirection": "NNW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely after 7pm. Mostly cloudy, with a low around 28. North northwest wind 3 to 7 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow likely after 7pm. Mostly cloudy. Low around 28, with temperatures rising to around 30 overnight. North northwest wind 3 to 7 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "2 to 8 mph",
         "windDirection": "NNE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 20.",
+        "detailedForecast": "Mostly cloudy, with a low around 20. North northeast wind 2 to 8 mph, with gusts as high as 18 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 21. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+      },
+      {
+        "name": "Thursday",
+        "startTime": "2026-12-10T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 62,
+        "windSpeed": "8 to 12 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 29. Chance of precipitation is 60%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,60?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 26,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-03T23:35:00+00:00",
+      "timestamp": "2026-12-04T02:15:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 39,
-      "windMph": 6,
+      "temperatureF": 37,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 70,
+      "windDirection": 30,
       "humidity": 93,
       "representative": false
     },
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 1.5,
+      "next24In": 1.8,
       "next48In": 3.9,
       "next72In": 3.9,
       "gridUpdated": "2026-12-03T23:31:08+00:00"

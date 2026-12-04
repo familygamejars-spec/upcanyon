@@ -1713,44 +1713,6 @@
       "plannedEnd": "2026-12-05T00:00:00.000Z"
     },
     {
-      "id": 61803,
-      "roadway": "S. Florida Ave",
-      "direction": "Both",
-      "type": "other",
-      "subType": "restrictions",
-      "category": "closures",
-      "description": "Restrictions on S. Florida Ave Both Directions from intersection SH-55 to intersection SH-55. All lanes closed. Activities: Consider Alternative Route.",
-      "location": "",
-      "county": "",
-      "lanesAffected": "All lanes closed",
-      "fullClosure": true,
-      "severity": "None",
-      "lat": 43.6042,
-      "lon": -116.66299,
-      "reported": "2026-12-02T14:00:00.000Z",
-      "start": "2026-12-02T14:00:00.000Z",
-      "plannedEnd": "2026-12-04T02:00:00.000Z"
-    },
-    {
-      "id": 61806,
-      "roadway": "SH-55",
-      "direction": "East",
-      "type": "roadwork",
-      "subType": "pavingOperations",
-      "category": "roadwork",
-      "description": "Paving Operations on SH-55 Eastbound from Florida Ave (MP 13) to Floridia Ave (MP 13). 12/2/2026 7:00 AM MT to 12/3/2026 7:00 PM MT Width Restriction: 12ft Speed Restriction: 35mph",
-      "location": "",
-      "county": "",
-      "lanesAffected": "No Data",
-      "fullClosure": false,
-      "severity": "None",
-      "lat": 43.6045,
-      "lon": -116.66373,
-      "reported": "2026-12-02T14:00:00.000Z",
-      "start": "2026-12-02T14:00:00.000Z",
-      "plannedEnd": "2026-12-04T02:00:00.000Z"
-    },
-    {
       "id": 62297,
       "roadway": "US-20",
       "direction": "East",
@@ -2129,6 +2091,25 @@
       "reported": "2026-12-09T17:00:00.000Z",
       "start": "2026-12-09T17:00:00.000Z",
       "plannedEnd": "2026-12-10T20:00:00.000Z"
+    },
+    {
+      "id": 62576,
+      "roadway": "I-184",
+      "direction": "West",
+      "type": "incident",
+      "subType": "crash",
+      "category": "accidentsAndIncidents",
+      "description": "Crash on I-184 Westbound Near Ridenbaugh Canal (MP 1.2). 2 Left Lanes Blocked.",
+      "location": "",
+      "county": "",
+      "lanesAffected": "2 Left Lanes Blocked",
+      "fullClosure": false,
+      "severity": "None",
+      "lat": 43.60629,
+      "lon": -116.27625,
+      "reported": "2026-12-04T02:03:00.000Z",
+      "start": "2026-12-04T02:03:00.000Z",
+      "plannedEnd": null
     }
   ]
 }
