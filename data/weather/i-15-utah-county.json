@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-03T21:01:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T19:00:00-07:00",
+      "startTime": "2026-12-03T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 45,
+      "temperature": 44,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "3 mph",
-      "windDirection": "ENE",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 18,
+      "windSpeed": "5 mph",
+      "windDirection": "SE",
+      "shortForecast": "Slight Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 45,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "3 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 18,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T21:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 92,
+        "windSpeed": "6 mph",
+        "windDirection": "SE",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 89,
+        "windSpeed": "5 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T19:00:00-07:00",
+        "startTime": "2026-12-03T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 93,
         "windSpeed": "6 mph",
-        "windDirection": "SE",
+        "windDirection": "SSE",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain after 8pm. Cloudy. Low around 38, with temperatures rising to around 40 overnight. Southeast wind around 6 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain. Cloudy. Low around 38, with temperatures rising to around 40 overnight. South southeast wind around 6 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,90?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-04T02:15:00+00:00",
+      "timestamp": "2026-12-04T03:30:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 46,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 190,
+      "windDirection": 0,
       "humidity": 81,
       "representative": true
     },

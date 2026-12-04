@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-03T23:21:38+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T18:00:00-08:00",
+      "startTime": "2026-12-03T20:00:00-08:00",
       "isDaytime": false,
-      "temperature": 38,
+      "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 92,
       "windSpeed": "0 mph",
@@ -24,32 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T18:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 92,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T19:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 92,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T20:00:00-08:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Slight Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T07:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T18:00:00-08:00",
+        "startTime": "2026-12-03T20:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "NUCKOLS",
       "distanceKm": 3.4,
       "elevationM": 1219.2,
-      "timestamp": "2026-12-04T02:08:00+00:00",
+      "timestamp": "2026-12-04T03:08:00+00:00",
       "textDescription": "",
       "temperatureF": 32,
       "windMph": 0,
-      "windGustMph": 6,
-      "windDirection": 276,
-      "humidity": 95,
+      "windGustMph": 0,
+      "windDirection": 28,
+      "humidity": 97,
       "representative": true
     },
     "alerts": [],

@@ -27,6 +27,17 @@
       ]
     },
     {
+      "id": "ADX--4520076",
+      "name": "I-15 SB @ 12800 S / MP 291.09",
+      "roadway": "I-15",
+      "direction": "Southbound",
+      "lat": 40.51788,
+      "lon": -111.89163,
+      "messages": [
+        "RAMP WB BANGERTER \nCLOSED"
+      ]
+    },
+    {
       "id": "ADX--71668",
       "name": "12th St / Ogden Canyon Rd / SR-39 EB @ Harrison Blvd / MP 8, OGD",
       "roadway": "SR-39",
@@ -46,8 +57,8 @@
       "lat": 40.61884,
       "lon": -111.78767,
       "messages": [
-        "TRACTION LAW \nIN EFFECT",
-        "TRACTION LAW\n8 PM"
+        "CHAINS/4X4\nREQUIRED",
+        "TRACTION\nDEVICES REQ"
       ]
     },
     {
@@ -136,7 +147,8 @@
       "lat": 40.66428,
       "lon": -111.80625,
       "messages": [
-        "SILVER ALERT\nSALT LAKE COUNTY"
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
       ]
     },
     {
@@ -147,7 +159,8 @@
       "lat": 40.63422,
       "lon": -111.82472,
       "messages": [
-        "SILVER ALERT\nSALT LAKE\nCOUNTY"
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
       ]
     },
     {
@@ -236,8 +249,20 @@
       "lat": 40.57217,
       "lon": -111.77541,
       "messages": [
-        "TRACTION LAW \nIN EFFECT",
-        "TRACTION LAW\n8 PM"
+        "CHAINS/4X4\nREQUIRED",
+        "TRACTION\nDEVICES REQ"
+      ]
+    },
+    {
+      "id": "ADX--71974",
+      "name": "Little Cottonwood Rd / 3335 E / SR-209 EB @ Old Wasatch Blvd / 9710 S, SL",
+      "roadway": "SR-209",
+      "direction": "Eastbound",
+      "lat": 40.57659,
+      "lon": -111.80158,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED",
+        "TRACTION\nDEVICES REQ"
       ]
     },
     {
@@ -330,6 +355,42 @@
       "messages": [
         "ZION NP\nVEH SIZE\nLIMITS",
         "ZION NP\nWEBSITE\nFOR INFO"
+      ]
+    },
+    {
+      "id": "ADX--73246",
+      "name": "9400 S / SR-209 @ 1700 E, SND",
+      "roadway": "SR-209",
+      "direction": "Eastbound",
+      "lat": 40.58029,
+      "lon": -111.84118,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
+      ]
+    },
+    {
+      "id": "ADX--73247",
+      "name": "6200 S / SR-190 @ 3200 E, HDY",
+      "roadway": "SR-190",
+      "direction": "Southbound",
+      "lat": 40.63532,
+      "lon": -111.80322,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
+      ]
+    },
+    {
+      "id": "ADX--73248",
+      "name": "Wasatch Blvd / 3650 E / SR-210 @ 7700 S, CWH",
+      "roadway": "SR-210",
+      "direction": "Southbound",
+      "lat": 40.61157,
+      "lon": -111.79072,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-210"
       ]
     }
   ]
