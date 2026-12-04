@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T12:36:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T07:00:00-07:00",
+      "startTime": "2026-12-04T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 78,
-      "windSpeed": "7 mph",
+      "precipChance": 86,
+      "windSpeed": "8 mph",
       "windDirection": "ESE",
       "shortForecast": "Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "7 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T08:00:00-07:00",
@@ -177,6 +164,19 @@
         "windSpeed": "5 mph",
         "windDirection": "NNW",
         "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
@@ -370,10 +370,10 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 26,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-04T13:50:00+00:00",
+      "timestamp": "2026-12-04T14:40:00+00:00",
       "textDescription": "Light Rain",
       "temperatureF": 37,
-      "windMph": 7,
+      "windMph": 5,
       "windGustMph": null,
       "windDirection": 40,
       "humidity": 93,
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.6,
+      "next24In": 0.7,
       "next48In": 1.2,
       "next72In": 1.2,
       "gridUpdated": "2026-12-04T12:36:19+00:00"
