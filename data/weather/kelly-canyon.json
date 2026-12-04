@@ -9,34 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-04T06:31:15+00:00",
+    "forecastUpdated": "2026-12-04T11:31:11+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T03:00:00-07:00",
+      "startTime": "2026-12-04T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 36,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 48,
+      "precipChance": 61,
       "windSpeed": "6 mph",
       "windDirection": "ESE",
-      "shortForecast": "Chance Rain And Snow",
+      "shortForecast": "Rain And Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 48,
-        "windSpeed": "6 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T04:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 38,
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-04T03:00:00-07:00",
+        "startTime": "2026-12-04T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 81,
         "windSpeed": "6 mph",
         "windDirection": "ESE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow before 4am, then rain and snow. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. East southeast wind around 6 mph. Chance of precipitation is 80%.",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain and snow. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. East southeast wind around 6 mph. Chance of precipitation is 80%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-04T10:15:00+00:00",
+      "timestamp": "2026-12-04T11:15:00+00:00",
       "textDescription": "",
       "temperatureF": 39,
-      "windMph": 9,
-      "windGustMph": 13,
-      "windDirection": 109,
-      "humidity": 87,
+      "windMph": 11,
+      "windGustMph": null,
+      "windDirection": 90,
+      "humidity": 91,
       "representative": true
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.3,
+      "next24In": 0.4,
       "next48In": 1.2,
       "next72In": 1.2,
-      "gridUpdated": "2026-12-04T06:31:15+00:00"
+      "gridUpdated": "2026-12-04T11:31:11+00:00"
     }
   }
 }

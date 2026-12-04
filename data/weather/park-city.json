@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-04T06:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T03:00:00-07:00",
+      "startTime": "2026-12-04T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 35,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 84,
-        "windSpeed": "5 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 79,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-04T03:00:00-07:00",
+        "startTime": "2026-12-04T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 3.8,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-04T10:10:00+00:00",
+      "timestamp": "2026-12-04T11:10:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
-      "windMph": 2,
-      "windGustMph": 2,
-      "windDirection": 316.2,
-      "humidity": 95,
+      "windMph": 5,
+      "windGustMph": null,
+      "windDirection": 350.7,
+      "humidity": 96,
       "representative": true
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.646&lon=-111.498",
     "snow": {
-      "next24In": 1.6,
+      "next24In": 1.7,
       "next48In": 4.5,
       "next72In": 4.5,
       "gridUpdated": "2026-12-04T06:31:27+00:00"

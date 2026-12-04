@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T10:29:43+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T03:00:00-07:00",
+      "startTime": "2026-12-04T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 12,
-      "windSpeed": "2 mph",
-      "windDirection": "WSW",
-      "shortForecast": "Areas Of Fog",
+      "precipChance": 13,
+      "windSpeed": "3 mph",
+      "windDirection": "WNW",
+      "shortForecast": "Patchy Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "2 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T04:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Scattered Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "16 mph",
+        "windDirection": "NW",
+        "shortForecast": "Isolated Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-04T03:00:00-07:00",
+        "startTime": "2026-12-04T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 19,
         "windSpeed": "5 mph",
-        "windDirection": "WNW",
+        "windDirection": "NW",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Areas of fog before 5am, then patchy fog and isolated rain showers. Mostly cloudy. Low around 32, with temperatures rising to around 37 overnight. West northwest wind around 5 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "Patchy fog before 5am, then patchy fog and isolated rain showers. Mostly cloudy. Low around 32, with temperatures rising to around 37 overnight. Northwest wind around 5 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-04T10:15:00+00:00",
+      "timestamp": "2026-12-04T11:15:00+00:00",
       "textDescription": "",
       "temperatureF": 32,
       "windMph": 0,
-      "windGustMph": 1,
-      "windDirection": 331,
+      "windGustMph": null,
+      "windDirection": 242,
       "humidity": 96,
       "representative": false
     },
