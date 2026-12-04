@@ -9,34 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-03T23:31:08+00:00",
+    "forecastUpdated": "2026-12-04T05:56:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T22:00:00-07:00",
+      "startTime": "2026-12-03T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 16,
+      "precipChance": 28,
       "windSpeed": "1 mph",
-      "windDirection": "ENE",
-      "shortForecast": "Slight Chance Rain And Snow",
+      "windDirection": "NE",
+      "shortForecast": "Chance Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "1 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Slight Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T23:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 84,
+        "windSpeed": "5 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T22:00:00-07:00",
+        "startTime": "2026-12-03T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 60,
         "windSpeed": "2 mph",
-        "windDirection": "ENE",
+        "windDirection": "NE",
         "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain and snow likely. Cloudy. Low around 28, with temperatures rising to around 30 overnight. East northeast wind around 2 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Rain and snow likely. Cloudy. Low around 28, with temperatures rising to around 30 overnight. Northeast wind around 2 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,60?size=medium"
       },
       {
@@ -366,38 +366,38 @@
       }
     ],
     "observation": {
-      "stationId": "IPFI1",
-      "stationName": "ISLAND PARK",
-      "distanceKm": 20.1,
-      "elevationM": 1931.5176,
-      "timestamp": "2026-12-04T02:54:00+00:00",
+      "stationId": "ITD55",
+      "stationName": "Henry's Lake",
+      "distanceKm": 42,
+      "elevationM": 2016.8616,
+      "timestamp": "2026-12-04T05:30:00+00:00",
       "textDescription": "",
       "temperatureF": 32,
-      "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 137,
-      "humidity": 100,
+      "windMph": 4,
+      "windGustMph": 6,
+      "windDirection": 86,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.004.2",
+        "id": "urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 3 at 1:44PM MST until December 4 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 3 to 6\ninches above 6000 feet. 6 to 10 inches expected for the highest\nterrain.\n\n* WHERE...Big Lost Highlands/Copper Basin, Challis/Pahsimeroi\nValleys, Frank Church Wilderness, Lost River Range, Lost River\nValley, Sawtooth/Stanley Basin, Beaverhead - Lemhi Highlands, and\nCentennial Mountains - Island Park.\n\n* WHEN...From 11 PM this evening to 11 PM MST Friday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Friday morning and evening commutes.",
+        "headline": "Winter Weather Advisory issued December 3 at 10:52PM MST until December 4 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 1 and 9\ninches. Winds gusting as high as 40 mph.\n\n* WHERE...Big Lost Highlands/Copper Basin, Challis/Pahsimeroi\nValleys, Frank Church Wilderness, Lost River Range, Lost River\nValley, Sawtooth/Stanley Basin, Sun Valley Region, Beaverhead -\nLemhi Highlands, and Centennial Mountains - Island Park.\n\n* WHEN...Until 11 PM MST Friday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Friday morning and evening commutes.",
         "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
         "onset": "2026-12-03T23:00:00-07:00",
         "ends": "2026-12-04T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.004.2"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
-      "next24In": 1.5,
+      "next24In": 1.6,
       "next48In": 2.2,
       "next72In": 2.2,
-      "gridUpdated": "2026-12-03T23:31:08+00:00"
+      "gridUpdated": "2026-12-04T05:56:12+00:00"
     }
   }
 }

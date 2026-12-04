@@ -9,34 +9,21 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-12-03T23:31:08+00:00",
+    "forecastUpdated": "2026-12-04T05:56:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T22:00:00-07:00",
+      "startTime": "2026-12-03T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 83,
-      "windSpeed": "6 mph",
+      "precipChance": 76,
+      "windSpeed": "5 mph",
       "windDirection": "S",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 83,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 68,
+        "windSpeed": "14 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T22:00:00-07:00",
+        "startTime": "2026-12-03T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -370,34 +370,34 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-04T04:30:00+00:00",
+      "timestamp": "2026-12-04T05:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 3,
-      "windGustMph": 5,
-      "windDirection": 307,
-      "humidity": 92,
+      "temperatureF": 36,
+      "windMph": 8,
+      "windGustMph": 12,
+      "windDirection": 331,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.001.2",
+        "id": "urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.002.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 3 at 1:44PM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Heavy snow expected. Total snow accumulations between 3 to 6\ninches below 6000 feet. 1 to 2 feet expected for the higher\nelevations. Winds gusting 15 to 20 mph in the valleys and as high\nas 45 mph in the higher terrain.\n\n* WHERE...Franklin/Eastern Oneida Region, Marsh and Arbon Highlands,\nRaft River Region, and Southern Hills/Albion Mountains.\n\n* WHEN...From 8 AM Friday to 11 PM MST Saturday.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions will impact the Friday morning and evening\ncommutes. Gusty winds could bring down tree branches.",
+        "headline": "Winter Storm Warning issued December 3 at 10:52PM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Heavy snow expected. Total snow accumulations between 3 and\n15 inches. Winds gusting as high as 40 mph.\n\n* WHERE...Eastern Magic Valley, Bear Lake Valley, Bear River Range,\nBlackfoot Mountains, Caribou Range, Franklin/Eastern Oneida Region,\nMarsh and Arbon Highlands, Raft River Region, and Southern\nHills/Albion Mountains.\n\n* WHEN...From 8 AM Friday to 11 PM MST Saturday.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions will impact the Friday morning and evening\ncommutes.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
         "onset": "2026-12-04T08:00:00-07:00",
         "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.001.2"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 14.8,
-      "next48In": 24.8,
-      "next72In": 24.8,
-      "gridUpdated": "2026-12-03T23:31:08+00:00"
+      "next24In": 15.4,
+      "next48In": 24.7,
+      "next72In": 24.7,
+      "gridUpdated": "2026-12-04T05:56:12+00:00"
     }
   }
 }

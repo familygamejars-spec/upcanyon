@@ -9,34 +9,21 @@
     "gridX": 106,
     "gridY": 200,
     "elevationM": 1546.86,
-    "forecastUpdated": "2026-12-03T21:01:22+00:00",
+    "forecastUpdated": "2026-12-04T05:51:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T22:00:00-07:00",
+      "startTime": "2026-12-03T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 19,
+      "precipChance": 50,
       "windSpeed": "3 mph",
-      "windDirection": "E",
-      "shortForecast": "Slight Chance Light Rain",
+      "windDirection": "ESE",
+      "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 19,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 54,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T22:00:00-07:00",
+        "startTime": "2026-12-03T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -370,34 +370,34 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-04T04:45:00+00:00",
+      "timestamp": "2026-12-04T05:40:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 46,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 110,
+      "windDirection": 130,
       "humidity": 71,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.f00bc9148c702596cca9dd982f3f50d8b591b0af.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.bedc09d244a8967b92bbf0f816b50016b9f27a36.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 3 at 1:56PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 3 and 7\ninches with locally higher amounts in the Park City area.\n\n* WHERE...In Utah, Bear Lake and Bear River Valley and Wasatch Back.\nIn Wyoming, Southwest Wyoming.\n\n* WHEN...From 5 AM Friday to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected. The hazardous\nconditions will impact the Friday morning and evening commutes.",
+        "headline": "Winter Weather Advisory issued December 3 at 10:46PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 2 and 6\ninches with locally higher amounts possible in the Park City area.\n\n* WHERE...In Utah, Bear Lake and Bear River Valley and Wasatch Back.\nIn Wyoming, Southwest Wyoming.\n\n* WHEN...From 5 AM Friday to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected. The hazardous\nconditions will impact the Friday morning and evening commutes.",
         "instruction": "Slow down and use caution while traveling. In Utah, for winter road\nconditions from the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nIn Wyoming, for winter road conditions from the Wyoming Department of\nTransportation, visit http://www.wyoroad.info or dial 511.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
         "onset": "2026-12-04T05:00:00-07:00",
         "ends": "2026-12-06T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f00bc9148c702596cca9dd982f3f50d8b591b0af.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bedc09d244a8967b92bbf0f816b50016b9f27a36.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 3.8,
       "next72In": 3.8,
-      "gridUpdated": "2026-12-03T21:01:22+00:00"
+      "gridUpdated": "2026-12-04T05:51:33+00:00"
     }
   }
 }

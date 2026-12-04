@@ -9,34 +9,21 @@
     "gridX": 113,
     "gridY": 169,
     "elevationM": 2108.9112,
-    "forecastUpdated": "2026-12-03T21:01:22+00:00",
+    "forecastUpdated": "2026-12-04T05:51:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T22:00:00-07:00",
+      "startTime": "2026-12-03T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 14,
-      "windSpeed": "7 mph",
-      "windDirection": "SE",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 63,
+      "windSpeed": "6 mph",
+      "windDirection": "S",
+      "shortForecast": "Rain And Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "7 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T23:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 75,
+        "windSpeed": "7 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T22:00:00-07:00",
+        "startTime": "2026-12-03T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 98,
-        "windSpeed": "7 mph",
+        "windSpeed": "6 mph",
         "windDirection": "SSE",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow after 11pm. Cloudy. Low around 33, with temperatures rising to around 35 overnight. South southeast wind around 7 mph. Chance of precipitation is 100%. Little or no snow accumulation expected.",
+        "detailedForecast": "Rain and snow. Cloudy. Low around 33, with temperatures rising to around 35 overnight. South southeast wind around 6 mph. Chance of precipitation is 100%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,100?size=medium"
       },
       {
@@ -370,34 +370,34 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 3.8,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-04T04:20:00+00:00",
+      "timestamp": "2026-12-04T05:20:00+00:00",
       "textDescription": "",
-      "temperatureF": 35,
-      "windMph": 0,
-      "windGustMph": 4,
-      "windDirection": 238.2,
-      "humidity": 92,
+      "temperatureF": 36,
+      "windMph": 1,
+      "windGustMph": 3,
+      "windDirection": 37.32,
+      "humidity": 90,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.f00bc9148c702596cca9dd982f3f50d8b591b0af.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.bedc09d244a8967b92bbf0f816b50016b9f27a36.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 3 at 1:56PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 3 and 7\ninches with locally higher amounts in the Park City area.\n\n* WHERE...In Utah, Bear Lake and Bear River Valley and Wasatch Back.\nIn Wyoming, Southwest Wyoming.\n\n* WHEN...From 5 AM Friday to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected. The hazardous\nconditions will impact the Friday morning and evening commutes.",
+        "headline": "Winter Weather Advisory issued December 3 at 10:46PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 2 and 6\ninches with locally higher amounts possible in the Park City area.\n\n* WHERE...In Utah, Bear Lake and Bear River Valley and Wasatch Back.\nIn Wyoming, Southwest Wyoming.\n\n* WHEN...From 5 AM Friday to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected. The hazardous\nconditions will impact the Friday morning and evening commutes.",
         "instruction": "Slow down and use caution while traveling. In Utah, for winter road\nconditions from the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nIn Wyoming, for winter road conditions from the Wyoming Department of\nTransportation, visit http://www.wyoroad.info or dial 511.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
         "onset": "2026-12-04T05:00:00-07:00",
         "ends": "2026-12-06T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f00bc9148c702596cca9dd982f3f50d8b591b0af.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bedc09d244a8967b92bbf0f816b50016b9f27a36.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.646&lon=-111.498",
     "snow": {
-      "next24In": 1.1,
+      "next24In": 1.2,
       "next48In": 3.6,
       "next72In": 3.8,
-      "gridUpdated": "2026-12-03T21:01:22+00:00"
+      "gridUpdated": "2026-12-04T05:51:33+00:00"
     }
   }
 }

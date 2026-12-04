@@ -9,34 +9,21 @@
     "gridX": 48,
     "gridY": 94,
     "elevationM": 1829.1048,
-    "forecastUpdated": "2026-12-03T23:31:08+00:00",
+    "forecastUpdated": "2026-12-04T05:56:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T22:00:00-07:00",
+      "startTime": "2026-12-03T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 93,
+      "precipChance": 76,
       "windSpeed": "1 mph",
-      "windDirection": "N",
+      "windDirection": "WNW",
       "shortForecast": "Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 93,
-        "windSpeed": "1 mph",
-        "windDirection": "N",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T23:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 53,
+        "windSpeed": "5 mph",
+        "windDirection": "N",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T22:00:00-07:00",
+        "startTime": "2026-12-03T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 93,
+        "precipChance": 88,
         "windSpeed": "1 to 5 mph",
         "windDirection": "NNW",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Cloudy. Low around 29, with temperatures rising to around 31 overnight. North northwest wind 1 to 5 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,90?size=medium"
       },
       {
         "name": "Friday",
@@ -371,7 +371,7 @@
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
       "timestamp": "2026-12-04T04:32:00+00:00",
-      "textDescription": "Light Snow",
+      "textDescription": "",
       "temperatureF": 34,
       "windMph": 8,
       "windGustMph": null,
@@ -381,15 +381,15 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.006.1",
+        "id": "urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 3 at 1:44PM MST until December 4 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 1 to 3\ninches.\n\n* WHERE...Sun Valley Region.\n\n* WHEN...From 11 PM this evening to 11 PM MST Friday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning and evening commutes.",
+        "headline": "Winter Weather Advisory issued December 3 at 10:52PM MST until December 4 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 1 and 9\ninches. Winds gusting as high as 40 mph.\n\n* WHERE...Big Lost Highlands/Copper Basin, Challis/Pahsimeroi\nValleys, Frank Church Wilderness, Lost River Range, Lost River\nValley, Sawtooth/Stanley Basin, Sun Valley Region, Beaverhead -\nLemhi Highlands, and Centennial Mountains - Island Park.\n\n* WHEN...Until 11 PM MST Friday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Friday morning and evening commutes.",
         "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
         "onset": "2026-12-03T23:00:00-07:00",
         "ends": "2026-12-04T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8695c7cc923dc0e2a0194bfdfe5ad64ed9123427.006.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
@@ -397,7 +397,7 @@
       "next24In": 1.2,
       "next48In": 1.2,
       "next72In": 1.2,
-      "gridUpdated": "2026-12-03T23:31:08+00:00"
+      "gridUpdated": "2026-12-04T05:56:12+00:00"
     }
   }
 }

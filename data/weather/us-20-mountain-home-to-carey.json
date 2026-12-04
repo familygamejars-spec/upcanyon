@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-03T23:23:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T22:00:00-07:00",
+      "startTime": "2026-12-03T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 100,
+      "precipChance": 70,
       "windSpeed": "3 mph",
       "windDirection": "SSW",
-      "shortForecast": "Light Rain",
+      "shortForecast": "Light Rain Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "3 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 85,
+        "windSpeed": "9 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T22:00:00-07:00",
+        "startTime": "2026-12-03T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KJER",
-      "stationName": "Jerome County Airport",
-      "distanceKm": 78.2,
-      "elevationM": 1225.9056,
-      "timestamp": "2026-12-04T04:45:00+00:00",
-      "textDescription": "Fog/Mist",
-      "temperatureF": 39,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 10.4,
+      "elevationM": 1535.8872,
+      "timestamp": "2026-12-04T05:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
+      "windMph": 1,
+      "windGustMph": 2,
+      "windDirection": 254.1,
+      "humidity": 98,
       "representative": false
     },
     "alerts": [],

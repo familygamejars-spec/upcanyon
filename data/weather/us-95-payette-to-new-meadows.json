@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-03T23:23:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T22:00:00-07:00",
+      "startTime": "2026-12-03T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 39,
       "temperatureUnit": "F",
-      "precipChance": 60,
-      "windSpeed": "2 mph",
+      "precipChance": 29,
+      "windSpeed": "1 mph",
       "windDirection": "W",
-      "shortForecast": "Light Rain Likely",
+      "shortForecast": "Areas Of Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 60,
-        "windSpeed": "2 mph",
-        "windDirection": "W",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T23:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Slight Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "10 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Slight Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-03T22:00:00-07:00",
+        "startTime": "2026-12-03T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 60,
+        "precipChance": 78,
         "windSpeed": "3 mph",
         "windDirection": "WNW",
-        "shortForecast": "Light Rain Likely then Areas Of Fog",
-        "detailedForecast": "Rain likely and areas of fog before 11pm, then areas of fog and a chance of rain. Mostly cloudy, with a low around 36. West northwest wind around 3 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,20?size=medium"
+        "shortForecast": "Light Rain then Areas Of Fog",
+        "detailedForecast": "Rain and areas of fog before 11pm, then areas of fog and a chance of rain. Mostly cloudy, with a low around 36. West northwest wind around 3 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/rain,80/rain,20?size=medium"
       },
       {
         "name": "Friday",
@@ -370,12 +370,12 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-04T04:30:00+00:00",
+      "timestamp": "2026-12-04T05:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
+      "temperatureF": 33,
       "windMph": 1,
       "windGustMph": 1,
-      "windDirection": 40,
+      "windDirection": 254,
       "humidity": 95,
       "representative": false
     },
