@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-04T16:00:00-07:00",
+        "startTime": "2026-12-04T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
-        "precipChance": 74,
-        "windSpeed": "15 mph",
+        "precipChance": 98,
+        "windSpeed": "10 to 15 mph",
         "windDirection": "WNW",
         "shortForecast": "Rain",
-        "detailedForecast": "Rain. Cloudy, with a high near 43. West northwest wind around 15 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,70?size=medium"
+        "detailedForecast": "Rain. Cloudy, with a high near 43. West northwest wind 10 to 15 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Mountain Home Air Force Base",
       "distanceKm": 46.4,
       "elevationM": 912.876,
-      "timestamp": "2026-12-04T21:55:00+00:00",
-      "textDescription": "Light Rain and Fog/Mist",
+      "timestamp": "2026-12-04T22:55:00+00:00",
+      "textDescription": "Windy",
       "temperatureF": 37,
-      "windMph": 23,
-      "windGustMph": 31,
+      "windMph": 24,
+      "windGustMph": null,
       "windDirection": 280,
-      "humidity": 88,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [],
