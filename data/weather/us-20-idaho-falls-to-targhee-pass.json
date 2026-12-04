@@ -9,34 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-04T20:26:10+00:00",
+    "forecastUpdated": "2026-12-04T22:31:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T15:00:00-07:00",
+      "startTime": "2026-12-04T16:00:00-07:00",
       "isDaytime": true,
       "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 57,
-      "windSpeed": "7 mph",
+      "precipChance": 42,
+      "windSpeed": "8 mph",
       "windDirection": "NNE",
-      "shortForecast": "Rain And Snow Likely",
+      "shortForecast": "Chance Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 57,
-        "windSpeed": "7 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T16:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 23,
+        "windSpeed": "10 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-04T15:00:00-07:00",
+        "startTime": "2026-12-04T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 57,
+        "precipChance": 42,
         "windSpeed": "9 mph",
         "windDirection": "NNE",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain and snow likely. Cloudy. High near 39, with temperatures falling to around 36 in the afternoon. North northeast wind around 9 mph, with gusts as high as 22 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow. Cloudy. High near 39, with temperatures falling to around 36 in the afternoon. North northeast wind around 9 mph, with gusts as high as 22 mph. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,26 +370,26 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-04T20:54:00+00:00",
+      "timestamp": "2026-12-04T21:54:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
-      "windMph": 8,
-      "windGustMph": null,
-      "windDirection": 360,
-      "humidity": 89,
+      "windMph": 7,
+      "windGustMph": 14,
+      "windDirection": 10,
+      "humidity": 92,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.9e253691da74cb4f7e18fd75884568e8675a0f92.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.053294a6af8b229f38a654e7c20cf3bc7ec13ee1.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 4 at 1:32PM MST until December 4 at 11:00PM MST by NWS Pocatello ID",
+        "headline": "Winter Weather Advisory issued December 4 at 3:28PM MST until December 4 at 11:00PM MST by NWS Pocatello ID",
         "description": "* WHAT...Snow. Total snow accumulations up to 5 inches across lower\nelevations and up to 10 inches in the mountains. Winds gusting 30\nto 40 mph.\n\n* WHERE...Big Lost Highlands/Copper Basin, Challis/Pahsimeroi\nValleys, Frank Church Wilderness, Lost River Range, Lost River\nValley, Sawtooth/Stanley Basin, Sun Valley Region, Beaverhead -\nLemhi Highlands, and Centennial Mountains - Island Park.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday evening commute.",
         "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
-        "onset": "2026-12-04T13:32:00-07:00",
+        "onset": "2026-12-04T15:28:00-07:00",
         "ends": "2026-12-04T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e253691da74cb4f7e18fd75884568e8675a0f92.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.053294a6af8b229f38a654e7c20cf3bc7ec13ee1.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
@@ -397,7 +397,7 @@
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-04T20:26:10+00:00"
+      "gridUpdated": "2026-12-04T22:31:35+00:00"
     }
   }
 }
