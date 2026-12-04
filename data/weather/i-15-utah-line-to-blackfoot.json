@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-04T16:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 41,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 261,
-      "humidity": 97,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.001.1",
@@ -394,7 +381,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 4,
+      "next24In": 4.1,
       "next48In": 4.5,
       "next72In": 4.5,
       "gridUpdated": "2026-12-04T12:36:19+00:00"

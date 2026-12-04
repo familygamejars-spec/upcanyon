@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 58.5,
-      "elevationM": 1260.9576,
-      "timestamp": "2026-12-04T17:15:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 34,
-      "windMph": 9,
-      "windGustMph": null,
-      "windDirection": 270,
-      "humidity": 100,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.8e13bf21e4794da0ba939f2ee02839c5d7b6197e.001.1",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 8.3,
-      "next48In": 9.6,
-      "next72In": 9.6,
+      "next24In": 8.1,
+      "next48In": 9.2,
+      "next72In": 9.2,
       "gridUpdated": "2026-12-04T10:29:43+00:00"
     }
   }

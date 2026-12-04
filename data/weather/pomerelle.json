@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-04T16:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 29,
-      "windMph": 7,
-      "windGustMph": 11,
-      "windDirection": 328,
-      "humidity": 100,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.001.1",
@@ -395,9 +382,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
       "next24In": 8.2,
-      "next48In": 9.5,
-      "next72In": 9.5,
-      "gridUpdated": "2026-12-04T12:36:19+00:00"
+      "next48In": 9.2,
+      "next72In": 9.2,
+      "gridUpdated": "2026-12-04T17:31:14+00:00"
     }
   }
 }

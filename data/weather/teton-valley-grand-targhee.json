@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KJAC",
-      "stationName": "Jackson, Jackson Hole Airport",
-      "distanceKm": 26.8,
-      "elevationM": 1965.96,
-      "timestamp": "2026-12-04T15:56:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 32,
-      "windMph": 9,
-      "windGustMph": null,
-      "windDirection": 350,
-      "humidity": 93,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.f3a83a82741a377c271721c36dd202d60e32faeb.011.1",
@@ -395,9 +382,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
       "next24In": 2.1,
-      "next48In": 2.7,
-      "next72In": 2.7,
-      "gridUpdated": "2026-12-04T16:17:23+00:00"
+      "next48In": 2.6,
+      "next72In": 2.6,
+      "gridUpdated": "2026-12-04T17:47:13+00:00"
     }
   }
 }
