@@ -9,47 +9,21 @@
     "gridX": 138,
     "gridY": 92,
     "elevationM": 1991.868,
-    "forecastUpdated": "2026-12-03T18:29:28+00:00",
+    "forecastUpdated": "2026-12-03T23:23:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T15:00:00-07:00",
+      "startTime": "2026-12-03T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 31,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 53,
+      "precipChance": 72,
       "windSpeed": "7 mph",
       "windDirection": "S",
-      "shortForecast": "Chance Rain And Snow",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 53,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 64,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T17:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 43,
+        "windSpeed": "12 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 44,
+        "windSpeed": "12 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-03T15:00:00-07:00",
+        "startTime": "2026-12-03T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 72,
         "windSpeed": "7 mph",
         "windDirection": "S",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain and snow likely. Cloudy, with a high near 33. South wind around 7 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Cloudy, with a high near 33. South wind around 7 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "3 to 13 mph",
         "windDirection": "W",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 7pm, then snow and patchy fog. Cloudy, with a low around 27. West wind 3 to 13 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow before 7pm, then snow and patchy fog. Cloudy, with a low around 27. West wind 3 to 13 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,60?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "15 to 18 mph",
         "windDirection": "NNW",
         "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A slight chance of snow before 8pm. Mostly cloudy, with a low around 22. North northwest wind 15 to 18 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow before 8pm. Mostly cloudy, with a low around 22. North northwest wind 15 to 18 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
       },
       {
@@ -370,9 +370,9 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-03T21:00:00+00:00",
+      "timestamp": "2026-12-03T22:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
+      "temperatureF": 33,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
@@ -382,10 +382,10 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 3.8,
-      "next48In": 4.3,
-      "next72In": 4.3,
-      "gridUpdated": "2026-12-03T18:29:28+00:00"
+      "next24In": 4.7,
+      "next48In": 5.1,
+      "next72In": 5.1,
+      "gridUpdated": "2026-12-03T23:23:41+00:00"
     }
   }
 }

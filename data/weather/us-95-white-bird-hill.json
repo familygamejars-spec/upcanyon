@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-03T20:01:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-03T15:00:00-07:00",
+      "startTime": "2026-12-03T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 40,
+      "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 19,
-      "windSpeed": "2 mph",
-      "windDirection": "S",
-      "shortForecast": "Slight Chance Light Rain",
+      "precipChance": 92,
+      "windSpeed": "3 mph",
+      "windDirection": "NNW",
+      "shortForecast": "Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-03T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 19,
-        "windSpeed": "2 mph",
-        "windDirection": "S",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-03T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 31,
-        "windSpeed": "2 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-03T17:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 45,
+        "windSpeed": "5 mph",
+        "windDirection": "N",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "6 mph",
+        "windDirection": "N",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-03T15:00:00-07:00",
+        "startTime": "2026-12-03T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 92,
         "windSpeed": "3 mph",
-        "windDirection": "SSW",
+        "windDirection": "NNW",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain. Cloudy, with a high near 40. South southwest wind around 3 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain. Cloudy, with a high near 40. North northwest wind around 3 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium"
       },
       {
@@ -370,19 +370,19 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-03T21:55:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "timestamp": "2026-12-03T23:35:00+00:00",
+      "textDescription": "Unknown Precipitation and Fog/Mist",
       "temperatureF": 33,
       "windMph": 3,
       "windGustMph": null,
-      "windDirection": 360,
-      "humidity": 97,
+      "windDirection": 190,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 1.7,
+      "next24In": 1.9,
       "next48In": 2.6,
       "next72In": 2.6,
       "gridUpdated": "2026-12-03T20:01:13+00:00"
