@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-04T18:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T12:00:00-07:00",
+      "startTime": "2026-12-04T13:00:00-07:00",
       "isDaytime": true,
       "temperature": 24,
       "temperatureUnit": "F",
-      "precipChance": 76,
+      "precipChance": 84,
       "windSpeed": "10 mph",
       "windDirection": "WNW",
       "shortForecast": "Light Snow",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 76,
-        "windSpeed": "10 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T13:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "17 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-04T12:00:00-07:00",
+        "startTime": "2026-12-04T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
@@ -366,37 +366,37 @@
       }
     ],
     "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 58.5,
-      "elevationM": 1260.9576,
-      "timestamp": "2026-12-04T19:15:00+00:00",
-      "textDescription": "Cloudy",
+      "stationId": "RCKI1",
+      "stationName": "CITY OF ROCKS",
+      "distanceKm": 55.4,
+      "elevationM": 1623.06,
+      "timestamp": "2026-12-04T19:58:00+00:00",
+      "textDescription": "",
       "temperatureF": 34,
-      "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 260,
-      "humidity": 100,
+      "windMph": 4,
+      "windGustMph": 6,
+      "windDirection": 311,
+      "humidity": null,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8e13bf21e4794da0ba939f2ee02839c5d7b6197e.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.03cbc24894206cc8ae9a039f5e23b46af33a899d.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 4 at 8:33AM MST until December 5 at 5:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Heavy snow. Additional snow accumulations 3 to 5 inches with\n8 to 14 inches over the mountains. Wind gusts to 45 mph with areas\nof blowing and drifting snow tonight.\n\n* WHERE...Southern Twin Falls County.\n\n* WHEN...Until 5 AM MST Saturday.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions will impact the Friday morning and evening\ncommutes. Gusty winds could bring down tree branches. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
+        "headline": "Winter Storm Warning issued December 4 at 1:12PM MST until December 5 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Heavy snow. Additional snow accumulations 3 to 5 inches\nexcept up to 9 inches over the mountains. Winds gusting as high as\n45 mph with areas of blowing and drifting snow overnight and\nSaturday morning.\n\n* WHERE...Southern Twin Falls County.\n\n* WHEN...Until 11 AM MST Saturday.\n\n* IMPACTS...Travel could be very difficult.  Gusty winds could bring\ndown tree branches. Roads, and especially bridges and overpasses,\nwill likely become slick and hazardous.\n\n* ADDITIONAL DETAILS...Heaviest snowfall should occur between 9 PM\nand 3 AM tonight along with increased west/northwest winds causing\nblowing and drifting of snow and reduced visibility.  Lighter snow\nwith continued gusty wind and areas of blowing snow through\nSaturday morning.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-04T08:33:00-07:00",
-        "ends": "2026-12-05T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e13bf21e4794da0ba939f2ee02839c5d7b6197e.001.1"
+        "onset": "2026-12-04T13:12:00-07:00",
+        "ends": "2026-12-05T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03cbc24894206cc8ae9a039f5e23b46af33a899d.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 8.7,
-      "next48In": 9.4,
-      "next72In": 9.4,
+      "next24In": 8.5,
+      "next48In": 9.1,
+      "next72In": 9.1,
       "gridUpdated": "2026-12-04T18:29:30+00:00"
     }
   }

@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-04T18:32:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T11:00:00-08:00",
+      "startTime": "2026-12-04T12:00:00-08:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 39,
       "temperatureUnit": "F",
       "precipChance": 14,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "2 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T12:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "2 mph",
+        "windDirection": "NW",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-04T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-04T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 15,
         "windSpeed": "2 mph",
         "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy then Patchy Fog",
+        "shortForecast": "Patchy Fog",
         "detailedForecast": "Patchy fog and a slight chance of rain and snow after 4pm. Mostly cloudy. High near 40, with temperatures falling to around 38 in the afternoon. Northwest wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "LKTI1",
-      "stationName": "LOOKOUT",
-      "distanceKm": 16.8,
-      "elevationM": 1566.672,
-      "timestamp": "2026-12-04T18:00:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-04T19:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": null,
-      "representative": false
+      "temperatureF": 36,
+      "windMph": 3,
+      "windGustMph": 5,
+      "windDirection": 217,
+      "humidity": 95,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",

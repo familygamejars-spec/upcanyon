@@ -15,6 +15,18 @@
       ]
     },
     {
+      "id": "ADX--1318944",
+      "name": "US-40 WB @ WA/DU County Line / MP 59, DU",
+      "roadway": "US-40",
+      "direction": "Westbound",
+      "lat": 40.19872,
+      "lon": -110.8917,
+      "messages": [
+        "TRACTION\nDEVICES\nREQUIRED",
+        "NEXT 31 MILES"
+      ]
+    },
+    {
       "id": "ADX--238254",
       "name": "500 N / SR-9 EB @ 100 E, LVR",
       "roadway": "SR-9",
@@ -84,6 +96,18 @@
       "messages": [
         "CRASH\nRAMP TO WB I-215\nUSE CAUTION",
         "CRASH\nRAMP TO WB I-215\nEXPECT DELAY"
+      ]
+    },
+    {
+      "id": "ADX--71733",
+      "name": "I-15 NB @ 11450 S / MP 292.46, DPR",
+      "roadway": "I-15",
+      "direction": "Northbound",
+      "lat": 40.54213,
+      "lon": -111.89383,
+      "messages": [
+        "CRASH\nNB I-15 TO WB I-215 \nEXPECT HEAVY DELAYS",
+        "CRASH\nNB I-15 TO WB I-215\nUSE I-15"
       ]
     },
     {
@@ -283,8 +307,8 @@
       "lat": 40.48155,
       "lon": -111.40193,
       "messages": [
-        "TRACTION DEVICES\nREQUIRED\nDANIELS CANYON",
-        "CHAINS/4X4\nREQUIRED\nMP 18-58"
+        "TRACTION DEVICES\nREQ FOR ALL VEHICLES\nDANIELS CANYON",
+        "TRACTION DEVICES\nREQ FOR ALL VEHICLES\nMP 27 - 58"
       ]
     },
     {
@@ -297,6 +321,28 @@
       "messages": [
         "TRACTION DEVICES\nREQUIRED FOR SEMIS\nSB US-191",
         "TRACTION DEVICES\nREQUIRED FOR SEMIS\nIN INDIAN CANYON"
+      ]
+    },
+    {
+      "id": "ADX--72073",
+      "name": "US-6 EB @ Canyon Rd / SR-198 / MP 177.12, SPF",
+      "roadway": "US-6",
+      "direction": "Eastbound",
+      "lat": 40.09024,
+      "lon": -111.59665,
+      "messages": [
+        "SLIPPERY ROAD\nCONDITIONS\nREDUCE SPEED"
+      ]
+    },
+    {
+      "id": "ADX--72075",
+      "name": "US-6 NB @ 1000 N / MP 231.74, HLP",
+      "roadway": "US-6",
+      "direction": "Westbound",
+      "lat": 39.70179,
+      "lon": -110.86809,
+      "messages": [
+        "SLIPPERY ROAD\nCONDITIONS\nREDUCE SPEED"
       ]
     },
     {
