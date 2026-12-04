@@ -9,34 +9,21 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-12-04T11:31:11+00:00",
+    "forecastUpdated": "2026-12-04T12:36:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T04:00:00-07:00",
+      "startTime": "2026-12-04T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 27,
+      "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 95,
-      "windSpeed": "13 mph",
+      "precipChance": 100,
+      "windSpeed": "14 mph",
       "windDirection": "SSW",
-      "shortForecast": "Snow",
+      "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "13 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T05:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-04T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 88,
+        "windSpeed": "9 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-04T04:00:00-07:00",
+        "startTime": "2026-12-04T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 100,
         "windSpeed": "14 mph",
         "windDirection": "SSW",
-        "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 23, with temperatures rising to around 26 overnight. South southwest wind around 14 mph, with gusts as high as 20 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow. Cloudy. Low around 23, with temperatures rising to around 26 overnight. South southwest wind around 14 mph, with gusts as high as 20 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -366,38 +366,38 @@
       }
     ],
     "observation": {
-      "stationId": "RCKI1",
-      "stationName": "CITY OF ROCKS",
-      "distanceKm": 24.8,
-      "elevationM": 1623.06,
-      "timestamp": "2026-12-04T10:58:00+00:00",
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-04T12:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 2,
+      "temperatureF": 31,
+      "windMph": 4,
       "windGustMph": null,
-      "windDirection": 49,
-      "humidity": null,
+      "windDirection": 271,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 3 at 10:52PM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Heavy snow expected. Total snow accumulations between 3 and\n15 inches. Winds gusting as high as 40 mph.\n\n* WHERE...Eastern Magic Valley, Bear Lake Valley, Bear River Range,\nBlackfoot Mountains, Caribou Range, Franklin/Eastern Oneida Region,\nMarsh and Arbon Highlands, Raft River Region, and Southern\nHills/Albion Mountains.\n\n* WHEN...From 8 AM Friday to 11 PM MST Saturday.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions will impact the Friday morning and evening\ncommutes.",
+        "headline": "Winter Storm Warning issued December 4 at 5:30AM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Heavy snow expected. Total snow accumulations between 3 and\n6 inches low elevations and 6 to 12 inches mountains.  Winds\ngusting as high as 30 mph.\n\n* WHERE...Eastern Magic Valley, Bear Lake Valley, Bear River Range,\nBlackfoot Mountains, Caribou Range, Franklin/Eastern Oneida Region,\nMarsh and Arbon Highlands, Raft River Region, and Southern\nHills/Albion Mountains.\n\n* WHEN...Until 11 PM MST Saturday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Friday morning and evening commutes.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
         "onset": "2026-12-04T08:00:00-07:00",
         "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.846b1ea896ed4eff0351c6f9cf0ddec089ab19b2.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.633d81c613fbc8ee019605eb2e4ffbd540bb87d9.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
       "next24In": 8,
-      "next48In": 11.3,
-      "next72In": 11.3,
-      "gridUpdated": "2026-12-04T11:31:11+00:00"
+      "next48In": 10.9,
+      "next72In": 10.9,
+      "gridUpdated": "2026-12-04T12:36:19+00:00"
     }
   }
 }
