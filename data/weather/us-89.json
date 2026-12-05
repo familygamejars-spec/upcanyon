@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-04T20:41:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T16:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 44,
+      "startTime": "2026-12-04T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 40,
-      "windSpeed": "6 mph",
-      "windDirection": "S",
-      "shortForecast": "Chance Light Rain",
+      "precipChance": 34,
+      "windSpeed": "5 mph",
+      "windDirection": "SSE",
+      "shortForecast": "Chance Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 40,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,40?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-04T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 34,
-        "windSpeed": "5 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T18:00:00-07:00",
@@ -179,22 +153,35 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 79,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 64,
+        "windSpeed": "5 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-04T14:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 50,
-        "temperatureUnit": "F",
-        "precipChance": 40,
-        "windSpeed": "6 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain before 5pm, then a chance of rain and snow. Mostly cloudy. High near 50, with temperatures falling to around 39 in the afternoon. South southeast wind around 6 mph. Chance of precipitation is 40%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-04T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "3 mph",
         "windDirection": "NE",
         "shortForecast": "Chance Light Snow then Partly Cloudy",
-        "detailedForecast": "A chance of snow before 11pm. Partly cloudy, with a low around 27. Northeast wind around 3 mph. Chance of precipitation is 50%. Little or no snow accumulation expected.",
+        "detailedForecast": "A chance of snow before 11pm. Partly cloudy. Low around 27, with temperatures rising to around 29 overnight. Northeast wind around 3 mph. Chance of precipitation is 50%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "3 mph",
         "windDirection": "ENE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 23.",
+        "detailedForecast": "Partly cloudy, with a low around 23. East northeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a low around 30. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,70?size=medium"
+      },
+      {
+        "name": "Friday",
+        "startTime": "2026-12-11T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 73,
+        "windSpeed": "5 to 9 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 42. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-04T23:25:00+00:00",
+      "timestamp": "2026-12-05T00:50:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 41,
-      "windMph": 9,
+      "temperatureF": 39,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 40,
-      "humidity": 81,
+      "windDirection": 210,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [],
