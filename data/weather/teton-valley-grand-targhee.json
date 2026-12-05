@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T18:01:11+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T11:00:00-07:00",
+      "startTime": "2026-12-05T12:00:00-07:00",
       "isDaytime": true,
       "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 56,
-      "windSpeed": "6 mph",
+      "precipChance": 54,
+      "windSpeed": "7 mph",
       "windDirection": "N",
-      "shortForecast": "Snow Showers Likely And Patchy Blowing Snow",
+      "shortForecast": "Snow Showers Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/blizzard,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 56,
-        "windSpeed": "6 mph",
-        "windDirection": "N",
-        "shortForecast": "Snow Showers Likely And Patchy Blowing Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/blizzard,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T12:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-05T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-05T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 64,
         "windSpeed": "8 mph",
         "windDirection": "NNE",
-        "shortForecast": "Snow Showers Likely And Patchy Blowing Snow",
-        "detailedForecast": "Snow showers likely and patchy blowing snow before 5pm. Mostly cloudy. High near 25, with temperatures falling to around 22 in the afternoon. North northeast wind around 8 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/blizzard,60?size=medium"
+        "shortForecast": "Snow Showers Likely",
+        "detailedForecast": "Snow showers likely before 5pm. Mostly cloudy. High near 25, with temperatures falling to around 22 in the afternoon. North northeast wind around 8 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,8 +370,8 @@
       "stationName": "Jackson, Jackson Hole Airport",
       "distanceKm": 26.8,
       "elevationM": 1965.96,
-      "timestamp": "2026-12-05T15:58:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-05T18:07:00+00:00",
+      "textDescription": "",
       "temperatureF": 28,
       "windMph": null,
       "windGustMph": null,
