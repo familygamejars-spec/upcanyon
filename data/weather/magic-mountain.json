@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T06:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T10:00:00-07:00",
+      "startTime": "2026-12-05T11:00:00-07:00",
       "isDaytime": true,
       "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 22,
-      "windSpeed": "23 mph",
+      "precipChance": 33,
+      "windSpeed": "22 mph",
       "windDirection": "WNW",
-      "shortForecast": "Slight Chance Snow Showers",
+      "shortForecast": "Chance Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 22,
-        "windSpeed": "23 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T11:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "6 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T10:00:00-07:00",
+        "startTime": "2026-12-05T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 50,
-        "windSpeed": "12 to 23 mph",
+        "windSpeed": "12 to 25 mph",
         "windDirection": "WNW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 22. West northwest wind 12 to 23 mph, with gusts as high as 36 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,50?size=medium"
+        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 22. West northwest wind 12 to 25 mph, with gusts as high as 39 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 33,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 19,
       "windDirection": null,
       "humidity": null,
       "representative": false

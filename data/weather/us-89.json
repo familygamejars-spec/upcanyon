@@ -9,34 +9,21 @@
     "gridX": 101,
     "gridY": 191,
     "elevationM": 1473.0984,
-    "forecastUpdated": "2026-12-05T11:56:25+00:00",
+    "forecastUpdated": "2026-12-05T17:26:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T10:00:00-07:00",
+      "startTime": "2026-12-05T11:00:00-07:00",
       "isDaytime": true,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 68,
+      "precipChance": 86,
       "windSpeed": "7 mph",
-      "windDirection": "S",
-      "shortForecast": "Light Snow Likely",
+      "windDirection": "SSW",
+      "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 68,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T11:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T10:00:00-07:00",
+        "startTime": "2026-12-05T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 86,
         "windSpeed": "7 mph",
-        "windDirection": "SW",
+        "windDirection": "WSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. Southwest wind around 7 mph. Chance of precipitation is 90%. Little or no snow accumulation expected.",
+        "detailedForecast": "Snow. Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. West southwest wind around 7 mph. Chance of precipitation is 90%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-05T17:05:00+00:00",
+      "timestamp": "2026-12-05T17:25:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
-      "windMph": 8,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 170,
+      "windDirection": 190,
       "humidity": 86,
       "representative": false
     },
@@ -385,7 +385,7 @@
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-05T11:56:25+00:00"
+      "gridUpdated": "2026-12-05T17:26:30+00:00"
     }
   }
 }

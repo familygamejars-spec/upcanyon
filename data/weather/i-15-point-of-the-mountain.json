@@ -9,34 +9,21 @@
     "gridX": 98,
     "gridY": 163,
     "elevationM": 1363.98,
-    "forecastUpdated": "2026-12-05T11:56:25+00:00",
+    "forecastUpdated": "2026-12-05T17:26:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T10:00:00-07:00",
+      "startTime": "2026-12-05T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 85,
-      "windSpeed": "8 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Light Snow",
+      "precipChance": 89,
+      "windSpeed": "7 mph",
+      "windDirection": "ESE",
+      "shortForecast": "Rain And Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 85,
-        "windSpeed": "8 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T11:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "6 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T10:00:00-07:00",
+        "startTime": "2026-12-05T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 89,
         "windSpeed": "8 mph",
-        "windDirection": "E",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 11am, then rain and snow. Cloudy. High near 39, with temperatures falling to around 37 in the afternoon. East wind around 8 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
+        "windDirection": "NE",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain and snow. Mostly cloudy. High near 39, with temperatures falling to around 37 in the afternoon. Northeast wind around 8 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 33.3,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-05T17:05:00+00:00",
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 31.6,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-05T17:25:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 34,
-      "windMph": 9,
+      "temperatureF": 36,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 290,
-      "humidity": 93,
+      "windDirection": 220,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0.2,
       "next48In": 0.2,
       "next72In": 0.2,
-      "gridUpdated": "2026-12-05T11:56:25+00:00"
+      "gridUpdated": "2026-12-05T17:26:30+00:00"
     }
   }
 }
