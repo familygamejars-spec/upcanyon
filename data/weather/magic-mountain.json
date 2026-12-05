@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-05T13:00:00-07:00",
+        "startTime": "2026-12-05T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "10 to 17 mph",
+        "precipChance": 8,
+        "windSpeed": "13 mph",
         "windDirection": "NW",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 2pm. Mostly cloudy, with a high near 22. Northwest wind 10 to 17 mph, with gusts as high as 32 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a high near 22. Northwest wind around 13 mph, with gusts as high as 24 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,11 +370,11 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-05T21:58:00+00:00",
+      "timestamp": "2026-12-05T22:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
+      "temperatureF": 32,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 23,
       "windDirection": null,
       "humidity": null,
       "representative": false

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-05T13:00:00-07:00",
+        "startTime": "2026-12-05T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 80,
+        "precipChance": 58,
         "windSpeed": "9 mph",
         "windDirection": "W",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 37, with temperatures falling to around 35 in the afternoon. West wind around 9 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy. High near 37, with temperatures falling to around 35 in the afternoon. West wind around 9 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-05T22:41:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-05T23:10:00+00:00",
+      "textDescription": "Light Snow",
       "temperatureF": 36,
-      "windMph": 10,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": 330,
+      "windDirection": 310,
       "humidity": 93,
       "representative": false
     },
