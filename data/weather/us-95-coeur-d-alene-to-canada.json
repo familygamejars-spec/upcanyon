@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T18:31:24+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T11:00:00-08:00",
+      "startTime": "2026-12-05T12:00:00-08:00",
       "isDaytime": true,
       "temperature": 36,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "SW",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T12:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-05T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-05T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
-        "windDirection": "W",
+        "windDirection": "NW",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog before 1pm. Mostly sunny, with a high near 37. West wind around 2 mph.",
+        "detailedForecast": "Patchy fog before 1pm. Mostly sunny, with a high near 37. Northwest wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-05T19:35:00+00:00",
+      "timestamp": "2026-12-05T19:55:00+00:00",
       "textDescription": "",
       "temperatureF": 37,
-      "windMph": 6,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 240,
+      "windDirection": 220,
       "humidity": 81,
       "representative": true
     },
