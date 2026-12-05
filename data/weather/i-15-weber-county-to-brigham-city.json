@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T06:00:00-07:00",
+      "startTime": "2026-12-05T07:00:00-07:00",
       "isDaytime": true,
       "temperature": 33,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "5 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T06:00:00-07:00",
+        "startTime": "2026-12-05T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KOGD",
-      "stationName": "Ogden-Hinckley Airport",
-      "distanceKm": 11.8,
-      "elevationM": 1353.312,
-      "timestamp": "2026-12-05T13:15:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 32,
-      "windMph": 6,
+      "stationId": "KBMC",
+      "stationName": "Brigham City Regional Airport",
+      "distanceKm": 27.5,
+      "elevationM": 1289.304,
+      "timestamp": "2026-12-05T13:35:00+00:00",
+      "textDescription": "Unknown Precipitation and Fog/Mist",
+      "temperatureF": 34,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 93,
+      "windDirection": 190,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [],

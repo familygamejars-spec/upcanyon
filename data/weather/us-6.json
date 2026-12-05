@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T06:00:00-07:00",
+      "startTime": "2026-12-05T07:00:00-07:00",
       "isDaytime": true,
       "temperature": 23,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 63,
-        "windSpeed": "2 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 58,
+        "windSpeed": "8 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T06:00:00-07:00",
+        "startTime": "2026-12-05T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-05T13:15:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-05T13:56:00+00:00",
+      "textDescription": "",
       "temperatureF": 36,
-      "windMph": 7,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 140,
-      "humidity": 81,
+      "windDirection": 160,
+      "humidity": 82,
       "representative": false
     },
     "alerts": [

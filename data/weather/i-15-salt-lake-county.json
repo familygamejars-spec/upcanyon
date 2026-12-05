@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T06:00:00-07:00",
+      "startTime": "2026-12-05T07:00:00-07:00",
       "isDaytime": true,
       "temperature": 32,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 77,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 68,
+        "windSpeed": "6 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T06:00:00-07:00",
+        "startTime": "2026-12-05T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -370,10 +370,10 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 13.5,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-05T13:05:00+00:00",
+      "timestamp": "2026-12-05T13:30:00+00:00",
       "textDescription": "Light Rain and Light Snow",
       "temperatureF": 37,
-      "windMph": 8,
+      "windMph": 6,
       "windGustMph": null,
       "windDirection": 190,
       "humidity": 81,
