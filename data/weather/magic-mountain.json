@@ -379,24 +379,12 @@
       "humidity": null,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.03cbc24894206cc8ae9a039f5e23b46af33a899d.001.1",
-        "event": "Winter Storm Warning",
-        "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 4 at 1:12PM MST until December 5 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Heavy snow. Additional snow accumulations 3 to 5 inches\nexcept up to 9 inches over the mountains. Winds gusting as high as\n45 mph with areas of blowing and drifting snow overnight and\nSaturday morning.\n\n* WHERE...Southern Twin Falls County.\n\n* WHEN...Until 11 AM MST Saturday.\n\n* IMPACTS...Travel could be very difficult.  Gusty winds could bring\ndown tree branches. Roads, and especially bridges and overpasses,\nwill likely become slick and hazardous.\n\n* ADDITIONAL DETAILS...Heaviest snowfall should occur between 9 PM\nand 3 AM tonight along with increased west/northwest winds causing\nblowing and drifting of snow and reduced visibility.  Lighter snow\nwith continued gusty wind and areas of blowing snow through\nSaturday morning.",
-        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-04T13:12:00-07:00",
-        "ends": "2026-12-05T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03cbc24894206cc8ae9a039f5e23b46af33a899d.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 1.3,
-      "next48In": 1.3,
-      "next72In": 1.3,
+      "next24In": 1.2,
+      "next48In": 1.2,
+      "next72In": 1.2,
       "gridUpdated": "2026-12-05T06:29:34+00:00"
     }
   }

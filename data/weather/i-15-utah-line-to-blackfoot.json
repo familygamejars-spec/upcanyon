@@ -366,37 +366,37 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-05T09:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 6,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-05T10:15:00+00:00",
+      "textDescription": "Fog/Mist",
+      "temperatureF": 34,
+      "windMph": 15,
       "windGustMph": null,
-      "windDirection": 318,
-      "humidity": 87,
+      "windDirection": 240,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8c03f9e482de56aed06c1538621868437407ec51.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.cb107f05860621f417d48399ffb90014383a19bb.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 5 at 1:39AM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Heavy snow. Additional snow accumulations up to 4 inches.\n\n* WHERE...Bear Lake Valley, Bear River Range, Blackfoot Mountains,\nCaribou Range, Franklin/Eastern Oneida Region, and Marsh and Arbon\nHighlands.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Plan on slippery road conditions.",
+        "headline": "Winter Storm Warning issued December 5 at 3:28AM MST until December 5 at 5:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow. Additional snow accumulations up to 3 inches.\n\n* WHERE...Bear Lake Valley, Bear River Range, Blackfoot Mountains,\nCaribou Range, Franklin/Eastern Oneida Region, and Marsh and Arbon\nHighlands.\n\n* WHEN...Until 5 PM MST this afternoon.\n\n* IMPACTS...Plan on slippery road conditions.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
-        "onset": "2026-12-05T01:39:00-07:00",
-        "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c03f9e482de56aed06c1538621868437407ec51.002.1"
+        "onset": "2026-12-05T03:28:00-07:00",
+        "ends": "2026-12-05T17:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb107f05860621f417d48399ffb90014383a19bb.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 1.8,
-      "next48In": 1.8,
-      "next72In": 1.8,
+      "next24In": 1.7,
+      "next48In": 1.7,
+      "next72In": 1.7,
       "gridUpdated": "2026-12-05T08:46:32+00:00"
     }
   }
