@@ -9,34 +9,21 @@
     "gridX": 186,
     "gridY": 73,
     "elevationM": 914.0952,
-    "forecastUpdated": "2026-12-05T22:06:59+00:00",
+    "forecastUpdated": "2026-12-05T22:16:17+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T14:00:00-08:00",
+      "startTime": "2026-12-05T15:00:00-08:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 37,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Sunny",
+      "windDirection": "W",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T14:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T15:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T02:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-05T14:00:00-08:00",
+        "startTime": "2026-12-05T15:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "1 mph",
         "windDirection": "NW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 39, with temperatures falling to around 34 in the afternoon. Northwest wind around 1 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny. High near 39, with temperatures falling to around 34 in the afternoon. Northwest wind around 1 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-05T21:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-05T22:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 321,
-      "humidity": 100,
+      "temperatureF": 37,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 214,
+      "humidity": 85,
       "representative": true
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0.1,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-05T22:06:59+00:00"
+      "gridUpdated": "2026-12-05T22:16:17+00:00"
     }
   }
 }
