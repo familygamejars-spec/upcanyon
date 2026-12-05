@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-04T20:41:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T20:00:00-07:00",
+      "startTime": "2026-12-04T21:00:00-07:00",
       "isDaytime": false,
       "temperature": 33,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 57,
-        "windSpeed": "6 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T21:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 84,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T19:00:00-07:00",
+        "startTime": "2026-12-04T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 82,
         "windSpeed": "6 mph",
         "windDirection": "SSE",
-        "shortForecast": "Chance Rain And Snow then Rain And Snow",
-        "detailedForecast": "A chance of rain and snow before 8pm, then rain and snow. Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. South southeast wind around 6 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain and snow. Cloudy. Low around 30, with temperatures rising to around 32 overnight. South southeast wind around 6 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,80?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-05T03:20:00+00:00",
+      "timestamp": "2026-12-05T04:15:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 39,
-      "windMph": 9,
+      "temperatureF": 37,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 180,
+      "windDirection": null,
       "humidity": 75,
       "representative": true
     },
