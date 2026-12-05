@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T05:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T22:00:00-07:00",
+      "startTime": "2026-12-04T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 31,
       "temperatureUnit": "F",
-      "precipChance": 3,
-      "windSpeed": "14 mph",
-      "windDirection": "NW",
+      "precipChance": 2,
+      "windSpeed": "13 mph",
+      "windDirection": "NNW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "14 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "10 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T22:00:00-07:00",
+        "startTime": "2026-12-04T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "15 mph",
         "windDirection": "NNW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. North northwest wind around 15 mph, with gusts as high as 20 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. North northwest wind around 15 mph, with gusts as high as 18 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-05T02:41:06+00:00"
+      "gridUpdated": "2026-12-05T05:31:05+00:00"
     }
   }
 }

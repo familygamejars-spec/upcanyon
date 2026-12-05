@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T05:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T22:00:00-07:00",
+      "startTime": "2026-12-04T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 77,
+      "precipChance": 70,
       "windSpeed": "14 mph",
-      "windDirection": "NW",
-      "shortForecast": "Light Snow",
+      "windDirection": "NE",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 77,
-        "windSpeed": "14 mph",
-        "windDirection": "NW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 43,
+        "windSpeed": "16 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T22:00:00-07:00",
+        "startTime": "2026-12-04T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -192,8 +192,8 @@
         "windSpeed": "14 to 18 mph",
         "windDirection": "N",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 25, with temperatures rising to around 28 overnight. North wind 14 to 18 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,90?size=medium"
+        "detailedForecast": "Snow. Cloudy. Low around 25, with temperatures rising to around 28 overnight. North wind 14 to 18 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,90?size=medium"
       },
       {
         "name": "Saturday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 26.2,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-05T05:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 10,
-      "windGustMph": 17,
-      "windDirection": 318,
-      "humidity": 80,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 37.8,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-05T06:15:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 37,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 4.6,
-      "next48In": 4.6,
-      "next72In": 4.6,
-      "gridUpdated": "2026-12-05T02:41:06+00:00"
+      "next24In": 4.3,
+      "next48In": 4.3,
+      "next72In": 4.3,
+      "gridUpdated": "2026-12-05T05:31:05+00:00"
     }
   }
 }

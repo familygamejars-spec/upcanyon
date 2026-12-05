@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-05T04:47:10+00:00",
+    "forecastUpdated": "2026-12-05T06:01:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T22:00:00-07:00",
+      "startTime": "2026-12-04T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 10,
-      "windSpeed": "14 mph",
+      "precipChance": 8,
+      "windSpeed": "12 mph",
       "windDirection": "E",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "14 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T23:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 52,
+        "windSpeed": "3 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T22:00:00-07:00",
+        "startTime": "2026-12-04T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
         "precipChance": 27,
-        "windSpeed": "3 to 14 mph",
+        "windSpeed": "3 to 12 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Cloudy then Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers after 2am. Mostly cloudy, with a low around 21. East wind 3 to 14 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow showers after 2am. Mostly cloudy, with a low around 21. East wind 3 to 12 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,30?size=medium"
       },
       {
@@ -373,9 +373,9 @@
       "timestamp": "2026-12-05T03:57:00+00:00",
       "textDescription": "",
       "temperatureF": 30,
-      "windMph": null,
+      "windMph": 15,
       "windGustMph": null,
-      "windDirection": null,
+      "windDirection": 10,
       "humidity": 93,
       "representative": false
     },
