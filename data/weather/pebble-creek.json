@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T11:30:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T07:00:00-07:00",
+      "startTime": "2026-12-05T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 26,
+      "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 86,
+      "precipChance": 81,
       "windSpeed": "17 mph",
       "windDirection": "WNW",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 86,
-        "windSpeed": "17 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T08:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "18 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T07:00:00-07:00",
+        "startTime": "2026-12-05T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 86,
+        "precipChance": 81,
         "windSpeed": "12 to 17 mph",
         "windDirection": "NW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 28, with temperatures falling to around 26 in the afternoon. Northwest wind 12 to 17 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,60?size=medium"
+        "detailedForecast": "Snow. Mostly cloudy. High near 28, with temperatures falling to around 26 in the afternoon. Northwest wind 12 to 17 mph, with gusts as high as 24 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-05T13:45:00+00:00",
+      "timestamp": "2026-12-05T14:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
+      "temperatureF": 30,
       "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 227,
+      "windGustMph": 17,
+      "windDirection": 252,
       "humidity": 93,
       "representative": false
     },
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 1,
-      "next48In": 1,
-      "next72In": 1,
+      "next24In": 0.9,
+      "next48In": 0.9,
+      "next72In": 0.9,
       "gridUpdated": "2026-12-05T11:30:57+00:00"
     }
   }

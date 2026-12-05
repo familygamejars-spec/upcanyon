@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T07:00:00-07:00",
+      "startTime": "2026-12-05T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 31,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 78,
+      "precipChance": 91,
       "windSpeed": "5 mph",
-      "windDirection": "SE",
+      "windDirection": "SSE",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 43,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T07:00:00-07:00",
+        "startTime": "2026-12-05T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -370,21 +370,21 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-05T13:56:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-05T14:50:00+00:00",
+      "textDescription": "Light Rain",
       "temperatureF": 36,
-      "windMph": 9,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 82,
+      "windDirection": 170,
+      "humidity": 81,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 0.1,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
       "gridUpdated": "2026-12-05T11:56:25+00:00"
     }
   }

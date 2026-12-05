@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T07:00:00-07:00",
+      "startTime": "2026-12-05T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 95,
+      "precipChance": 70,
       "windSpeed": "6 mph",
       "windDirection": "SE",
-      "shortForecast": "Rain And Snow",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T08:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Slight Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "5 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T07:00:00-07:00",
+        "startTime": "2026-12-05T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 95,
+        "precipChance": 81,
         "windSpeed": "6 mph",
-        "windDirection": "S",
+        "windDirection": "SW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South wind around 6 mph. Chance of precipitation is 100%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,80?size=medium"
+        "detailedForecast": "Snow likely before 11am, then rain and snow. Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. Southwest wind around 6 mph. Chance of precipitation is 80%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KBMC",
-      "stationName": "Brigham City Regional Airport",
-      "distanceKm": 27.5,
-      "elevationM": 1289.304,
-      "timestamp": "2026-12-05T13:35:00+00:00",
-      "textDescription": "Unknown Precipitation and Fog/Mist",
-      "temperatureF": 34,
-      "windMph": 11,
+      "stationId": "KOGD",
+      "stationName": "Ogden-Hinckley Airport",
+      "distanceKm": 11.8,
+      "elevationM": 1353.312,
+      "timestamp": "2026-12-05T14:50:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
+      "temperatureF": 32,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 100,
+      "windDirection": 160,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3&lon=-112.03",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 0.1,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
       "gridUpdated": "2026-12-05T11:56:25+00:00"
     }
   }
