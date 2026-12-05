@@ -9,46 +9,33 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-05T11:16:36+00:00",
+    "forecastUpdated": "2026-12-05T12:06:15+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T03:00:00-08:00",
+      "startTime": "2026-12-05T04:00:00-08:00",
       "isDaytime": false,
       "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 4,
+      "precipChance": 10,
       "windSpeed": "0 mph",
       "windDirection": "",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Patchy Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T03:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 10,
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/snow?size=small"
       },
       {
         "name": "",
@@ -56,12 +43,12 @@
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 10,
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/snow?size=small"
       },
       {
         "name": "",
@@ -69,12 +56,12 @@
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 10,
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/snow?size=small"
       },
       {
         "name": "",
@@ -82,12 +69,12 @@
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 10,
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/snow?size=small"
       },
       {
         "name": "",
@@ -95,12 +82,12 @@
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 10,
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Areas Of Fog",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/snow?size=small"
       },
       {
         "name": "",
@@ -108,12 +95,12 @@
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 10,
         "windSpeed": "1 mph",
         "windDirection": "SW",
         "shortForecast": "Areas Of Fog",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/snow?size=small"
       },
       {
         "name": "",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T15:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-05T03:00:00-08:00",
+        "startTime": "2026-12-05T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 4,
+        "precipChance": 10,
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog after 4am. Mostly cloudy, with a low around 34. Wind around 0 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
+        "detailedForecast": "Patchy fog and isolated snow showers. Mostly cloudy, with a low around 34. Wind around 0 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/snow?size=medium"
       },
       {
         "name": "Saturday",
@@ -201,12 +201,12 @@
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 10,
         "windSpeed": "1 mph",
         "windDirection": "W",
         "shortForecast": "Areas Of Fog then Partly Sunny",
-        "detailedForecast": "Areas of fog before 11am. Partly sunny. High near 38, with temperatures falling to around 36 in the afternoon. West wind around 1 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/fog/bkn?size=medium"
+        "detailedForecast": "Areas of fog and isolated snow showers before 11am. Partly sunny. High near 38, with temperatures falling to around 36 in the afternoon. West wind around 1 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/snow/bkn?size=medium"
       },
       {
         "name": "Saturday Night",
@@ -370,12 +370,12 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-05T10:11:00+00:00",
+      "timestamp": "2026-12-05T11:11:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
       "windMph": 0,
       "windGustMph": null,
-      "windDirection": 215,
+      "windDirection": 229,
       "humidity": 100,
       "representative": true
     },
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-05T11:16:36+00:00"
+      "gridUpdated": "2026-12-05T12:06:15+00:00"
     }
   }
 }

@@ -9,34 +9,21 @@
     "gridX": 110,
     "gridY": 174,
     "elevationM": 2122.932,
-    "forecastUpdated": "2026-12-05T06:31:17+00:00",
+    "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T04:00:00-07:00",
+      "startTime": "2026-12-05T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 38,
-      "windSpeed": "2 mph",
+      "precipChance": 55,
+      "windSpeed": "3 mph",
       "windDirection": "SW",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "2 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 88,
+        "windSpeed": "8 mph",
+        "windDirection": "W",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-05T04:00:00-07:00",
+        "startTime": "2026-12-05T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. Low around 23, with temperatures rising to around 26 overnight. Southwest wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow likely. Mostly cloudy. Low around 23, with temperatures rising to around 26 overnight. Southwest wind around 3 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       },
       {
@@ -370,26 +370,26 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 28.8,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-05T10:55:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 37,
-      "windMph": 9,
+      "timestamp": "2026-12-05T11:54:00+00:00",
+      "textDescription": "Light Rain and Light Snow",
+      "temperatureF": 36,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 210,
-      "humidity": 75,
+      "windDirection": 260,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.6a4db6ac3645e3136fd2560a6aad9c4ff45850d5.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.1dc0f87d67806e57fca5729bd6a8ad5915e6a740.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 4 at 10:57PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+        "headline": "Winter Weather Advisory issued December 5 at 4:52AM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
         "description": "* WHAT...Snow. Additional snow accumulations 2 to 6 inches with local\namounts up to 8 inches.\n\n* WHERE...The Wasatch Mountains, Western Uinta Mountains, Wasatch\nPlateau/Book Cliffs, and Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-04T22:57:00-07:00",
+        "onset": "2026-12-05T04:52:00-07:00",
         "ends": "2026-12-06T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a4db6ac3645e3136fd2560a6aad9c4ff45850d5.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1dc0f87d67806e57fca5729bd6a8ad5915e6a740.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
@@ -397,7 +397,7 @@
       "next24In": 3.3,
       "next48In": 3.3,
       "next72In": 3.3,
-      "gridUpdated": "2026-12-05T06:31:17+00:00"
+      "gridUpdated": "2026-12-05T11:56:25+00:00"
     }
   }
 }

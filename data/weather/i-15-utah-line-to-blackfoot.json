@@ -9,14 +9,14 @@
     "gridX": 110,
     "gridY": 35,
     "elevationM": 2011.0704,
-    "forecastUpdated": "2026-12-05T10:31:29+00:00",
+    "forecastUpdated": "2026-12-05T11:30:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T04:00:00-07:00",
+      "startTime": "2026-12-05T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 85,
+      "precipChance": 88,
       "windSpeed": "14 mph",
       "windDirection": "NNW",
       "shortForecast": "Light Snow",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 85,
-        "windSpeed": "14 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 61,
+        "windSpeed": "12 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-05T04:00:00-07:00",
+        "startTime": "2026-12-05T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "14 mph",
         "windDirection": "NNW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 30 overnight. North northwest wind around 14 mph, with gusts as high as 23 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 30 overnight. North northwest wind around 14 mph, with gusts as high as 23 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 41.9,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-05T10:55:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 32,
+      "timestamp": "2026-12-05T11:53:00+00:00",
+      "textDescription": "Unknown Precipitation and Fog/Mist",
+      "temperatureF": 31,
       "windMph": 16,
       "windGustMph": null,
       "windDirection": 240,
-      "humidity": 93,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 1.5,
-      "next48In": 1.5,
-      "next72In": 1.5,
-      "gridUpdated": "2026-12-05T10:31:29+00:00"
+      "next24In": 1.3,
+      "next48In": 1.3,
+      "next72In": 1.3,
+      "gridUpdated": "2026-12-05T11:30:57+00:00"
     }
   }
 }

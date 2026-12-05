@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T06:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T04:00:00-07:00",
+      "startTime": "2026-12-05T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 24,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "6 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-05T04:00:00-07:00",
+        "startTime": "2026-12-05T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-05T10:00:00+00:00",
+      "timestamp": "2026-12-05T11:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
-      "windMph": 3,
-      "windGustMph": 6,
-      "windDirection": 323.9,
-      "humidity": 94,
+      "temperatureF": 30,
+      "windMph": 5,
+      "windGustMph": 9,
+      "windDirection": 274.5,
+      "humidity": 90,
       "representative": false
     },
     "alerts": [],
