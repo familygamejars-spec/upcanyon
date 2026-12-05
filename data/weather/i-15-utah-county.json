@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T06:31:17+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T00:00:00-07:00",
+      "startTime": "2026-12-05T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 53,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 90,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-05T00:00:00-07:00",
+        "startTime": "2026-12-05T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-05T06:55:00+00:00",
+      "timestamp": "2026-12-05T08:15:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 13,
+      "temperatureF": 36,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 200,
-      "humidity": 75,
+      "windDirection": 90,
+      "humidity": 81,
       "representative": true
     },
     "alerts": [],

@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T06:31:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T23:00:00-08:00",
+      "startTime": "2026-12-05T00:00:00-08:00",
       "isDaytime": false,
       "temperature": 27,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "7 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T00:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "NW",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-04T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-05T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "3 to 8 mph",
         "windDirection": "NW",
-        "shortForecast": "Partly Cloudy then Patchy Freezing Fog",
+        "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "Patchy freezing fog after 5am. Partly cloudy. Low around 24, with temperatures rising to around 26 overnight. Northwest wind 3 to 8 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct/fog?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
         "name": "Saturday",

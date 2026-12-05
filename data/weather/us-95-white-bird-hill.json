@@ -9,34 +9,21 @@
     "gridX": 25,
     "gridY": 93,
     "elevationM": 1167.0792,
-    "forecastUpdated": "2026-12-05T06:21:47+00:00",
+    "forecastUpdated": "2026-12-05T08:00:58+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T00:00:00-07:00",
+      "startTime": "2026-12-05T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 9,
-      "windSpeed": "3 mph",
+      "precipChance": 12,
+      "windSpeed": "2 mph",
       "windDirection": "N",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "3 mph",
-        "windDirection": "N",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T01:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-05T00:00:00-07:00",
+        "startTime": "2026-12-05T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 12,
-        "windSpeed": "3 mph",
+        "windSpeed": "2 mph",
         "windDirection": "N",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog. Mostly cloudy, with a low around 32. North wind around 3 mph.",
+        "detailedForecast": "Patchy freezing fog. Mostly cloudy, with a low around 32. North wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KGIC",
-      "stationName": "Grangeville - Idaho County Airport",
-      "distanceKm": 15.8,
-      "elevationM": 1001.8776,
-      "timestamp": "2026-12-05T07:15:00+00:00",
+      "stationId": "PLFI1",
+      "stationName": "PITTSBURG LANDING",
+      "distanceKm": 27,
+      "elevationM": 413.6136,
+      "timestamp": "2026-12-05T08:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
+      "temperatureF": 40,
       "windMph": 0,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
+      "windDirection": 62,
+      "humidity": 94,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-05T06:21:47+00:00"
+      "gridUpdated": "2026-12-05T08:00:58+00:00"
     }
   }
 }

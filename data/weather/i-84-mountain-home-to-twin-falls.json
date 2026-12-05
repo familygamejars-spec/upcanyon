@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-05T06:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T00:00:00-07:00",
+      "startTime": "2026-12-05T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 36,
+      "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "21 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "21 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "13 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-05T00:00:00-07:00",
+        "startTime": "2026-12-05T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "15 to 21 mph",
         "windDirection": "WNW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 32. West northwest wind 15 to 21 mph, with gusts as high as 30 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 32. West northwest wind 15 to 21 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KMUO",
-      "stationName": "Mountain Home Air Force Base",
-      "distanceKm": 46.4,
-      "elevationM": 912.876,
-      "timestamp": "2026-12-05T06:55:00+00:00",
+      "stationId": "KGNG",
+      "stationName": "Gooding Municipal Airport",
+      "distanceKm": 44.5,
+      "elevationM": 1137.5136,
+      "timestamp": "2026-12-05T07:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 35,
-      "windMph": null,
+      "temperatureF": 30,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 79,
+      "windDirection": 260,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [],
