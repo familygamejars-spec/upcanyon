@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-04T18:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T21:00:00-07:00",
+      "startTime": "2026-12-04T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 27,
+      "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "14 mph",
+      "precipChance": 1,
+      "windSpeed": "15 mph",
       "windDirection": "NNW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "14 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T22:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "15 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T21:00:00-07:00",
+        "startTime": "2026-12-04T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "14 to 18 mph",
+        "precipChance": 1,
+        "windSpeed": "15 to 18 mph",
         "windDirection": "NNW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 23. North northwest wind 14 to 18 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 23. North northwest wind 15 to 18 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {

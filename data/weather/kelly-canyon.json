@@ -9,34 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-05T02:41:06+00:00",
+    "forecastUpdated": "2026-12-05T05:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T21:00:00-07:00",
+      "startTime": "2026-12-04T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 26,
+      "precipChance": 27,
       "windSpeed": "5 mph",
-      "windDirection": "ENE",
+      "windDirection": "NE",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 26,
-        "windSpeed": "5 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T22:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 26,
+        "windSpeed": "9 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T21:00:00-07:00",
+        "startTime": "2026-12-04T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-05T04:00:00+00:00",
+      "timestamp": "2026-12-05T05:00:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
-      "windMph": 9,
-      "windGustMph": 11,
-      "windDirection": 170,
+      "windMph": 7,
+      "windGustMph": 9,
+      "windDirection": 193,
       "humidity": 94,
       "representative": true
     },
