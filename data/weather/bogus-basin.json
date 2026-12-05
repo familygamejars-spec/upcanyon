@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-04T18:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T18:00:00-07:00",
+      "startTime": "2026-12-04T19:00:00-07:00",
       "isDaytime": false,
       "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 6,
+      "precipChance": 4,
       "windSpeed": "14 mph",
       "windDirection": "NNW",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "14 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T19:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "17 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T18:00:00-07:00",
+        "startTime": "2026-12-04T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 6,
+        "precipChance": 4,
         "windSpeed": "14 to 18 mph",
         "windDirection": "NNW",
         "shortForecast": "Mostly Cloudy",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "TCFI1",
-      "stationName": "TOWN CREEK",
-      "distanceKm": 24.4,
-      "elevationM": 1415.796,
-      "timestamp": "2026-12-05T00:19:00+00:00",
+      "stationId": "BOGI1",
+      "stationName": "BOGUS BASIN",
+      "distanceKm": 0.3,
+      "elevationM": 1932.432,
+      "timestamp": "2026-12-05T01:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 3,
-      "windGustMph": 9,
-      "windDirection": 331,
-      "humidity": 85,
-      "representative": false
+      "temperatureF": 31,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": null,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",

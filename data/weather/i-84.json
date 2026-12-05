@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-04T20:41:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T18:00:00-07:00",
+      "startTime": "2026-12-04T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 34,
+      "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 33,
       "windSpeed": "3 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 33,
-        "windSpeed": "3 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 59,
+        "windSpeed": "1 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T18:00:00-07:00",
+        "startTime": "2026-12-04T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 16.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-05T00:50:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-05T02:05:00+00:00",
+      "textDescription": "Light Rain",
       "temperatureF": 39,
-      "windMph": 7,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 210,
+      "windDirection": 70,
       "humidity": 87,
       "representative": false
     },

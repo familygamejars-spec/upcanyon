@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-05T00:01:52+00:00",
+    "forecastUpdated": "2026-12-05T01:17:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T18:00:00-07:00",
+      "startTime": "2026-12-04T19:00:00-07:00",
       "isDaytime": false,
       "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 39,
-      "windSpeed": "9 mph",
+      "precipChance": 22,
+      "windSpeed": "13 mph",
       "windDirection": "E",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "9 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T19:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 21,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T18:00:00-07:00",
+        "startTime": "2026-12-04T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
-        "precipChance": 39,
+        "precipChance": 25,
         "windSpeed": "5 to 14 mph",
         "windDirection": "ESE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 21. East southeast wind 5 to 14 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,30?size=medium"
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 21. East southeast wind 5 to 14 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,30?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,8 +370,8 @@
       "stationName": "Jackson, Jackson Hole Airport",
       "distanceKm": 26.8,
       "elevationM": 1965.96,
-      "timestamp": "2026-12-04T23:43:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-05T00:50:00+00:00",
+      "textDescription": "",
       "temperatureF": 34,
       "windMph": 10,
       "windGustMph": null,
@@ -381,23 +381,23 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.227aa47a616ae38217aba4f7abc4a680d1e61a17.010.1",
+        "id": "urn:oid:2.49.0.1.840.0.d0e613455d8a6b8aca7d353aca0334d8ba0239d6.015.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 4 at 12:43PM MST until December 5 at 8:00AM MST by NWS Riverton WY",
-        "description": "* WHAT...Snow. Additional snow accumulations between 3 and 6 inches\nfor the mid to high elevations of the Gros Ventre and Teton Ranges,\nother lower elevation locations could see 1 to 3 inches.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...Until 8 AM MST Saturday.\n\n* IMPACTS...Travel be difficult. The hazardous conditions will impact\nthe Friday and Saturday commutes across Teton and Togwotee Passes.",
+        "headline": "Winter Weather Advisory issued December 4 at 6:12PM MST until December 5 at 8:00AM MST by NWS Riverton WY",
+        "description": "* WHAT...Snow. Additional snow accumulations between 3 and 6 inches\nfor the mid and high elevations of the Gros Ventre and Teton\nRanges, with lesser totals over the lower elevations and foothills.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...Until 8 AM MST Saturday.\n\n* IMPACTS...Travel be difficult. The hazardous conditions will impact\ntravel over both Teton and Togwotee Passes.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-04T12:43:00-07:00",
+        "onset": "2026-12-04T18:12:00-07:00",
         "ends": "2026-12-05T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.227aa47a616ae38217aba4f7abc4a680d1e61a17.010.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0e613455d8a6b8aca7d353aca0334d8ba0239d6.015.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
       "next24In": 0.8,
-      "next48In": 0.9,
-      "next72In": 0.9,
-      "gridUpdated": "2026-12-05T00:01:52+00:00"
+      "next48In": 0.8,
+      "next72In": 0.8,
+      "gridUpdated": "2026-12-05T01:17:03+00:00"
     }
   }
 }
