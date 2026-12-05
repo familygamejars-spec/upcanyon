@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T16:31:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T08:00:00-08:00",
+      "startTime": "2026-12-05T09:00:00-08:00",
       "isDaytime": true,
       "temperature": 33,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T08:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 31,
-        "windSpeed": "3 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T09:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T20:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "NE",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T08:00:00-08:00",
+        "startTime": "2026-12-05T09:00:00-08:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-05T16:00:00+00:00",
+      "timestamp": "2026-12-05T16:45:00+00:00",
       "textDescription": "",
       "temperatureF": 35,
       "windMph": 1,
-      "windGustMph": 3,
-      "windDirection": 281,
+      "windGustMph": null,
+      "windDirection": 145,
       "humidity": 99,
       "representative": true
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0,
-      "next48In": 0.2,
+      "next48In": 0.3,
       "next72In": 0.3,
       "gridUpdated": "2026-12-05T16:31:12+00:00"
     }

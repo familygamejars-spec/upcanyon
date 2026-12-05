@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T09:00:00-07:00",
+      "startTime": "2026-12-05T10:00:00-07:00",
       "isDaytime": true,
       "temperature": 34,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 68,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T09:00:00-07:00",
+        "startTime": "2026-12-05T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-05T16:15:00+00:00",
+      "timestamp": "2026-12-05T17:05:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
       "windMph": 8,
       "windGustMph": null,
-      "windDirection": 180,
+      "windDirection": 170,
       "humidity": 86,
       "representative": false
     },

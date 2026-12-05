@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T09:00:00-07:00",
+      "startTime": "2026-12-05T10:00:00-07:00",
       "isDaytime": true,
       "temperature": 27,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 90,
-        "windSpeed": "6 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "2 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T09:00:00-07:00",
+        "startTime": "2026-12-05T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -365,38 +365,25 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,30?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 22.1,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-05T16:15:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 36,
-      "windMph": 13,
-      "windGustMph": null,
-      "windDirection": 180,
-      "humidity": 87,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.1dc0f87d67806e57fca5729bd6a8ad5915e6a740.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 5 at 4:52AM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow. Additional snow accumulations 2 to 6 inches with local\namounts up to 8 inches.\n\n* WHERE...The Wasatch Mountains, Western Uinta Mountains, Wasatch\nPlateau/Book Cliffs, and Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected.",
+        "headline": "Winter Weather Advisory issued December 5 at 10:21AM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow. Additional snow accumulations of 2 to 6 inches.\n\n* WHERE...The Wasatch Mountains, and Central Mountains.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Winter driving conditions are expected.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-05T04:52:00-07:00",
-        "ends": "2026-12-06T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1dc0f87d67806e57fca5729bd6a8ad5915e6a740.003.1"
+        "onset": "2026-12-05T10:21:00-07:00",
+        "ends": "2026-12-05T23:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.392&lon=-111.587",
     "snow": {
-      "next24In": 2.1,
-      "next48In": 2.1,
-      "next72In": 2.1,
+      "next24In": 1.9,
+      "next48In": 1.9,
+      "next72In": 1.9,
       "gridUpdated": "2026-12-05T11:56:25+00:00"
     }
   }

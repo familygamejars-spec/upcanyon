@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T16:31:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T08:00:00-08:00",
+      "startTime": "2026-12-05T09:00:00-08:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 22,
-      "windSpeed": "0 mph",
-      "windDirection": "",
+      "windSpeed": "1 mph",
+      "windDirection": "W",
       "shortForecast": "Areas Of Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T08:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 22,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T09:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T20:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "NE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T08:00:00-08:00",
+        "startTime": "2026-12-05T09:00:00-08:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "1 mph",
         "windDirection": "W",
         "shortForecast": "Areas Of Fog then Partly Sunny",
-        "detailedForecast": "Areas of fog and a slight chance of snow before 9am, then areas of fog and a slight chance of rain and snow between 9am and 11am. Partly sunny. High near 38, with temperatures falling to around 36 in the afternoon. West wind around 1 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "Areas of fog and a slight chance of rain and snow before 11am. Partly sunny. High near 38, with temperatures falling to around 36 in the afternoon. West wind around 1 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-05T15:11:00+00:00",
+      "timestamp": "2026-12-05T16:11:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
       "windMph": 0,
       "windGustMph": null,
-      "windDirection": 164,
+      "windDirection": 209,
       "humidity": 100,
       "representative": true
     },

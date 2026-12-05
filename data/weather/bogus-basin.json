@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T06:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T09:00:00-07:00",
+      "startTime": "2026-12-05T10:00:00-07:00",
       "isDaytime": true,
       "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "21 mph",
+      "windSpeed": "17 mph",
       "windDirection": "NNW",
       "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/wind_few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "21 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T10:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T09:00:00-07:00",
+        "startTime": "2026-12-05T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "6 to 21 mph",
+        "windSpeed": "6 to 17 mph",
         "windDirection": "NNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 30, with temperatures falling to around 26 in the afternoon. North northwest wind 6 to 21 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/wind_few?size=medium"
+        "detailedForecast": "Sunny. High near 30, with temperatures falling to around 26 in the afternoon. North northwest wind 6 to 17 mph, with gusts as high as 26 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
