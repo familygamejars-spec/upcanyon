@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T08:00:00-07:00",
+        "startTime": "2026-12-05T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 81,
+        "precipChance": 95,
         "windSpeed": "6 mph",
-        "windDirection": "SW",
+        "windDirection": "S",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Snow likely before 11am, then rain and snow. Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. Southwest wind around 6 mph. Chance of precipitation is 80%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
+        "detailedForecast": "Rain and snow. Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South wind around 6 mph. Chance of precipitation is 100%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 11.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-05T14:50:00+00:00",
+      "timestamp": "2026-12-05T15:35:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 32,
-      "windMph": 9,
+      "temperatureF": 34,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 93,
+      "windDirection": 170,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],

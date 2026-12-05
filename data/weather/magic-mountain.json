@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T08:00:00-07:00",
+        "startTime": "2026-12-05T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
-        "precipChance": 50,
-        "windSpeed": "12 to 25 mph",
+        "precipChance": 57,
+        "windSpeed": "12 to 26 mph",
         "windDirection": "WNW",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 22. West northwest wind 12 to 25 mph, with gusts as high as 39 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
+        "shortForecast": "Snow Showers Likely",
+        "detailedForecast": "Snow showers likely. Mostly cloudy, with a high near 22. West northwest wind 12 to 26 mph, with gusts as high as 40 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,7 +370,7 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-05T13:58:00+00:00",
+      "timestamp": "2026-12-05T14:58:00+00:00",
       "textDescription": "",
       "temperatureF": 31,
       "windMph": null,
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 0.7,
-      "next48In": 0.7,
-      "next72In": 0.7,
+      "next24In": 0.6,
+      "next48In": 0.6,
+      "next72In": 0.6,
       "gridUpdated": "2026-12-05T06:29:34+00:00"
     }
   }
