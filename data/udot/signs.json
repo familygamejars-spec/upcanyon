@@ -27,18 +27,6 @@
       ]
     },
     {
-      "id": "ADX--71041",
-      "name": "US-191 NB @ MP 251.6, CC",
-      "roadway": "US-191",
-      "direction": "Northbound",
-      "lat": 39.72623,
-      "lon": -110.86804,
-      "messages": [
-        "CHAINS REQUIRED\nFOR SEMIS",
-        "CHAINS REQUIRED\nMP 260-272"
-      ]
-    },
-    {
       "id": "ADX--71668",
       "name": "12th St / Ogden Canyon Rd / SR-39 EB @ Harrison Blvd / MP 8, OGD",
       "roadway": "SR-39",
@@ -48,6 +36,18 @@
       "messages": [
         "ROADWORK\n5 MILE\nAHEAD",
         "ROADWORK\nONE WAY\nFLAGGING"
+      ]
+    },
+    {
+      "id": "ADX--71698",
+      "name": "800 N / SR-52 EB @ 1500 E, ORM",
+      "roadway": "SR-52",
+      "direction": "Eastbound",
+      "lat": 40.31323,
+      "lon": -111.65761,
+      "messages": [
+        "TRACTION\nDEVICES REQ",
+        "SR-92"
       ]
     },
     {
@@ -182,6 +182,30 @@
       ]
     },
     {
+      "id": "ADX--71988",
+      "name": "Provo Canyon Rd / US-189 EB @ Canyon Glen Park / MP 9.93, UT",
+      "roadway": "US-189",
+      "direction": "Eastbound",
+      "lat": 40.32853,
+      "lon": -111.6207,
+      "messages": [
+        "TRACTION\nDEVICES\nREQUIRED",
+        "SR-92\nSUNDANCE"
+      ]
+    },
+    {
+      "id": "ADX--71990",
+      "name": "Provo Canyon Rd / US-189 EB @ Canyon View Park / MP 8.46, PVO",
+      "roadway": "US-189",
+      "direction": "Eastbound",
+      "lat": 40.32365,
+      "lon": -111.64305,
+      "messages": [
+        "TRACTION\nDEVICES\nREQUIRED",
+        "SR-92\nSUNDANCE"
+      ]
+    },
+    {
       "id": "ADX--71992",
       "name": "Provo Canyon Rd / US-189 EB @ Little Deer Creek Cir / MP 17.32, WA",
       "roadway": "US-189",
@@ -240,6 +264,30 @@
       ]
     },
     {
+      "id": "ADX--72053",
+      "name": "University Ave / US-189 NB @ 5800 N, PVO",
+      "roadway": "US-189",
+      "direction": "Northbound",
+      "lat": 40.30774,
+      "lon": -111.65524,
+      "messages": [
+        "TRACTION\nDEVICES REQ",
+        "SR-92"
+      ]
+    },
+    {
+      "id": "ADX--72059",
+      "name": "US-189 WB @ Deer Creek Reservoir / MP 18.85, WA",
+      "roadway": "US-189",
+      "direction": "Westbound",
+      "lat": 40.41156,
+      "lon": -111.51057,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED SR-92",
+        "TRACTION DEVS\nREQUIRED SR-92"
+      ]
+    },
+    {
       "id": "ADX--72061",
       "name": "US-191 SB @ 400 S / MP 294.7 DCH",
       "roadway": "US-191",
@@ -249,18 +297,6 @@
       "messages": [
         "CHAINS REQUIRED\nFOR SEMIS",
         "CHAINS REQUIRED\nAT MP 272"
-      ]
-    },
-    {
-      "id": "ADX--72069",
-      "name": "US-40 WB @ 500 E / MP 87, DCH",
-      "roadway": "US-40",
-      "direction": "Westbound",
-      "lat": 40.16283,
-      "lon": -110.39338,
-      "messages": [
-        "TRACTION DEVICES\nREQUIRED FOR SEMIS\nSB US-191",
-        "TRACTION DEVICES\nREQUIRED FOR SEMIS\nIN INDIAN CANYON"
       ]
     },
     {
