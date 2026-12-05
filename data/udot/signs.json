@@ -34,7 +34,8 @@
       "lat": 39.72623,
       "lon": -110.86804,
       "messages": [
-        "US-191 CLOSED"
+        "CHAINS REQUIRED\nFOR SEMIS",
+        "CHAINS REQUIRED\nMP 260-272"
       ]
     },
     {
@@ -83,28 +84,6 @@
       "messages": [
         "US-189\nUNIVERSITY AVENUE\nUNDER CONSTRUCTION",
         "US-189\nPROVO CANYON TRAFFIC\nUSE 800 N EXIT 272"
-      ]
-    },
-    {
-      "id": "ADX--71786",
-      "name": "I-15 NB @ Milepost 90.05, RN",
-      "roadway": "I-15",
-      "direction": "Northbound",
-      "lat": 38.01739,
-      "lon": -112.71768,
-      "messages": [
-        "SLIPPERY ROADS\nNEXT 20 MILES \nUSE CAUTION"
-      ]
-    },
-    {
-      "id": "ADX--71822",
-      "name": "I-15 SB @ Beaver / MP 113.3, BV",
-      "roadway": "I-15",
-      "direction": "Southbound",
-      "lat": 38.31266,
-      "lon": -112.65486,
-      "messages": [
-        "SLIPPERY ROADS\nNEXT 25 MILES \nUSE CAUTION"
       ]
     },
     {
@@ -249,6 +228,18 @@
       ]
     },
     {
+      "id": "ADX--72029",
+      "name": "State St / SR-9 EB @ Milepost 1.42, HRC",
+      "roadway": "SR-9",
+      "direction": "Eastbound",
+      "lat": 37.16108,
+      "lon": -113.42999,
+      "messages": [
+        "ZION NP\nVEH SIZE\nLIMITS",
+        "ZION NP\nWEBSITE\nFOR INFO"
+      ]
+    },
+    {
       "id": "ADX--72069",
       "name": "US-40 WB @ 500 E / MP 87, DCH",
       "roadway": "US-40",
@@ -258,17 +249,6 @@
       "messages": [
         "TRACTION DEVICES\nREQUIRED FOR SEMIS\nSB US-191",
         "TRACTION DEVICES\nREQUIRED FOR SEMIS\nIN INDIAN CANYON"
-      ]
-    },
-    {
-      "id": "ADX--72075",
-      "name": "US-6 NB @ 1000 N / MP 231.74, HLP",
-      "roadway": "US-6",
-      "direction": "Westbound",
-      "lat": 39.70179,
-      "lon": -110.86809,
-      "messages": [
-        "US-191 CLOSED"
       ]
     },
     {
@@ -291,6 +271,30 @@
       "lon": -111.92983,
       "messages": [
         "SLIPPERY ROADS\nNEXT 15 MILES\nUSE CAUTION"
+      ]
+    },
+    {
+      "id": "ADX--73246",
+      "name": "9400 S / SR-209 @ 1700 E, SND",
+      "roadway": "SR-209",
+      "direction": "Eastbound",
+      "lat": 40.58029,
+      "lon": -111.84118,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
+      ]
+    },
+    {
+      "id": "ADX--73247",
+      "name": "6200 S / SR-190 @ 3200 E, HDY",
+      "roadway": "SR-190",
+      "direction": "Southbound",
+      "lat": 40.63532,
+      "lon": -111.80322,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
       ]
     },
     {
