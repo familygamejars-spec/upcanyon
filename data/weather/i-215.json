@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-05T11:56:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T08:00:00-07:00",
+      "startTime": "2026-12-05T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 32,
+      "temperature": 34,
       "temperatureUnit": "F",
       "precipChance": 82,
       "windSpeed": "3 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 82,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 27,
+        "windSpeed": "3 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-05T08:00:00-07:00",
+        "startTime": "2026-12-05T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -370,21 +370,21 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 12.4,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-05T15:35:00+00:00",
+      "timestamp": "2026-12-05T16:15:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
-      "windMph": 5,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 270,
-      "humidity": 86,
+      "windDirection": 280,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.68&lon=-111.88",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 0.1,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
       "gridUpdated": "2026-12-05T11:56:25+00:00"
     }
   }
