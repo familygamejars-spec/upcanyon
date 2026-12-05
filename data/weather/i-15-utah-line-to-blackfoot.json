@@ -9,34 +9,21 @@
     "gridX": 110,
     "gridY": 35,
     "elevationM": 2011.0704,
-    "forecastUpdated": "2026-12-04T23:30:56+00:00",
+    "forecastUpdated": "2026-12-05T02:41:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T19:00:00-07:00",
+      "startTime": "2026-12-04T20:00:00-07:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 93,
-      "windSpeed": "6 mph",
-      "windDirection": "WNW",
+      "precipChance": 92,
+      "windSpeed": "8 mph",
+      "windDirection": "NNW",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 93,
-        "windSpeed": "6 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T20:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 67,
+        "windSpeed": "15 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T19:00:00-07:00",
+        "startTime": "2026-12-04T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 93,
-        "windSpeed": "6 to 16 mph",
+        "precipChance": 92,
+        "windSpeed": "8 to 16 mph",
         "windDirection": "NNW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 31 overnight. North northwest wind 6 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
+        "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 31 overnight. North northwest wind 8 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
       },
       {
@@ -370,34 +370,34 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-05T01:30:00+00:00",
+      "timestamp": "2026-12-05T03:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 10,
-      "windGustMph": 21,
-      "windDirection": 328,
-      "humidity": 89,
+      "temperatureF": 38,
+      "windMph": 7,
+      "windGustMph": null,
+      "windDirection": 320,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.053294a6af8b229f38a654e7c20cf3bc7ec13ee1.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.da46acef14f521f14d98a429e52f216d640cb2dd.002.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 4 at 3:28PM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Moderate to heavy snow at times. Total accumulations of 1 to\n4 inches across lower elevations, with 2 to 6 inches across the\nMagic Valley. For higher elevations, 9 to 15 inches, with up to 2\nfeet across the South Hills and Albion Mountains. Winds gusting 30\nto 40 mph especially across higher elevations and Interstate 84\nsouth of the 86 Junction.\n\n* WHERE...Eastern Magic Valley, Bear Lake Valley, Bear River Range,\nBlackfoot Mountains, Caribou Range, Franklin/Eastern Oneida Region,\nMarsh and Arbon Highlands, Raft River Region, and Southern\nHills/Albion Mountains.\n\n* WHEN...Until 11 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact Friday evening and Saturday travel.",
+        "headline": "Winter Storm Warning issued December 4 at 7:39PM MST until December 5 at 11:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Moderate to heavy snow at times. Total accumulations of 1 to\n4 inches across lower elevations, with 2 to 6 inches across the\nMagic Valley. For higher elevations, 9 to 15 inches, with up to 2\nfeet across the South Hills and Albion Mountains. Winds gusting 30\nto 40 mph especially across higher elevations and Interstate 84\nsouth of the 86 Junction.\n\n* WHERE...Eastern Magic Valley, Bear Lake Valley, Bear River Range,\nBlackfoot Mountains, Caribou Range, Franklin/Eastern Oneida Region,\nMarsh and Arbon Highlands, Raft River Region, and Southern\nHills/Albion Mountains.\n\n* WHEN...Until 11 PM MST Saturday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact Friday night and Saturday travel.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
-        "onset": "2026-12-04T15:28:00-07:00",
+        "onset": "2026-12-04T19:39:00-07:00",
         "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.053294a6af8b229f38a654e7c20cf3bc7ec13ee1.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.da46acef14f521f14d98a429e52f216d640cb2dd.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 4.1,
-      "next48In": 4.2,
-      "next72In": 4.2,
-      "gridUpdated": "2026-12-04T23:30:56+00:00"
+      "next24In": 3.9,
+      "next48In": 4,
+      "next72In": 4,
+      "gridUpdated": "2026-12-05T02:41:06+00:00"
     }
   }
 }

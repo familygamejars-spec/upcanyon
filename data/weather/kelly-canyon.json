@@ -9,34 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-04T23:30:56+00:00",
+    "forecastUpdated": "2026-12-05T02:41:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-04T19:00:00-07:00",
+      "startTime": "2026-12-04T20:00:00-07:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 23,
+      "precipChance": 25,
       "windSpeed": "6 mph",
-      "windDirection": "NE",
-      "shortForecast": "Slight Chance Rain And Snow",
+      "windDirection": "ENE",
+      "shortForecast": "Chance Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-04T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "6 mph",
-        "windDirection": "NE",
-        "shortForecast": "Slight Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-04T20:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-05T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "7 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-04T19:00:00-07:00",
+        "startTime": "2026-12-04T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-05T01:30:00+00:00",
+      "timestamp": "2026-12-05T03:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 1,
-      "windGustMph": 4,
-      "windDirection": 91,
-      "humidity": 87,
+      "temperatureF": 36,
+      "windMph": 10,
+      "windGustMph": null,
+      "windDirection": 189,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0.8,
       "next48In": 0.8,
       "next72In": 0.8,
-      "gridUpdated": "2026-12-04T23:30:56+00:00"
+      "gridUpdated": "2026-12-05T02:41:06+00:00"
     }
   }
 }
