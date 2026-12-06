@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T18:31:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T13:00:00-07:00",
+      "startTime": "2026-12-06T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 31,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "E",
+      "windDirection": "S",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 10,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-06T13:00:00-07:00",
+        "startTime": "2026-12-06T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
-        "windDirection": "SE",
+        "windDirection": "SSE",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 31, with temperatures falling to around 25 in the afternoon. Southeast wind around 2 mph.",
+        "detailedForecast": "Sunny. High near 31, with temperatures falling to around 25 in the afternoon. South southeast wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 54.5,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-06T19:50:00+00:00",
+      "timestamp": "2026-12-06T20:50:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 34,
-      "windMph": 5,
+      "temperatureF": 36,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 69,
+      "windDirection": 240,
+      "humidity": 64,
       "representative": false
     },
     "alerts": [],
