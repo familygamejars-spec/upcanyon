@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD19",
+      "stationName": "Fourth Of July Pass",
+      "distanceKm": 9.6,
+      "elevationM": 951.2808,
+      "timestamp": "2026-12-06T21:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 30,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": 29,
+      "humidity": 94,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
