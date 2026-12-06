@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-06T00:17:25+00:00",
+    "forecastUpdated": "2026-12-06T02:47:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T19:00:00-07:00",
+      "startTime": "2026-12-05T20:00:00-07:00",
       "isDaytime": false,
-      "temperature": 22,
+      "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 5,
-      "windSpeed": "7 mph",
-      "windDirection": "NNE",
+      "precipChance": 2,
+      "windSpeed": "8 mph",
+      "windDirection": "NNW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "7 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T20:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-05T19:00:00-07:00",
+        "startTime": "2026-12-05T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 13,
         "temperatureUnit": "F",
-        "precipChance": 5,
+        "precipChance": 2,
         "windSpeed": "8 mph",
         "windDirection": "NE",
         "shortForecast": "Mostly Cloudy",
@@ -370,9 +370,9 @@
       "stationName": "Jackson, Jackson Hole Airport",
       "distanceKm": 26.8,
       "elevationM": 1965.96,
-      "timestamp": "2026-12-06T00:53:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 30,
+      "timestamp": "2026-12-06T02:53:00+00:00",
+      "textDescription": "",
+      "temperatureF": 27,
       "windMph": 9,
       "windGustMph": null,
       "windDirection": 10,
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-06T00:17:25+00:00"
+      "gridUpdated": "2026-12-06T02:47:22+00:00"
     }
   }
 }

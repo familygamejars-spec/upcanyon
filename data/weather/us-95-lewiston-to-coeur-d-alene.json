@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T22:16:17+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T18:00:00-08:00",
+      "startTime": "2026-12-05T19:00:00-08:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
-      "windDirection": "E",
-      "shortForecast": "Mostly Clear",
+      "windDirection": "NE",
+      "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T18:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T19:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "SE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-05T18:00:00-08:00",
+        "startTime": "2026-12-05T19:00:00-08:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "1 mph",
-        "windDirection": "E",
+        "windDirection": "NE",
         "shortForecast": "Partly Cloudy then Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog between 4am and 5am. Partly cloudy, with a low around 26. East wind around 1 mph.",
+        "detailedForecast": "Patchy freezing fog between 4am and 5am. Partly cloudy, with a low around 26. Northeast wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct/fog?size=medium"
       },
       {

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T20:00:42+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T19:00:00-07:00",
+      "startTime": "2026-12-05T20:00:00-07:00",
       "isDaytime": false,
-      "temperature": 27,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "NNE",
+      "windDirection": "NE",
       "shortForecast": "Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T20:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "S",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-05T19:00:00-07:00",
+        "startTime": "2026-12-05T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "ESE",
+        "windDirection": "SE",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 24. East southeast wind around 3 mph.",
+        "detailedForecast": "Mostly clear, with a low around 24. Southeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "SCFI1",
-      "stationName": "SLATE CREEK",
-      "distanceKm": 22.6,
-      "elevationM": 477.9264,
-      "timestamp": "2026-12-06T01:10:00+00:00",
+      "stationId": "KGIC",
+      "stationName": "Grangeville - Idaho County Airport",
+      "distanceKm": 15.8,
+      "elevationM": 1001.8776,
+      "timestamp": "2026-12-06T02:55:00+00:00",
       "textDescription": "",
-      "temperatureF": 41,
-      "windMph": 0,
-      "windGustMph": 2,
-      "windDirection": 148,
-      "humidity": 75,
+      "temperatureF": 30,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 110,
+      "humidity": 95,
       "representative": false
     },
     "alerts": [],
