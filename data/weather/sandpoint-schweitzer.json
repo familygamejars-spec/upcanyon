@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T11:26:37+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T08:00:00-08:00",
+      "startTime": "2026-12-06T09:00:00-08:00",
       "isDaytime": true,
-      "temperature": 18,
+      "temperature": 21,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "2 mph",
-      "windDirection": "W",
+      "windSpeed": "3 mph",
+      "windDirection": "SW",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T08:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "W",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T09:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T20:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 19,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-06T08:00:00-08:00",
+        "startTime": "2026-12-06T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "2 to 6 mph",
         "windDirection": "SW",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog before 1pm. Mostly cloudy. High near 26, with temperatures falling to around 22 in the afternoon. Southwest wind 2 to 6 mph.",
+        "detailedForecast": "Patchy freezing fog between 8am and 1pm. Partly sunny. High near 26, with temperatures falling to around 22 in the afternoon. Southwest wind 2 to 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -366,23 +366,23 @@
       }
     ],
     "observation": {
-      "stationId": "PLKI1",
-      "stationName": "PRIEST LAKE",
-      "distanceKm": 33.9,
-      "elevationM": 792.48,
-      "timestamp": "2026-12-06T15:08:00+00:00",
+      "stationId": "KSZT",
+      "stationName": "Sandpoint, Sandpoint Airport",
+      "distanceKm": 8.8,
+      "elevationM": 648.0048,
+      "timestamp": "2026-12-06T16:35:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
+      "temperatureF": 28,
       "windMph": 0,
-      "windGustMph": 1,
-      "windDirection": 173,
+      "windGustMph": null,
+      "windDirection": 0,
       "humidity": 100,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 0.4,
+      "next24In": 0.5,
       "next48In": 0.6,
       "next72In": 2.9,
       "gridUpdated": "2026-12-06T11:26:37+00:00"

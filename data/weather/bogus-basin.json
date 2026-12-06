@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T09:00:00-07:00",
+      "startTime": "2026-12-06T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 23,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "6 mph",
+      "windSpeed": "7 mph",
       "windDirection": "SE",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-06T09:00:00-07:00",
+        "startTime": "2026-12-06T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "TOWN CREEK",
       "distanceKm": 24.4,
       "elevationM": 1415.796,
-      "timestamp": "2026-12-06T15:19:00+00:00",
+      "timestamp": "2026-12-06T16:19:00+00:00",
       "textDescription": "",
       "temperatureF": 18,
-      "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 134,
-      "humidity": 95,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 143,
+      "humidity": 92,
       "representative": false
     },
     "alerts": [],
