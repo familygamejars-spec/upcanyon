@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-06T04:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T21:00:00-07:00",
+      "startTime": "2026-12-05T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 8,
       "windSpeed": "3 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "3 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T22:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "E",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-05T21:00:00-07:00",
+        "startTime": "2026-12-05T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
@@ -370,26 +370,26 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-06T04:15:00+00:00",
+      "timestamp": "2026-12-06T04:55:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 32,
-      "windMph": 3,
+      "temperatureF": 30,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 110,
+      "windDirection": 0,
       "humidity": 93,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 5 at 10:21AM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow. Additional snow accumulations up to 3 inches.\n\n* WHERE...In Utah, Bear Lake and Bear River Valley and Wasatch Back.\nIn Wyoming, Southwest Wyoming.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Winter driving conditions are expected.",
-        "instruction": "Slow down and use caution while traveling. In Utah, for winter road\nconditions from the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nIn Wyoming, for winter road conditions from the Wyoming Department of\nTransportation, visit http://www.wyoroad.info or dial 511.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-05T10:21:00-07:00",
+        "headline": "Winter Weather Advisory issued December 5 at 10:34PM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
+        "description": "Precipitation will continue to taper off tonight across the Wasatch\nMountains, central Utah mountains, Wasatch Back, Bear River Valley,\nand southwest Wyoming. Very little or no additional accumulation is\nexpected.",
+        "instruction": null,
+        "onset": "2026-12-05T22:34:00-07:00",
         "ends": "2026-12-05T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",

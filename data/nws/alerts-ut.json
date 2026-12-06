@@ -3,16 +3,19 @@
   "staleAfterMinutes": 90,
   "data": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.001.1",
       "event": "Winter Weather Advisory",
       "severity": "Moderate",
-      "headline": "Winter Weather Advisory issued December 5 at 10:21AM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
-      "onset": "2026-12-05T10:21:00-07:00",
+      "headline": "Winter Weather Advisory issued December 5 at 10:34PM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
+      "onset": "2026-12-05T22:34:00-07:00",
       "ends": "2026-12-05T23:00:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.001.1",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.001.1",
       "zones": [
         "UTZ108",
         "UTZ109",
+        "UTZ110",
+        "UTZ111",
+        "UTZ117",
         "WYZ021"
       ],
       "rings": [
@@ -842,52 +845,6 @@
             41.328
           ]
         ],
-        [
-          [
-            -110.924,
-            41.579
-          ],
-          [
-            -110.048,
-            41.577
-          ],
-          [
-            -110.049,
-            40.998
-          ],
-          [
-            -110.501,
-            40.995
-          ],
-          [
-            -111.047,
-            40.999
-          ],
-          [
-            -111.046,
-            41.58
-          ],
-          [
-            -110.924,
-            41.579
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.002.1",
-      "event": "Winter Weather Advisory",
-      "severity": "Moderate",
-      "headline": "Winter Weather Advisory issued December 5 at 10:21AM MST until December 5 at 11:00PM MST by NWS Salt Lake City UT",
-      "onset": "2026-12-05T10:21:00-07:00",
-      "ends": "2026-12-05T23:00:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.002.1",
-      "zones": [
-        "UTZ110",
-        "UTZ111",
-        "UTZ117"
-      ],
-      "rings": [
         [
           [
             -111.049,
@@ -3903,17 +3860,47 @@
             -112.195,
             39.549
           ]
+        ],
+        [
+          [
+            -110.924,
+            41.579
+          ],
+          [
+            -110.048,
+            41.577
+          ],
+          [
+            -110.049,
+            40.998
+          ],
+          [
+            -110.501,
+            40.995
+          ],
+          [
+            -111.047,
+            40.999
+          ],
+          [
+            -111.046,
+            41.58
+          ],
+          [
+            -110.924,
+            41.579
+          ]
         ]
       ]
     },
     {
-      "id": "urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.003.1",
+      "id": "urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.002.1",
       "event": "Winter Weather Advisory",
       "severity": "Moderate",
-      "headline": "Winter Weather Advisory issued December 5 at 10:21AM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
-      "onset": "2026-12-05T10:21:00-07:00",
+      "headline": "Winter Weather Advisory issued December 5 at 10:34PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
+      "onset": "2026-12-05T22:34:00-07:00",
       "ends": "2026-12-06T05:00:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91f57c67505edcae9af36216510b44bdd8345ec6.003.1",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.002.1",
       "zones": [
         "UTZ112",
         "UTZ113"
