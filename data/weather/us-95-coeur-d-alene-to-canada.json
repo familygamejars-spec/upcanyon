@@ -183,20 +183,7 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-06T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Areas Of Freezing Fog",
-        "detailedForecast": "Areas of freezing fog. Mostly cloudy, with a low around 29. Wind around 0 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-06T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 29,
@@ -257,7 +244,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "A chance of snow before 7am, then rain and snow between 7am and 4pm, then rain and snow. Cloudy, with a high near 40. Chance of precipitation is 80%.",
+        "detailedForecast": "A chance of snow before 7am, then rain and snow between 7am and 4pm, then rain and snow. Cloudy, with a high near 40. South wind 5 to 9 mph, with gusts as high as 20 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow after 10am. Mostly cloudy, with a high near 34. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,50?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-12T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 60,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 30. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       }
     ],
     "observation": {

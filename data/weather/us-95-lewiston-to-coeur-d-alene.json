@@ -183,20 +183,7 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-06T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "E",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog. Partly cloudy, with a low around 26. East wind around 1 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-06T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/fog/bkn?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 26,
@@ -231,7 +218,7 @@
         "windSpeed": "2 mph",
         "windDirection": "S",
         "shortForecast": "Slight Chance Light Snow then Partly Sunny",
-        "detailedForecast": "A slight chance of snow before 10am. Partly sunny, with a high near 36. South wind around 2 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A slight chance of snow before 10am. Partly sunny. High near 36, with temperatures falling to around 33 in the afternoon. South wind around 2 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely after 10am. Mostly cloudy, with a high near 44. Chance of precipitation is 60%.",
+        "detailedForecast": "Rain likely after 10am. Mostly cloudy, with a high near 44. South wind around 5 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,60?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow after 10am. Mostly cloudy, with a high near 35. Chance of precipitation is 50%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,50?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-12T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 60,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 32. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,60?size=medium"
       }
     ],
     "observation": {
