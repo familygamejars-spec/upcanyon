@@ -13,8 +13,11 @@ import AdSlot from '../components/AdSlot.astro';
     Road status, weather and alerts for the Wasatch canyons, Utah and Idaho highways and Idaho ski areas, refreshed automatically from UDOT and the National Weather Service.
   </p>
 
-  <div class="mt-6"><LiveMap /></div>
-
   <ConditionsList />
+
+  <section class="mt-10" aria-labelledby="map-heading">
+    <h2 id="map-heading" class="mb-3 text-xl font-bold">3D Live Map</h2>
+    <LiveMap />
+  </section>
   <AdSlot name="home-after-list" />
 </Base>

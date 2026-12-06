@@ -11,6 +11,8 @@ async function openMap(page: Page) {
   await page.goto('/');
   const map = page.locator('#live-map');
   await expect(map).toHaveAttribute('data-ready', 'true', { timeout: 60_000 });
+  // The map sits under the conditions list on the home page: bring it fully on screen.
+  await map.evaluate((el) => el.scrollIntoView({ block: 'start', behavior: 'instant' }));
   return map;
 }
 
@@ -71,15 +73,25 @@ test('right-drag rotates the map (desktop mouse)', async ({ page }, info) => {
   await expect.poll(async () => Number(await map.getAttribute('data-heading')), { timeout: 5000 }).not.toBe(h0);
 });
 
-test('laptop controls: scroll zooms at the cursor, Shift+drag rotates, arrow keys pan', async ({ page }, info) => {
+test('laptop controls: page scrolls past the map until it is clicked, then scroll zooms at the cursor, Shift+drag rotates, arrow keys pan', async ({ page }, info) => {
   test.skip(info.project.name !== 'desktop', 'mouse/keyboard');
   test.setTimeout(180_000);
   const map = await openMap(page);
   const cam = () => page.evaluate(() => { const c = (window as any).__upcanyonMap.viewer.camera; const g = c.positionCartographic; return { lon: g.longitude, lat: g.latitude, h: g.height, heading: c.heading }; });
   const box = (await map.locator('canvas').first().boundingBox())!;
   const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
-  const a = await cam();
+  // Before clicking: two-finger scroll over the map scrolls the page and leaves the map alone.
+  const h0 = (await cam()).h;
   await page.mouse.move(cx, cy);
+  const y0 = await page.evaluate(() => scrollY);
+  await page.mouse.wheel(0, 200);
+  await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(y0);
+  expect(Math.abs((await cam()).h - h0)).toBeLessThan(h0 * 0.01);
+  await page.evaluate((y) => scrollTo(0, y), y0);
+  // After clicking the map, scroll zooms at the cursor.
+  await page.mouse.move(cx, cy);
+  await page.mouse.down(); await page.mouse.up();
+  const a = await cam();
   for (let i = 0; i < 4; i++) await page.mouse.wheel(0, -120);
   await expect.poll(async () => (await cam()).h).toBeLessThan(a.h * 0.8);
   // trackpad pinch arrives as Ctrl + wheel

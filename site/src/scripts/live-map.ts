@@ -1065,7 +1065,29 @@ async function start() {
     const dir = Cesium.Cartesian3.normalize(Cesium.Cartesian3.subtract(target, cam.positionWC, new Cesium.Cartesian3()), new Cesium.Cartesian3());
     cam.move(dir, dist - next);
   }
-  // Mouse wheel, two-finger trackpad scroll and trackpad pinch (Ctrl + wheel) all zoom at the cursor.
+  // Zoom at the cursor with the mouse wheel / two-finger scroll, but only once the map is "engaged"
+  // (clicked, until the pointer leaves it) or full screen, so scrolling the page past the map doesn't
+  // stall on it. Trackpad pinch (Ctrl + wheel) always zooms.
+  let engaged = false;
+  const scrollHint = root.querySelector<HTMLElement>('[data-scroll-hint]');
+  let hintTimer: ReturnType<typeof setTimeout> | undefined;
+  scene.canvas.addEventListener('pointerdown', () => { engaged = true; if (scrollHint) scrollHint.style.opacity = '0'; });
+  scene.canvas.addEventListener('pointerleave', (ev) => { if (ev.pointerType === 'mouse') engaged = false; });
+  // Capture phase on the map's container runs before Cesium's own canvas wheel listener (which always
+  // cancels page scrolling), so an un-engaged scroll never reaches Cesium and the page scrolls normally.
+  root.addEventListener(
+    'wheel',
+    (ev) => {
+      if (ev.target !== scene.canvas || ev.ctrlKey || engaged || root.dataset.expanded === 'true') return;
+      ev.stopPropagation();
+      if (scrollHint) {
+        scrollHint.style.opacity = '1';
+        clearTimeout(hintTimer);
+        hintTimer = setTimeout(() => (scrollHint.style.opacity = '0'), 1200);
+      }
+    },
+    { capture: true, passive: true },
+  );
   scene.canvas.addEventListener(
     'wheel',
     (ev) => {

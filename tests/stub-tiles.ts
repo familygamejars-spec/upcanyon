@@ -5,7 +5,7 @@
 import type { Page } from '@playwright/test';
 import { deflateSync } from 'node:zlib';
 
-function png(w: number, h: number, rgba: [number, number, number, number]): Buffer {
+export function png(w: number, h: number, rgba: [number, number, number, number]): Buffer {
   const crcTable = Array.from({ length: 256 }, (_, n) => {
     let c = n;
     for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;

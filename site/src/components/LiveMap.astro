@@ -68,7 +68,7 @@ const quick = (ids: string[]) => ids.map((id) => rows.find((r) => r.id === id)).
 const chipOrder = quick(['pins', 'resorts', 'skiruns', 'snow', 'radar', 'alerts', 'avalanche', 'roads', 'cams', 'plows', 'incidents', 'signs', 'traffic', 'wind', 'lightning', 'fires']);
 ---
 <section id="live-map" aria-label="3D Live Map" data-ready="false" data-esri={adsOn ? undefined : "true"} data-ion-token={ionToken || undefined} data-tomtom-key={tomtomKey || undefined}
-         class="relative -mx-4 h-[72vh] min-h-[440px] overflow-hidden bg-slate-900 sm:mx-0 sm:h-[600px] sm:rounded-2xl">
+         class="relative -mx-4 h-[72svh] min-h-[440px] overflow-hidden bg-slate-900 sm:mx-0 sm:h-[600px] sm:rounded-2xl">
   <div id="cesium" class="absolute inset-0"></div>
 
   <noscript><p class="absolute inset-x-4 top-16 rounded-lg bg-white/90 p-3 text-sm text-slate-900">The 3D Live Map needs JavaScript. The full status list is below the map.</p></noscript>
@@ -118,7 +118,11 @@ const chipOrder = quick(['pins', 'resorts', 'skiruns', 'snow', 'radar', 'alerts'
     </button>
   </div>
   <p class="map-hint pointer-events-none absolute transition-opacity duration-700 bottom-6 left-1/2 z-10 hidden -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-900/75 px-3 py-1 text-xs text-white sm:block">
-    Drag to move · scroll or pinch to zoom · Shift+drag to rotate and tilt
+    Drag to move · click, then scroll to zoom (or pinch) · Shift+drag to rotate and tilt
+  </p>
+  <!-- Shown when someone scrolls the page over the map before clicking it (scroll passes through to the page). -->
+  <p data-scroll-hint aria-hidden="true" class="pointer-events-none absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-slate-900/80 px-4 py-2 text-sm text-white opacity-0 transition-opacity duration-300">
+    Click the map to zoom with scroll · or pinch
   </p>
   <p class="map-hint pointer-events-none absolute transition-opacity duration-700 top-16 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-full bg-slate-900/75 px-3 py-1 text-xs text-white sm:hidden">
     Two fingers: twist to rotate, drag to tilt

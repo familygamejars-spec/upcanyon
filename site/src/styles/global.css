@@ -11,6 +11,10 @@
 }
 
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4rem; }
+/* Canyon pages: the jump bar is the only sticky thing, so sections land exactly under it (--jump-h is set by
+   the page script from the bar's real height). No smooth-scroll on html: the tab script animates its own taps. */
+html:has([data-jump]) { scroll-padding-top: 0; scroll-behavior: auto; }
+[data-jump-target] { scroll-margin-top: var(--jump-h, 3rem); }
 /* Horizontal chip rows (map chips, canyon-page jump bar) scroll without a visible scrollbar. */
 .chip-row { scrollbar-width: none; }
 .chip-row::-webkit-scrollbar { display: none; }
@@ -44,3 +48,7 @@ body { background: var(--color-slate-50); color: var(--color-slate-900); }
 .cam-lb-src:hover { color: #c6d3e6 !important; text-decoration: underline; }
 @media (max-width: 640px) { .cam-lb-hint { display: none; } .cam-lb { width: 100vw; border-radius: .8rem; } }
 html.cam-lb-open { overflow: hidden; }
+
+/* A road cam whose image failed keeps its 16:9 box and says so (components/Cams.astro). */
+.cam-offline { position: relative; }
+.cam-offline::after { content: "Camera offline right now"; position: absolute; inset: 0; display: grid; place-items: center; font-size: .85rem; color: var(--color-slate-500); }

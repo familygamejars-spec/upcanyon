@@ -82,16 +82,20 @@ const groups: { id: string; label: string; tab: string; items: Location[] }[] = 
   <div class="mt-4 space-y-1"><Attribution source="udot" /><Attribution source="nws" /></div>
 </section>
 
-<script>
-  // Tabs: show one group at a time. Remembers the last tab per visitor.
-  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[data-tabs] [data-tab]')];
-  const show = (id: string) => {
-    for (const t of tabs) t.setAttribute('aria-selected', String(t.dataset.tab === id));
-    document.querySelectorAll<HTMLElement>('#status-text [data-group]').forEach((g) => (g.hidden = g.dataset.group !== id));
-    try { localStorage.setItem('conditionsTab', id); } catch {}
-  };
-  let saved: string | null = null;
-  try { saved = localStorage.getItem('conditionsTab'); } catch {}
-  show(tabs.some((t) => t.dataset.tab === saved) ? saved! : tabs[0].dataset.tab!);
-  tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab!)));
+<script is:inline>
+  // Tabs: show one group at a time; remembers the last tab per visitor. Inline (runs while the page is
+  // still being parsed) so the other groups are hidden before the first paint: no list collapsing and
+  // no page jump after load.
+  (() => {
+    const tabs = [...document.querySelectorAll('[data-tabs] [data-tab]')];
+    const show = (id) => {
+      for (const t of tabs) t.setAttribute('aria-selected', String(t.dataset.tab === id));
+      document.querySelectorAll('#status-text [data-group]').forEach((g) => (g.hidden = g.dataset.group !== id));
+      try { localStorage.setItem('conditionsTab', id); } catch {}
+    };
+    let saved = null;
+    try { saved = localStorage.getItem('conditionsTab'); } catch {}
+    show(tabs.some((t) => t.dataset.tab === saved) ? saved : tabs[0].dataset.tab);
+    tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.tab)));
+  })();
 </script>

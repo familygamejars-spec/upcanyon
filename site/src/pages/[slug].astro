@@ -96,14 +96,76 @@ const severityClass: Record<string, string> = {
     const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-jump] a[data-jump-to]')];
     for (const a of links) if (!document.getElementById(a.dataset.jumpTo!)) a.remove();
     const live = links.filter((a) => a.isConnected);
-    // Highlight the section you're reading.
-    const io = new IntersectionObserver((entries) => {
-      for (const e of entries) if (e.isIntersecting) {
-        for (const a of live) a.setAttribute('aria-current', String(a.dataset.jumpTo === e.target.id));
-        live.find((a) => a.dataset.jumpTo === e.target.id)?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-      }
-    }, { rootMargin: '-60px 0px -70% 0px' });
-    for (const a of live) io.observe(document.getElementById(a.dataset.jumpTo!)!);
+    const bar = document.querySelector<HTMLElement>('[data-jump]')!;
+    // Each tab scrolls to its whole section (card), not just the heading. CSS gives these scroll-margin-top
+    // = the sticky bar's height (--jump-h), so they land just under the bar.
+    const targetOf = (a: HTMLAnchorElement) => {
+      const h = document.getElementById(a.dataset.jumpTo!)!;
+      return h.closest<HTMLElement>('section, #traction') ?? h;
+    };
+    const targets = live.map(targetOf);
+    for (const t of targets) t.setAttribute('data-jump-target', '');
+    const setBarHeight = () => document.documentElement.style.setProperty('--jump-h', `${bar.offsetHeight}px`);
+    setBarHeight();
+    new ResizeObserver(setBarHeight).observe(bar);
+
+    let current: HTMLAnchorElement | undefined;
+    const activate = (a: HTMLAnchorElement | undefined) => {
+      if (!a || a === current) return;
+      current = a;
+      for (const x of live) x.setAttribute('aria-current', String(x === a));
+      // Only the chip row scrolls sideways to show the active chip. Never scrollIntoView here: on a sticky
+      // bar it also scrolls the PAGE, which fought every tap (the "scrolls part way" bug).
+      const left = a.offsetLeft; // the sticky bar is the chips' offsetParent
+      const right = left + a.offsetWidth;
+      if (left < bar.scrollLeft) bar.scrollTo({ left: left - 16 });
+      else if (right > bar.scrollLeft + bar.clientWidth) bar.scrollTo({ left: right - bar.clientWidth + 16 });
+    };
+
+    // Scroll-spy: the active tab is the last section whose top has reached the bar. Computed from positions
+    // (not IntersectionObserver enter events), so it can't flip back and forth. Paused while a tap scrolls.
+    let tapScrolling = false;
+    const spy = () => {
+      if (tapScrolling) return;
+      // At the very bottom, short last sections can't reach the bar: keep a tapped one lit while it's on screen.
+      const atEnd = Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight - 2;
+      if (atEnd && current && targetOf(current).getBoundingClientRect().top < innerHeight) return;
+      const line = bar.getBoundingClientRect().bottom + 8;
+      let pick: HTMLAnchorElement | undefined;
+      targets.forEach((t, i) => { if (t.getBoundingClientRect().top <= line) pick = live[i]; });
+      if (!pick) { current = undefined; for (const x of live) x.setAttribute('aria-current', 'false'); return; }
+      activate(pick);
+    };
+    let queued = false;
+    addEventListener('scroll', () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => { queued = false; spy(); });
+    }, { passive: true });
+    spy();
+
+    // Tap: jump straight to the section. No hash change (it made the browser re-jump and filled history), and
+    // no smooth animation: a smooth scroll stalled halfway while camera images decoded, then snapped (tested).
+    // The tapped tab lights up at once; the spy stays paused until the page has stopped moving.
+    for (const a of live) a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const t = targetOf(a);
+      activate(a);
+      tapScrolling = true;
+      t.scrollIntoView({ block: 'start', behavior: 'instant' });
+      let last = -1, still = 0;
+      const watch = () => {
+        still = scrollY === last ? still + 1 : 0;
+        last = scrollY;
+        if (still < 3) return requestAnimationFrame(watch);
+        // Something above may have changed height meanwhile: correct the landing once.
+        const off = t.getBoundingClientRect().top - bar.getBoundingClientRect().bottom;
+        const atEnd = Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight - 1;
+        if (Math.abs(off) > 4 && !atEnd) t.scrollIntoView({ block: 'start', behavior: 'instant' });
+        requestAnimationFrame(() => { tapScrolling = false; });
+      };
+      requestAnimationFrame(watch);
+    });
   </script>
 
   {!d && (

@@ -116,16 +116,34 @@ const label = (s: string) => s.replace(/,\s*[A-Z]{2,3}$/, '');
         e.isIntersecting ? onScreen.add(img) : onScreen.delete(img);
       }))
     : null;
+  // A camera that fails on first load shows a same-size "unavailable" panel instead of collapsing its card
+  // (a collapsing card moved everything below it: the page "jumped" on phones).
+  const stamp = (img: HTMLImageElement, text: string) => {
+    const t = img.closest('li')?.querySelector('[data-cam-time]');
+    if (t) t.textContent = text;
+  };
   imgs.forEach((img) => {
     io?.observe(img);
-    img.addEventListener('error', () => img.closest('li')?.setAttribute('hidden', ''));
-    img.addEventListener('load', () => {
-      const t = img.closest('li')?.querySelector('[data-cam-time]');
-      if (t) t.textContent = `image loaded ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
-    });
+    img.addEventListener('error', () => {
+      img.closest('a')?.classList.add('cam-offline');
+      img.style.visibility = 'hidden';
+      stamp(img, 'camera offline');
+    }, { once: true });
+    img.addEventListener('load', () => stamp(img, `image loaded ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`), { once: true });
   });
+  // Refresh: load the new frame off-screen and swap it in only when it arrived. A failed refresh keeps the
+  // last good frame, so nothing on the page changes size or disappears.
   setInterval(() => {
     if (document.hidden) return;
-    onScreen.forEach((img) => (img.src = `${img.dataset.liveSrc}?t=${Date.now()}`));
+    onScreen.forEach((img) => {
+      const next = new Image();
+      next.onload = () => {
+        img.src = next.src;
+        img.style.visibility = '';
+        img.closest('a')?.classList.remove('cam-offline');
+        stamp(img, `image loaded ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`);
+      };
+      next.src = `${img.dataset.liveSrc}?t=${Date.now()}`;
+    });
   }, 120_000);
 </script>

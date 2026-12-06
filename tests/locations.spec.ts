@@ -81,8 +81,10 @@ test('jump bar: links only to sections the page has, and jumps there', async ({ 
   await expect(bar.getByRole('link', { name: 'Avalanche' })).toHaveCount(1);
   await expect(bar.getByRole('link', { name: 'Passes' })).toHaveCount(1);
   await bar.getByRole('link', { name: 'FAQ' }).click();
-  await expect(page).toHaveURL(/#faq-h$/);
   await expect(page.locator('#faq-h')).toBeInViewport();
+  await expect(bar.getByRole('link', { name: 'FAQ' })).toHaveAttribute('aria-current', 'true');
+  // No hash change: it made the browser re-jump on phones (see scroll-stability.spec.ts).
+  expect(new URL(page.url()).hash).toBe('');
   // A freeway page has no avalanche or passes section, so no links to them.
   await page.goto('/i-15-salt-lake-county/');
   await expect(page.locator('[data-jump]').getByRole('link', { name: 'Avalanche' })).toHaveCount(0);
