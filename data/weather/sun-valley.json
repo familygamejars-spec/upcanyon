@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-06T06:31:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T01:00:00-07:00",
+      "startTime": "2026-12-06T02:00:00-07:00",
       "isDaytime": false,
-      "temperature": 17,
+      "temperature": 16,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "9 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "9 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T02:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-06T01:00:00-07:00",
+        "startTime": "2026-12-06T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 13,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KLLJ",
-      "stationName": "Challis - Challis Airport",
-      "distanceKm": 94.5,
-      "elevationM": 1531.9248,
-      "timestamp": "2026-12-06T08:00:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 21,
-      "windMph": 0,
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-06T08:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 27,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 79,
+      "windDirection": 330,
+      "humidity": 63,
       "representative": false
     },
     "alerts": [],
