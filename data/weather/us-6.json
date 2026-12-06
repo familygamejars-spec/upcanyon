@@ -370,28 +370,16 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-06T10:50:00+00:00",
+      "timestamp": "2026-12-06T11:05:00+00:00",
       "textDescription": "Light Snow",
       "temperatureF": 30,
-      "windMph": 6,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 50,
-      "humidity": 93,
+      "windDirection": 70,
+      "humidity": 100,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.002.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 5 at 10:34PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow. Additional snow accumulations up to 2 inches.\n\n* WHERE...Wasatch Plateau/Book Cliffs and Western Uinta Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions are expected.",
-        "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-05T22:34:00-07:00",
-        "ends": "2026-12-06T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5277116a5ea838a7a6787821b6adebdac0ac1ba6.002.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.98&lon=-111.35",
     "snow": {
       "next24In": 0,
