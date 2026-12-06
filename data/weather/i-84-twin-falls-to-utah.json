@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-06T06:31:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T00:00:00-07:00",
+      "startTime": "2026-12-06T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 29,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "S",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-06T00:00:00-07:00",
+        "startTime": "2026-12-06T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-06T07:30:00+00:00",
+      "timestamp": "2026-12-06T08:00:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 28,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 250,
+      "windDirection": 0,
       "humidity": 93,
       "representative": false
     },
