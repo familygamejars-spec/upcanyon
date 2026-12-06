@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-05T18:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T16:00:00-07:00",
+      "startTime": "2026-12-05T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 44,
+      "temperature": 42,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "7 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T17:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-05T16:00:00-07:00",
+        "startTime": "2026-12-05T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 46,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "WNW",
+        "windSpeed": "9 mph",
+        "windDirection": "NW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 46, with temperatures falling to around 42 in the afternoon. West northwest wind around 7 mph.",
+        "detailedForecast": "Sunny. High near 46, with temperatures falling to around 42 in the afternoon. Northwest wind around 9 mph.",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 55.6,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-05T23:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 35,
-      "windMph": 3,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 58.3,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-05T23:55:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 34,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 341,
-      "humidity": 58,
+      "windDirection": 10,
+      "humidity": 55,
       "representative": false
     },
     "alerts": [],
