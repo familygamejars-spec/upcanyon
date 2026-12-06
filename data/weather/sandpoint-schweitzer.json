@@ -183,20 +183,7 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-06T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 18. West wind around 6 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-06T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 26,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 19,
@@ -257,7 +244,7 @@
         "windSpeed": "10 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a high near 29. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a high near 29. Southwest wind around 10 mph, with gusts as high as 21 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely after 10am. Mostly cloudy, with a high near 22. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,60?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-12T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 61,
+        "windSpeed": "7 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 20. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       }
     ],
     "observation": {
@@ -370,7 +370,7 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 8.8,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-06T12:35:00+00:00",
+      "timestamp": "2026-12-06T13:35:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 25,
       "windMph": 0,

@@ -183,20 +183,7 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-06T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 25. Northeast wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-06T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 35,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 26,
@@ -231,7 +218,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SW",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog and a slight chance of snow. Mostly cloudy, with a high near 32. Southwest wind around 5 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Patchy freezing fog and a slight chance of snow. Mostly cloudy. High near 32, with temperatures falling to around 30 in the afternoon. Southwest wind around 5 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "A chance of snow and patchy fog before 10am, then rain and snow likely between 10am and 4pm, then rain and snow. Cloudy, with a high near 39. Chance of precipitation is 80%.",
+        "detailedForecast": "A chance of snow and patchy fog before 10am, then rain and snow likely between 10am and 4pm, then rain and snow. Cloudy, with a high near 39. South wind 5 to 9 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,80?size=medium"
       },
       {
@@ -363,22 +350,22 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a high near 31. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,60?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-12T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 63,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Cloudy, with a low around 30. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-06T12:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 1,
-      "windGustMph": 2,
-      "windDirection": 350,
-      "humidity": 96,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
