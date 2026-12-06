@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-06T10:00:00-07:00",
+        "startTime": "2026-12-06T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "2 to 7 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SSW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 30, with temperatures falling to around 25 in the afternoon. South southwest wind 2 to 7 mph.",
+        "detailedForecast": "Sunny. High near 30, with temperatures falling to around 25 in the afternoon. South southwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-06T17:00:00+00:00",
+      "timestamp": "2026-12-06T18:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 29,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 78,
+      "temperatureF": 32,
+      "windMph": 13,
+      "windGustMph": 17,
+      "windDirection": 97,
+      "humidity": 72,
       "representative": true
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-06T11:31:07+00:00"
+      "gridUpdated": "2026-12-06T17:31:07+00:00"
     }
   }
 }
