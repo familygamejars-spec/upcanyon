@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T22:16:17+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T16:00:00-08:00",
+      "startTime": "2026-12-05T17:00:00-08:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
-      "windDirection": "W",
-      "shortForecast": "Patchy Fog",
+      "windDirection": "NE",
+      "shortForecast": "Areas Of Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T16:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "W",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T17:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T04:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "NE",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-05T15:00:00-08:00",
+        "startTime": "2026-12-05T17:00:00-08:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "1 mph",
-        "windDirection": "W",
+        "windDirection": "NE",
         "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog after 4pm. Mostly sunny. High near 35, with temperatures falling to around 32 in the afternoon. West wind around 1 mph.",
+        "detailedForecast": "Areas of fog. Mostly sunny. High near 35, with temperatures falling to around 32 in the afternoon. Northeast wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,50?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-06T01:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
+      "windMph": 2,
+      "windGustMph": 2,
+      "windDirection": 11,
+      "humidity": 96,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {

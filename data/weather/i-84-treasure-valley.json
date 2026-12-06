@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-05T18:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 44,
+      "startTime": "2026-12-05T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 41,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "8 mph",
+      "windSpeed": "7 mph",
       "windDirection": "WNW",
-      "shortForecast": "Sunny",
+      "shortForecast": "Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "8 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-05T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 47,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "8 to 15 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 47. West northwest wind 8 to 15 mph, with gusts as high as 25 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-05T18:00:00-07:00",
@@ -257,7 +244,7 @@
         "windSpeed": "3 mph",
         "windDirection": "NNE",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 26.",
+        "detailedForecast": "Mostly clear, with a low around 26. North northeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 29.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Saturday",
+        "startTime": "2026-12-12T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 30,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "A chance of snow showers after 11am. Partly sunny, with a high near 42.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,30?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Nampa Municipal Airport",
       "distanceKm": 7.3,
       "elevationM": 772.9728,
-      "timestamp": "2026-12-05T23:35:00+00:00",
-      "textDescription": "",
-      "temperatureF": 46,
-      "windMph": 11,
+      "timestamp": "2026-12-06T01:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 41,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 320,
-      "humidity": 49,
+      "windDirection": 290,
+      "humidity": 65,
       "representative": true
     },
     "alerts": [],
