@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-06T08:00:00-07:00",
+        "startTime": "2026-12-06T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "1 to 5 mph",
+        "windSpeed": "3 mph",
         "windDirection": "SSE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 39, with temperatures falling to around 33 in the afternoon. South southeast wind 1 to 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 39, with temperatures falling to around 33 in the afternoon. South southeast wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KGIC",
-      "stationName": "Grangeville - Idaho County Airport",
-      "distanceKm": 15.8,
-      "elevationM": 1001.8776,
-      "timestamp": "2026-12-06T16:35:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 20,
-      "windMph": 0,
+      "stationId": "SCFI1",
+      "stationName": "SLATE CREEK",
+      "distanceKm": 22.6,
+      "elevationM": 477.9264,
+      "timestamp": "2026-12-06T17:10:00+00:00",
+      "textDescription": "",
+      "temperatureF": 27,
+      "windMph": 1,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 97,
+      "windDirection": 78,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [],
