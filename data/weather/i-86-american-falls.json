@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T06:31:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T02:00:00-07:00",
+      "startTime": "2026-12-06T03:00:00-07:00",
       "isDaytime": false,
-      "temperature": 27,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "5 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Clear",
+      "windDirection": "W",
+      "shortForecast": "Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T02:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T03:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T14:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-06T00:00:00-07:00",
+        "startTime": "2026-12-06T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "5 mph",
-        "windDirection": "WNW",
+        "windDirection": "WSW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 23. West northwest wind around 5 mph.",
+        "detailedForecast": "Mostly clear, with a low around 23. West southwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-06T08:55:00+00:00",
-      "textDescription": "Freezing Fog",
+      "timestamp": "2026-12-06T09:50:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 28,
       "windMph": 8,
       "windGustMph": null,
-      "windDirection": 210,
+      "windDirection": 230,
       "humidity": 100,
       "representative": false
     },
