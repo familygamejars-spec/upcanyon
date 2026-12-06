@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-05T18:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-05T18:00:00-07:00",
+      "startTime": "2026-12-05T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 22,
+      "temperature": 20,
       "temperatureUnit": "F",
-      "precipChance": 2,
+      "precipChance": 4,
       "windSpeed": "9 mph",
       "windDirection": "NW",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-05T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "9 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-05T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-05T18:00:00-07:00",
+        "startTime": "2026-12-05T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 to 9 mph",
         "windDirection": "NNE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 15. North northeast wind 3 to 9 mph, with gusts as high as 18 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 15. North northeast wind 3 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-06T00:58:00+00:00",
+      "timestamp": "2026-12-06T01:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 284,
+      "temperatureF": 31,
+      "windMph": 1,
+      "windGustMph": 6,
+      "windDirection": 124,
       "humidity": null,
       "representative": false
     },
