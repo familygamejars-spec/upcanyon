@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T18:31:45+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T11:00:00-08:00",
+      "startTime": "2026-12-06T12:00:00-08:00",
       "isDaytime": true,
-      "temperature": 34,
+      "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "E",
-      "shortForecast": "Partly Sunny",
+      "windDirection": "SE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T12:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-06T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-06T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-06T18:11:00+00:00",
+      "timestamp": "2026-12-06T19:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
+      "temperatureF": 32,
       "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 57,
-      "humidity": 94,
+      "windGustMph": null,
+      "windDirection": 62,
+      "humidity": 91,
       "representative": true
     },
     "alerts": [],
