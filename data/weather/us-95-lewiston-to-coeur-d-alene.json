@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T11:26:37+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T07:00:00-08:00",
+      "startTime": "2026-12-06T08:00:00-08:00",
       "isDaytime": true,
-      "temperature": 26,
+      "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "1 mph",
+      "windSpeed": "2 mph",
       "windDirection": "E",
-      "shortForecast": "Areas Of Freezing Fog",
+      "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T07:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "E",
-        "shortForecast": "Areas Of Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T08:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T19:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-06T06:00:00-08:00",
+        "startTime": "2026-12-06T08:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
         "windDirection": "S",
-        "shortForecast": "Areas Of Freezing Fog then Mostly Cloudy",
-        "detailedForecast": "Areas of freezing fog before 9am. Mostly cloudy. High near 37, with temperatures falling to around 32 in the afternoon. South wind around 2 mph.",
+        "shortForecast": "Patchy Freezing Fog then Mostly Cloudy",
+        "detailedForecast": "Patchy freezing fog before 9am. Mostly cloudy. High near 37, with temperatures falling to around 32 in the afternoon. South wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITDD1",
-      "stationName": "Mt. Margaret",
-      "distanceKm": 16.8,
-      "elevationM": 798.8808,
-      "timestamp": "2026-12-06T15:00:00+00:00",
+      "stationId": "POTI1",
+      "stationName": "POTLATCH",
+      "distanceKm": 0.8,
+      "elevationM": 774.8016,
+      "timestamp": "2026-12-06T15:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 2,
-      "windGustMph": 3,
-      "windDirection": 83,
-      "humidity": 91,
-      "representative": false
+      "temperatureF": 25,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 141,
+      "humidity": 98,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
