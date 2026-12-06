@@ -9,47 +9,21 @@
     "gridX": 116,
     "gridY": 42,
     "elevationM": 2272.8936,
-    "forecastUpdated": "2026-12-06T06:31:14+00:00",
+    "forecastUpdated": "2026-12-06T11:31:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T04:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 16,
+      "startTime": "2026-12-06T06:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 15,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
       "windDirection": "ESE",
-      "shortForecast": "Mostly Clear",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-06T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 15,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T06:00:00-07:00",
@@ -179,24 +153,37 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-06T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 15,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 15. East southeast wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-06T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 27,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 11,
@@ -231,7 +218,7 @@
         "windSpeed": "6 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 24. South wind around 6 mph.",
+        "detailedForecast": "Mostly sunny. High near 24, with temperatures falling to around 19 in the afternoon. South wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "6 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 23.",
+        "detailedForecast": "Mostly sunny, with a high near 23. South southeast wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "A slight chance of snow. Mostly cloudy, with a high near 22. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-12T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 37,
+        "windSpeed": "7 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 14. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 37.8,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-06T11:05:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 28,
-      "windMph": 8,
-      "windGustMph": null,
-      "windDirection": 240,
-      "humidity": 93,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 26.2,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-06T12:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 26,
+      "windMph": 3,
+      "windGustMph": 7,
+      "windDirection": 48,
+      "humidity": 91,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-06T06:31:14+00:00"
+      "gridUpdated": "2026-12-06T11:31:07+00:00"
     }
   }
 }

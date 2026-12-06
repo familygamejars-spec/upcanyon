@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-06T06:31:16+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T04:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 19,
+      "startTime": "2026-12-06T06:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 17,
       "temperatureUnit": "F",
-      "precipChance": 5,
-      "windSpeed": "1 mph",
-      "windDirection": "ENE",
-      "shortForecast": "Areas Of Fog",
+      "precipChance": 1,
+      "windSpeed": "2 mph",
+      "windDirection": "E",
+      "shortForecast": "Patchy Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "1 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-06T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T06:00:00-07:00",
@@ -179,24 +153,37 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "N",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "N",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-06T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "2 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog. Partly cloudy, with a low around 16. East northeast wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-06T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/fog/few?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
@@ -231,7 +218,7 @@
         "windSpeed": "2 mph",
         "windDirection": "SW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 31. Southwest wind around 2 mph.",
+        "detailedForecast": "Sunny. High near 31, with temperatures falling to around 25 in the afternoon. Southwest wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "2 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 30.",
+        "detailedForecast": "Sunny, with a high near 30. West wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -363,19 +350,32 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Partly sunny, with a high near 27.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-12T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 12,
+        "temperatureUnit": "F",
+        "precipChance": 24,
+        "windSpeed": "3 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow. Mostly cloudy, with a low around 12.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 12.6,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-06T11:20:00+00:00",
-      "textDescription": "",
-      "temperatureF": 14,
-      "windMph": 2,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 28.8,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-06T12:45:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 28,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 268.9,
+      "windDirection": 140,
       "humidity": 93,
       "representative": false
     },

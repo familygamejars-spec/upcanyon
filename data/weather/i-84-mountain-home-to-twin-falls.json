@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-06T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T04:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 28,
+      "startTime": "2026-12-06T06:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "5 mph",
       "windDirection": "E",
-      "shortForecast": "Clear",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-06T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T06:00:00-07:00",
@@ -179,24 +153,37 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-06T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-05T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 26. East wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-06T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
@@ -231,7 +218,7 @@
         "windSpeed": "3 to 8 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 40. Southeast wind 3 to 8 mph.",
+        "detailedForecast": "Mostly sunny. High near 40, with temperatures falling to around 35 in the afternoon. Southeast wind 3 to 8 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 42.",
+        "detailedForecast": "Mostly sunny, with a high near 42. East wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "Mostly sunny, with a high near 42.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-12T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 20,
+        "windSpeed": "3 to 7 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy then Slight Chance Snow Showers",
+        "detailedForecast": "A slight chance of snow showers after 5am. Mostly cloudy, with a low around 30.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Mountain Home Air Force Base",
       "distanceKm": 46.4,
       "elevationM": 912.876,
-      "timestamp": "2026-12-06T09:55:00+00:00",
+      "timestamp": "2026-12-06T11:55:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 24,
+      "temperatureF": 23,
       "windMph": 3,
       "windGustMph": null,
       "windDirection": 70,
-      "humidity": 88,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [],
