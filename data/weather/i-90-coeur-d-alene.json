@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T22:46:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T15:00:00-08:00",
+      "startTime": "2026-12-06T16:00:00-08:00",
       "isDaytime": true,
-      "temperature": 32,
+      "temperature": 31,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "E",
-      "shortForecast": "Mostly Cloudy",
+      "windDirection": "NE",
+      "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T15:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T16:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T03:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 14,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-06T15:00:00-08:00",
+        "startTime": "2026-12-06T16:00:00-08:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "2 mph",
         "windDirection": "E",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog after 4pm. Mostly cloudy. High near 35, with temperatures falling to around 30 in the afternoon. East wind around 2 mph.",
+        "detailedForecast": "Patchy freezing fog. Mostly cloudy. High near 35, with temperatures falling to around 30 in the afternoon. East wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-06T23:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 2,
+      "windGustMph": 4,
+      "windDirection": 153,
+      "humidity": 82,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T22:46:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T15:00:00-08:00",
+      "startTime": "2026-12-06T16:00:00-08:00",
       "isDaytime": true,
-      "temperature": 37,
+      "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "2 mph",
-      "windDirection": "E",
+      "windSpeed": "1 mph",
+      "windDirection": "SE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T15:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T16:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T03:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-06T15:00:00-08:00",
+        "startTime": "2026-12-06T16:00:00-08:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "2 mph",
+        "windSpeed": "1 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 40, with temperatures falling to around 34 in the afternoon. Southeast wind around 2 mph.",
+        "detailedForecast": "Mostly cloudy. High near 40, with temperatures falling to around 34 in the afternoon. Southeast wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-06T22:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-06T23:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 0,
-      "windGustMph": 6,
-      "windDirection": 261,
-      "humidity": 98,
+      "temperatureF": 32,
+      "windMph": 2,
+      "windGustMph": 7,
+      "windDirection": 193,
+      "humidity": 87,
       "representative": true
     },
     "alerts": [],

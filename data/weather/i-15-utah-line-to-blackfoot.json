@@ -9,34 +9,21 @@
     "gridX": 110,
     "gridY": 35,
     "elevationM": 2011.0704,
-    "forecastUpdated": "2026-12-06T18:31:08+00:00",
+    "forecastUpdated": "2026-12-06T23:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T16:00:00-07:00",
+      "startTime": "2026-12-06T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 26,
+      "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "0 mph",
       "windDirection": "",
       "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-06T16:00:00-07:00",
+        "startTime": "2026-12-06T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "",
         "shortForecast": "Sunny",
         "detailedForecast": "Sunny. High near 28, with temperatures falling to around 23 in the afternoon. Wind around 0 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 41.9,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-06T23:05:00+00:00",
-      "textDescription": "Fog/Mist",
-      "temperatureF": 28,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 93,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 34,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-06T23:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 30,
+      "windMph": 3,
+      "windGustMph": 5,
+      "windDirection": 268,
+      "humidity": 84,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-06T18:31:08+00:00"
+      "gridUpdated": "2026-12-06T23:31:05+00:00"
     }
   }
 }
