@@ -365,14 +365,27 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "PLKI1",
+      "stationName": "PRIEST LAKE",
+      "distanceKm": 33.9,
+      "elevationM": 792.48,
+      "timestamp": "2026-12-07T16:08:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 224,
+      "humidity": 100,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 0.7,
-      "next48In": 2.6,
-      "next72In": 3.8,
-      "gridUpdated": "2026-12-07T13:32:08+00:00"
+      "next24In": 0.6,
+      "next48In": 2.3,
+      "next72In": 3.2,
+      "gridUpdated": "2026-12-07T16:37:06+00:00"
     }
   }
 }
