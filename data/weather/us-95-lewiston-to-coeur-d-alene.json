@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-07T13:32:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T06:00:00-08:00",
+      "startTime": "2026-12-07T07:00:00-08:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 38,
+      "precipChance": 35,
       "windSpeed": "0 mph",
       "windDirection": "",
       "shortForecast": "Scattered Snow Showers",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T06:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T07:00:00-08:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-07T06:00:00-08:00",
+        "startTime": "2026-12-07T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 38,
+        "precipChance": 35,
         "windSpeed": "2 mph",
         "windDirection": "S",
         "shortForecast": "Scattered Snow Showers",

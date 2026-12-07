@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T13:32:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T06:00:00-08:00",
+      "startTime": "2026-12-07T07:00:00-08:00",
       "isDaytime": true,
       "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 41,
+      "precipChance": 20,
       "windSpeed": "7 mph",
       "windDirection": "W",
-      "shortForecast": "Scattered Snow Showers",
+      "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T06:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 41,
-        "windSpeed": "7 mph",
-        "windDirection": "W",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T07:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "8 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-07T06:00:00-08:00",
+        "startTime": "2026-12-07T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
-        "precipChance": 41,
+        "precipChance": 20,
         "windSpeed": "8 mph",
         "windDirection": "W",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "Scattered snow showers before 4pm. Mostly cloudy, with a high near 24. West wind around 8 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,20?size=medium"
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "Isolated snow showers before 4pm. Partly sunny, with a high near 24. West wind around 8 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,26 +365,13 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSZT",
-      "stationName": "Sandpoint, Sandpoint Airport",
-      "distanceKm": 8.8,
-      "elevationM": 648.0048,
-      "timestamp": "2026-12-07T13:15:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 32,
-      "windMph": 5,
-      "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 100,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
       "next24In": 0.7,
-      "next48In": 2.8,
-      "next72In": 4,
+      "next48In": 2.7,
+      "next72In": 3.9,
       "gridUpdated": "2026-12-07T13:32:08+00:00"
     }
   }
