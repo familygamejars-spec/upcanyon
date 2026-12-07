@@ -9,10 +9,10 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-07T05:52:40+00:00",
+    "forecastUpdated": "2026-12-07T06:31:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T22:00:00-08:00",
+      "startTime": "2026-12-06T23:00:00-08:00",
       "isDaytime": false,
       "temperature": 28,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T22:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "1 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T23:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T10:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 8,
+        "windSpeed": "2 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-06T22:00:00-08:00",
+        "startTime": "2026-12-06T23:00:00-08:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
@@ -279,8 +279,8 @@
         "isDaytime": true,
         "temperature": 49,
         "temperatureUnit": "F",
-        "precipChance": 91,
-        "windSpeed": "6 mph",
+        "precipChance": 89,
+        "windSpeed": "3 to 8 mph",
         "windDirection": "S",
         "shortForecast": "Light Rain",
         "detailedForecast": "Rain. Mostly cloudy, with a high near 49. Chance of precipitation is 90%.",
@@ -292,11 +292,11 @@
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 91,
-        "windSpeed": "5 to 15 mph",
+        "precipChance": 89,
+        "windSpeed": "8 to 21 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain before 10pm, then rain and snow likely between 10pm and 1am, then rain and snow likely. Mostly cloudy, with a low around 34. Chance of precipitation is 90%.",
+        "detailedForecast": "Rain before 10pm, then rain and snow likely. Mostly cloudy, with a low around 34. Chance of precipitation is 90%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,60?size=medium"
       },
       {
@@ -305,12 +305,12 @@
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 44,
-        "windSpeed": "6 to 13 mph",
+        "precipChance": 45,
+        "windSpeed": "10 to 21 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 37. Chance of precipitation is 40%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 37. Chance of precipitation is 50%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Friday Night",
@@ -318,8 +318,8 @@
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 33,
-        "windSpeed": "2 to 6 mph",
+        "precipChance": 34,
+        "windSpeed": "5 to 12 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow then Mostly Cloudy",
         "detailedForecast": "A chance of snow before 10pm. Mostly cloudy, with a low around 30. Chance of precipitation is 30%. Little or no snow accumulation expected.",
@@ -332,7 +332,7 @@
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 8,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 to 8 mph",
         "windDirection": "W",
         "shortForecast": "Partly Sunny",
         "detailedForecast": "Partly sunny, with a high near 34.",
@@ -344,8 +344,8 @@
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "2 mph",
+        "precipChance": 37,
+        "windSpeed": "3 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow after 10pm. Mostly cloudy, with a low around 29. Chance of precipitation is 40%.",
@@ -357,12 +357,12 @@
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 59,
-        "windSpeed": "3 mph",
+        "precipChance": 60,
+        "windSpeed": "3 to 7 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a high near 36. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,60?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,60?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-07T05:11:00+00:00",
+      "timestamp": "2026-12-07T06:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 1,
+      "temperatureF": 27,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 50,
-      "humidity": 93,
+      "windDirection": 57,
+      "humidity": 94,
       "representative": true
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-07T05:52:40+00:00"
+      "gridUpdated": "2026-12-07T06:31:40+00:00"
     }
   }
 }
