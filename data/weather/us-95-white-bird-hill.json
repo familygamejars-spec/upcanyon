@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T08:01:20+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T03:00:00-07:00",
+      "startTime": "2026-12-07T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 9,
-      "windSpeed": "6 mph",
+      "precipChance": 7,
+      "windSpeed": "7 mph",
       "windDirection": "SSE",
-      "shortForecast": "Partly Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "6 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 20,
+        "windSpeed": "3 mph",
+        "windDirection": "SW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T03:00:00-07:00",
+        "startTime": "2026-12-07T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-07T09:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 21,
+      "timestamp": "2026-12-07T11:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 20,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 97,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [],

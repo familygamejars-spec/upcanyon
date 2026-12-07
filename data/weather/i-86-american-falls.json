@@ -9,12 +9,12 @@
     "gridX": 89,
     "gridY": 46,
     "elevationM": 1363.98,
-    "forecastUpdated": "2026-12-07T09:36:23+00:00",
+    "forecastUpdated": "2026-12-07T11:30:59+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T03:00:00-07:00",
+      "startTime": "2026-12-07T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 26,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "6 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "NE",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "8 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T03:00:00-07:00",
+        "startTime": "2026-12-07T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 34.6,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-07T10:00:00+00:00",
-      "textDescription": "Fog/Mist",
-      "temperatureF": 25,
-      "windMph": 5,
-      "windGustMph": null,
-      "windDirection": 80,
-      "humidity": 100,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.2d4844e275f57936330f9e698174f5f43d91b23a.001.1",
@@ -397,7 +384,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-07T09:36:23+00:00"
+      "gridUpdated": "2026-12-07T11:30:59+00:00"
     }
   }
 }

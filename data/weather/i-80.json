@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-07T06:31:21+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T03:00:00-07:00",
+      "startTime": "2026-12-07T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 23,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T03:00:00-07:00",
+        "startTime": "2026-12-07T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 1.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-07T10:00:00+00:00",
+      "timestamp": "2026-12-07T11:00:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 28,
-      "windMph": 0,
+      "temperatureF": 27,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 180,
       "humidity": 86,
       "representative": true
     },

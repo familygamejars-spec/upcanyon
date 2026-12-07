@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-07T09:44:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T03:00:00-07:00",
+      "startTime": "2026-12-07T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 20,
+      "temperature": 21,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "6 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "NW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T03:00:00-07:00",
+        "startTime": "2026-12-07T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KBOI",
-      "stationName": "Boise Air Terminal",
-      "distanceKm": 24.9,
-      "elevationM": 860.1456,
-      "timestamp": "2026-12-07T10:00:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 30,
-      "windMph": 8,
-      "windGustMph": null,
-      "windDirection": 150,
-      "humidity": 86,
+      "stationId": "TCFI1",
+      "stationName": "TOWN CREEK",
+      "distanceKm": 24.4,
+      "elevationM": 1415.796,
+      "timestamp": "2026-12-07T10:19:00+00:00",
+      "textDescription": "",
+      "temperatureF": 20,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 138,
+      "humidity": 95,
       "representative": false
     },
     "alerts": [],
