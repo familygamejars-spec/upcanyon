@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-06T23:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T20:00:00-07:00",
+      "startTime": "2026-12-06T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "5 mph",
+      "windSpeed": "2 mph",
       "windDirection": "N",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-06T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T22:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "N",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-06T18:00:00-07:00",
+        "startTime": "2026-12-06T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "5 mph",
+        "windSpeed": "2 mph",
         "windDirection": "NNE",
         "shortForecast": "Partly Cloudy then Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog after 1am. Partly cloudy, with a low around 22. North northeast wind around 5 mph.",
+        "detailedForecast": "Patchy freezing fog after 1am. Partly cloudy, with a low around 22. North northeast wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct/fog?size=medium"
       },
       {
@@ -370,19 +370,19 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-07T03:30:00+00:00",
+      "timestamp": "2026-12-07T04:35:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 25,
-      "windMph": 0,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
+      "windDirection": 350,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
     "snow": {
-      "next24In": 0.1,
+      "next24In": 0.2,
       "next48In": 0.2,
       "next72In": 0.2,
       "gridUpdated": "2026-12-06T23:31:05+00:00"

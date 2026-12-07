@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-07T00:46:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T20:00:00-07:00",
+      "startTime": "2026-12-06T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 27,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T21:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-06T18:00:00-07:00",
+        "startTime": "2026-12-06T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "E",
+        "windDirection": "ESE",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 19, with temperatures rising to around 21 overnight. East wind around 3 mph.",
+        "detailedForecast": "Mostly clear. Low around 19, with temperatures rising to around 21 overnight. East southeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 21.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-07T03:30:00+00:00",
+      "timestamp": "2026-12-07T04:35:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 32,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 86,
+      "windDirection": 0,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
