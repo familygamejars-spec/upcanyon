@@ -9,47 +9,21 @@
     "gridX": 120,
     "gridY": 89,
     "elevationM": 1463.04,
-    "forecastUpdated": "2026-12-07T11:30:59+00:00",
+    "forecastUpdated": "2026-12-07T17:31:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T09:00:00-07:00",
+      "startTime": "2026-12-07T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 24,
+      "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "1 mph",
-      "windDirection": "N",
+      "windSpeed": "3 mph",
+      "windDirection": "SSW",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "N",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-07T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "S",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T11:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-07T09:00:00-07:00",
+        "startTime": "2026-12-07T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "1 to 6 mph",
+        "windSpeed": "6 mph",
         "windDirection": "SW",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog before 2pm. Partly sunny. High near 28, with temperatures falling to around 26 in the afternoon. Southwest wind 1 to 6 mph.",
+        "detailedForecast": "Patchy freezing fog before 2pm. Partly sunny. High near 28, with temperatures falling to around 26 in the afternoon. Southwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -370,34 +370,22 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-07T16:00:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 19,
-      "windMph": 0,
+      "timestamp": "2026-12-07T17:50:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 25,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 93,
+      "windDirection": 210,
+      "humidity": 80,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.2d4844e275f57936330f9e698174f5f43d91b23a.001.1",
-        "event": "Dense Fog Advisory",
-        "severity": "Moderate",
-        "headline": "Dense Fog Advisory issued December 7 at 2:29AM MST until December 7 at 11:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Eastern Magic Valley, Lower Snake River Plain, Marsh and\nArbon Highlands, and Upper Snake River Plain.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\nFreezing fog could lead to slick roadways.",
-        "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-        "onset": "2026-12-07T02:29:00-07:00",
-        "ends": "2026-12-07T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2d4844e275f57936330f9e698174f5f43d91b23a.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
     "snow": {
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-07T11:30:59+00:00"
+      "gridUpdated": "2026-12-07T17:31:04+00:00"
     }
   }
 }
