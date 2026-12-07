@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-07T06:31:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T23:00:00-08:00",
+      "startTime": "2026-12-07T01:00:00-08:00",
       "isDaytime": false,
       "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 14,
       "windSpeed": "2 mph",
-      "windDirection": "NE",
+      "windDirection": "E",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "2 mph",
-        "windDirection": "NE",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-07T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T01:00:00-08:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "6 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-06T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-07T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 17,
         "windSpeed": "2 mph",
-        "windDirection": "E",
+        "windDirection": "SW",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog before 4am, then patchy freezing fog and a slight chance of snow. Mostly cloudy, with a low around 26. East wind around 2 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/fog/snow,20?size=medium"
+        "detailedForecast": "Patchy freezing fog before 4am, then patchy freezing fog and a slight chance of snow. Mostly cloudy, with a low around 26. Southwest wind around 2 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
         "name": "Monday",
@@ -370,13 +370,13 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-07T06:30:00+00:00",
+      "timestamp": "2026-12-07T08:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 3,
+      "temperatureF": 29,
+      "windMph": 2,
       "windGustMph": 4,
-      "windDirection": 342,
-      "humidity": 97,
+      "windDirection": 173,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [],
