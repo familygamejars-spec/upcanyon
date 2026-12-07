@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T18:55:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T13:00:00-07:00",
+      "startTime": "2026-12-07T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "5 mph",
-      "windDirection": "SSW",
+      "windDirection": "SW",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Areas Of Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-07T13:00:00-07:00",
+        "startTime": "2026-12-07T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-07T19:54:00+00:00",
+      "timestamp": "2026-12-07T20:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 4,
-      "windGustMph": 8,
-      "windDirection": 193,
-      "humidity": 71,
+      "temperatureF": 29,
+      "windMph": 5,
+      "windGustMph": 12,
+      "windDirection": 189,
+      "humidity": 70,
       "representative": false
     },
     "alerts": [],
