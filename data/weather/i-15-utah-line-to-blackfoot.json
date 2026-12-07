@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-07T18:55:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T12:00:00-07:00",
+      "startTime": "2026-12-07T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 24,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T13:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-07T12:00:00-07:00",
+        "startTime": "2026-12-07T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "2 mph",
-        "windDirection": "SW",
+        "windDirection": "WSW",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 26, with temperatures falling to around 23 in the afternoon. Southwest wind around 2 mph.",
+        "detailedForecast": "Mostly sunny. High near 26, with temperatures falling to around 23 in the afternoon. West southwest wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-07T18:00:00+00:00",
+      "timestamp": "2026-12-07T19:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 24,
-      "windMph": 3,
-      "windGustMph": 13,
-      "windDirection": 130,
-      "humidity": 88,
+      "temperatureF": 28,
+      "windMph": 7,
+      "windGustMph": 9,
+      "windDirection": 139,
+      "humidity": 77,
       "representative": false
     },
     "alerts": [],

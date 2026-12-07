@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T18:55:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T12:00:00-07:00",
+      "startTime": "2026-12-07T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 21,
+      "temperature": 22,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "6 mph",
-      "windDirection": "S",
+      "windSpeed": "7 mph",
+      "windDirection": "SSW",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T13:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Areas Of Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-07T12:00:00-07:00",
+        "startTime": "2026-12-07T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-07T18:00:00+00:00",
+      "timestamp": "2026-12-07T19:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 13,
-      "windGustMph": 16,
-      "windDirection": 121,
-      "humidity": 73,
+      "temperatureF": 29,
+      "windMph": 4,
+      "windGustMph": 8,
+      "windDirection": 259,
+      "humidity": 84,
       "representative": true
     },
     "alerts": [],
