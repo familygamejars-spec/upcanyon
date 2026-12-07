@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-07T09:44:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T04:00:00-07:00",
+      "startTime": "2026-12-07T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 14,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "8 mph",
+        "windDirection": "W",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T04:00:00-07:00",
+        "startTime": "2026-12-07T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 13,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-07T09:58:00+00:00",
+      "timestamp": "2026-12-07T11:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 15,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 87,
+      "temperatureF": 11,
+      "windMph": 2,
+      "windGustMph": 4,
+      "windDirection": 56,
       "humidity": null,
       "representative": false
     },

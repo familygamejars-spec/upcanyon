@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-07T10:36:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T03:00:00-08:00",
+      "startTime": "2026-12-07T04:00:00-08:00",
       "isDaytime": false,
       "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 6,
+      "precipChance": 9,
       "windSpeed": "0 mph",
       "windDirection": "",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T03:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T04:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T15:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "2 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T03:00:00-08:00",
+        "startTime": "2026-12-07T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITDD1",
-      "stationName": "Mt. Margaret",
-      "distanceKm": 16.8,
-      "elevationM": 798.8808,
-      "timestamp": "2026-12-07T11:00:00+00:00",
+      "stationId": "POTI1",
+      "stationName": "POTLATCH",
+      "distanceKm": 0.8,
+      "elevationM": 774.8016,
+      "timestamp": "2026-12-07T12:11:00+00:00",
       "textDescription": "",
       "temperatureF": 27,
-      "windMph": 1,
-      "windGustMph": 2,
-      "windDirection": 33,
-      "humidity": 93,
-      "representative": false
+      "windMph": 0,
+      "windGustMph": 4,
+      "windDirection": 232,
+      "humidity": 97,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",

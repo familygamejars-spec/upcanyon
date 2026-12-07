@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T06:31:21+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T04:00:00-07:00",
+      "startTime": "2026-12-07T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 14,
+      "temperature": 12,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "ESE",
-      "shortForecast": "Clear",
+      "windDirection": "E",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T05:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T04:00:00-07:00",
+        "startTime": "2026-12-07T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 10,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
-        "windDirection": "ESE",
+        "windDirection": "E",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 10, with temperatures rising to around 12 overnight. East southeast wind around 2 mph.",
+        "detailedForecast": "Mostly clear. Low around 10, with temperatures rising to around 12 overnight. East wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-07T11:00:00+00:00",
+      "timestamp": "2026-12-07T11:55:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 23,
-      "windMph": 0,
+      "temperatureF": 25,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 86,
+      "windDirection": 240,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],

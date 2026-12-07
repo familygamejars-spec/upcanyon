@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T06:31:21+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T04:00:00-07:00",
+      "startTime": "2026-12-07T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 22,
+      "temperature": 21,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "NNE",
+      "windDirection": "E",
       "shortForecast": "Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T05:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T04:00:00-07:00",
+        "startTime": "2026-12-07T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
-        "windDirection": "ENE",
+        "windDirection": "E",
         "shortForecast": "Clear",
-        "detailedForecast": "Clear. Low around 19, with temperatures rising to around 21 overnight. East northeast wind around 2 mph.",
+        "detailedForecast": "Clear. Low around 19, with temperatures rising to around 21 overnight. East wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/skc?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-07T11:00:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 27,
-      "windMph": 3,
+      "timestamp": "2026-12-07T11:56:00+00:00",
+      "textDescription": "",
+      "temperatureF": 28,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 100,
-      "humidity": 86,
+      "windDirection": 0,
+      "humidity": 78,
       "representative": true
     },
     "alerts": [],

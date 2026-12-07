@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T10:36:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T03:00:00-08:00",
+      "startTime": "2026-12-07T04:00:00-08:00",
       "isDaytime": false,
       "temperature": 20,
       "temperatureUnit": "F",
-      "precipChance": 15,
-      "windSpeed": "5 mph",
+      "precipChance": 42,
+      "windSpeed": "6 mph",
       "windDirection": "W",
-      "shortForecast": "Slight Chance Light Snow",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T03:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "5 mph",
-        "windDirection": "W",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T04:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T15:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 17,
+        "windSpeed": "7 mph",
+        "windDirection": "W",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T03:00:00-08:00",
+        "startTime": "2026-12-07T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
@@ -370,8 +370,8 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 8.8,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-07T10:55:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-07T11:55:00+00:00",
+      "textDescription": "",
       "temperatureF": 32,
       "windMph": 0,
       "windGustMph": null,

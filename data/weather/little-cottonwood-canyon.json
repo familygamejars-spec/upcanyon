@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T06:31:21+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T04:00:00-07:00",
+      "startTime": "2026-12-07T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 15,
+      "temperature": 14,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
-      "windDirection": "SE",
+      "windDirection": "ESE",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 15,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "NW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T04:00:00-07:00",
+        "startTime": "2026-12-07T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 11,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 15.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-07T10:20:00+00:00",
+      "timestamp": "2026-12-07T11:40:00+00:00",
       "textDescription": "",
-      "temperatureF": 11,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 216.3,
-      "humidity": 92,
+      "temperatureF": 8,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 0,
+      "humidity": 91,
       "representative": false
     },
     "alerts": [],
