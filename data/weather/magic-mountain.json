@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T18:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T22:00:00-07:00",
+      "startTime": "2026-12-06T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 18,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "6 mph",
-      "windDirection": "S",
+      "windDirection": "SSE",
       "shortForecast": "Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T23:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-06T19:00:00-07:00",
+        "startTime": "2026-12-06T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 16,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "3 to 7 mph",
+        "windSpeed": "7 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 16. South wind 3 to 7 mph.",
+        "detailedForecast": "Mostly clear, with a low around 16. South wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-07T03:58:00+00:00",
+      "timestamp": "2026-12-07T04:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 18,
+      "temperatureF": 15,
       "windMph": 4,
-      "windGustMph": null,
-      "windDirection": 68,
+      "windGustMph": 7,
+      "windDirection": 66,
       "humidity": null,
       "representative": false
     },

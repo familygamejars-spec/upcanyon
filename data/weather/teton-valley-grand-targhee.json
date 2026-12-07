@@ -9,12 +9,12 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-07T04:46:49+00:00",
+    "forecastUpdated": "2026-12-07T05:46:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T22:00:00-07:00",
+      "startTime": "2026-12-06T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 16,
+      "temperature": 15,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "5 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-06T22:00:00-07:00",
+        "startTime": "2026-12-06T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 10,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Alpine",
       "distanceKm": 67.2,
       "elevationM": 1717.2432,
-      "timestamp": "2026-12-07T04:35:00+00:00",
+      "timestamp": "2026-12-07T05:15:00+00:00",
       "textDescription": "",
       "temperatureF": 23,
       "windMph": 9,
       "windGustMph": null,
-      "windDirection": 120,
+      "windDirection": 130,
       "humidity": 86,
       "representative": false
     },
@@ -384,8 +384,8 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.5,
-      "gridUpdated": "2026-12-07T03:31:47+00:00"
+      "next72In": 0.6,
+      "gridUpdated": "2026-12-07T04:46:49+00:00"
     }
   }
 }
