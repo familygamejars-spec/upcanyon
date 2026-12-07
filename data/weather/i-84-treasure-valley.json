@@ -9,34 +9,21 @@
     "gridX": 125,
     "gridY": 87,
     "elevationM": 783.9456,
-    "forecastUpdated": "2026-12-07T06:29:33+00:00",
+    "forecastUpdated": "2026-12-07T09:44:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T02:00:00-07:00",
+      "startTime": "2026-12-07T03:00:00-07:00",
       "isDaytime": false,
       "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
-      "windDirection": "SE",
-      "shortForecast": "Partly Cloudy",
+      "windDirection": "SSE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T02:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "SE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T03:00:00-07:00",
@@ -72,9 +59,9 @@
         "precipChance": 0,
         "windSpeed": "2 mph",
         "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
+        "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       },
       {
         "name": "",
@@ -85,9 +72,9 @@
         "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "S",
-        "shortForecast": "Partly Sunny",
+        "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       },
       {
         "name": "",
@@ -98,7 +85,7 @@
         "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
+        "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       },
@@ -111,9 +98,9 @@
         "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "SE",
-        "shortForecast": "Partly Sunny",
+        "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       },
       {
         "name": "",
@@ -150,9 +137,9 @@
         "precipChance": 0,
         "windSpeed": "2 mph",
         "windDirection": "SW",
-        "shortForecast": "Mostly Sunny",
+        "shortForecast": "Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       },
       {
         "name": "",
@@ -163,9 +150,9 @@
         "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Sunny",
+        "shortForecast": "Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       },
       {
         "name": "",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T14:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "NW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-07T02:00:00-07:00",
+        "startTime": "2026-12-07T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 25. South southeast wind around 3 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 25. South wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -204,9 +204,9 @@
         "precipChance": 0,
         "windSpeed": "2 to 7 mph",
         "windDirection": "SW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 40, with temperatures falling to around 36 in the afternoon. Southwest wind 2 to 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny. High near 40, with temperatures falling to around 36 in the afternoon. Southwest wind 2 to 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Monday Night",
@@ -227,7 +227,7 @@
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
-        "precipChance": 0,
+        "precipChance": 2,
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Sunny",
@@ -253,7 +253,7 @@
         "isDaytime": true,
         "temperature": 48,
         "temperatureUnit": "F",
-        "precipChance": 7,
+        "precipChance": 4,
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Sunny",
@@ -266,7 +266,7 @@
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 7,
+        "precipChance": 4,
         "windSpeed": "7 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
@@ -370,12 +370,12 @@
       "stationName": "Nampa Municipal Airport",
       "distanceKm": 7.3,
       "elevationM": 772.9728,
-      "timestamp": "2026-12-07T08:35:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 27,
-      "windMph": 2,
+      "timestamp": "2026-12-07T09:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 25,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 150,
+      "windDirection": 130,
       "humidity": 100,
       "representative": true
     },
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-07T06:29:33+00:00"
+      "gridUpdated": "2026-12-07T09:44:49+00:00"
     }
   }
 }
