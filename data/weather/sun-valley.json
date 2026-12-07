@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T23:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 29,
+      "startTime": "2026-12-06T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "0 mph",
-      "windDirection": "",
-      "shortForecast": "Sunny",
+      "windSpeed": "1 mph",
+      "windDirection": "W",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-06T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 39, with temperatures falling to around 29 in the afternoon. Wind around 0 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "NNW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 14. North northwest wind 5 to 9 mph.",
+        "detailedForecast": "Mostly clear. Low around 14, with temperatures rising to around 16 overnight. North northwest wind 5 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "3 to 9 mph",
         "windDirection": "WNW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 24.",
+        "detailedForecast": "Mostly cloudy, with a low around 24. West northwest wind 3 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 11.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Sunday",
+        "startTime": "2026-12-13T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 35,
+        "windSpeed": "2 to 6 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Sunny then Chance Light Snow",
+        "detailedForecast": "A chance of snow after 5pm. Partly sunny, with a high near 32. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-06T22:51:00+00:00",
+      "timestamp": "2026-12-06T23:55:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 36,
-      "windMph": 9,
+      "temperatureF": 30,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 69,
+      "windDirection": 140,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],

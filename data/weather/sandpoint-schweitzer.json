@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T22:46:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T16:00:00-08:00",
+      "startTime": "2026-12-06T17:00:00-08:00",
       "isDaytime": true,
       "temperature": 22,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "6 mph",
+      "windSpeed": "5 mph",
       "windDirection": "W",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T16:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T17:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T04:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 19,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-06T16:00:00-08:00",
+        "startTime": "2026-12-06T17:00:00-08:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "6 mph",
+        "windSpeed": "5 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 26, with temperatures falling to around 22 in the afternoon. West wind around 6 mph.",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 26, with temperatures falling to around 22 in the afternoon. West wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 8.8,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-06T23:35:00+00:00",
+      "timestamp": "2026-12-07T00:15:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 32,
-      "windMph": 0,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 240,
       "humidity": 93,
       "representative": false
     },
@@ -383,8 +383,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
       "next24In": 0.5,
-      "next48In": 2.6,
-      "next72In": 3.8,
+      "next48In": 2.8,
+      "next72In": 3.9,
       "gridUpdated": "2026-12-06T22:46:49+00:00"
     }
   }

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-06T18:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-06T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 31,
+      "startTime": "2026-12-06T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
       "windDirection": "ENE",
-      "shortForecast": "Sunny",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-06T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-06T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-07T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-06T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 38, with temperatures falling to around 31 in the afternoon. East northeast wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-06T18:00:00-07:00",
@@ -257,7 +244,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "WNW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 24.",
+        "detailedForecast": "Mostly cloudy, with a low around 24. West northwest wind 5 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 16.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Sunday",
+        "startTime": "2026-12-13T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 40,
+        "windSpeed": "2 to 7 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "A chance of snow showers after 11am. Partly sunny, with a high near 34.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-06T23:00:00+00:00",
+      "timestamp": "2026-12-07T00:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 4,
-      "windGustMph": 5,
-      "windDirection": 118.5,
-      "humidity": 80,
+      "temperatureF": 30,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 79.84,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [],
