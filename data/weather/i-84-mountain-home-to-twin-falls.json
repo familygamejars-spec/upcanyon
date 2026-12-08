@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-08T09:54:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T09:00:00-07:00",
+      "startTime": "2026-12-08T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "5 mph",
+      "windSpeed": "6 mph",
       "windDirection": "E",
       "shortForecast": "Patchy Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T10:00:00-07:00",
@@ -176,6 +163,19 @@
         "precipChance": 1,
         "windSpeed": "5 mph",
         "windDirection": "E",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "ENE",
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"

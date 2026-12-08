@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-08T09:54:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T09:00:00-07:00",
+      "startTime": "2026-12-08T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 31,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "6 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T10:00:00-07:00",
@@ -175,6 +162,19 @@
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "8 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "7 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KEUL",
-      "stationName": "Caldwell - Caldwell Industrial Airport",
-      "distanceKm": 14.7,
-      "elevationM": 737.9208,
-      "timestamp": "2026-12-08T15:00:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 28,
-      "windMph": 5,
+      "stationId": "KMAN",
+      "stationName": "Nampa Municipal Airport",
+      "distanceKm": 7.3,
+      "elevationM": 772.9728,
+      "timestamp": "2026-12-08T16:15:00+00:00",
+      "textDescription": "Fog/Mist",
+      "temperatureF": 30,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 90,
+      "windDirection": 140,
       "humidity": 100,
-      "representative": false
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
