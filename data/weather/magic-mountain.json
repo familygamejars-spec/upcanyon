@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-08T09:54:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T03:00:00-07:00",
+      "startTime": "2026-12-08T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 16,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "8 mph",
       "windDirection": "W",
-      "shortForecast": "Partly Cloudy",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "8 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "8 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-08T03:00:00-07:00",
+        "startTime": "2026-12-08T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 58.5,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-08T10:15:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-08T10:53:00+00:00",
+      "textDescription": "",
       "temperatureF": 27,
-      "windMph": 5,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 280,
-      "humidity": 100,
+      "windDirection": 230,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.5,
+      "next72In": 0.6,
       "gridUpdated": "2026-12-08T09:54:49+00:00"
     }
   }

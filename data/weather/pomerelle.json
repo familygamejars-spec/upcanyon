@@ -9,10 +9,10 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-12-08T06:31:13+00:00",
+    "forecastUpdated": "2026-12-08T11:31:11+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T03:00:00-07:00",
+      "startTime": "2026-12-08T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 13,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 13,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "9 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-08T01:00:00-07:00",
+        "startTime": "2026-12-08T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-08T10:00:00+00:00",
+      "timestamp": "2026-12-08T11:00:00+00:00",
       "textDescription": "",
       "temperatureF": 22,
-      "windMph": 1,
-      "windGustMph": 3,
-      "windDirection": 275,
+      "windMph": 4,
+      "windGustMph": null,
+      "windDirection": 298,
       "humidity": 100,
       "representative": false
     },
