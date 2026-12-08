@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T23:31:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T17:00:00-07:00",
-      "isDaytime": true,
+      "startTime": "2026-12-07T18:00:00-07:00",
+      "isDaytime": false,
       "temperature": 20,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "5 mph",
-      "windDirection": "WSW",
+      "precipChance": 1,
+      "windSpeed": "3 mph",
+      "windDirection": "SW",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "5 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Areas Of Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-07T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "5 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog. Partly sunny. High near 22, with temperatures falling to around 20 in the afternoon. West southwest wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-07T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "6 to 16 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 24. South southwest wind 6 to 16 mph, with gusts as high as 40 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 24, with temperatures rising to around 26 overnight. South southwest wind 6 to 16 mph, with gusts as high as 40 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "7 to 12 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 28.",
+        "detailedForecast": "Mostly cloudy, with a low around 28. South wind 7 to 12 mph, with gusts as high as 28 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,21 +350,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 20. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
+      },
+      {
+        "name": "Monday",
+        "startTime": "2026-12-14T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 44,
+        "windSpeed": "7 to 12 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 29. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-08T00:05:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 27,
-      "windMph": 9,
-      "windGustMph": null,
-      "windDirection": 200,
-      "humidity": 93,
-      "representative": false
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-08T00:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 26,
+      "windMph": 6,
+      "windGustMph": 9,
+      "windDirection": 275,
+      "humidity": 92,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",

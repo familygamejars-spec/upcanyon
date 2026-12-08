@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T23:31:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 18,
+      "startTime": "2026-12-07T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 15,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "7 mph",
       "windDirection": "WNW",
-      "shortForecast": "Sunny",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 13,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "9 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-07T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 23, with temperatures falling to around 18 in the afternoon. West northwest wind around 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-07T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "8 to 23 mph",
         "windDirection": "WSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 20. West southwest wind 8 to 23 mph, with gusts as high as 36 mph.",
+        "detailedForecast": "Partly cloudy. Low around 20, with temperatures rising to around 25 overnight. West southwest wind 8 to 23 mph, with gusts as high as 36 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "9 to 15 mph",
         "windDirection": "SSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 21.",
+        "detailedForecast": "Partly cloudy, with a low around 21. South southwest wind 9 to 15 mph, with gusts as high as 20 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 17. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
+      },
+      {
+        "name": "Monday",
+        "startTime": "2026-12-14T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 39,
+        "windSpeed": "14 to 22 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 26. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 28.7,
-      "elevationM": 1260.9576,
-      "timestamp": "2026-12-08T00:05:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 30,
-      "windMph": 7,
-      "windGustMph": null,
-      "windDirection": 240,
-      "humidity": 86,
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-08T00:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 24,
+      "windMph": 4,
+      "windGustMph": 9,
+      "windDirection": 143,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [],

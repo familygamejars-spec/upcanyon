@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-07T19:51:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 35,
+      "startTime": "2026-12-07T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
       "windDirection": "NW",
-      "shortForecast": "Sunny",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-07T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 36. Northwest wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-07T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "2 mph",
         "windDirection": "ESE",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 25. East southeast wind around 2 mph.",
+        "detailedForecast": "Mostly clear. Low around 25, with temperatures rising to around 28 overnight. East southeast wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 29.",
+        "detailedForecast": "Partly cloudy, with a low around 29. Southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 23.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+      },
+      {
+        "name": "Monday",
+        "startTime": "2026-12-14T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "precipChance": 35,
+        "windSpeed": "5 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 41.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 1.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-07T23:25:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 36,
-      "windMph": 8,
+      "timestamp": "2026-12-08T01:20:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 34,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 320,
-      "humidity": 69,
+      "windDirection": 300,
+      "humidity": 75,
       "representative": true
     },
     "alerts": [],
