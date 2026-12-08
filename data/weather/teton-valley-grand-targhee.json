@@ -9,7 +9,7 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-08T15:46:59+00:00",
+    "forecastUpdated": "2026-12-08T17:46:59+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-08T10:00:00-07:00",
@@ -41,7 +41,7 @@
         "name": "",
         "startTime": "2026-12-08T11:00:00-07:00",
         "isDaytime": true,
-        "temperature": 16,
+        "temperature": 17,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
@@ -119,7 +119,7 @@
         "name": "",
         "startTime": "2026-12-08T17:00:00-07:00",
         "isDaytime": true,
-        "temperature": 17,
+        "temperature": 18,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "6 mph",
@@ -132,7 +132,7 @@
         "name": "",
         "startTime": "2026-12-08T18:00:00-07:00",
         "isDaytime": false,
-        "temperature": 18,
+        "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "8 mph",
@@ -158,7 +158,7 @@
         "name": "",
         "startTime": "2026-12-08T20:00:00-07:00",
         "isDaytime": false,
-        "temperature": 19,
+        "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "16 mph",
@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-08T09:00:00-07:00",
+        "startTime": "2026-12-08T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 3,
-        "windSpeed": "1 to 6 mph",
+        "windSpeed": "2 to 6 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 19. West wind 1 to 6 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly cloudy, with a high near 19. West wind 2 to 6 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KJAC",
-      "stationName": "Jackson, Jackson Hole Airport",
-      "distanceKm": 26.8,
-      "elevationM": 1965.96,
-      "timestamp": "2026-12-08T14:56:00+00:00",
+      "stationId": "D0414",
+      "stationName": "DW0414 Moran",
+      "distanceKm": 35.8,
+      "elevationM": 2057.0952,
+      "timestamp": "2026-12-08T17:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 16,
+      "temperatureF": 21,
       "windMph": 0,
-      "windGustMph": null,
+      "windGustMph": 1,
       "windDirection": 0,
-      "humidity": 85,
+      "humidity": 88,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 1.2,
       "next48In": 1.5,
-      "next72In": 3,
+      "next72In": 3.3,
       "gridUpdated": "2026-12-08T15:46:59+00:00"
     }
   }
