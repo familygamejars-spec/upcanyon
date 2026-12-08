@@ -9,34 +9,21 @@
     "gridX": 120,
     "gridY": 89,
     "elevationM": 1463.04,
-    "forecastUpdated": "2026-12-07T23:31:02+00:00",
+    "forecastUpdated": "2026-12-08T05:31:09+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T21:00:00-07:00",
+      "startTime": "2026-12-07T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 24,
+      "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "NW",
+      "windDirection": "W",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "NW",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T22:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Areas Of Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "3 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-07T20:00:00-07:00",
+        "startTime": "2026-12-07T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "2 mph",
-        "windDirection": "WNW",
+        "windDirection": "W",
         "shortForecast": "Areas Of Freezing Fog",
-        "detailedForecast": "Areas of freezing fog. Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. West northwest wind around 2 mph.",
+        "detailedForecast": "Areas of freezing fog. Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. West wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-08T04:20:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-08T04:53:00+00:00",
+      "textDescription": "",
       "temperatureF": 26,
-      "windMph": 3,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 210,
+      "windDirection": 240,
       "humidity": 88,
       "representative": false
     },
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-07T23:31:02+00:00"
+      "gridUpdated": "2026-12-08T05:31:09+00:00"
     }
   }
 }

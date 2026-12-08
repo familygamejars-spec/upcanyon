@@ -9,14 +9,14 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-07T23:31:02+00:00",
+    "forecastUpdated": "2026-12-08T05:31:09+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T21:00:00-07:00",
+      "startTime": "2026-12-07T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 16,
       "temperatureUnit": "F",
-      "precipChance": 1,
+      "precipChance": 0,
       "windSpeed": "0 mph",
       "windDirection": "",
       "shortForecast": "Patchy Freezing Fog",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T22:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Areas Of Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "2 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-07T19:00:00-07:00",
+        "startTime": "2026-12-07T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "1 mph",
         "windDirection": "SSW",
         "shortForecast": "Areas Of Freezing Fog",
-        "detailedForecast": "Areas of freezing fog. Mostly cloudy. Low around 12, with temperatures rising to around 15 overnight. South southwest wind around 1 mph.",
+        "detailedForecast": "Areas of freezing fog. Cloudy. Low around 12, with temperatures rising to around 15 overnight. South southwest wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-08T03:54:00+00:00",
+      "timestamp": "2026-12-08T04:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 3,
+      "temperatureF": 21,
+      "windMph": 4,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 90,
+      "windDirection": 167,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-07T23:31:02+00:00"
+      "gridUpdated": "2026-12-08T05:31:09+00:00"
     }
   }
 }
