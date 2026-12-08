@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-07T23:31:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T18:00:00-07:00",
+      "startTime": "2026-12-07T20:00:00-07:00",
       "isDaytime": false,
-      "temperature": 19,
+      "temperature": 17,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "1 mph",
-      "windDirection": "S",
+      "windDirection": "SSW",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "1 mph",
-        "windDirection": "S",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-07T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "1 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-07T20:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Areas Of Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "S",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-07T18:00:00-07:00",
+        "startTime": "2026-12-07T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
