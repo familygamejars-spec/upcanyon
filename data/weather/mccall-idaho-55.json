@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-08T09:54:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-08T06:00:00-07:00",
+      "isDaytime": true,
       "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 2,
       "windSpeed": "1 mph",
-      "windDirection": "ESE",
+      "windDirection": "SSE",
       "shortForecast": "Patchy Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "1 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 12,
+        "windSpeed": "7 mph",
+        "windDirection": "S",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-08T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "1 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog. Mostly clear, with a low around 20. East southeast wind around 1 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
-      },
-      {
-        "name": "Tuesday",
+        "name": "Today",
         "startTime": "2026-12-08T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/fog/snow,20?size=medium"
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-08T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
@@ -257,7 +244,7 @@
         "windSpeed": "2 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Patchy Fog then Rain And Snow Showers Likely",
-        "detailedForecast": "Patchy fog before 7am, then rain and snow showers likely. Partly sunny, with a high near 39. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Patchy fog before 7am, then rain and snow showers likely. Partly sunny, with a high near 39. South wind 2 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/fog/snow,60?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "1 to 7 mph",
         "windDirection": "SSE",
         "shortForecast": "Snow Showers Likely",
-        "detailedForecast": "Snow showers likely and areas of fog. Mostly cloudy, with a high near 30. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow showers likely and areas of fog. Mostly cloudy, with a high near 30. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
+      },
+      {
+        "name": "Monday Night",
+        "startTime": "2026-12-14T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 64,
+        "windSpeed": "2 to 7 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Snow Showers Likely",
+        "detailedForecast": "Snow showers likely before 5am, then a chance of snow showers and patchy fog. Mostly cloudy, with a low around 23. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       }
     ],
     "observation": {
@@ -370,9 +370,9 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-08T12:15:00+00:00",
+      "timestamp": "2026-12-08T13:30:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 25,
+      "temperatureF": 27,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0.5,
       "next48In": 0.6,
-      "next72In": 2.2,
+      "next72In": 2.3,
       "gridUpdated": "2026-12-08T09:54:49+00:00"
     }
   }
