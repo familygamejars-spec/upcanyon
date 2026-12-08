@@ -9,34 +9,21 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-08T18:31:42+00:00",
+    "forecastUpdated": "2026-12-08T19:31:44+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T10:00:00-08:00",
+      "startTime": "2026-12-08T11:00:00-08:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 91,
-      "windSpeed": "9 mph",
+      "windSpeed": "12 mph",
       "windDirection": "SW",
       "shortForecast": "Light Rain",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T10:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 91,
-        "windSpeed": "9 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T11:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T22:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "13 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-08T10:00:00-08:00",
+        "startTime": "2026-12-08T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 91,
-        "windSpeed": "9 to 18 mph",
+        "windSpeed": "12 to 18 mph",
         "windDirection": "SW",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain. Mostly cloudy, with a high near 39. Southwest wind 9 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain. Mostly cloudy, with a high near 39. Southwest wind 12 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium"
       },
       {
@@ -370,34 +370,34 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-08T18:15:00+00:00",
+      "timestamp": "2026-12-08T19:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 4,
+      "temperatureF": 37,
+      "windMph": 7,
       "windGustMph": 11,
-      "windDirection": 310,
-      "humidity": 99,
+      "windDirection": 338,
+      "humidity": 98,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.dc7646be24c5d4d7497be96931f1a75063039717.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.27e46af808f53623d6fa9cfdf777264a18c9ad8b.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 7 at 11:02PM PST until December 8 at 8:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Southwest winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Spokane Valley, Rosalia, Creston, Dobson Pass, Ritzville,\nTekoa, Kellogg, Wilbur, Moscow, Osburn, Fernwood, Wallace, Grand\nCoulee, Odessa, Pullman, Mansfield, Genesee, Uniontown, Airway\nHeights, Colfax, Plummer, St. Maries, Clarkston, Pomeroy, Hayden,\nCoulee City, Fairfield, Worley, Waterville, Fourth Of July Pass,\nCheney, Post Falls, Mullan, Downtown Spokane, Davenport, La Crosse,\nRockford, Lookout Pass, Potlatch, Badger Mountain Road, Coeur\nd'Alene, Oakesdale, Alpowa Summit, Pinehurst, and Harrington.\n\n* WHEN...From noon to 8 PM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "headline": "Wind Advisory issued December 8 at 11:25AM PST until December 8 at 8:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Southwest winds 20 to 35 mph with gusts around 45 to 55 mph\nexpected.\n\n* WHERE...Plummer, Fernwood, Mullan, Oakesdale, Mansfield, Moscow,\nLookout Pass, Worley, Colfax, Hayden, La Crosse, Ritzville,\nPullman, Dobson Pass, Coeur d'Alene, Rockford, Fourth Of July Pass,\nDavenport, Pomeroy, Wilbur, Badger Mountain Road, Post Falls,\nSpokane Valley, Downtown Spokane, Tekoa, Coulee City, Alpowa\nSummit, Kellogg, Grand Coulee, Potlatch, Waterville, Fairfield, St.\nMaries, Pinehurst, Creston, Genesee, Clarkston, Airway Heights,\nHarrington, Odessa, Osburn, Wallace, Rosalia, Cheney, and\nUniontown.\n\n* WHEN...Until 8 PM PST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "onset": "2026-12-08T12:00:00-08:00",
         "ends": "2026-12-08T20:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dc7646be24c5d4d7497be96931f1a75063039717.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.27e46af808f53623d6fa9cfdf777264a18c9ad8b.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.2,
-      "gridUpdated": "2026-12-08T18:31:42+00:00"
+      "next72In": 0.3,
+      "gridUpdated": "2026-12-08T19:31:44+00:00"
     }
   }
 }

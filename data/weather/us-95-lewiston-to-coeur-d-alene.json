@@ -9,34 +9,21 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-08T18:31:42+00:00",
+    "forecastUpdated": "2026-12-08T19:31:44+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T10:00:00-08:00",
+      "startTime": "2026-12-08T11:00:00-08:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 61,
       "windSpeed": "7 mph",
-      "windDirection": "SE",
+      "windDirection": "SW",
       "shortForecast": "Light Rain Likely",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T10:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 61,
-        "windSpeed": "7 mph",
-        "windDirection": "SE",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T11:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T22:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "9 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-08T10:00:00-08:00",
+        "startTime": "2026-12-08T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
@@ -370,26 +370,26 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-08T18:11:00+00:00",
+      "timestamp": "2026-12-08T19:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 1,
-      "windGustMph": 9,
-      "windDirection": 59,
-      "humidity": 78,
+      "temperatureF": 40,
+      "windMph": 2,
+      "windGustMph": 8,
+      "windDirection": 71,
+      "humidity": 77,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.dc7646be24c5d4d7497be96931f1a75063039717.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.27e46af808f53623d6fa9cfdf777264a18c9ad8b.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 7 at 11:02PM PST until December 8 at 8:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Southwest winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Spokane Valley, Rosalia, Creston, Dobson Pass, Ritzville,\nTekoa, Kellogg, Wilbur, Moscow, Osburn, Fernwood, Wallace, Grand\nCoulee, Odessa, Pullman, Mansfield, Genesee, Uniontown, Airway\nHeights, Colfax, Plummer, St. Maries, Clarkston, Pomeroy, Hayden,\nCoulee City, Fairfield, Worley, Waterville, Fourth Of July Pass,\nCheney, Post Falls, Mullan, Downtown Spokane, Davenport, La Crosse,\nRockford, Lookout Pass, Potlatch, Badger Mountain Road, Coeur\nd'Alene, Oakesdale, Alpowa Summit, Pinehurst, and Harrington.\n\n* WHEN...From noon to 8 PM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "headline": "Wind Advisory issued December 8 at 11:25AM PST until December 8 at 8:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Southwest winds 20 to 35 mph with gusts around 45 to 55 mph\nexpected.\n\n* WHERE...Plummer, Fernwood, Mullan, Oakesdale, Mansfield, Moscow,\nLookout Pass, Worley, Colfax, Hayden, La Crosse, Ritzville,\nPullman, Dobson Pass, Coeur d'Alene, Rockford, Fourth Of July Pass,\nDavenport, Pomeroy, Wilbur, Badger Mountain Road, Post Falls,\nSpokane Valley, Downtown Spokane, Tekoa, Coulee City, Alpowa\nSummit, Kellogg, Grand Coulee, Potlatch, Waterville, Fairfield, St.\nMaries, Pinehurst, Creston, Genesee, Clarkston, Airway Heights,\nHarrington, Odessa, Osburn, Wallace, Rosalia, Cheney, and\nUniontown.\n\n* WHEN...Until 8 PM PST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "onset": "2026-12-08T12:00:00-08:00",
         "ends": "2026-12-08T20:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dc7646be24c5d4d7497be96931f1a75063039717.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.27e46af808f53623d6fa9cfdf777264a18c9ad8b.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
@@ -397,7 +397,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-08T18:31:42+00:00"
+      "gridUpdated": "2026-12-08T19:31:44+00:00"
     }
   }
 }
