@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-08T06:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T23:00:00-07:00",
+      "startTime": "2026-12-08T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 17,
+      "temperature": 16,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "7 mph",
-      "windDirection": "N",
+      "windDirection": "NW",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-08T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T01:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "E",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "3 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-07T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-08T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "8 mph",
-        "windDirection": "NNW",
+        "windDirection": "NW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 15, with temperatures rising to around 17 overnight. North northwest wind around 8 mph.",
+        "detailedForecast": "Mostly clear. Low around 15, with temperatures rising to around 17 overnight. Northwest wind around 8 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSUN",
-      "stationName": "Hailey, Friedman Memorial Airport",
-      "distanceKm": 20.7,
-      "elevationM": 1620.9264,
-      "timestamp": "2026-12-08T06:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 27,
+      "stationId": "KLLJ",
+      "stationName": "Challis - Challis Airport",
+      "distanceKm": 94.5,
+      "elevationM": 1531.9248,
+      "timestamp": "2026-12-08T07:10:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 19,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 100,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [],
@@ -384,8 +384,8 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.1,
-      "gridUpdated": "2026-12-08T05:31:09+00:00"
+      "next72In": 0.2,
+      "gridUpdated": "2026-12-08T06:31:13+00:00"
     }
   }
 }

@@ -9,47 +9,21 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-08T06:31:46+00:00",
+    "forecastUpdated": "2026-12-08T07:56:46+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-07T22:00:00-08:00",
+      "startTime": "2026-12-08T00:00:00-08:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 35,
-      "windSpeed": "3 mph",
+      "windSpeed": "5 mph",
       "windDirection": "E",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-07T22:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 35,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-07T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 35,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T00:00:00-08:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T10:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 97,
+        "windSpeed": "9 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 97,
+        "windSpeed": "12 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-07T22:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-08T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 54,
-        "windSpeed": "3 to 8 mph",
+        "windSpeed": "5 to 8 mph",
         "windDirection": "E",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow and patchy freezing fog before 1am, then a chance of snow and patchy fog between 1am and 4am, then a chance of rain and snow. Mostly cloudy. Low around 31, with temperatures rising to around 35 overnight. East wind 3 to 8 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,50?size=medium"
+        "detailedForecast": "A chance of snow and patchy freezing fog before 1am, then a chance of snow and patchy fog between 1am and 4am, then a chance of rain and snow. Mostly cloudy. Low around 31, with temperatures rising to around 35 overnight. East wind 5 to 8 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
         "name": "Tuesday",
@@ -365,31 +365,18 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-08T06:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 4,
-      "windGustMph": null,
-      "windDirection": 334,
-      "humidity": 99,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.3ff7ce85edd75f4b12fd9430e9c5a835cade7fa1.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.dc7646be24c5d4d7497be96931f1a75063039717.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 7 at 10:03AM PST until December 8 at 8:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Southwest winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Badger Mountain Road, Davenport, Downtown Spokane, Coeur\nd'Alene, Rockford, Harrington, Rosalia, Fairfield, Tekoa, Mullan,\nDobson Pass, Post Falls, Osburn, Mansfield, Wallace, La Crosse,\nUniontown, Spokane Valley, Clarkston, Lookout Pass, Creston,\nRitzville, Oakesdale, Hayden, Potlatch, Moscow, Waterville, Grand\nCoulee, Worley, Genesee, Pomeroy, Coulee City, Colfax, St. Maries,\nCheney, Odessa, Fourth Of July Pass, Fernwood, Pinehurst, Pullman,\nWilbur, Alpowa Summit, Airway Heights, Kellogg, and Plummer.\n\n* WHEN...From noon to 8 PM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "headline": "Wind Advisory issued December 7 at 11:02PM PST until December 8 at 8:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Southwest winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Spokane Valley, Rosalia, Creston, Dobson Pass, Ritzville,\nTekoa, Kellogg, Wilbur, Moscow, Osburn, Fernwood, Wallace, Grand\nCoulee, Odessa, Pullman, Mansfield, Genesee, Uniontown, Airway\nHeights, Colfax, Plummer, St. Maries, Clarkston, Pomeroy, Hayden,\nCoulee City, Fairfield, Worley, Waterville, Fourth Of July Pass,\nCheney, Post Falls, Mullan, Downtown Spokane, Davenport, La Crosse,\nRockford, Lookout Pass, Potlatch, Badger Mountain Road, Coeur\nd'Alene, Oakesdale, Alpowa Summit, Pinehurst, and Harrington.\n\n* WHEN...From noon to 8 PM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "onset": "2026-12-08T12:00:00-08:00",
         "ends": "2026-12-08T20:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ff7ce85edd75f4b12fd9430e9c5a835cade7fa1.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dc7646be24c5d4d7497be96931f1a75063039717.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
@@ -397,7 +384,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-08T06:31:46+00:00"
+      "gridUpdated": "2026-12-08T07:56:46+00:00"
     }
   }
 }
