@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-08T06:31:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T01:00:00-07:00",
+      "startTime": "2026-12-08T02:00:00-07:00",
       "isDaytime": false,
       "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
-      "windDirection": "N",
-      "shortForecast": "Partly Cloudy",
+      "windDirection": "NNE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "N",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T02:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-08T01:00:00-07:00",
+        "startTime": "2026-12-08T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "1 mph",
-        "windDirection": "N",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 24, with temperatures rising to around 26 overnight. North wind around 1 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 24, with temperatures rising to around 26 overnight. West northwest wind around 1 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Tuesday",
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 12.4,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-08T07:55:00+00:00",
+      "timestamp": "2026-12-08T09:05:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 34,
-      "windMph": 7,
+      "temperatureF": 32,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 360,
-      "humidity": 69,
+      "windDirection": 350,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],

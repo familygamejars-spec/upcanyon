@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-08T06:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T01:00:00-07:00",
+      "startTime": "2026-12-08T02:00:00-07:00",
       "isDaytime": false,
       "temperature": 20,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Areas Of Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T02:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Areas Of Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "SW",
+        "shortForecast": "Areas Of Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-08T01:00:00-07:00",
+        "startTime": "2026-12-08T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-08T07:55:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 27,
-      "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 240,
-      "humidity": 80,
-      "representative": false
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-08T08:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 26,
+      "windMph": 12,
+      "windGustMph": 16,
+      "windDirection": 217,
+      "humidity": 87,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
