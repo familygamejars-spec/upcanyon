@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-08T11:41:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T07:00:00-07:00",
+      "startTime": "2026-12-08T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 16,
+      "temperature": 18,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "1 mph",
+      "windSpeed": "2 mph",
       "windDirection": "SSE",
       "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "1 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T08:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "7 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-08T07:00:00-07:00",
+        "startTime": "2026-12-08T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 7,
-        "windSpeed": "1 to 6 mph",
+        "windSpeed": "2 to 6 mph",
         "windDirection": "S",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog before 2pm. Cloudy. High near 22, with temperatures falling to around 20 in the afternoon. South wind 1 to 6 mph.",
+        "detailedForecast": "Patchy freezing fog before 2pm. Cloudy. High near 22, with temperatures falling to around 20 in the afternoon. South wind 2 to 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-08T12:54:00+00:00",
+      "timestamp": "2026-12-08T13:54:00+00:00",
       "textDescription": "",
       "temperatureF": 20,
-      "windMph": 3,
-      "windGustMph": null,
+      "windMph": 4,
+      "windGustMph": 9,
       "windDirection": 206,
-      "humidity": 92,
+      "humidity": 91,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.5,
+      "next72In": 0.7,
       "gridUpdated": "2026-12-08T11:41:13+00:00"
     }
   }

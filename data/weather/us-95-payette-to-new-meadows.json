@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-08T09:54:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T07:00:00-07:00",
+      "startTime": "2026-12-08T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 27,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-08T07:00:00-07:00",
+        "startTime": "2026-12-08T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-08T13:15:00+00:00",
+      "timestamp": "2026-12-08T14:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 23,
-      "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 74,
-      "humidity": 91,
+      "temperatureF": 24,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 113,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0,
+      "next72In": 0.1,
       "gridUpdated": "2026-12-08T09:54:49+00:00"
     }
   }

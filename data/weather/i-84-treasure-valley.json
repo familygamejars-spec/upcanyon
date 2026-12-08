@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-08T09:54:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T07:00:00-07:00",
+      "startTime": "2026-12-08T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 0,
-      "windSpeed": "3 mph",
+      "precipChance": 1,
+      "windSpeed": "5 mph",
       "windDirection": "SE",
       "shortForecast": "Patchy Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "SE",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T08:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-08T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "8 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-08T07:00:00-07:00",
+        "startTime": "2026-12-08T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 4,
-        "windSpeed": "3 to 7 mph",
+        "windSpeed": "7 mph",
         "windDirection": "SE",
         "shortForecast": "Patchy Fog then Partly Sunny",
-        "detailedForecast": "Patchy fog before 11am. Partly sunny, with a high near 37. Southeast wind 3 to 7 mph.",
+        "detailedForecast": "Patchy fog before 11am. Partly sunny, with a high near 37. Southeast wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KEUL",
-      "stationName": "Caldwell - Caldwell Industrial Airport",
-      "distanceKm": 14.7,
-      "elevationM": 737.9208,
-      "timestamp": "2026-12-08T13:20:00+00:00",
+      "stationId": "KMAN",
+      "stationName": "Nampa Municipal Airport",
+      "distanceKm": 7.3,
+      "elevationM": 772.9728,
+      "timestamp": "2026-12-08T14:15:00+00:00",
       "textDescription": "Fog/Mist",
-      "temperatureF": 25,
-      "windMph": 3,
+      "temperatureF": 27,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 50,
-      "humidity": 93,
-      "representative": false
+      "windDirection": 140,
+      "humidity": 100,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
