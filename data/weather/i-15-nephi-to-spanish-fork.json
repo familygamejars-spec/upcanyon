@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-08T18:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T15:00:00-07:00",
+      "startTime": "2026-12-08T16:00:00-07:00",
       "isDaytime": true,
-      "temperature": 19,
+      "temperature": 20,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "6 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T16:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 15,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "8 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-08T15:00:00-07:00",
+        "startTime": "2026-12-08T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 20,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Nephi Municipal Airport",
       "distanceKm": 20,
       "elevationM": 1530.7056,
-      "timestamp": "2026-12-08T21:35:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 34,
-      "windMph": 9,
+      "timestamp": "2026-12-08T22:35:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 36,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 350,
-      "humidity": 69,
+      "windDirection": null,
+      "humidity": 60,
       "representative": false
     },
     "alerts": [],

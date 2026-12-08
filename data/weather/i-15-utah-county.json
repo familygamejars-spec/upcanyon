@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-08T18:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T15:00:00-07:00",
+      "startTime": "2026-12-08T16:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "N",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T16:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-08T13:00:00-07:00",
+        "startTime": "2026-12-08T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 37, with temperatures falling to around 33 in the afternoon. North northwest wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "windDirection": "NNE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny. High near 37, with temperatures falling to around 33 in the afternoon. North northeast wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-08T21:55:00+00:00",
-      "textDescription": "Partly Cloudy",
+      "timestamp": "2026-12-08T23:00:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 36,
-      "windMph": 0,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 55,
+      "windDirection": 220,
+      "humidity": 60,
       "representative": true
     },
     "alerts": [],
