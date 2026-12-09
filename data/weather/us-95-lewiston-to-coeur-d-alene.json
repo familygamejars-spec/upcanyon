@@ -9,47 +9,21 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-09T03:32:20+00:00",
+    "forecastUpdated": "2026-12-09T05:56:37+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T20:00:00-08:00",
+      "startTime": "2026-12-08T22:00:00-08:00",
       "isDaytime": false,
-      "temperature": 42,
+      "temperature": 40,
       "temperatureUnit": "F",
-      "precipChance": 51,
-      "windSpeed": "21 mph",
+      "precipChance": 2,
+      "windSpeed": "9 mph",
       "windDirection": "W",
-      "shortForecast": "Chance Light Rain",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T20:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "21 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-08T21:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "21 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T22:00:00-08:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T08:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 26,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T09:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 26,
+        "windSpeed": "3 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-08T20:00:00-08:00",
+        "startTime": "2026-12-08T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "2 to 21 mph",
+        "precipChance": 26,
+        "windSpeed": "2 to 9 mph",
         "windDirection": "SW",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain. Mostly cloudy, with a low around 37. Southwest wind 2 to 21 mph, with gusts as high as 35 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,50/rain,30?size=medium"
+        "shortForecast": "Mostly Cloudy then Chance Light Rain",
+        "detailedForecast": "A chance of rain after 4am. Mostly cloudy, with a low around 37. Southwest wind 2 to 9 mph, with gusts as high as 22 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/rain,30?size=medium"
       },
       {
         "name": "Wednesday",
@@ -370,34 +370,22 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-09T03:11:00+00:00",
+      "timestamp": "2026-12-09T05:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 45,
-      "windMph": 8,
+      "temperatureF": 42,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 223,
-      "humidity": 69,
+      "windDirection": 221,
+      "humidity": 74,
       "representative": true
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.1faaf5f8bdc6eb451e9d59930238befa37cada2c.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 8 at 7:25PM PST until December 8 at 10:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...West winds 20 to 30 mph with gusts up to 40 to 50 mph.\n\n* WHERE...Osburn, Davenport, Pomeroy, Hayden, Rosalia, Coulee City,\nBadger Mountain Road, Waterville, Creston, Rockford, Dobson Pass,\nPotlatch, Harrington, Ritzville, Wallace, Lookout Pass, Alpowa\nSummit, Colfax, Plummer, Pullman, Tekoa, Fairfield, Worley, Spokane\nValley, Post Falls, Mansfield, Mullan, La Crosse, Kellogg, Grand\nCoulee, Coeur d'Alene, Clarkston, Genesee, Moscow, Airway Heights,\nOakesdale, Downtown Spokane, Fourth Of July Pass, Cheney, Odessa,\nWilbur, Fernwood, Uniontown, Pinehurst, and St. Maries.\n\n* WHEN...Until 10 PM PST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
-        "onset": "2026-12-08T19:25:00-08:00",
-        "ends": "2026-12-08T22:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1faaf5f8bdc6eb451e9d59930238befa37cada2c.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0,
       "next48In": 0,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-09T03:32:20+00:00"
+      "gridUpdated": "2026-12-09T05:56:37+00:00"
     }
   }
 }

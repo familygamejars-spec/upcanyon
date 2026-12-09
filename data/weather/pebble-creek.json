@@ -9,47 +9,21 @@
     "gridX": 116,
     "gridY": 42,
     "elevationM": 2272.8936,
-    "forecastUpdated": "2026-12-08T23:31:12+00:00",
+    "forecastUpdated": "2026-12-09T05:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T21:00:00-07:00",
+      "startTime": "2026-12-08T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 20,
+      "temperature": 22,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "21 mph",
+      "precipChance": 16,
+      "windSpeed": "24 mph",
       "windDirection": "SSW",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "21 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-08T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "23 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T23:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 6,
+        "windSpeed": "12 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 6,
+        "windSpeed": "10 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-08T21:00:00-07:00",
+        "startTime": "2026-12-08T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "20 to 24 mph",
         "windDirection": "SW",
         "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A slight chance of snow between 11pm and midnight. Mostly cloudy. Low around 20, with temperatures rising to around 24 overnight. Southwest wind 20 to 24 mph, with gusts as high as 35 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow before midnight. Mostly cloudy. Low around 20, with temperatures rising to around 24 overnight. Southwest wind 20 to 24 mph, with gusts as high as 35 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/wind_bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-09T03:45:00+00:00",
+      "timestamp": "2026-12-09T05:15:00+00:00",
       "textDescription": "",
       "temperatureF": 33,
-      "windMph": 14,
-      "windGustMph": 21,
-      "windDirection": 130,
-      "humidity": 65,
+      "windMph": 18,
+      "windGustMph": null,
+      "windDirection": 139,
+      "humidity": 66,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0.6,
-      "gridUpdated": "2026-12-08T23:31:12+00:00"
+      "gridUpdated": "2026-12-09T05:31:13+00:00"
     }
   }
 }

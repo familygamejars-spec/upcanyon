@@ -9,47 +9,21 @@
     "gridX": 120,
     "gridY": 89,
     "elevationM": 1463.04,
-    "forecastUpdated": "2026-12-08T23:31:12+00:00",
+    "forecastUpdated": "2026-12-09T05:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T21:00:00-07:00",
+      "startTime": "2026-12-08T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 5,
-      "windSpeed": "10 mph",
-      "windDirection": "S",
-      "shortForecast": "Cloudy",
+      "precipChance": 4,
+      "windSpeed": "15 mph",
+      "windDirection": "SSW",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-08T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "13 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T23:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "3 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "3 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-08T21:00:00-07:00",
+        "startTime": "2026-12-08T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
-        "precipChance": 5,
+        "precipChance": 4,
         "windSpeed": "6 to 15 mph",
-        "windDirection": "SSW",
+        "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 25. South southwest wind 6 to 15 mph, with gusts as high as 28 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 25. Southwest wind 6 to 15 mph, with gusts as high as 28 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-09T03:53:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 28,
+      "timestamp": "2026-12-09T05:21:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
       "windMph": 6,
       "windGustMph": null,
-      "windDirection": 230,
-      "humidity": 88,
+      "windDirection": 240,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-08T23:31:12+00:00"
+      "gridUpdated": "2026-12-09T05:31:13+00:00"
     }
   }
 }
