@@ -9,47 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-09T11:31:11+00:00",
+    "forecastUpdated": "2026-12-09T17:31:20+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T09:00:00-07:00",
+      "startTime": "2026-12-09T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 4,
-      "windSpeed": "14 mph",
+      "windSpeed": "13 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "14 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "13 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T11:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "10 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-09T07:00:00-07:00",
+        "startTime": "2026-12-09T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 6,
-        "windSpeed": "7 to 14 mph",
+        "windSpeed": "7 to 13 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 32. Southwest wind 7 to 14 mph, with gusts as high as 35 mph.",
+        "detailedForecast": "Mostly cloudy, with a high near 32. Southwest wind 7 to 13 mph, with gusts as high as 25 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-09T16:00:00+00:00",
+      "timestamp": "2026-12-09T17:00:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
-      "windMph": 13,
-      "windGustMph": 17,
-      "windDirection": 216,
-      "humidity": 84,
+      "windMph": 6,
+      "windGustMph": 8,
+      "windDirection": 238,
+      "humidity": 85,
       "representative": true
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0.1,
       "next72In": 0.6,
-      "gridUpdated": "2026-12-09T11:31:11+00:00"
+      "gridUpdated": "2026-12-09T17:31:20+00:00"
     }
   }
 }

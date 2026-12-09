@@ -9,47 +9,21 @@
     "gridX": 66,
     "gridY": 36,
     "elevationM": 1317.9552,
-    "forecastUpdated": "2026-12-09T11:31:11+00:00",
+    "forecastUpdated": "2026-12-09T17:31:20+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T09:00:00-07:00",
+      "startTime": "2026-12-09T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 37,
+      "temperature": 39,
       "temperatureUnit": "F",
-      "precipChance": 3,
-      "windSpeed": "17 mph",
-      "windDirection": "SW",
-      "shortForecast": "Partly Sunny",
+      "precipChance": 2,
+      "windSpeed": "16 mph",
+      "windDirection": "WSW",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "17 mph",
-        "windDirection": "SW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "16 mph",
-        "windDirection": "SW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T11:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "9 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "8 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-09T07:00:00-07:00",
+        "startTime": "2026-12-09T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "8 to 18 mph",
+        "precipChance": 2,
+        "windSpeed": "8 to 16 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 43, with temperatures falling to around 39 in the afternoon. West southwest wind 8 to 18 mph, with gusts as high as 31 mph.",
+        "detailedForecast": "Mostly sunny. High near 43, with temperatures falling to around 39 in the afternoon. West southwest wind 8 to 16 mph, with gusts as high as 28 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-09T15:53:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 38,
-      "windMph": 16,
+      "timestamp": "2026-12-09T17:30:00+00:00",
+      "textDescription": "Clear and Windy",
+      "temperatureF": 43,
+      "windMph": 23,
       "windGustMph": null,
       "windDirection": 250,
-      "humidity": 73,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-09T11:31:11+00:00"
+      "gridUpdated": "2026-12-09T17:31:20+00:00"
     }
   }
 }
