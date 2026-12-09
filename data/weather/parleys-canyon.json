@@ -12,8 +12,8 @@
     "forecastUpdated": "2026-12-09T06:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-09T07:00:00-07:00",
+      "isDaytime": true,
       "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 5,
@@ -21,35 +21,9 @@
       "windDirection": "WNW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "3 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "3 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T07:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-09T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "3 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 21, with temperatures rising to around 24 overnight. West northwest wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Wednesday",
-        "startTime": "2026-12-09T06:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-09T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
-        "name": "Wednesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-09T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
@@ -231,7 +218,7 @@
         "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 40. South wind around 5 mph.",
+        "detailedForecast": "Sunny. High near 40, with temperatures falling to around 35 in the afternoon. South wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "6 to 10 mph",
         "windDirection": "WSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 11am. Partly sunny, with a high near 31. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow after 11am. Partly sunny, with a high near 31. West southwest wind 6 to 10 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -270,7 +257,7 @@
         "windSpeed": "3 to 10 mph",
         "windDirection": "W",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy, with a low around 16. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Mostly cloudy, with a low around 16. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,70?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow before 5pm. Partly sunny, with a high near 29. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
+      },
+      {
+        "name": "Tuesday Night",
+        "startTime": "2026-12-15T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 12,
+        "windSpeed": "2 to 6 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 17.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 28.8,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-09T12:30:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 34,
-      "windMph": 9,
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 12.6,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-09T14:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 24,
+      "windMph": 4,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 69,
+      "windDirection": 134.3,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 2.5,
+      "next72In": 2.7,
       "gridUpdated": "2026-12-09T06:31:26+00:00"
     }
   }

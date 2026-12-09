@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-09T06:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 31,
+      "startTime": "2026-12-09T07:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 12,
+      "precipChance": 9,
       "windSpeed": "12 mph",
       "windDirection": "WNW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "12 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "12 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T07:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "6 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-09T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "12 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 28. West northwest wind around 12 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Wednesday",
-        "startTime": "2026-12-09T06:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-09T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
-        "name": "Wednesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-09T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
@@ -231,7 +218,7 @@
         "windSpeed": "13 to 20 mph",
         "windDirection": "SSE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 40. South southeast wind 13 to 20 mph.",
+        "detailedForecast": "Partly sunny. High near 40, with temperatures falling to around 36 in the afternoon. South southeast wind 13 to 20 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "12 to 20 mph",
         "windDirection": "WNW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers after 11am. Mostly cloudy, with a high near 23. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow showers after 11am. Mostly cloudy, with a high near 23. West northwest wind 12 to 20 mph, with gusts as high as 29 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,30?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "2 to 10 mph",
         "windDirection": "W",
         "shortForecast": "Slight Chance Snow Showers then Patchy Fog",
-        "detailedForecast": "A slight chance of snow showers before 11am, then patchy fog. Partly sunny, with a high near 28. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A slight chance of snow showers before 11am, then patchy fog. Partly sunny, with a high near 28. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/fog?size=medium"
+      },
+      {
+        "name": "Tuesday Night",
+        "startTime": "2026-12-15T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 to 10 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 18.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       }
     ],
     "observation": {
@@ -370,7 +370,7 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-09T11:00:00+00:00",
+      "timestamp": "2026-12-09T13:00:00+00:00",
       "textDescription": "",
       "temperatureF": 31,
       "windMph": null,
