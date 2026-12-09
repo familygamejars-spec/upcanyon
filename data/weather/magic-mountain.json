@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-09T06:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T07:00:00-07:00",
+      "startTime": "2026-12-09T09:00:00-07:00",
       "isDaytime": true,
       "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 3,
-      "windSpeed": "16 mph",
+      "windSpeed": "15 mph",
       "windDirection": "W",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "16 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "15 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T09:00:00-07:00",
@@ -179,6 +153,32 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "9 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "9 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
       "next24In": 0,
-      "next48In": 1,
+      "next48In": 1.3,
       "next72In": 3.5,
       "gridUpdated": "2026-12-09T06:29:32+00:00"
     }
