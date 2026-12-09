@@ -1200,25 +1200,6 @@
       "plannedEnd": "2027-01-01T06:59:00.000Z"
     },
     {
-      "id": 40168,
-      "roadway": "I-15",
-      "direction": "SB",
-      "type": "incident",
-      "subType": "traffic incident",
-      "category": "Crash",
-      "description": "Crash, SB I-15 at SR-93 (2600 S, Woods Cross). No Lanes Blocked.",
-      "location": "",
-      "county": "Davis",
-      "lanesAffected": "No Data",
-      "fullClosure": false,
-      "severity": "Major",
-      "lat": 40.85758,
-      "lon": -111.90586,
-      "reported": "2026-12-09T11:44:37.000Z",
-      "start": "2026-12-09T11:44:37.000Z",
-      "plannedEnd": null
-    },
-    {
       "id": 40184,
       "roadway": "SR-67",
       "direction": "SB",
@@ -1236,6 +1217,25 @@
       "reported": "2026-12-09T16:48:40.000Z",
       "start": "2026-12-09T16:48:40.000Z",
       "plannedEnd": null
+    },
+    {
+      "id": 40189,
+      "roadway": "US 6;US 50",
+      "direction": "EB",
+      "type": "roadwork",
+      "subType": "traffic construction",
+      "category": "Road Maintenance",
+      "description": "Nighttime lane closures for paving.",
+      "location": "US-6 near the Nevada stateline | PIN 12345",
+      "county": "Millard",
+      "lanesAffected": "No Data",
+      "fullClosure": false,
+      "severity": "Unknown",
+      "lat": 39.05462,
+      "lon": -114.01595,
+      "reported": "2026-12-09T07:00:00.000Z",
+      "start": "2026-12-09T07:00:00.000Z",
+      "plannedEnd": "2027-01-07T06:59:00.000Z"
     }
   ]
 }
