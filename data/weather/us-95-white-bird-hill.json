@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-08T22:41:15+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T18:00:00-07:00",
+      "startTime": "2026-12-08T19:00:00-07:00",
       "isDaytime": false,
       "temperature": 39,
       "temperatureUnit": "F",
-      "precipChance": 39,
+      "precipChance": 47,
       "windSpeed": "23 mph",
       "windDirection": "SSW",
       "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "23 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "17 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-08T18:00:00-07:00",
+        "startTime": "2026-12-08T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "17 to 25 mph",
         "windDirection": "SSW",
         "shortForecast": "Chance Light Rain then Mostly Cloudy",
-        "detailedForecast": "A chance of rain before 10pm. Mostly cloudy, with a low around 35. South southwest wind 17 to 25 mph, with gusts as high as 37 mph. Chance of precipitation is 50%.",
+        "detailedForecast": "A chance of rain before 10pm. Mostly cloudy, with a low around 35. South southwest wind 17 to 25 mph, with gusts as high as 36 mph. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/night/rain,50/wind_bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-09T00:55:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-09T02:15:00+00:00",
+      "textDescription": "Light Rain",
       "temperatureF": 43,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 26,
       "windDirection": null,
-      "humidity": 65,
+      "humidity": 70,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.7,
+      "next72In": 0.8,
       "gridUpdated": "2026-12-08T22:41:15+00:00"
     }
   }
