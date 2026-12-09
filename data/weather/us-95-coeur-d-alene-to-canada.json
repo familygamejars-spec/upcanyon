@@ -9,47 +9,21 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-09T18:31:49+00:00",
+    "forecastUpdated": "2026-12-09T19:56:20+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T10:00:00-08:00",
+      "startTime": "2026-12-09T12:00:00-08:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 37,
       "temperatureUnit": "F",
       "precipChance": 97,
-      "windSpeed": "3 mph",
-      "windDirection": "S",
+      "windSpeed": "2 mph",
+      "windDirection": "SW",
       "shortForecast": "Patchy Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T10:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 97,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 97,
-        "windSpeed": "3 mph",
-        "windDirection": "SW",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T12:00:00-08:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T22:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "13 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,40?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-09T10:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-09T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
@@ -215,10 +215,10 @@
         "temperature": 46,
         "temperatureUnit": "F",
         "precipChance": 98,
-        "windSpeed": "7 to 13 mph",
+        "windSpeed": "7 to 15 mph",
         "windDirection": "S",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain after 10am. Mostly cloudy. High near 46, with temperatures falling to around 43 in the afternoon. South wind 7 to 13 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain after 10am. Mostly cloudy. High near 46, with temperatures falling to around 43 in the afternoon. South wind 7 to 15 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,30/rain,100?size=medium"
       },
       {
@@ -228,10 +228,10 @@
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 98,
-        "windSpeed": "13 to 18 mph",
+        "windSpeed": "15 to 20 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "Rain before 10pm, then a chance of rain and snow between 10pm and 1am, then a chance of rain and snow. Mostly cloudy, with a low around 33. Southwest wind 13 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain before 10pm, then a chance of rain and snow between 10pm and 1am, then a chance of rain and snow. Mostly cloudy, with a low around 33. Southwest wind 15 to 20 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,30?size=medium"
       },
       {
@@ -370,9 +370,9 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-09T18:15:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 34,
+      "timestamp": "2026-12-09T18:55:00+00:00",
+      "textDescription": "Light Snow",
+      "temperatureF": 32,
       "windMph": 5,
       "windGustMph": null,
       "windDirection": 210,
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-09T18:31:49+00:00"
+      "gridUpdated": "2026-12-09T19:56:20+00:00"
     }
   }
 }

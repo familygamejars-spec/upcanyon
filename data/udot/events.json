@@ -1200,25 +1200,6 @@
       "plannedEnd": "2027-01-01T06:59:00.000Z"
     },
     {
-      "id": 40184,
-      "roadway": "SR-67",
-      "direction": "SB",
-      "type": "incident",
-      "subType": "traffic incident",
-      "category": "Crash",
-      "description": "Crash, SB Legacy at MP 7 (Parrish Ln, Centerville). Right Shoulder Blocked.",
-      "location": "",
-      "county": "Davis",
-      "lanesAffected": "Blocked",
-      "fullClosure": false,
-      "severity": "Minor",
-      "lat": 40.92207,
-      "lon": -111.89944,
-      "reported": "2026-12-09T16:48:40.000Z",
-      "start": "2026-12-09T16:48:40.000Z",
-      "plannedEnd": null
-    },
-    {
       "id": 40189,
       "roadway": "US 6;US 50",
       "direction": "EB",
@@ -1236,6 +1217,44 @@
       "reported": "2026-12-09T07:00:00.000Z",
       "start": "2026-12-09T07:00:00.000Z",
       "plannedEnd": "2027-01-07T06:59:00.000Z"
+    },
+    {
+      "id": 40192,
+      "roadway": "SR 201",
+      "direction": "WB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, WB SR-201 at MP 12 (W of Bangerter Hwy, West Valley). Right Shoulder Blocked.",
+      "location": "",
+      "county": "Salt Lake",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 40.72575,
+      "lon": -112.00268,
+      "reported": "2026-12-09T19:19:27.000Z",
+      "start": "2026-12-09T19:19:27.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 40194,
+      "roadway": "I-15",
+      "direction": "SB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Hazmat Spill",
+      "description": "Hazmat Spill, SB I-15 at MP 256 (400 N, Spanish Fork). 2 Right Lanes (of 4 Lanes) Blocked, Right Shoulder Blocked.",
+      "location": "",
+      "county": "Utah",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 40.11121,
+      "lon": -111.67384,
+      "reported": "2026-12-09T19:29:57.000Z",
+      "start": "2026-12-09T19:29:57.000Z",
+      "plannedEnd": null
     }
   ]
 }
