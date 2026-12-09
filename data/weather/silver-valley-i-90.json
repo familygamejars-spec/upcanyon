@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-09T07:01:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T23:00:00-08:00",
+      "startTime": "2026-12-09T01:00:00-08:00",
       "isDaytime": false,
-      "temperature": 36,
+      "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "10 mph",
-      "windDirection": "S",
-      "shortForecast": "Mostly Cloudy",
+      "windSpeed": "9 mph",
+      "windDirection": "SW",
+      "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T01:00:00-08:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 82,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 82,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-08T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-09T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 36,
-        "windSpeed": "6 to 10 mph",
+        "windSpeed": "6 to 9 mph",
         "windDirection": "SW",
-        "shortForecast": "Partly Cloudy then Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow after 4am. Partly cloudy. Low around 33, with temperatures rising to around 35 overnight. Southwest wind 6 to 10 mph, with gusts as high as 24 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/night/sct/snow,40?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow after 4am. Partly cloudy. Low around 33, with temperatures rising to around 35 overnight. Southwest wind 6 to 9 mph, with gusts as high as 22 mph. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
         "name": "Wednesday",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-09T06:30:00+00:00",
+      "timestamp": "2026-12-09T09:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 3,
-      "windGustMph": 4,
-      "windDirection": 59,
+      "temperatureF": 31,
+      "windMph": 1,
+      "windGustMph": 3,
+      "windDirection": 73,
       "humidity": 97,
       "representative": true
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
       "next24In": 0,
-      "next48In": 0.1,
+      "next48In": 0.2,
       "next72In": 2.1,
       "gridUpdated": "2026-12-09T07:01:41+00:00"
     }
