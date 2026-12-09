@@ -9,34 +9,21 @@
     "gridX": 110,
     "gridY": 35,
     "elevationM": 2011.0704,
-    "forecastUpdated": "2026-12-09T06:31:13+00:00",
+    "forecastUpdated": "2026-12-09T11:31:11+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T04:00:00-07:00",
+      "startTime": "2026-12-09T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "18 mph",
-      "windDirection": "SW",
+      "precipChance": 9,
+      "windSpeed": "16 mph",
+      "windDirection": "WSW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "5 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-09T00:00:00-07:00",
+        "startTime": "2026-12-09T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 9,
-        "windSpeed": "16 to 21 mph",
-        "windDirection": "SW",
+        "windSpeed": "16 mph",
+        "windDirection": "WSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 23, with temperatures rising to around 27 overnight. Southwest wind 16 to 21 mph, with gusts as high as 31 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
+        "detailedForecast": "Mostly cloudy. Low around 23, with temperatures rising to around 27 overnight. West southwest wind around 16 mph, with gusts as high as 25 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Wednesday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-09T10:30:00+00:00",
+      "stationId": "ITDC3",
+      "stationName": "Gem Valley",
+      "distanceKm": 39.2,
+      "elevationM": 1683.4104,
+      "timestamp": "2026-12-09T12:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 4,
-      "windGustMph": 9,
-      "windDirection": 173,
-      "humidity": 67,
+      "temperatureF": 29,
+      "windMph": null,
+      "windGustMph": 29,
+      "windDirection": null,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0.3,
-      "gridUpdated": "2026-12-09T06:31:13+00:00"
+      "gridUpdated": "2026-12-09T11:31:11+00:00"
     }
   }
 }

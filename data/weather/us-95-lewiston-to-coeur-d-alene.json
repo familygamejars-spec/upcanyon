@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-09T10:46:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T03:00:00-08:00",
+      "startTime": "2026-12-09T04:00:00-08:00",
       "isDaytime": false,
-      "temperature": 39,
+      "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 2,
+      "precipChance": 30,
       "windSpeed": "3 mph",
-      "windDirection": "SW",
-      "shortForecast": "Mostly Cloudy",
+      "windDirection": "S",
+      "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T03:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "3 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T04:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T15:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 82,
+        "windSpeed": "3 mph",
+        "windDirection": "SE",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-09T03:00:00-08:00",
+        "startTime": "2026-12-09T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain and patchy fog after 4am. Mostly cloudy, with a low around 37. South wind around 3 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "A chance of rain and patchy fog. Mostly cloudy, with a low around 37. South wind around 3 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/rain,30?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-09T09:11:00+00:00",
+      "timestamp": "2026-12-09T12:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 38,
+      "temperatureF": 36,
       "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 316,
-      "humidity": 69,
+      "windGustMph": 4,
+      "windDirection": 352,
+      "humidity": 89,
       "representative": true
     },
     "alerts": [],

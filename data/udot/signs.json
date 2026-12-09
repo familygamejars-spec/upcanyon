@@ -51,15 +51,27 @@
       ]
     },
     {
-      "id": "ADX--71802",
-      "name": "I-15 SB @ 200 N / MP 335.18, CFD",
+      "id": "ADX--71792",
+      "name": "I-15 SB @ 1500 S / MP 316.26, WXS",
       "roadway": "I-15",
       "direction": "Southbound",
-      "lat": 41.11628,
-      "lon": -112.01714,
+      "lat": 40.87486,
+      "lon": -111.89702,
       "messages": [
-        "I-15 SB CLOSED\nAT EXIT 328\nFOLLOW DETOUR",
-        "I-15 SB CLOSED\nAT 200 N KAYSVILLE\nFOLLOW DETOUR"
+        "ROAD CLOSED\nAT 2600 S \nEXPECT DELAYS",
+        "ROAD CLOSED\nAT 2600 S \nUSE ALT"
+      ]
+    },
+    {
+      "id": "ADX--71796",
+      "name": "I-15 SB @ 2000 N / MP 321.27, CVL",
+      "roadway": "I-15",
+      "direction": "Southbound",
+      "lat": 40.94454,
+      "lon": -111.89176,
+      "messages": [
+        "ROAD CLOSED\nAT 2600 S \nEXPECT DELAYS",
+        "ROAD CLOSED\nAT 2600 S \nUSE ALT"
       ]
     },
     {
@@ -70,8 +82,8 @@
       "lat": 41.01247,
       "lon": -111.94182,
       "messages": [
-        "SB I-15 TO CLOSE\nAT EXIT 328\n200 N  KAYSVILLE",
-        "SB I-15 TO CLOSE\nTUESDAY - FRIDAY\nNIGHTLY 11 PM TO 5 AM"
+        "ROAD CLOSED \nAT 2600 S\nEXPECT DELAYS",
+        "ROAD CLOSED\nAT 2600 S\nUSE LEGACY PKWY"
       ]
     },
     {
@@ -83,18 +95,6 @@
       "lon": -113.29729,
       "messages": [
         "ZION NATL PARK\nVEHICLE SIZE LIMITS\nVISIT ZION NP WEBSITE"
-      ]
-    },
-    {
-      "id": "ADX--71834",
-      "name": "I-15 SB @ River Valley Dr / 3650 S / MP 341.17, RDL",
-      "roadway": "I-15",
-      "direction": "Southbound",
-      "lat": 41.19616,
-      "lon": -112.00087,
-      "messages": [
-        "I-15 SB CLOSED\nAT EXIT 328\nFOLLOW DETOUR",
-        "I-15 SB CLOSED\nAT 200 N KAYSVILLE\nFOLLOW DETOUR"
       ]
     },
     {
@@ -154,6 +154,29 @@
       "messages": [
         "ZION NP\nVEH SIZE\nLIMITS",
         "ZION NP\nWEBSITE\nFOR INFO"
+      ]
+    },
+    {
+      "id": "ADX--72089",
+      "name": "US-89 SB @ Shephard Ln / MP 396.65, FRM",
+      "roadway": "US-89",
+      "direction": "Southbound",
+      "lat": 41.00029,
+      "lon": -111.90822,
+      "messages": [
+        "SB I-15 CLOSED\nAT 2600 S \nEXPECT DELAYS",
+        "SB I-15 CLOSED\nAT 2600 S \nUSE LEGACY PKWY"
+      ]
+    },
+    {
+      "id": "ADX--72091",
+      "name": "West Davis Hwy / SR-177 SB @ Milepost 3.06.FRM",
+      "roadway": "SR-177",
+      "direction": "Southbound",
+      "lat": 40.9822,
+      "lon": -111.93781,
+      "messages": [
+        "SB I-15 CLOSED\nAT 2600 S \nUSE LEGACY PKWY"
       ]
     }
   ]

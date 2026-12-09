@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-09T10:46:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T03:00:00-08:00",
+      "startTime": "2026-12-09T04:00:00-08:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "5 mph",
-      "windDirection": "SW",
-      "shortForecast": "Partly Cloudy",
+      "precipChance": 29,
+      "windSpeed": "3 mph",
+      "windDirection": "S",
+      "shortForecast": "Patchy Freezing Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T03:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T04:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T15:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 85,
+        "windSpeed": "3 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-09T03:00:00-08:00",
+        "startTime": "2026-12-09T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 29,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 mph",
         "windDirection": "SW",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog and a chance of rain and snow after 4am. Mostly cloudy, with a low around 31. Southwest wind around 5 mph. Chance of precipitation is 30%.",
+        "detailedForecast": "Patchy freezing fog and a chance of rain and snow. Mostly cloudy, with a low around 31. Southwest wind around 3 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-09T10:35:00+00:00",
+      "timestamp": "2026-12-09T11:55:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 32,
-      "windMph": 5,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 230,
+      "windDirection": 200,
       "humidity": 93,
       "representative": true
     },
