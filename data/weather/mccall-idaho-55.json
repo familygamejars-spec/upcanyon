@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-09T21:53:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T15:00:00-07:00",
+      "startTime": "2026-12-09T16:00:00-07:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 45,
+      "precipChance": 55,
       "windSpeed": "6 mph",
       "windDirection": "S",
-      "shortForecast": "Scattered Rain Showers",
+      "shortForecast": "Chance Rain Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain_showers,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 45,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Scattered Rain Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain_showers,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T16:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "7 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-09T15:00:00-07:00",
+        "startTime": "2026-12-09T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -370,20 +370,20 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-09T21:30:00+00:00",
+      "timestamp": "2026-12-09T22:09:00+00:00",
       "textDescription": "Light Rain and Fog/Mist",
       "temperatureF": 34,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 100,
+      "humidity": 96,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
       "next24In": 0,
-      "next48In": 1.6,
+      "next48In": 1.7,
       "next72In": 2.7,
       "gridUpdated": "2026-12-09T21:53:50+00:00"
     }
