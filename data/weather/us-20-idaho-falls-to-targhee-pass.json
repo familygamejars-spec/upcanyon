@@ -9,10 +9,10 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-08T18:31:18+00:00",
+    "forecastUpdated": "2026-12-08T23:31:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T16:00:00-07:00",
+      "startTime": "2026-12-08T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 22,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "6 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "3 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-08T16:00:00-07:00",
+        "startTime": "2026-12-08T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-08T22:54:00+00:00",
+      "timestamp": "2026-12-08T23:54:00+00:00",
       "textDescription": "",
       "temperatureF": 21,
       "windMph": 4,
-      "windGustMph": null,
-      "windDirection": 207,
-      "humidity": 91,
+      "windGustMph": 9,
+      "windDirection": 210,
+      "humidity": 95,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 1.3,
-      "gridUpdated": "2026-12-08T18:31:18+00:00"
+      "gridUpdated": "2026-12-08T23:31:12+00:00"
     }
   }
 }

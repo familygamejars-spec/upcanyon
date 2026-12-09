@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-08T18:33:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-08T16:00:00-07:00",
+      "startTime": "2026-12-08T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 27,
+      "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "9 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-08T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "9 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-08T17:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-09T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "22 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-08T12:00:00-07:00",
+        "startTime": "2026-12-08T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "12 mph",
+        "windSpeed": "9 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 30, with temperatures falling to around 24 in the afternoon. West wind around 12 mph, with gusts as high as 20 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 30, with temperatures falling to around 24 in the afternoon. West wind around 9 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-08T22:58:00+00:00",
+      "timestamp": "2026-12-08T23:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
+      "temperatureF": 29,
       "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 179,
+      "windGustMph": 7,
+      "windDirection": 167,
       "humidity": null,
       "representative": false
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 2.2,
+      "next72In": 2.3,
       "gridUpdated": "2026-12-08T18:33:32+00:00"
     }
   }
