@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-09T18:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T13:00:00-07:00",
+      "startTime": "2026-12-09T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 42,
       "temperatureUnit": "F",
-      "precipChance": 7,
+      "precipChance": 8,
       "windSpeed": "1 mph",
-      "windDirection": "SSE",
+      "windDirection": "S",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "1 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T14:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Areas Of Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-09T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-09T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 46,
         "temperatureUnit": "F",
         "precipChance": 34,
         "windSpeed": "1 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Partly Sunny then Chance Rain Showers",
-        "detailedForecast": "A chance of rain showers after 5pm. Partly sunny, with a high near 46. South southeast wind around 1 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/rain_showers,30?size=medium"
+        "windDirection": "S",
+        "shortForecast": "Chance Rain Showers",
+        "detailedForecast": "A chance of rain showers after 5pm. Partly sunny, with a high near 46. South wind around 1 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 55.6,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-09T19:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 1,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 58.3,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-09T20:35:00+00:00",
+      "textDescription": "Light Rain and Fog/Mist",
+      "temperatureF": 36,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 336,
-      "humidity": 85,
+      "windDirection": 0,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],

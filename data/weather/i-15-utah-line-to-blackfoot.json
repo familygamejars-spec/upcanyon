@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-09T18:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T13:00:00-07:00",
+      "startTime": "2026-12-09T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 31,
       "temperatureUnit": "F",
-      "precipChance": 5,
+      "precipChance": 4,
       "windSpeed": "6 mph",
       "windDirection": "WSW",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "6 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-09T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-09T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 6,
-        "windSpeed": "7 mph",
+        "windSpeed": "6 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 31. Southwest wind around 7 mph.",
+        "detailedForecast": "Mostly cloudy, with a high near 31. Southwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-09T19:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 5,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-09T20:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 43,
+      "windMph": 17,
       "windGustMph": null,
-      "windDirection": 157,
-      "humidity": 66,
+      "windDirection": 250,
+      "humidity": 70,
       "representative": false
     },
     "alerts": [],
