@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-10T07:01:52+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T23:00:00-08:00",
+      "startTime": "2026-12-10T01:00:00-08:00",
       "isDaytime": false,
       "temperature": 43,
       "temperatureUnit": "F",
       "precipChance": 28,
-      "windSpeed": "13 mph",
+      "windSpeed": "14 mph",
       "windDirection": "SW",
       "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/rain,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 43,
-        "temperatureUnit": "F",
-        "precipChance": 28,
-        "windSpeed": "13 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-10T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 28,
-        "windSpeed": "14 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-10T01:00:00-08:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Slight Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "9 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "9 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-09T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-10T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 40,
         "temperatureUnit": "F",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KSZT",
-      "stationName": "Sandpoint, Sandpoint Airport",
-      "distanceKm": 3.4,
-      "elevationM": 648.0048,
-      "timestamp": "2026-12-10T06:35:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 36,
-      "windMph": 0,
+      "stationId": "STZI1",
+      "stationName": "SCHWEITZER BASIN",
+      "distanceKm": 13.3,
+      "elevationM": 1856.232,
+      "timestamp": "2026-12-10T08:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 32,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
-      "representative": true
+      "windDirection": null,
+      "humidity": null,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.2,
+      "next72In": 0.5,
       "gridUpdated": "2026-12-10T07:01:52+00:00"
     }
   }
