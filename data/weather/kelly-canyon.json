@@ -9,14 +9,14 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-09T18:31:23+00:00",
+    "forecastUpdated": "2026-12-09T23:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T16:00:00-07:00",
+      "startTime": "2026-12-09T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 31,
       "temperatureUnit": "F",
-      "precipChance": 5,
+      "precipChance": 4,
       "windSpeed": "8 mph",
       "windDirection": "SSW",
       "shortForecast": "Partly Sunny",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "8 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T17:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "10 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-09T16:00:00-07:00",
+        "startTime": "2026-12-09T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 5,
+        "precipChance": 4,
         "windSpeed": "8 mph",
         "windDirection": "SSW",
         "shortForecast": "Partly Sunny",
@@ -370,13 +370,13 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 26,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-09T22:00:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 34,
-      "windMph": 5,
+      "timestamp": "2026-12-09T22:53:00+00:00",
+      "textDescription": "",
+      "temperatureF": 33,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 250,
-      "humidity": 80,
+      "windDirection": 0,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0.6,
       "next72In": 0.7,
-      "gridUpdated": "2026-12-09T18:31:23+00:00"
+      "gridUpdated": "2026-12-09T23:31:05+00:00"
     }
   }
 }

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-09T21:53:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T16:00:00-07:00",
+      "startTime": "2026-12-09T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 47,
       "temperatureUnit": "F",
-      "precipChance": 6,
-      "windSpeed": "5 mph",
+      "precipChance": 15,
+      "windSpeed": "6 mph",
       "windDirection": "SE",
-      "shortForecast": "Mostly Sunny",
+      "shortForecast": "Isolated Rain Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 47,
-        "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "12 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-09T16:00:00-07:00",
+        "startTime": "2026-12-09T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 50,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Caldwell - Caldwell Industrial Airport",
       "distanceKm": 14.7,
       "elevationM": 737.9208,
-      "timestamp": "2026-12-09T22:00:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 52,
+      "timestamp": "2026-12-09T22:56:00+00:00",
+      "textDescription": "",
+      "temperatureF": 51,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 58,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],

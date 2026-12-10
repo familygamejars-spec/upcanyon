@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-09T19:55:53+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T16:00:00-07:00",
+      "startTime": "2026-12-09T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 41,
+      "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "2 mph",
-      "windDirection": "N",
-      "shortForecast": "Mostly Sunny",
+      "windSpeed": "3 mph",
+      "windDirection": "S",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "2 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "3 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-09T16:00:00-07:00",
+        "startTime": "2026-12-09T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 8.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-09T21:55:00+00:00",
-      "textDescription": "Mostly Clear",
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 13.5,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-09T22:54:00+00:00",
+      "textDescription": "Mostly Cloudy",
       "temperatureF": 45,
-      "windMph": 2,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 200,
-      "humidity": 49,
-      "representative": true
+      "windDirection": 350,
+      "humidity": 53,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
