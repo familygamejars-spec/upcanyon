@@ -9,34 +9,21 @@
     "gridX": 48,
     "gridY": 94,
     "elevationM": 1829.1048,
-    "forecastUpdated": "2026-12-09T23:31:05+00:00",
+    "forecastUpdated": "2026-12-10T05:31:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T21:00:00-07:00",
+      "startTime": "2026-12-09T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 3,
+      "precipChance": 5,
       "windSpeed": "3 mph",
-      "windDirection": "N",
+      "windDirection": "NNW",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "3 mph",
-        "windDirection": "N",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T22:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-09T21:00:00-07:00",
+        "startTime": "2026-12-09T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-10T02:47:00+00:00",
+      "timestamp": "2026-12-10T04:51:00+00:00",
       "textDescription": "",
-      "temperatureF": 37,
+      "temperatureF": 36,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 120,
+      "windDirection": 170,
       "humidity": 87,
       "representative": false
     },
