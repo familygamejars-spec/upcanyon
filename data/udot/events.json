@@ -1282,7 +1282,7 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, NB I-15 at MP 346 ( S Pioneer Rd, Weber County). All Lanes Blocked, Left Shoulder Blocked, Right Shoulder Open.",
+      "description": "Crash, NB I-15 at MP 346 ( S Pioneer Rd, Weber County). Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
       "location": "",
       "county": "Weber",
       "lanesAffected": "Blocked",
@@ -1295,23 +1295,23 @@
       "plannedEnd": null
     },
     {
-      "id": 40280,
-      "roadway": "3600 West",
-      "direction": "Unknown",
-      "type": "roadwork",
-      "subType": "traffic construction",
-      "category": "Road Maintenance",
-      "description": "Road closure scheduled 12/10/2026 - 12/10/2026 due to Roadworks / License - Roadworks works (Utah DOT)",
-      "location": "Road Closure 2100 North,3600 West",
+      "id": 40281,
+      "roadway": "I-15",
+      "direction": "SB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Hazmat Spill",
+      "description": "Hazmat Spill, SB I-15 from MP 286 to 283, Lehi. Right Lane (of 6 Lanes) Blocked, Right Shoulder Blocked.",
+      "location": "",
       "county": "Utah",
-      "lanesAffected": "No Data",
+      "lanesAffected": "Blocked",
       "fullClosure": false,
-      "severity": "Unknown",
-      "lat": 40.41276,
-      "lon": -111.90688,
-      "reported": "2026-12-10T08:00:55.000Z",
-      "start": "2026-12-10T08:00:55.000Z",
-      "plannedEnd": "2026-12-10T11:00:59.000Z"
+      "severity": "Intermediate",
+      "lat": 40.41687,
+      "lon": -111.87403,
+      "reported": "2026-12-10T09:51:42.000Z",
+      "start": "2026-12-10T09:51:42.000Z",
+      "plannedEnd": null
     }
   ]
 }
