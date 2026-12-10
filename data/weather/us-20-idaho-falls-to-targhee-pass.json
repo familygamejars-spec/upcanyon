@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-09T23:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-09T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 29,
+      "startTime": "2026-12-09T19:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 11,
-      "windSpeed": "5 mph",
-      "windDirection": "S",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 16,
+      "windSpeed": "3 mph",
+      "windDirection": "SSE",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-09T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-09T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "3 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-09T19:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 8,
+        "windSpeed": "3 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 7,
+        "windSpeed": "2 mph",
+        "windDirection": "S",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
       }
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-09T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 29. South wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
-      },
-      {
         "name": "Tonight",
-        "startTime": "2026-12-09T18:00:00-07:00",
+        "startTime": "2026-12-09T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -231,7 +218,7 @@
         "windSpeed": "2 to 8 mph",
         "windDirection": "S",
         "shortForecast": "Partly Cloudy then Light Snow",
-        "detailedForecast": "Snow after 5am. Partly cloudy, with a low around 21. South wind 2 to 8 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Snow after 5am. Partly cloudy. Low around 21, with temperatures rising to around 23 overnight. South wind 2 to 8 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/sct/snow,80?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "0 to 5 mph",
         "windDirection": "WNW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 8.",
+        "detailedForecast": "Mostly cloudy, with a low around 8. West northwest wind 0 to 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
         "detailedForecast": "A slight chance of snow before 11pm. Mostly cloudy, with a low around 12. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
+      },
+      {
+        "name": "Wednesday",
+        "startTime": "2026-12-16T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 12,
+        "windSpeed": "3 mph",
+        "windDirection": "SE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny, with a high near 29.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 54.5,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-09T22:53:00+00:00",
+      "stationId": "IPFI1",
+      "stationName": "ISLAND PARK",
+      "distanceKm": 20.1,
+      "elevationM": 1931.5176,
+      "timestamp": "2026-12-10T01:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 85,
+      "temperatureF": 27,
+      "windMph": 2,
+      "windGustMph": 5,
+      "windDirection": 180,
+      "humidity": 99,
       "representative": false
     },
     "alerts": [],
