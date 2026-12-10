@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-10T06:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-10T04:00:00-07:00",
+      "startTime": "2026-12-10T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "5 mph",
-      "windDirection": "SSE",
+      "windDirection": "SE",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-10T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-10T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-10T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-10T04:00:00-07:00",
+        "startTime": "2026-12-10T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -370,20 +370,20 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 7.9,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-10T10:30:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 36,
-      "windMph": 9,
+      "timestamp": "2026-12-10T12:30:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 34,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 75,
+      "windDirection": 100,
+      "humidity": 80,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.72&lon=-112.03",
     "snow": {
       "next24In": 0,
-      "next48In": 0.1,
+      "next48In": 0.2,
       "next72In": 0.9,
       "gridUpdated": "2026-12-10T06:31:22+00:00"
     }
