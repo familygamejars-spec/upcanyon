@@ -9,12 +9,12 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-11T21:06:11+00:00",
+    "forecastUpdated": "2026-12-11T22:16:21+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T13:00:00-08:00",
+      "startTime": "2026-12-11T14:00:00-08:00",
       "isDaytime": true,
-      "temperature": 31,
+      "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 37,
       "windSpeed": "8 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T13:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 37,
-        "windSpeed": "8 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T14:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T01:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "5 mph",
+        "windDirection": "SW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-11T13:00:00-08:00",
+        "startTime": "2026-12-11T14:00:00-08:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-11T21:15:00+00:00",
+      "timestamp": "2026-12-11T22:15:00+00:00",
       "textDescription": "",
       "temperatureF": 35,
       "windMph": 3,
-      "windGustMph": 9,
-      "windDirection": 233,
-      "humidity": 91,
+      "windGustMph": null,
+      "windDirection": 238,
+      "humidity": 88,
       "representative": true
     },
     "alerts": [
@@ -395,9 +395,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0.6,
-      "next48In": 4.6,
+      "next48In": 4.9,
       "next72In": 6,
-      "gridUpdated": "2026-12-11T21:06:11+00:00"
+      "gridUpdated": "2026-12-11T22:16:21+00:00"
     }
   }
 }

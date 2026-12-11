@@ -22,7 +22,7 @@
       "lat": 41.13684,
       "lon": -111.93699,
       "messages": [
-        "ROAD SLUSH AHEAD\nSLOW DOWN\nUSE CAUTION"
+        "CRASH\n10 MILES AHEAD\nUSE CAUTION"
       ]
     },
     {
@@ -69,28 +69,6 @@
       "messages": [
         "ROADWORK\n5 MILE\nAHEAD",
         "ROADWORK\nONE WAY\nFLAGGING"
-      ]
-    },
-    {
-      "id": "ADX--71712",
-      "name": "Big Cottonwood Canyon Rd / SR-190 EB @ Mouth of Big Cottonwood Canyon, CWH",
-      "roadway": "SR-190",
-      "direction": "Eastbound",
-      "lat": 40.61884,
-      "lon": -111.78767,
-      "messages": [
-        "ROAD SNOW\n1:30PM - 5:00PM"
-      ]
-    },
-    {
-      "id": "ADX--71730",
-      "name": "I-15 NB @ 1100 S / MP 333.54, CFD",
-      "roadway": "I-15",
-      "direction": "Northbound",
-      "lat": 41.09795,
-      "lon": -111.9981,
-      "messages": [
-        "LEFT   LANE   BLKD\n6   MILES   AHEAD\nREDUCE   SPEED"
       ]
     },
     {
@@ -141,26 +119,15 @@
       ]
     },
     {
-      "id": "ADX--71918",
-      "name": "I-80 EB @ Mouth of Parley's Canyon / MP 128.87, SL",
+      "id": "ADX--71892",
+      "name": "I-80 EB @ Jeremy Ranch / MP 142.61, SU",
       "roadway": "I-80",
       "direction": "Eastbound",
-      "lat": 40.71222,
-      "lon": -111.78859,
+      "lat": 40.74454,
+      "lon": -111.56321,
       "messages": [
         "ROAD SLUSH\nSLOW DOWN\nUSE CAUTION",
         "PLOW OPERATIONS\nIN PROGRESS\nDO NOT PASS"
-      ]
-    },
-    {
-      "id": "ADX--71954",
-      "name": "I-80 WB @ MP 105.5, SL",
-      "roadway": "I-80",
-      "direction": "Westbound",
-      "lat": 40.75785,
-      "lon": -112.16819,
-      "messages": [
-        "CONGESTION\n1  MILE  AHEAD\nUSE  CAUTION"
       ]
     },
     {
@@ -183,7 +150,8 @@
       "lat": 40.57217,
       "lon": -111.77541,
       "messages": [
-        "ROAD SNOW\n1:30PM - 5:00PM"
+        "CHAINS/4X4\nREQUIRED",
+        "TRACTION\nDEVICES REQ"
       ]
     },
     {
@@ -199,17 +167,6 @@
       ]
     },
     {
-      "id": "ADX--71978",
-      "name": "Mountain View / SR-85 NB @ 2400 S, WVC",
-      "roadway": "SR-85",
-      "direction": "Northbound",
-      "lat": 40.71784,
-      "lon": -112.02877,
-      "messages": [
-        "ROAD SNOW\nREDUCE SPEED\nUSE CAUTION"
-      ]
-    },
-    {
       "id": "ADX--72008",
       "name": "SR-153 EB @ Beaver / MP 2.79, BV",
       "roadway": "SR-153",
@@ -221,36 +178,14 @@
       ]
     },
     {
-      "id": "ADX--72012",
-      "name": "SR-201 EB @ 3600 W / MP 13.23, WVC",
+      "id": "ADX--72010",
+      "name": "SR-201 EB @ 1275 W / MP 15.83, WVC",
       "roadway": "SR-201",
       "direction": "Eastbound",
-      "lat": 40.72568,
-      "lon": -111.97654,
+      "lat": 40.72374,
+      "lon": -111.92795,
       "messages": [
-        "ROAD SLUSH\nSLOW DOWN\nUSE CAUTION"
-      ]
-    },
-    {
-      "id": "ADX--72015",
-      "name": "SR-201 WB @ 3600 W / MP 13.26, SLC",
-      "roadway": "SR-201",
-      "direction": "Westbound",
-      "lat": 40.72638,
-      "lon": -111.97697,
-      "messages": [
-        "ROAD SLUSH\nSLOW DOWN\nUSE CAUTION"
-      ]
-    },
-    {
-      "id": "ADX--72017",
-      "name": "SR-201 WB @ 4800 W / MP 11.78, SLC",
-      "roadway": "SR-201",
-      "direction": "Westbound",
-      "lat": 40.72611,
-      "lon": -112.00209,
-      "messages": [
-        "ROAD SLUSH\nSLOW DOWN\nUSE CAUTION"
+        "TEST      \nTEST\n       TEST"
       ]
     },
     {
@@ -287,6 +222,17 @@
       "messages": [
         "ZION NP\nVEH SIZE\nLIMITS",
         "ZION NP\nWEBSITE\nFOR INFO"
+      ]
+    },
+    {
+      "id": "ADX--72083",
+      "name": "US-89/91 SB @ 800 S / MP 17.38, WVL",
+      "roadway": "US-89",
+      "direction": "Southbound",
+      "lat": 41.6207,
+      "lon": -111.92983,
+      "messages": [
+        "TEST"
       ]
     },
     {
