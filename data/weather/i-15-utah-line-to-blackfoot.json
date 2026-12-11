@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-10T23:31:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-10T20:00:00-07:00",
+      "startTime": "2026-12-10T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "22 mph",
+      "precipChance": 0,
+      "windSpeed": "21 mph",
       "windDirection": "SSW",
-      "shortForecast": "Mostly Clear",
+      "shortForecast": "Patchy Blowing Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-10T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "22 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-10T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "22 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-10T22:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Chance Light Snow And Patchy Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/blizzard,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 22,
+        "windSpeed": "18 mph",
+        "windDirection": "W",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "18 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-10T20:00:00-07:00",
+        "startTime": "2026-12-10T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 25,
-        "windSpeed": "10 to 22 mph",
+        "windSpeed": "10 to 21 mph",
         "windDirection": "SW",
         "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "Patchy blowing snow between 10pm and 2am, then a chance of snow. Partly cloudy. Low around 24, with temperatures rising to around 26 overnight. Southwest wind 10 to 22 mph, with gusts as high as 35 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Patchy blowing snow before 2am, then a chance of snow. Partly cloudy. Low around 24, with temperatures rising to around 26 overnight. Southwest wind 10 to 21 mph, with gusts as high as 32 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/blizzard/blizzard,30?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-11T02:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 44,
-      "windMph": null,
-      "windGustMph": 41,
-      "windDirection": null,
-      "humidity": 46,
+      "timestamp": "2026-12-11T04:30:00+00:00",
+      "textDescription": "Windy",
+      "temperatureF": 43,
+      "windMph": 21,
+      "windGustMph": 32,
+      "windDirection": 111,
+      "humidity": 48,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0.3,
       "next48In": 0.8,
-      "next72In": 1.1,
+      "next72In": 1.2,
       "gridUpdated": "2026-12-10T23:31:07+00:00"
     }
   }
