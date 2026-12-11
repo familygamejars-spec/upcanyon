@@ -9,47 +9,21 @@
     "gridX": 89,
     "gridY": 46,
     "elevationM": 1363.98,
-    "forecastUpdated": "2026-12-11T11:31:14+00:00",
+    "forecastUpdated": "2026-12-11T17:31:18+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T09:00:00-07:00",
+      "startTime": "2026-12-11T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 31,
+      "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "28 mph",
-      "windDirection": "WSW",
-      "shortForecast": "Mostly Cloudy",
+      "windSpeed": "29 mph",
+      "windDirection": "W",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "28 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "29 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T11:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "23 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "21 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-11T08:00:00-07:00",
+        "startTime": "2026-12-11T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "22 to 31 mph",
-        "windDirection": "WSW",
+        "windDirection": "W",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 33, with temperatures falling to around 30 in the afternoon. West southwest wind 22 to 31 mph, with gusts as high as 44 mph. Little or no snow accumulation expected.",
+        "detailedForecast": "Mostly sunny. High near 33, with temperatures falling to around 30 in the afternoon. West wind 22 to 31 mph, with gusts as high as 44 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=medium"
       },
       {
@@ -370,34 +370,22 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-11T15:00:00+00:00",
-      "textDescription": "Cloudy and Breezy",
+      "timestamp": "2026-12-11T17:40:00+00:00",
+      "textDescription": "Clear and Breezy",
       "temperatureF": 34,
-      "windMph": 26,
+      "windMph": 31,
       "windGustMph": null,
-      "windDirection": 230,
-      "humidity": 75,
+      "windDirection": 240,
+      "humidity": 64,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 11 at 1:15AM MST until December 11 at 11:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 45 mph\nexpected.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Raft River Region, Southern\nHills/Albion Mountains, and Upper Snake River Plain.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.\n\nBoaters on area lakes should use extra caution since strong winds and\nrough waves can overturn small craft.",
-        "onset": "2026-12-11T03:00:00-07:00",
-        "ends": "2026-12-11T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",
     "snow": {
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-11T11:31:14+00:00"
+      "gridUpdated": "2026-12-11T17:31:18+00:00"
     }
   }
 }

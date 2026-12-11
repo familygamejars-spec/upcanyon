@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-11T06:29:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T09:00:00-07:00",
+      "startTime": "2026-12-11T11:00:00-07:00",
       "isDaytime": true,
       "temperature": 22,
       "temperatureUnit": "F",
-      "precipChance": 17,
-      "windSpeed": "16 mph",
+      "precipChance": 39,
+      "windSpeed": "14 mph",
       "windDirection": "W",
-      "shortForecast": "Slight Chance Snow Showers",
+      "shortForecast": "Chance Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 17,
-        "windSpeed": "16 mph",
-        "windDirection": "W",
-        "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "15 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T11:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Slight Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "10 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "10 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-11T09:00:00-07:00",
+        "startTime": "2026-12-11T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "12 to 16 mph",
         "windDirection": "WNW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 24. West northwest wind 12 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "A chance of snow showers. Partly sunny, with a high near 24. West northwest wind 12 to 16 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
@@ -370,7 +370,7 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-11T15:00:00+00:00",
+      "timestamp": "2026-12-11T16:00:00+00:00",
       "textDescription": "",
       "temperatureF": 20,
       "windMph": null,
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 1.2,
-      "next72In": 2.4,
+      "next24In": 1,
+      "next48In": 1.1,
+      "next72In": 2.3,
       "gridUpdated": "2026-12-11T06:29:35+00:00"
     }
   }

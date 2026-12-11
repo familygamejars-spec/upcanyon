@@ -9,47 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-11T11:31:14+00:00",
+    "forecastUpdated": "2026-12-11T17:31:18+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T09:00:00-07:00",
+      "startTime": "2026-12-11T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 25,
+      "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 32,
-      "windSpeed": "25 mph",
-      "windDirection": "SW",
-      "shortForecast": "Chance Light Snow",
+      "precipChance": 26,
+      "windSpeed": "21 mph",
+      "windDirection": "WSW",
+      "shortForecast": "Chance Light Snow And Patchy Blowing Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/blizzard,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 32,
-        "windSpeed": "25 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 28,
-        "windSpeed": "23 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T11:00:00-07:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "12 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "10 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-11T08:00:00-07:00",
+        "startTime": "2026-12-11T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 43,
-        "windSpeed": "10 to 26 mph",
+        "precipChance": 26,
+        "windSpeed": "10 to 21 mph",
         "windDirection": "WSW",
         "shortForecast": "Chance Light Snow And Patchy Blowing Snow",
-        "detailedForecast": "A chance of snow and patchy blowing snow. Partly sunny. High near 31, with temperatures falling to around 21 in the afternoon. West southwest wind 10 to 26 mph, with gusts as high as 54 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/blizzard,40/blizzard,20?size=medium"
+        "detailedForecast": "A chance of snow and patchy blowing snow. Partly sunny. High near 31, with temperatures falling to around 21 in the afternoon. West southwest wind 10 to 21 mph, with gusts as high as 43 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/blizzard,30/blizzard,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,38 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "ITD18",
-      "stationName": "Ririe",
-      "distanceKm": 7.4,
-      "elevationM": 1556.3088,
-      "timestamp": "2026-12-11T15:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 31,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 83,
-      "representative": true
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 26,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-11T17:40:00+00:00",
+      "textDescription": "Light Snow",
+      "temperatureF": 30,
+      "windMph": 14,
+      "windGustMph": 20,
+      "windDirection": 220,
+      "humidity": 80,
+      "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 11 at 1:15AM MST until December 11 at 11:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 45 mph\nexpected.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Raft River Region, Southern\nHills/Albion Mountains, and Upper Snake River Plain.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.\n\nBoaters on area lakes should use extra caution since strong winds and\nrough waves can overturn small craft.",
-        "onset": "2026-12-11T03:00:00-07:00",
-        "ends": "2026-12-11T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 1.1,
-      "next72In": 1.3,
-      "gridUpdated": "2026-12-11T11:31:14+00:00"
+      "next24In": 1,
+      "next48In": 1,
+      "next72In": 1.2,
+      "gridUpdated": "2026-12-11T17:31:18+00:00"
     }
   }
 }
