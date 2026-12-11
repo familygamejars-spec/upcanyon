@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-11T18:31:15+00:00",
+    "forecastUpdated": "2026-12-11T20:01:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T12:00:00-07:00",
+      "startTime": "2026-12-11T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 17,
+      "temperature": 15,
       "temperatureUnit": "F",
-      "precipChance": 51,
-      "windSpeed": "18 mph",
+      "precipChance": 36,
+      "windSpeed": "16 mph",
       "windDirection": "W",
-      "shortForecast": "Chance Snow",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "18 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T13:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 10,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "6 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-11T12:00:00-07:00",
+        "startTime": "2026-12-11T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "9 to 18 mph",
+        "precipChance": 38,
+        "windSpeed": "9 to 16 mph",
         "windDirection": "W",
-        "shortForecast": "Chance Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. High near 24, with temperatures falling to around 10 in the afternoon. Wind chill values as low as -3. West wind 9 to 18 mph, with gusts as high as 31 mph. Chance of precipitation is 50%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 24, with temperatures falling to around 10 in the afternoon. Wind chill values as low as -3. West wind 9 to 16 mph, with gusts as high as 28 mph. Chance of precipitation is 40%. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
         "name": "Tonight",
@@ -381,22 +381,22 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.044ba9908d09185cfdcd35ab802402abd1c59490.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.568f51108df4b2cc57c1f1e5e88c2d0307bd68b6.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 11 at 12:24AM MST until December 12 at 11:00AM MST by NWS Riverton WY",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 6 and 12\ninches across the Tetons. Lower amounts of 3 to 6 inches across the\nGros Ventre Range and along Togwotee Pass. Winds may gust as high\nas 50 mph along the highest peaks Friday morning.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 5 AM early this morning to 11 AM MST Saturday.\n\n* IMPACTS...Travel could be very difficult over Teton Pass and\nTogwotee Pass, including during the Friday morning and evening\ncommutes.\n\n* ADDITIONAL DETAILS...The heaviest snowfall is expected to occur\nduring the day Friday which will coincide with the strongest wind\ngusts. Travel Friday morning into the evening hours is likely to be\ndifficult across Teton Pass and Togwotee Pass with blowing snow and\nnear white out conditions at times.",
+        "headline": "Winter Weather Advisory issued December 11 at 12:59PM MST until December 12 at 11:00AM MST by NWS Riverton WY",
+        "description": "* WHAT...Snow expected. Additional snow accumulations after sunset\nFriday of 1 to 3 inches. Total snow accumulations between 6 and 12\ninches across the Tetons. Lower storm total snow amounts of 3 to 6\ninches across the Gros Ventre Range and along Togwotee Pass.\nFrequent west wind gusts around 30 mph.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...Until 11 AM MST Saturday.\n\n* IMPACTS...Travel over Teton Pass could be difficult during the\nFriday evening commute.\n\n* ADDITIONAL DETAILS...Snowfall rates diminish Friday evening as the\nmain moisture plume swings through Wyoming. Accumulations decrease\naccordingly overnight.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-11T05:00:00-07:00",
+        "onset": "2026-12-11T12:59:00-07:00",
         "ends": "2026-12-12T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.044ba9908d09185cfdcd35ab802402abd1c59490.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.568f51108df4b2cc57c1f1e5e88c2d0307bd68b6.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 3.6,
-      "next48In": 4.1,
-      "next72In": 10.7,
+      "next24In": 3.1,
+      "next48In": 3.8,
+      "next72In": 10.3,
       "gridUpdated": "2026-12-11T18:31:15+00:00"
     }
   }
