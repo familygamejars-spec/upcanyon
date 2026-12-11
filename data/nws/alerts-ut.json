@@ -3,6 +3,77 @@
   "staleAfterMinutes": 90,
   "data": [
     {
+      "id": "urn:oid:2.49.0.1.840.0.cc275559b17544986be0c58b7e8b05290828b565.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "headline": "Special Weather Statement issued December 11 at 3:30PM PST by NWS Spokane WA",
+      "onset": "2026-12-11T15:30:00-08:00",
+      "ends": "2026-12-11T17:00:00-08:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cc275559b17544986be0c58b7e8b05290828b565.001.1",
+      "zones": [
+        "IDZ001",
+        "IDZ002",
+        "WAZ036",
+        "WAZ037"
+      ],
+      "rings": [
+        [
+          [
+            -118.15,
+            48.28
+          ],
+          [
+            -117.78,
+            48.47
+          ],
+          [
+            -117.76,
+            48.47
+          ],
+          [
+            -117.76,
+            48.48
+          ],
+          [
+            -117.6,
+            48.49
+          ],
+          [
+            -116.83,
+            47.86
+          ],
+          [
+            -116.92,
+            47.7
+          ],
+          [
+            -117.7,
+            47.52
+          ],
+          [
+            -118.19,
+            48.16
+          ],
+          [
+            -118.19,
+            48.21
+          ],
+          [
+            -118.15,
+            48.24
+          ],
+          [
+            -118.14,
+            48.27
+          ],
+          [
+            -118.15,
+            48.28
+          ]
+        ]
+      ]
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.37ce51ad13c37610d02861113d59aeb8aff3ea95.003.1",
       "event": "Winter Weather Advisory",
       "severity": "Moderate",

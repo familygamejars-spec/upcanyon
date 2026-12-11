@@ -9,34 +9,21 @@
     "gridX": 48,
     "gridY": 94,
     "elevationM": 1829.1048,
-    "forecastUpdated": "2026-12-11T18:31:16+00:00",
+    "forecastUpdated": "2026-12-11T23:31:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T15:00:00-07:00",
+      "startTime": "2026-12-11T16:00:00-07:00",
       "isDaytime": true,
-      "temperature": 26,
+      "temperature": 24,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "12 mph",
-      "windDirection": "NW",
-      "shortForecast": "Mostly Sunny",
+      "precipChance": 10,
+      "windSpeed": "9 mph",
+      "windDirection": "NNW",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "12 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T16:00:00-07:00",
@@ -179,33 +166,46 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 12,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "8 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-11T15:00:00-07:00",
+        "startTime": "2026-12-11T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 10,
-        "windSpeed": "8 to 12 mph",
+        "windSpeed": "9 mph",
         "windDirection": "NNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 28, with temperatures falling to around 21 in the afternoon. North northwest wind 8 to 12 mph.",
+        "detailedForecast": "Sunny. High near 28, with temperatures falling to around 21 in the afternoon. North northwest wind around 9 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
         "startTime": "2026-12-11T18:00:00-07:00",
         "isDaytime": false,
-        "temperature": 10,
+        "temperature": 8,
         "temperatureUnit": "F",
         "precipChance": 16,
         "windSpeed": "10 mph",
         "windDirection": "N",
         "shortForecast": "Slight Chance Light Snow then Mostly Clear",
-        "detailedForecast": "A slight chance of snow between 8pm and 9pm. Mostly clear, with a low around 10. Wind chill values as low as -2. North wind around 10 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow between 8pm and 9pm. Mostly clear. Low around 8, with temperatures rising to around 11 overnight. Wind chill values as low as -2. North wind around 10 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/cold?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-11T21:50:00+00:00",
+      "timestamp": "2026-12-11T22:55:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 11,
+      "temperatureF": 30,
+      "windMph": 8,
       "windGustMph": null,
       "windDirection": 300,
-      "humidity": 37,
+      "humidity": 43,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-11T18:31:16+00:00"
+      "gridUpdated": "2026-12-11T23:31:06+00:00"
     }
   }
 }

@@ -839,25 +839,6 @@
       "plannedEnd": "2027-05-31T11:00:00.000Z"
     },
     {
-      "id": 56652,
-      "roadway": "US-20",
-      "direction": "Both",
-      "type": "roadwork",
-      "subType": "OverheadWork",
-      "category": "roadwork",
-      "description": "Overhead Work on US-20 Both Directions Near NE Mystic Saddle Rd. All Shoulders Closed. 11/16/2026 8:00 AM MT to 12/11/2026 4:00 PM MT Mon, Tue, Wed, Thu: 8:00 AM - 4:00 PM, Fri, Sat, Sun: Paused all day Activities: Look Out for Flagger.",
-      "location": "",
-      "county": "",
-      "lanesAffected": "All Shoulders Closed",
-      "fullClosure": false,
-      "severity": "None",
-      "lat": 43.1764,
-      "lon": -115.62455,
-      "reported": "2026-11-16T15:00:00.000Z",
-      "start": "2026-11-16T15:00:00.000Z",
-      "plannedEnd": "2026-12-11T23:00:00.000Z"
-    },
-    {
       "id": 56960,
       "roadway": "River Rd",
       "direction": "Both",
@@ -1920,6 +1901,44 @@
       "reported": "2026-12-01T02:00:00.000Z",
       "start": "2026-12-01T02:00:00.000Z",
       "plannedEnd": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "id": 63253,
+      "roadway": "US-95",
+      "direction": "Both",
+      "type": "incident",
+      "subType": "crash",
+      "category": "accidentsAndIncidents",
+      "description": "Crash on US-95 Both Directions Near Meade Rd (MP 270). All lanes blocked. Activities: Expect Delays.",
+      "location": "",
+      "county": "",
+      "lanesAffected": "All lanes blocked",
+      "fullClosure": false,
+      "severity": "None",
+      "lat": 46.21818,
+      "lon": -116.42878,
+      "reported": "2026-12-11T23:30:00.000Z",
+      "start": "2026-12-11T23:30:00.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 63254,
+      "roadway": "I-84",
+      "direction": "West",
+      "type": "incident",
+      "subType": "crash",
+      "category": "accidentsAndIncidents",
+      "description": "Crash on I-84 Westbound Near S Meridian Rd (MP 44). 1 Right lane blocked.",
+      "location": "",
+      "county": "",
+      "lanesAffected": "1 Right lane blocked",
+      "fullClosure": false,
+      "severity": "None",
+      "lat": 43.59358,
+      "lon": -116.39145,
+      "reported": "2026-12-11T23:43:00.000Z",
+      "start": "2026-12-11T23:43:00.000Z",
+      "plannedEnd": null
     }
   ]
 }

@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-11T18:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T15:00:00-07:00",
+      "startTime": "2026-12-11T16:00:00-07:00",
       "isDaytime": true,
       "temperature": 37,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 43,
-        "windSpeed": "9 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T16:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 20,
+        "windSpeed": "2 mph",
+        "windDirection": "SW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-11T15:00:00-07:00",
+        "startTime": "2026-12-11T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
@@ -370,19 +370,19 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 12.4,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-11T22:05:00+00:00",
-      "textDescription": "Light Snow",
+      "timestamp": "2026-12-11T23:35:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 30,
-      "windMph": null,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 93,
+      "windDirection": 90,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.68&lon=-111.88",
     "snow": {
-      "next24In": 2.8,
+      "next24In": 3,
       "next48In": 3.3,
       "next72In": 3.3,
       "gridUpdated": "2026-12-11T18:31:22+00:00"
