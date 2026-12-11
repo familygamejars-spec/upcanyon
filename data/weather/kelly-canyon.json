@@ -9,34 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-11T06:31:20+00:00",
+    "forecastUpdated": "2026-12-11T08:11:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T00:00:00-07:00",
+      "startTime": "2026-12-11T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "16 mph",
+      "windSpeed": "15 mph",
       "windDirection": "S",
-      "shortForecast": "Partly Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "16 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T01:00:00-07:00",
@@ -111,9 +98,9 @@
         "precipChance": 46,
         "windSpeed": "25 mph",
         "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
+        "shortForecast": "Chance Light Snow And Patchy Blowing Snow",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/blizzard,50?size=small"
       },
       {
         "name": "",
@@ -137,9 +124,9 @@
         "precipChance": 43,
         "windSpeed": "26 mph",
         "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
+        "shortForecast": "Chance Light Snow And Patchy Blowing Snow",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/blizzard,40?size=small"
       },
       {
         "name": "",
@@ -176,15 +163,28 @@
         "precipChance": 26,
         "windSpeed": "21 mph",
         "windDirection": "WSW",
-        "shortForecast": "Chance Light Snow",
+        "shortForecast": "Chance Light Snow And Patchy Blowing Snow",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/blizzard,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 22,
+        "windSpeed": "18 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T00:00:00-07:00",
+        "startTime": "2026-12-11T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "14 to 24 mph",
         "windDirection": "SSW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 23, with temperatures rising to around 30 overnight. South southwest wind 14 to 24 mph, with gusts as high as 52 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 23, with temperatures rising to around 30 overnight. South southwest wind 14 to 24 mph, with gusts as high as 58 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "10 to 26 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely And Patchy Blowing Snow",
-        "detailedForecast": "A chance of snow before 7am, then snow likely and patchy blowing snow. Mostly cloudy. High near 31, with temperatures falling to around 21 in the afternoon. Southwest wind 10 to 26 mph, with gusts as high as 53 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow likely and patchy blowing snow. Mostly cloudy. High near 31, with temperatures falling to around 21 in the afternoon. Southwest wind 10 to 26 mph, with gusts as high as 56 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/blizzard,60/blizzard,20?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "8 to 13 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between 2am and 5am. Mostly cloudy. Low around 16, with temperatures rising to around 18 overnight. West southwest wind 8 to 13 mph, with gusts as high as 29 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow between 2am and 5am. Mostly cloudy. Low around 16, with temperatures rising to around 18 overnight. West southwest wind 8 to 13 mph, with gusts as high as 32 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "W",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 20. West wind 5 to 9 mph, with gusts as high as 21 mph.",
+        "detailedForecast": "Partly sunny, with a high near 20. West wind 5 to 9 mph, with gusts as high as 21 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,34 +370,34 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-11T06:15:00+00:00",
+      "timestamp": "2026-12-11T08:15:00+00:00",
       "textDescription": "",
       "temperatureF": 40,
       "windMph": null,
-      "windGustMph": 31,
+      "windGustMph": 29,
       "windDirection": null,
-      "humidity": 59,
+      "humidity": 57,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.5bdb6807d0d9e98330e02ab27a4fc19b7d6908a2.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 10 at 11:30AM MST until December 11 at 11:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Raft River Region, Southern\nHills/Albion Mountains, and Upper Snake River Plain.\n\n* WHEN...From 3 AM to 11 AM MST Friday.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
+        "headline": "Wind Advisory issued December 11 at 1:15AM MST until December 11 at 11:00AM MST by NWS Pocatello ID",
+        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 45 mph\nexpected.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Raft River Region, Southern\nHills/Albion Mountains, and Upper Snake River Plain.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.\n\nBoaters on area lakes should use extra caution since strong winds and\nrough waves can overturn small craft.",
         "onset": "2026-12-11T03:00:00-07:00",
         "ends": "2026-12-11T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bdb6807d0d9e98330e02ab27a4fc19b7d6908a2.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 0.5,
-      "next72In": 0.7,
-      "gridUpdated": "2026-12-11T06:31:20+00:00"
+      "next24In": 1.3,
+      "next48In": 1.6,
+      "next72In": 1.8,
+      "gridUpdated": "2026-12-11T08:11:40+00:00"
     }
   }
 }

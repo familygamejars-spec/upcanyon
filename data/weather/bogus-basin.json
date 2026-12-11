@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-11T06:29:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T00:00:00-07:00",
+      "startTime": "2026-12-11T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 31,
       "temperatureUnit": "F",
-      "precipChance": 65,
+      "precipChance": 67,
       "windSpeed": "23 mph",
       "windDirection": "W",
       "shortForecast": "Snow Showers Likely",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 65,
-        "windSpeed": "23 mph",
-        "windDirection": "W",
-        "shortForecast": "Snow Showers Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 31,
+        "windSpeed": "16 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T00:00:00-07:00",
+        "startTime": "2026-12-11T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
@@ -370,9 +370,9 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-11T06:00:00+00:00",
+      "timestamp": "2026-12-11T08:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 29,
+      "temperatureF": 27,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 2.2,
-      "next48In": 2.4,
-      "next72In": 3.6,
+      "next24In": 1.9,
+      "next48In": 2,
+      "next72In": 3.3,
       "gridUpdated": "2026-12-11T06:29:35+00:00"
     }
   }

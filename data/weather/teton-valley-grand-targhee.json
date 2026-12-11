@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-11T06:31:06+00:00",
+    "forecastUpdated": "2026-12-11T08:47:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T00:00:00-07:00",
+      "startTime": "2026-12-11T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "24 mph",
+      "windSpeed": "23 mph",
       "windDirection": "SSW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "24 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T01:00:00-07:00",
@@ -98,7 +85,7 @@
         "precipChance": 42,
         "windSpeed": "25 mph",
         "windDirection": "SW",
-        "shortForecast": "Chance Snow Showers",
+        "shortForecast": "Scattered Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       },
@@ -111,7 +98,7 @@
         "precipChance": 71,
         "windSpeed": "25 mph",
         "windDirection": "SW",
-        "shortForecast": "Snow Showers Likely",
+        "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       },
@@ -163,7 +150,7 @@
         "precipChance": 62,
         "windSpeed": "21 mph",
         "windDirection": "WSW",
-        "shortForecast": "Snow Showers Likely",
+        "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
       },
@@ -176,23 +163,36 @@
         "precipChance": 54,
         "windSpeed": "18 mph",
         "windDirection": "W",
-        "shortForecast": "Chance Snow Showers",
+        "shortForecast": "Scattered Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 43,
+        "windSpeed": "18 mph",
+        "windDirection": "W",
+        "shortForecast": "Scattered Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T00:00:00-07:00",
+        "startTime": "2026-12-11T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
         "precipChance": 42,
         "windSpeed": "25 mph",
         "windDirection": "SW",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers after 5am. Mostly cloudy. Low around 14, with temperatures rising to around 23 overnight. Southwest wind around 25 mph, with gusts as high as 37 mph. Chance of precipitation is 40%. New snow accumulation of 3 to 5 inches possible.",
+        "shortForecast": "Scattered Snow Showers",
+        "detailedForecast": "Scattered snow showers after 5am. Mostly cloudy. Low around 14, with temperatures rising to around 23 overnight. Southwest wind around 25 mph, with gusts as high as 37 mph. Chance of precipitation is 40%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "9 to 25 mph",
         "windDirection": "WSW",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers. Mostly cloudy. High near 24, with temperatures falling to around 11 in the afternoon. Wind chill values as low as -5. West southwest wind 9 to 25 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow showers. Mostly cloudy. High near 24, with temperatures falling to around 11 in the afternoon. Wind chill values as low as -5. West southwest wind 9 to 25 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,40?size=medium"
       },
       {
@@ -217,8 +217,8 @@
         "precipChance": 73,
         "windSpeed": "6 to 10 mph",
         "windDirection": "W",
-        "shortForecast": "Snow Showers Likely",
-        "detailedForecast": "Snow showers likely. Cloudy, with a low around 8. Wind chill values as low as -3. West wind 6 to 10 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "A chance of snow showers. Cloudy, with a low around 8. Wind chill values as low as -3. West wind 6 to 10 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,70?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "3 to 9 mph",
         "windDirection": "W",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 5pm. Mostly cloudy, with a high near 9. Wind chill values as low as -7. West wind 3 to 9 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow showers before 5pm. Mostly cloudy, with a high near 9. Wind chill values as low as -7. West wind 3 to 9 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,30?size=medium"
       },
       {
@@ -366,38 +366,38 @@
       }
     ],
     "observation": {
-      "stationId": "K46U",
-      "stationName": "Alpine",
-      "distanceKm": 67.2,
-      "elevationM": 1717.2432,
-      "timestamp": "2026-12-11T06:15:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 30,
-      "windMph": 9,
-      "windGustMph": null,
-      "windDirection": 110,
-      "humidity": 86,
+      "stationId": "D0414",
+      "stationName": "DW0414 Moran",
+      "distanceKm": 35.8,
+      "elevationM": 2057.0952,
+      "timestamp": "2026-12-11T08:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 33,
+      "windMph": 1,
+      "windGustMph": 6,
+      "windDirection": 57,
+      "humidity": 77,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.43267a1c0fe28a870ea21517c89863f2858d5e1e.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.044ba9908d09185cfdcd35ab802402abd1c59490.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 10 at 12:13PM MST until December 12 at 11:00AM MST by NWS Riverton WY",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 6 and 12\ninches across the Tetons. Lower amounts of 3 to 6 inches along the\nGros Ventre and Togwotee Pass with higher amounts are possible in\nthe highest elevations. Winds may gust as high as 50 mph along the\nhighest peaks especially Friday.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 5 AM Friday to 11 AM MST Saturday.\n\n* IMPACTS...Travel could be very difficult with the greatest impacts\nbeing Friday morning into the evening.\n\n* ADDITIONAL DETAILS...The heaviest snowfall is expected to occur\nduring the day Friday which will coincide with the strongest wind\ngusts. Travel late Friday morning into the evening hours is likely\nto be very difficult across Teton and Togwotee Passes with blowing\nsnow and near white out conditions at times.",
+        "headline": "Winter Weather Advisory issued December 11 at 12:24AM MST until December 12 at 11:00AM MST by NWS Riverton WY",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 6 and 12\ninches across the Tetons. Lower amounts of 3 to 6 inches across the\nGros Ventre Range and along Togwotee Pass. Winds may gust as high\nas 50 mph along the highest peaks Friday morning.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 5 AM early this morning to 11 AM MST Saturday.\n\n* IMPACTS...Travel could be very difficult over Teton Pass and\nTogwotee Pass, including during the Friday morning and evening\ncommutes.\n\n* ADDITIONAL DETAILS...The heaviest snowfall is expected to occur\nduring the day Friday which will coincide with the strongest wind\ngusts. Travel Friday morning into the evening hours is likely to be\ndifficult across Teton Pass and Togwotee Pass with blowing snow and\nnear white out conditions at times.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2026-12-11T05:00:00-07:00",
         "ends": "2026-12-12T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43267a1c0fe28a870ea21517c89863f2858d5e1e.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.044ba9908d09185cfdcd35ab802402abd1c59490.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 4.7,
-      "next48In": 5.3,
-      "next72In": 9,
-      "gridUpdated": "2026-12-11T06:31:06+00:00"
+      "next24In": 6.2,
+      "next48In": 7.5,
+      "next72In": 11.3,
+      "gridUpdated": "2026-12-11T08:47:07+00:00"
     }
   }
 }

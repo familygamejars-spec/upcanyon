@@ -9,34 +9,21 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-12-11T06:31:20+00:00",
+    "forecastUpdated": "2026-12-11T08:11:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T00:00:00-07:00",
+      "startTime": "2026-12-11T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "26 mph",
+      "windSpeed": "25 mph",
       "windDirection": "SW",
       "shortForecast": "Patchy Blowing Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "26 mph",
-        "windDirection": "SW",
-        "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T01:00:00-07:00",
@@ -72,7 +59,7 @@
         "precipChance": 4,
         "windSpeed": "26 mph",
         "windDirection": "WSW",
-        "shortForecast": "Patchy Blowing Snow",
+        "shortForecast": "Areas Of Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
       },
@@ -85,7 +72,7 @@
         "precipChance": 18,
         "windSpeed": "26 mph",
         "windDirection": "W",
-        "shortForecast": "Patchy Blowing Snow",
+        "shortForecast": "Areas Of Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/blizzard,20?size=small"
       },
@@ -98,7 +85,7 @@
         "precipChance": 64,
         "windSpeed": "26 mph",
         "windDirection": "W",
-        "shortForecast": "Light Snow Likely And Areas Of Blowing Snow",
+        "shortForecast": "Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/blizzard,60?size=small"
       },
@@ -163,7 +150,7 @@
         "precipChance": 1,
         "windSpeed": "31 mph",
         "windDirection": "W",
-        "shortForecast": "Patchy Blowing Snow",
+        "shortForecast": "Areas Of Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
       },
@@ -179,20 +166,33 @@
         "shortForecast": "Patchy Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "31 mph",
+        "windDirection": "W",
+        "shortForecast": "Patchy Blowing Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T00:00:00-07:00",
+        "startTime": "2026-12-11T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 64,
         "windSpeed": "26 mph",
         "windDirection": "WSW",
-        "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "Patchy blowing snow before 4am, then patchy blowing snow and a slight chance of snow between 4am and 5am, then snow likely and areas of blowing snow. Mostly cloudy. Low around 19, with temperatures rising to around 22 overnight. West southwest wind around 26 mph, with gusts as high as 40 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "shortForecast": "Areas Of Blowing Snow",
+        "detailedForecast": "Areas of blowing snow before 4am, then blowing snow and snow likely. Mostly cloudy. Low around 19, with temperatures rising to around 22 overnight. West southwest wind around 26 mph, with gusts as high as 46 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/blizzard,60?size=medium"
       },
       {
@@ -204,8 +204,8 @@
         "precipChance": 46,
         "windSpeed": "21 to 31 mph",
         "windDirection": "WNW",
-        "shortForecast": "Areas Of Blowing Snow",
-        "detailedForecast": "Areas of blowing snow and a chance of snow. Partly sunny. High near 21, with temperatures falling to around 16 in the afternoon. Wind chill values as low as -2. West northwest wind 21 to 31 mph, with gusts as high as 43 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "shortForecast": "Blowing Snow",
+        "detailedForecast": "Blowing snow and a chance of snow. Partly sunny. High near 21, with temperatures falling to around 16 in the afternoon. Wind chill values as low as -1. West northwest wind 21 to 31 mph, with gusts as high as 46 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/blizzard,50/blizzard,20?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "25 mph",
         "windDirection": "WNW",
         "shortForecast": "Patchy Blowing Snow then Mostly Cloudy",
-        "detailedForecast": "Patchy blowing snow and a slight chance of snow before 11pm. Mostly cloudy. Low around 10, with temperatures rising to around 13 overnight. Wind chill values as low as -7. West northwest wind around 25 mph, with gusts as high as 38 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "Patchy blowing snow and a slight chance of snow before 11pm. Mostly cloudy. Low around 10, with temperatures rising to around 13 overnight. Wind chill values as low as -7. West northwest wind around 25 mph, with gusts as high as 40 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/blizzard,20/cold?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "18 to 26 mph",
         "windDirection": "W",
         "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between 11am and 3pm. Partly sunny, with a high near 16. Wind chill values as low as -9. West wind 18 to 26 mph, with gusts as high as 40 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow between 11am and 3pm. Partly sunny, with a high near 16. Wind chill values as low as -9. West wind 18 to 26 mph, with gusts as high as 40 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
@@ -370,34 +370,34 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 24.8,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-11T05:58:00+00:00",
+      "timestamp": "2026-12-11T07:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 6,
-      "windGustMph": 9,
-      "windDirection": 79,
+      "temperatureF": 36,
+      "windMph": null,
+      "windGustMph": 7,
+      "windDirection": null,
       "humidity": null,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.5bdb6807d0d9e98330e02ab27a4fc19b7d6908a2.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 10 at 11:30AM MST until December 11 at 11:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Raft River Region, Southern\nHills/Albion Mountains, and Upper Snake River Plain.\n\n* WHEN...From 3 AM to 11 AM MST Friday.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
+        "headline": "Wind Advisory issued December 11 at 1:15AM MST until December 11 at 11:00AM MST by NWS Pocatello ID",
+        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 45 mph\nexpected.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Raft River Region, Southern\nHills/Albion Mountains, and Upper Snake River Plain.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.\n\nBoaters on area lakes should use extra caution since strong winds and\nrough waves can overturn small craft.",
         "onset": "2026-12-11T03:00:00-07:00",
         "ends": "2026-12-11T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bdb6807d0d9e98330e02ab27a4fc19b7d6908a2.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3f003ba91e76255a565e91ce2ac97a85e65d328.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 0.5,
-      "next72In": 0.7,
-      "gridUpdated": "2026-12-11T06:31:20+00:00"
+      "next24In": 1.9,
+      "next48In": 2.3,
+      "next72In": 2.5,
+      "gridUpdated": "2026-12-11T08:11:40+00:00"
     }
   }
 }
