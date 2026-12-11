@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-11T08:11:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T01:00:00-07:00",
+      "startTime": "2026-12-11T03:00:00-07:00",
       "isDaytime": false,
-      "temperature": 26,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "20 mph",
+      "windSpeed": "15 mph",
       "windDirection": "S",
-      "shortForecast": "Patchy Blowing Snow",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "20 mph",
-        "windDirection": "S",
-        "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T02:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "17 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T03:00:00-07:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Patchy Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 7,
+        "windSpeed": "24 mph",
+        "windDirection": "W",
+        "shortForecast": "Patchy Blowing Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T14:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "23 mph",
+        "windDirection": "W",
+        "shortForecast": "Patchy Blowing Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T01:00:00-07:00",
+        "startTime": "2026-12-11T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 20,
-        "windSpeed": "14 to 20 mph",
+        "windSpeed": "15 mph",
         "windDirection": "SSW",
-        "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "Patchy blowing snow before 2am, then a slight chance of snow. Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. South southwest wind 14 to 20 mph, with gusts as high as 39 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/blizzard,20?size=medium"
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy. Low around 22, with temperatures rising to around 24 overnight. South southwest wind around 15 mph, with gusts as high as 39 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
         "name": "Friday",
@@ -370,13 +370,13 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-11T08:15:00+00:00",
+      "timestamp": "2026-12-11T09:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 15,
-      "windGustMph": 22,
-      "windDirection": 129,
-      "humidity": 58,
+      "temperatureF": 39,
+      "windMph": 11,
+      "windGustMph": null,
+      "windDirection": 132,
+      "humidity": 59,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0.7,
       "next48In": 1.1,
-      "next72In": 1.5,
+      "next72In": 1.6,
       "gridUpdated": "2026-12-11T08:11:40+00:00"
     }
   }
