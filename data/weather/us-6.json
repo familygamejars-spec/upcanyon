@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-11T06:31:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T03:00:00-07:00",
+      "startTime": "2026-12-11T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "9 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "9 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "18 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T03:00:00-07:00",
+        "startTime": "2026-12-11T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
@@ -370,19 +370,19 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-11T09:56:00+00:00",
-      "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 7,
+      "timestamp": "2026-12-11T11:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 36,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 150,
-      "humidity": 64,
+      "windDirection": 0,
+      "humidity": 69,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.98&lon=-111.35",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 1.1,
       "next72In": 1.1,
       "gridUpdated": "2026-12-11T06:31:49+00:00"

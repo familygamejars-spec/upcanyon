@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-11T06:29:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T03:00:00-07:00",
+      "startTime": "2026-12-11T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 38,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 50,
-      "windSpeed": "21 mph",
+      "precipChance": 23,
+      "windSpeed": "18 mph",
       "windDirection": "WNW",
-      "shortForecast": "Chance Rain Showers",
+      "shortForecast": "Slight Chance Rain And Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 50,
-        "windSpeed": "21 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Rain Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,50?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 31,
-        "windSpeed": "18 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Rain And Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T05:00:00-07:00",
@@ -179,21 +153,47 @@
         "shortForecast": "Slight Chance Rain And Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "21 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Slight Chance Rain And Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "17 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T03:00:00-07:00",
+        "startTime": "2026-12-11T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 50,
-        "windSpeed": "21 mph",
+        "precipChance": 23,
+        "windSpeed": "18 mph",
         "windDirection": "WNW",
-        "shortForecast": "Chance Rain And Snow Showers",
-        "detailedForecast": "A chance of rain showers before 4am, then a chance of rain and snow showers. Mostly cloudy, with a low around 34. West northwest wind around 21 mph, with gusts as high as 33 mph. Chance of precipitation is 50%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
+        "shortForecast": "Slight Chance Rain And Snow Showers",
+        "detailedForecast": "A slight chance of rain and snow showers. Mostly cloudy, with a low around 34. West northwest wind around 18 mph, with gusts as high as 29 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
         "name": "Friday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KMUO",
-      "stationName": "Mountain Home Air Force Base",
-      "distanceKm": 46.4,
-      "elevationM": 912.876,
-      "timestamp": "2026-12-11T09:55:00+00:00",
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 51.6,
+      "elevationM": 1535.8872,
+      "timestamp": "2026-12-11T11:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 8,
-      "windGustMph": null,
-      "windDirection": 260,
-      "humidity": 73,
+      "temperatureF": 32,
+      "windMph": 16,
+      "windGustMph": 24,
+      "windDirection": 265.2,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [],

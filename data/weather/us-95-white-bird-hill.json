@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-11T08:11:38+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T03:00:00-07:00",
+      "startTime": "2026-12-11T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 31,
       "temperatureUnit": "F",
       "precipChance": 4,
-      "windSpeed": "20 mph",
+      "windSpeed": "18 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "20 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "20 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T05:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 22,
+        "windSpeed": "14 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 29,
+        "windSpeed": "10 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-11T03:00:00-07:00",
+        "startTime": "2026-12-11T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 4,
-        "windSpeed": "20 mph",
+        "windSpeed": "18 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 30. Southwest wind around 20 mph, with gusts as high as 35 mph. Little or no snow accumulation expected.",
+        "detailedForecast": "Mostly cloudy, with a low around 30. Southwest wind around 18 mph, with gusts as high as 32 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-11T09:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 36,
-      "windMph": null,
+      "timestamp": "2026-12-11T11:35:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 33,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 68,
+      "windDirection": 220,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 0.8,
+      "next24In": 0.9,
       "next48In": 0.9,
-      "next72In": 6.1,
+      "next72In": 6.2,
       "gridUpdated": "2026-12-11T08:11:38+00:00"
     }
   }
