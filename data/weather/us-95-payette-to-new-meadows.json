@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-11T06:29:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T06:00:00-07:00",
+      "startTime": "2026-12-11T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 3,
-      "windSpeed": "8 mph",
-      "windDirection": "SSW",
-      "shortForecast": "Sunny",
+      "precipChance": 5,
+      "windSpeed": "7 mph",
+      "windDirection": "SW",
+      "shortForecast": "Patchy Fog",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "8 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "7 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T08:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "6 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-11T06:00:00-07:00",
+        "startTime": "2026-12-11T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "6 to 9 mph",
         "windDirection": "WSW",
         "shortForecast": "Patchy Fog then Slight Chance Rain And Snow Showers",
-        "detailedForecast": "Patchy fog between 8am and 9am, then a slight chance of rain and snow showers between 3pm and 4pm. Mostly sunny. High near 39, with temperatures falling to around 35 in the afternoon. West southwest wind 6 to 9 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "Patchy fog before 9am, then a slight chance of rain and snow showers between 3pm and 4pm. Partly sunny. High near 39, with temperatures falling to around 35 in the afternoon. West southwest wind 6 to 9 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/fog/snow,20?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-11T12:15:00+00:00",
+      "timestamp": "2026-12-11T14:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 29,
+      "temperatureF": 28,
       "windMph": 2,
       "windGustMph": 4,
-      "windDirection": 237,
-      "humidity": 88,
+      "windDirection": 208,
+      "humidity": 83,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.57&lon=-116.68",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
+      "next48In": 0.1,
       "next72In": 1.4,
       "gridUpdated": "2026-12-11T06:29:35+00:00"
     }
