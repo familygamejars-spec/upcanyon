@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-11T18:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T13:00:00-07:00",
+      "startTime": "2026-12-11T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 40,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 55,
-      "windSpeed": "10 mph",
+      "precipChance": 41,
+      "windSpeed": "9 mph",
       "windDirection": "NNW",
-      "shortForecast": "Light Snow Likely",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 55,
-        "windSpeed": "10 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T14:00:00-07:00",
@@ -172,6 +159,19 @@
         "startTime": "2026-12-12T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "2 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 16,
         "windSpeed": "2 mph",
@@ -370,19 +370,31 @@
       "stationName": "South Valley Regional Airport",
       "distanceKm": 8.8,
       "elevationM": 1400.8608,
-      "timestamp": "2026-12-11T19:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 18,
+      "timestamp": "2026-12-11T21:15:00+00:00",
+      "textDescription": "Heavy Snow and Freezing Fog",
+      "temperatureF": 28,
+      "windMph": 15,
       "windGustMph": null,
-      "windDirection": 350,
-      "humidity": 86,
+      "windDirection": 320,
+      "humidity": 100,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.914cd928fcfe70e60ab884f6528e4af52f6ce743.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 11 at 1:55PM MST by NWS Salt Lake City UT",
+        "description": "At 155 PM MST, Doppler radar was tracking an area of heavy snow along\na line from 7 miles north of Emigration Canyon to 12 miles southwest\nof Skull Valley, moving south at 30 mph.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Sandy, Murray, Bountiful, Tooele,\nFarmington, Grantsville, Park City, Morgan, Dugway English Village,\nHeber City, West Jordan, Orem, Taylorsville, South Jordan, Lehi,\nDraper, Riverton and Pleasant Grove.\n\nVisibilities will drop quickly to less than a quarter of a mile in\nthis heavy snow.\n\nWind gusts 20-30mph will locally reduce visibility across roadways\nwith blowing snow.\n\nThis includes the following highways...\nInterstate 84 near mile marker 102. Interstate 80 in Utah between\nmile markers 69 and 119...and between mile markers 123 and 149.\nInterstate 15 between mile markers 272 and 325. US Route 40 between\nmile markers 0 and 23.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nIcy roads are possible as the snow melts on the roads then quickly\nrefreezes.\n\nConditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+        "onset": "2026-12-11T13:55:00-07:00",
+        "ends": "2026-12-11T15:30:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.914cd928fcfe70e60ab884f6528e4af52f6ce743.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
     "snow": {
-      "next24In": 2,
+      "next24In": 2.2,
       "next48In": 2.9,
       "next72In": 2.9,
       "gridUpdated": "2026-12-11T18:31:22+00:00"

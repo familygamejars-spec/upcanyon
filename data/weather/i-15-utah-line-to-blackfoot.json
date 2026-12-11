@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-11T18:31:16+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T13:00:00-07:00",
+      "startTime": "2026-12-11T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 4,
-      "windSpeed": "18 mph",
+      "precipChance": 5,
+      "windSpeed": "20 mph",
       "windDirection": "W",
       "shortForecast": "Patchy Blowing Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "18 mph",
-        "windDirection": "W",
-        "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/blizzard?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T14:00:00-07:00",
@@ -175,6 +162,19 @@
         "temperatureUnit": "F",
         "precipChance": 4,
         "windSpeed": "13 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "12 mph",
         "windDirection": "W",
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 41.9,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-11T19:55:00+00:00",
-      "textDescription": "Mostly Cloudy and Breezy",
-      "temperatureF": 36,
-      "windMph": 32,
-      "windGustMph": 40,
-      "windDirection": 250,
-      "humidity": 55,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 34,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-11T21:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 7,
+      "windGustMph": 19,
+      "windDirection": 213,
+      "humidity": 56,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 1.2,
+      "next72In": 1.3,
       "gridUpdated": "2026-12-11T18:31:16+00:00"
     }
   }
