@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-11T06:29:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T08:00:00-07:00",
+      "startTime": "2026-12-11T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 20,
+      "temperature": 19,
       "temperatureUnit": "F",
-      "precipChance": 43,
+      "precipChance": 27,
       "windSpeed": "25 mph",
       "windDirection": "WNW",
       "shortForecast": "Chance Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 43,
-        "windSpeed": "25 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T09:00:00-07:00",
@@ -176,6 +163,19 @@
         "precipChance": 24,
         "windSpeed": "20 mph",
         "windDirection": "WNW",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "18 mph",
+        "windDirection": "W",
         "shortForecast": "Slight Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 3.1,
-      "next48In": 3.9,
-      "next72In": 4.7,
+      "next24In": 2.8,
+      "next48In": 3.4,
+      "next72In": 4.3,
       "gridUpdated": "2026-12-11T06:29:35+00:00"
     }
   }

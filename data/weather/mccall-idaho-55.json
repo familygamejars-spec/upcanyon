@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-11T06:29:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T08:00:00-07:00",
+      "startTime": "2026-12-11T09:00:00-07:00",
       "isDaytime": true,
       "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 27,
-      "windSpeed": "9 mph",
+      "precipChance": 28,
+      "windSpeed": "8 mph",
       "windDirection": "WSW",
       "shortForecast": "Chance Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 27,
-        "windSpeed": "9 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 37,
+        "windSpeed": "7 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-11T08:00:00-07:00",
+        "startTime": "2026-12-11T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "8 to 13 mph",
         "windDirection": "WSW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers and patchy fog. Mostly cloudy, with a high near 24. West southwest wind 8 to 13 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a high near 24. West southwest wind 8 to 13 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-11T13:51:00+00:00",
+      "timestamp": "2026-12-11T15:00:00+00:00",
       "textDescription": "Mostly Cloudy",
-      "temperatureF": 21,
+      "temperatureF": 19,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 81,
+      "humidity": 86,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
       "next24In": 2.2,
-      "next48In": 2.9,
+      "next48In": 3.1,
       "next72In": 6.7,
       "gridUpdated": "2026-12-11T06:29:35+00:00"
     }
