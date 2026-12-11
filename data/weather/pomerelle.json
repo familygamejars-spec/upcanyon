@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-10T23:31:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-10T19:00:00-07:00",
+      "startTime": "2026-12-10T20:00:00-07:00",
       "isDaytime": false,
       "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "26 mph",
       "windDirection": "SW",
-      "shortForecast": "Mostly Clear",
+      "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-10T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "26 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-10T20:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Areas Of Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/blizzard,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-11T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 38,
+        "windSpeed": "28 mph",
+        "windDirection": "W",
+        "shortForecast": "Areas Of Blowing Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/blizzard,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-10T19:00:00-07:00",
+        "startTime": "2026-12-10T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "24 to 28 mph",
         "windDirection": "WSW",
         "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "Patchy blowing snow between 10pm and 4am, then patchy blowing snow and a slight chance of snow between 4am and 5am, then snow likely and areas of blowing snow. Partly cloudy. Low around 19, with temperatures rising to around 21 overnight. West southwest wind 24 to 28 mph, with gusts as high as 45 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Patchy blowing snow between 10pm and 4am, then patchy blowing snow and a slight chance of snow between 4am and 5am, then snow likely and areas of blowing snow. Mostly cloudy. Low around 19, with temperatures rising to around 21 overnight. West southwest wind 24 to 28 mph, with gusts as high as 45 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/blizzard/blizzard,60?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-11T01:30:00+00:00",
-      "textDescription": "Breezy",
-      "temperatureF": 41,
-      "windMph": 29,
-      "windGustMph": 38,
-      "windDirection": 130,
-      "humidity": 55,
+      "stationId": "RCKI1",
+      "stationName": "CITY OF ROCKS",
+      "distanceKm": 24.8,
+      "elevationM": 1623.06,
+      "timestamp": "2026-12-11T02:58:00+00:00",
+      "textDescription": "",
+      "temperatureF": 36,
+      "windMph": 5,
+      "windGustMph": 9,
+      "windDirection": 149,
+      "humidity": null,
       "representative": false
     },
     "alerts": [
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 1.4,
       "next48In": 2.1,
-      "next72In": 2.3,
+      "next72In": 2.5,
       "gridUpdated": "2026-12-10T23:31:07+00:00"
     }
   }
