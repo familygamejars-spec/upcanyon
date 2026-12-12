@@ -9,47 +9,21 @@
     "gridX": 101,
     "gridY": 184,
     "elevationM": 1292.0472,
-    "forecastUpdated": "2026-12-12T04:46:31+00:00",
+    "forecastUpdated": "2026-12-12T06:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T22:00:00-07:00",
+      "startTime": "2026-12-12T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 30,
+      "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 39,
-      "windSpeed": "5 mph",
+      "precipChance": 49,
+      "windSpeed": "3 mph",
       "windDirection": "W",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "5 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 49,
-        "windSpeed": "3 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T00:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 73,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 71,
+        "windSpeed": "7 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-11T22:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-12T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 53,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 mph",
         "windDirection": "NW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 26. Northwest wind around 5 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 26. Northwest wind around 3 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
@@ -268,7 +268,7 @@
         "temperatureUnit": "F",
         "precipChance": 30,
         "windSpeed": "3 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow before 11pm, then a slight chance of rain and snow between 11pm and 5am. Mostly cloudy, with a low around 31.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium"
@@ -279,51 +279,51 @@
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
-        "precipChance": 18,
+        "precipChance": 32,
         "windSpeed": "3 mph",
         "windDirection": "S",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between 11am and 2pm, then a slight chance of rain between 2pm and 5pm. Partly sunny, with a high near 42.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow after 11am. Partly sunny, with a high near 42.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
         "name": "Tuesday Night",
         "startTime": "2026-12-15T18:00:00-07:00",
         "isDaytime": false,
-        "temperature": 25,
+        "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 14,
+        "precipChance": 24,
         "windSpeed": "3 mph",
         "windDirection": "S",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 25.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow before 5am. Partly cloudy, with a low around 23.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
         "name": "Wednesday",
         "startTime": "2026-12-16T06:00:00-07:00",
         "isDaytime": true,
-        "temperature": 40,
+        "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 6,
+        "precipChance": 7,
         "windSpeed": "2 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 40.",
+        "detailedForecast": "Mostly sunny, with a high near 39.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Wednesday Night",
         "startTime": "2026-12-16T18:00:00-07:00",
         "isDaytime": false,
-        "temperature": 25,
+        "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "2 mph",
+        "precipChance": 2,
+        "windSpeed": "3 mph",
         "windDirection": "E",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 25.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 23.",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
         "name": "Thursday",
@@ -331,12 +331,12 @@
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 15,
+        "precipChance": 9,
         "windSpeed": "2 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between 11am and 5pm. Mostly sunny, with a high near 39.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "windDirection": "NNE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 39.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Thursday Night",
@@ -344,9 +344,9 @@
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
-        "precipChance": 11,
+        "precipChance": 9,
         "windSpeed": "1 mph",
-        "windDirection": "ENE",
+        "windDirection": "E",
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 25.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
@@ -357,9 +357,9 @@
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 6,
+        "precipChance": 7,
         "windSpeed": "1 mph",
-        "windDirection": "ESE",
+        "windDirection": "S",
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "Mostly sunny, with a high near 39.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 21.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-12T04:55:00+00:00",
+      "timestamp": "2026-12-12T06:30:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 30,
-      "windMph": 8,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 300,
+      "windDirection": 290,
       "humidity": 64,
       "representative": false
     },
@@ -385,7 +385,7 @@
       "next24In": 1.9,
       "next48In": 2.1,
       "next72In": 2.6,
-      "gridUpdated": "2026-12-12T04:46:31+00:00"
+      "gridUpdated": "2026-12-12T06:31:22+00:00"
     }
   }
 }
