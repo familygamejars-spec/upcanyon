@@ -35,7 +35,7 @@ export function locationFaq(l: Location): Faq[] {
   out.push({
     q: `Is ${l.name} open right now?`,
     a: roads.roads.length
-      ? `${levelInfo[roads.level].label}${asOf}, based on ${roadSource} road reports for ${roads.roads.length === 1 ? 'the road' : `${roads.roads.length} road segments`} in this area. The status updates about every 10 minutes.`
+      ? `${levelInfo[roads.level].label}${asOf}, based on ${roadSource} road reports for ${roads.roads.length === 1 ? 'the road' : `${roads.roads.length} road segments`} in this area. The status refreshes automatically, usually within the hour; the time above shows how fresh it is.`
       : `${roadSource} isn't reporting road conditions for this area at the moment. Check the cameras and forecast on this page.`,
   });
 

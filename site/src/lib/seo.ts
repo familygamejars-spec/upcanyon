@@ -21,10 +21,10 @@ export function locationDescription(l: Location): string {
   const resorts = l.resorts.filter((r) => !n.includes(r));
   const to = resorts.length ? ` to ${resorts.join(' and ')}` : '';
   if (l.type === 'canyon') {
-    return `Is ${n} open right now? Live ${src} road status${to}, traction law and chain check, road cams, avalanche danger and the 7-day snow forecast. Road status updates every 10 minutes.`;
+    return `Is ${n} open right now? Live ${src} road status${to}, traction law and chain check, road cams, avalanche danger and the 7-day snow forecast. Free, no account needed.`;
   }
   if (l.type === 'freeway') {
-    return `Is ${n} open right now? Live ${src} closures, crashes, roadwork, road cams and weather for ${l.name}. Road status updates every 10 minutes.`;
+    return `Is ${n} open right now? Live ${src} closures, crashes, roadwork, road cams and weather for ${l.name}. Free, no account needed.`;
   }
-  return `${n} road conditions now: live ${src} road status${to}, webcams, 24/48/72-hour snow forecast and avalanche danger. Road status updates every 10 minutes.`;
+  return `${n} road conditions now: live ${src} road status${to}, webcams, 24/48/72-hour snow forecast and avalanche danger. Free, no account needed.`;
 }

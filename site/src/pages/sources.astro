@@ -2,8 +2,8 @@
 // Public list of data sources, their terms and how often we fetch them (full notes: SOURCES.md).
 import Base from '../layouts/Base.astro';
 const sources: { name: string; url: string; what: string; terms: string; how: string }[] = [
-  { name: 'UDOT Traffic API', url: 'https://www.udottraffic.utah.gov/developers/doc', what: 'Utah road conditions, traction law, cameras, plows, incidents, signs, weather stations', terms: 'Free developer key; camera stills shown, never stored', how: 'Every 10 minutes (cameras and stations hourly), within UDOT\'s 10 calls a minute' },
-  { name: 'Idaho 511', url: 'https://511.idaho.gov/developers/doc', what: 'Idaho road conditions, incidents, cameras', terms: 'Free developer key', how: 'Every 10 minutes (cameras hourly)' },
+  { name: 'UDOT Traffic API', url: 'https://www.udottraffic.utah.gov/developers/doc', what: 'Utah road conditions, traction law, cameras, plows, incidents, signs, weather stations', terms: 'Free developer key; camera stills shown, never stored', how: 'Scheduled every 10 minutes, in practice about hourly (cameras and stations hourly), within UDOT\'s 10 calls a minute' },
+  { name: 'Idaho 511', url: 'https://511.idaho.gov/developers/doc', what: 'Idaho road conditions, incidents, cameras', terms: 'Free developer key', how: 'Scheduled every 10 minutes, in practice about hourly (cameras hourly)' },
   { name: 'National Weather Service', url: 'https://www.weather.gov/documentation/services-web-api', what: 'Forecasts, current conditions, snow totals, warnings and advisories', terms: 'US government, public domain', how: 'Every 30 minutes' },
   { name: 'NOAA nowCOAST', url: 'https://nowcoast.noaa.gov/', what: 'Radar loop and lightning on the map', terms: 'US government, public domain', how: 'Loaded by your browser when the layer is on' },
   { name: 'NOAA Weather Prediction Center', url: 'https://www.wpc.ncep.noaa.gov/', what: 'Snowfall forecast shading on the map', terms: 'US government, public domain', how: 'Loaded by your browser when the layer is on' },
