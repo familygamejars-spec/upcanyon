@@ -1,0 +1,15 @@
+# Starts the GitHub "Collect data" workflow every 10 minutes. GitHub's own cron for this repo
+# only fires about hourly (seen 2026-12-12), so Cloudflare's cron does the timing instead.
+# Secret: GH_TOKEN = fine-grained token, repo upcanyon only, Actions: read and write.
+#   npx wrangler secret put GH_TOKEN --config workers/collect-trigger/wrangler.toml
+name = "upcanyon-collect-trigger"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+[vars]
+REPO = "familygamejars-spec/upcanyon"
+WORKFLOW = "collect.yml"

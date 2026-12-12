@@ -306,3 +306,16 @@ To run the collectors on your own machine (any x86_64 or arm64 box with Docker, 
    site), or add `CLOUDFLARE_API_TOKEN`/`CLOUDFLARE_ACCOUNT_ID` to `.env` and run `npm ci && npm run build && npm run deploy` on a timer.
 
 The `docker` workflow builds the image for both CPU types on every collector change, so this keeps working.
+
+## Collect timing (Cloudflare cron trigger)
+
+GitHub's own cron for `collect.yml` fires only about hourly on this repo, so a tiny Cloudflare Worker
+(`workers/collect-trigger/`) starts the workflow every 10 minutes through `workflow_dispatch`, skipping
+when a run is already queued or running. It uses one secret, `GH_TOKEN`: a fine-grained GitHub token
+for this repo only with **Actions: read and write** (named `upcanyon-collect-trigger`, expires
+2027-05-15; make a new one before then).
+
+```sh
+npx wrangler deploy --config workers/collect-trigger/wrangler.toml
+npx wrangler secret put GH_TOKEN --config workers/collect-trigger/wrangler.toml
+```
