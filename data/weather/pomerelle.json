@@ -9,34 +9,21 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-12-12T11:31:12+00:00",
+    "forecastUpdated": "2026-12-12T17:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T09:00:00-07:00",
+      "startTime": "2026-12-12T10:00:00-07:00",
       "isDaytime": true,
       "temperature": 14,
       "temperatureUnit": "F",
-      "precipChance": 10,
-      "windSpeed": "28 mph",
-      "windDirection": "W",
+      "precipChance": 11,
+      "windSpeed": "30 mph",
+      "windDirection": "WNW",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "28 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 10,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "18 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-12T09:00:00-07:00",
+        "startTime": "2026-12-12T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 16,
         "temperatureUnit": "F",
@@ -383,9 +383,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
       "next24In": 0,
-      "next48In": 2.7,
+      "next48In": 2.8,
       "next72In": 3.1,
-      "gridUpdated": "2026-12-12T11:31:12+00:00"
+      "gridUpdated": "2026-12-12T17:31:13+00:00"
     }
   }
 }

@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-12T06:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T09:00:00-07:00",
+      "startTime": "2026-12-12T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 19,
+      "temperature": 20,
       "temperatureUnit": "F",
       "precipChance": 33,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 33,
-        "windSpeed": "2 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-12T09:00:00-07:00",
+        "startTime": "2026-12-12T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -381,6 +381,11 @@
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
-    "snow": null
+    "snow": {
+      "next24In": 0.2,
+      "next48In": 1.3,
+      "next72In": 1.6,
+      "gridUpdated": "2026-12-12T06:31:22+00:00"
+    }
   }
 }
