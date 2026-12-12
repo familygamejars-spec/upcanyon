@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-12T06:31:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T03:00:00-07:00",
+      "startTime": "2026-12-12T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 19,
       "temperatureUnit": "F",
-      "precipChance": 19,
+      "precipChance": 18,
       "windSpeed": "9 mph",
       "windDirection": "SW",
       "shortForecast": "Slight Chance Light Snow",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 19,
-        "windSpeed": "9 mph",
-        "windDirection": "SW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T04:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "7 mph",
+        "windDirection": "NW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-12T03:00:00-07:00",
+        "startTime": "2026-12-12T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 17,
         "temperatureUnit": "F",
-        "precipChance": 19,
+        "precipChance": 18,
         "windSpeed": "10 mph",
         "windDirection": "SW",
         "shortForecast": "Slight Chance Light Snow",
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-12T09:00:00+00:00",
+      "timestamp": "2026-12-12T10:15:00+00:00",
       "textDescription": "",
       "temperatureF": 24,
-      "windMph": 14,
+      "windMph": 12,
       "windGustMph": null,
-      "windDirection": 194,
-      "humidity": 80,
+      "windDirection": 197,
+      "humidity": 81,
       "representative": true
     },
     "alerts": [],

@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-12T06:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T03:00:00-07:00",
+      "startTime": "2026-12-12T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 17,
       "windSpeed": "1 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 17,
-        "windSpeed": "1 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T04:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 28,
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-12T03:00:00-07:00",
+        "startTime": "2026-12-12T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
-        "precipChance": 17,
+        "precipChance": 18,
         "windSpeed": "2 mph",
         "windDirection": "WNW",
         "shortForecast": "Slight Chance Light Snow",
@@ -370,20 +370,20 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 11.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-12T09:20:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 27,
-      "windMph": 9,
+      "timestamp": "2026-12-12T10:35:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 25,
+      "windMph": 6,
       "windGustMph": null,
       "windDirection": 160,
-      "humidity": 80,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3&lon=-112.03",
     "snow": {
       "next24In": 0.4,
-      "next48In": 0.7,
+      "next48In": 0.8,
       "next72In": 1.1,
       "gridUpdated": "2026-12-12T06:31:22+00:00"
     }

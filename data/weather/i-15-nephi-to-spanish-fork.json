@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-12T03:00:00-07:00",
+        "startTime": "2026-12-12T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 9,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 2,
         "windSpeed": "7 mph",
-        "windDirection": "W",
+        "windDirection": "WNW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 9. Wind chill values as low as -1. West wind around 7 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 9. Wind chill values as low as -1. West northwest wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 36.2,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-12T09:20:00+00:00",
+      "timestamp": "2026-12-12T10:35:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 30,
-      "windMph": 0,
+      "temperatureF": 28,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 59,
+      "windDirection": 340,
+      "humidity": 64,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 0.6,
-      "next48In": 0.7,
+      "next48In": 0.8,
       "next72In": 1,
       "gridUpdated": "2026-12-12T06:31:22+00:00"
     }

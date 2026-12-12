@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-12T03:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-11T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 16,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "W",
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a low around 16. Wind chill values as low as 10. West wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,60?size=medium"
       },
       {
         "name": "Saturday",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 28.8,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-12T09:20:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 28,
-      "windMph": 8,
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 12.6,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-12T10:10:00+00:00",
+      "textDescription": "",
+      "temperatureF": 15,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 20,
+      "windDirection": 0,
       "humidity": 86,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
-      "next24In": 6.5,
-      "next48In": 7.2,
-      "next72In": 8.5,
+      "next24In": 6.4,
+      "next48In": 7.1,
+      "next72In": 8.3,
       "gridUpdated": "2026-12-12T06:31:22+00:00"
     }
   }

@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-12T03:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-11T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 17,
         "temperatureUnit": "F",
         "precipChance": 11,
-        "windSpeed": "3 mph",
+        "windSpeed": "5 mph",
         "windDirection": "WSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 17, with temperatures rising to around 19 overnight. West southwest wind around 3 mph.",
+        "detailedForecast": "Partly cloudy. Low around 17, with temperatures rising to around 19 overnight. West southwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Heber Valley Airport",
       "distanceKm": 16.1,
       "elevationM": 1705.9656,
-      "timestamp": "2026-12-12T09:15:00+00:00",
-      "textDescription": "Partly Cloudy",
+      "timestamp": "2026-12-12T10:35:00+00:00",
+      "textDescription": "",
       "temperatureF": 18,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 83,
+      "windDirection": 0,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.392&lon=-111.587",
     "snow": {
       "next24In": 1.2,
-      "next48In": 1.9,
+      "next48In": 2,
       "next72In": 3.1,
       "gridUpdated": "2026-12-12T06:31:22+00:00"
     }
