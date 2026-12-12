@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T06:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T07:00:00-07:00",
+      "startTime": "2026-12-12T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 24,
       "temperatureUnit": "F",
-      "precipChance": 4,
+      "precipChance": 5,
       "windSpeed": "2 mph",
-      "windDirection": "NNW",
+      "windDirection": "NW",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "2 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 35,
+        "windSpeed": "7 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-12T07:00:00-07:00",
+        "startTime": "2026-12-12T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -366,24 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 5.3,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-12T13:56:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 29,
-      "windMph": 3,
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 45.5,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-12T14:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 21,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 140,
-      "humidity": 63,
-      "representative": true
+      "windDirection": 200,
+      "humidity": 93,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
     "snow": {
       "next24In": 1.7,
-      "next48In": 2,
+      "next48In": 2.1,
       "next72In": 2.5,
       "gridUpdated": "2026-12-12T06:31:22+00:00"
     }

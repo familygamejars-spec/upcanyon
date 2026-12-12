@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T06:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T07:00:00-07:00",
+      "startTime": "2026-12-12T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 9,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "7 mph",
+      "precipChance": 2,
+      "windSpeed": "8 mph",
       "windDirection": "W",
       "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 9,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "7 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T08:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 13,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "9 mph",
+        "windDirection": "NW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-12T07:00:00-07:00",
+        "startTime": "2026-12-12T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 16,
         "temperatureUnit": "F",
         "precipChance": 18,
-        "windSpeed": "7 to 13 mph",
+        "windSpeed": "8 to 13 mph",
         "windDirection": "WNW",
         "shortForecast": "Partly Sunny then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5pm. Partly sunny. High near 16, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -3. West northwest wind 7 to 13 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A slight chance of snow after 5pm. Partly sunny. High near 16, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -3. West northwest wind 8 to 13 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-12T13:56:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 29,
-      "windMph": 3,
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-12T14:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 21,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 140,
-      "humidity": 63,
+      "windDirection": 190,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [],

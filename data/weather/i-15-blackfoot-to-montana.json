@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T11:31:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T07:00:00-07:00",
+      "startTime": "2026-12-12T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 2,
+      "precipChance": 3,
       "windSpeed": "3 mph",
-      "windDirection": "WNW",
+      "windDirection": "W",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "3 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-12T07:00:00-07:00",
+        "startTime": "2026-12-12T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 27,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-12T13:53:00+00:00",
+      "timestamp": "2026-12-12T14:53:00+00:00",
       "textDescription": "Mostly Cloudy",
-      "temperatureF": 23,
-      "windMph": 13,
-      "windGustMph": null,
+      "temperatureF": 22,
+      "windMph": 11,
+      "windGustMph": 21,
       "windDirection": 220,
-      "humidity": 85,
+      "humidity": 84,
       "representative": false
     },
     "alerts": [],

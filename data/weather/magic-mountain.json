@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T06:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T07:00:00-07:00",
+      "startTime": "2026-12-12T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 16,
+      "temperature": 14,
       "temperatureUnit": "F",
-      "precipChance": 10,
+      "precipChance": 17,
       "windSpeed": "20 mph",
-      "windDirection": "WNW",
-      "shortForecast": "Cloudy",
+      "windDirection": "W",
+      "shortForecast": "Slight Chance Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "20 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 12,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "18 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-12T07:00:00-07:00",
+        "startTime": "2026-12-12T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 18,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "20 to 24 mph",
         "windDirection": "WNW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers between 8am and 4pm. Mostly cloudy. High near 18, with temperatures falling to around 15 in the afternoon. Wind chill values as low as -3. West northwest wind 20 to 24 mph, with gusts as high as 38 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow showers before 4pm. Mostly cloudy. High near 18, with temperatures falling to around 15 in the afternoon. Wind chill values as low as -3. West northwest wind 20 to 24 mph, with gusts as high as 38 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium"
       },
       {
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
       "next24In": 0.5,
-      "next48In": 2.8,
+      "next48In": 2.9,
       "next72In": 3.2,
       "gridUpdated": "2026-12-12T06:29:32+00:00"
     }
