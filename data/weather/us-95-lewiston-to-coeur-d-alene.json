@@ -9,34 +9,21 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-12T18:31:42+00:00",
+    "forecastUpdated": "2026-12-12T20:11:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T11:00:00-08:00",
+      "startTime": "2026-12-12T12:00:00-08:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "3 mph",
+      "windSpeed": "5 mph",
       "windDirection": "W",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "W",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T12:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-12T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-12T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "W",
         "shortForecast": "Sunny",
         "detailedForecast": "Sunny. High near 31, with temperatures falling to around 27 in the afternoon. West wind 1 to 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,22 +370,34 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-12T19:11:00+00:00",
+      "timestamp": "2026-12-12T20:11:00+00:00",
       "textDescription": "",
       "temperatureF": 33,
-      "windMph": 3,
-      "windGustMph": 7,
-      "windDirection": 211,
+      "windMph": 4,
+      "windGustMph": null,
+      "windDirection": 215,
       "humidity": 60,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.004.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 12 at 12:08PM PST until December 13 at 7:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 3 inches.\nLocally 3 to 4 inches along sections of US 95. Around an inch or\nless in western Whitman County and eastern Lincoln County.\n\n* WHERE...Worley, Cheney, Spokane Valley, La Crosse, Uniontown,\nOakesdale, Post Falls, Airway Heights, Colfax, Potlatch, Rockford,\nGenesee, Davenport, Coeur d'Alene, Pullman, Hayden, Tekoa, Downtown\nSpokane, Fairfield, Plummer, Rosalia, and Moscow.\n\n* WHEN...From 4 AM to 7 PM PST Sunday.\n\n* IMPACTS...Plan on winter driving conditions.",
+        "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
+        "onset": "2026-12-13T04:00:00-08:00",
+        "ends": "2026-12-13T19:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.004.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
-      "next24In": 2.9,
+      "next24In": 3,
       "next48In": 3.4,
       "next72In": 3.4,
-      "gridUpdated": "2026-12-12T18:31:42+00:00"
+      "gridUpdated": "2026-12-12T20:11:48+00:00"
     }
   }
 }

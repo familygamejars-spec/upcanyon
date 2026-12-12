@@ -9,34 +9,21 @@
     "gridX": 171,
     "gridY": 119,
     "elevationM": 1457.8584,
-    "forecastUpdated": "2026-12-12T18:31:42+00:00",
+    "forecastUpdated": "2026-12-12T20:11:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T11:00:00-08:00",
+      "startTime": "2026-12-12T12:00:00-08:00",
       "isDaytime": true,
-      "temperature": 19,
+      "temperature": 21,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "3 mph",
+      "windSpeed": "5 mph",
       "windDirection": "W",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "W",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T12:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 48,
+        "windSpeed": "9 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-12T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-12T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 21,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "3 to 7 mph",
+        "windSpeed": "7 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 21, with temperatures falling to around 17 in the afternoon. West wind 3 to 7 mph.",
+        "detailedForecast": "Sunny. High near 21, with temperatures falling to around 17 in the afternoon. West wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -370,19 +370,31 @@
       "stationName": "SCHWEITZER BASIN",
       "distanceKm": 1.6,
       "elevationM": 1856.232,
-      "timestamp": "2026-12-12T19:00:00+00:00",
+      "timestamp": "2026-12-12T20:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 17,
+      "temperatureF": 18,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
       "humidity": null,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.003.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 12 at 12:08PM PST until December 13 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations of 1 to 3 inches.\n\n* WHERE...Eastport, Sandpoint, Priest River, Athol, Schweitzer\nMountain Road, Clark Fork, and Bonners Ferry.\n\n* WHEN...From 4 AM to 4 PM PST Sunday.\n\n* IMPACTS...Plan on winter driving conditions.",
+        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
+        "onset": "2026-12-13T04:00:00-08:00",
+        "ends": "2026-12-13T16:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.003.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 2.7,
+      "next24In": 2.8,
       "next48In": 3.6,
       "next72In": 6.5,
       "gridUpdated": "2026-12-12T18:31:42+00:00"

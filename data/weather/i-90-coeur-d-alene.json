@@ -9,12 +9,12 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-12T18:31:42+00:00",
+    "forecastUpdated": "2026-12-12T20:11:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T11:00:00-08:00",
+      "startTime": "2026-12-12T12:00:00-08:00",
       "isDaytime": true,
-      "temperature": 26,
+      "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "5 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T12:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 37,
+        "windSpeed": "6 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-12T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-12T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -370,22 +370,34 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-12T19:15:00+00:00",
+      "timestamp": "2026-12-12T20:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
+      "temperatureF": 32,
       "windMph": 3,
-      "windGustMph": 6,
-      "windDirection": 160,
-      "humidity": 81,
+      "windGustMph": 5,
+      "windDirection": 135,
+      "humidity": 77,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.005.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 12 at 12:08PM PST until December 14 at 7:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 5 to 9\ninches in the mountains. 2 to 5 inches in the valleys.\n\n* WHERE...Dobson Pass, St. Maries, Mullan, Wallace, Fourth Of July\nPass, Lookout Pass, Kellogg, Osburn, Pinehurst, and Fernwood.\n\n* WHEN...From 4 AM Sunday to 7 AM PST Monday.\n\n* IMPACTS...Plan on winter driving conditions. Travel across Lookout\nPass could be challenging at times.",
+        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
+        "onset": "2026-12-13T04:00:00-08:00",
+        "ends": "2026-12-14T07:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.005.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 4,
+      "next24In": 4.2,
       "next48In": 6.6,
       "next72In": 6.6,
-      "gridUpdated": "2026-12-12T18:31:42+00:00"
+      "gridUpdated": "2026-12-12T20:11:48+00:00"
     }
   }
 }
