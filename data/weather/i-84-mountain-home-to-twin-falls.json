@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-11T18:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T16:00:00-07:00",
+      "startTime": "2026-12-11T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 40,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "18 mph",
+      "precipChance": 6,
+      "windSpeed": "14 mph",
       "windDirection": "WNW",
-      "shortForecast": "Mostly Sunny",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "18 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T17:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "9 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-11T16:00:00-07:00",
+        "startTime": "2026-12-11T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "14 to 18 mph",
+        "precipChance": 6,
+        "windSpeed": "14 mph",
         "windDirection": "WNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 41, with temperatures falling to around 37 in the afternoon. West northwest wind 14 to 18 mph, with gusts as high as 29 mph.",
+        "detailedForecast": "Sunny. High near 41, with temperatures falling to around 37 in the afternoon. West northwest wind around 14 mph, with gusts as high as 24 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
