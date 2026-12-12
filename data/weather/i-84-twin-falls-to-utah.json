@@ -9,34 +9,21 @@
     "gridX": 66,
     "gridY": 36,
     "elevationM": 1317.9552,
-    "forecastUpdated": "2026-12-11T23:31:06+00:00",
+    "forecastUpdated": "2026-12-12T05:31:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T21:00:00-07:00",
+      "startTime": "2026-12-11T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "25 mph",
+      "windSpeed": "24 mph",
       "windDirection": "WSW",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "25 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T22:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 6,
+        "windSpeed": "26 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-11T21:00:00-07:00",
+        "startTime": "2026-12-11T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 6,
-        "windSpeed": "25 mph",
+        "windSpeed": "24 mph",
         "windDirection": "WSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 23, with temperatures rising to around 26 overnight. West southwest wind around 25 mph, with gusts as high as 37 mph.",
+        "detailedForecast": "Partly cloudy. Low around 23, with temperatures rising to around 26 overnight. West southwest wind around 24 mph, with gusts as high as 37 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-12T02:53:00+00:00",
-      "textDescription": "Windy",
-      "temperatureF": 30,
-      "windMph": 20,
+      "timestamp": "2026-12-12T05:20:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 28,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": 260,
-      "humidity": 71,
+      "windDirection": 230,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-11T23:31:06+00:00"
+      "gridUpdated": "2026-12-12T05:31:06+00:00"
     }
   }
 }

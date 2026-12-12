@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-11T20:00:55+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T21:00:00-07:00",
+      "startTime": "2026-12-11T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 54,
-      "windSpeed": "10 mph",
+      "precipChance": 59,
+      "windSpeed": "12 mph",
       "windDirection": "SSW",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 54,
-        "windSpeed": "10 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T22:00:00-07:00",
@@ -174,6 +161,19 @@
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 3,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 1,
         "windSpeed": "5 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
@@ -370,21 +370,21 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-12T03:35:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 28,
+      "timestamp": "2026-12-12T04:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 30,
       "windMph": 8,
       "windGustMph": null,
-      "windDirection": 220,
-      "humidity": 89,
+      "windDirection": 230,
+      "humidity": 77,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 0.9,
-      "next48In": 6.3,
-      "next72In": 8.4,
+      "next24In": 0.6,
+      "next48In": 6.5,
+      "next72In": 8.1,
       "gridUpdated": "2026-12-11T20:00:55+00:00"
     }
   }
