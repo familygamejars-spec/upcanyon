@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T06:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T00:00:00-07:00",
+      "startTime": "2026-12-12T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 20,
       "temperatureUnit": "F",
       "precipChance": 9,
       "windSpeed": "16 mph",
       "windDirection": "NW",
-      "shortForecast": "Mostly Clear",
+      "shortForecast": "Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "16 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "15 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-12T00:00:00-07:00",
+        "startTime": "2026-12-12T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 17,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-12T06:00:00+00:00",
+      "timestamp": "2026-12-12T08:00:00+00:00",
       "textDescription": "",
       "temperatureF": 23,
-      "windMph": 10,
-      "windGustMph": 12,
-      "windDirection": 287.7,
+      "windMph": 11,
+      "windGustMph": 16,
+      "windDirection": 282.6,
       "humidity": 83,
       "representative": false
     },
