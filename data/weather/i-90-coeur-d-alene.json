@@ -9,34 +9,21 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-12T22:16:14+00:00",
+    "forecastUpdated": "2026-12-12T22:47:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T14:00:00-08:00",
+      "startTime": "2026-12-12T15:00:00-08:00",
       "isDaytime": true,
       "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "6 mph",
+      "windSpeed": "5 mph",
       "windDirection": "SW",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T14:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "SW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T15:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T02:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 37,
+        "windSpeed": "8 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T14:00:00-08:00",
+        "startTime": "2026-12-12T15:00:00-08:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "6 mph",
+        "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 28, with temperatures falling to around 23 in the afternoon. South wind around 6 mph.",
+        "detailedForecast": "Sunny. High near 28, with temperatures falling to around 23 in the afternoon. South wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-12T22:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 3,
-      "windGustMph": 6,
-      "windDirection": 165,
-      "humidity": 75,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.005.1",
@@ -394,10 +381,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 4.7,
+      "next24In": 4.9,
       "next48In": 6.6,
       "next72In": 6.7,
-      "gridUpdated": "2026-12-12T22:16:14+00:00"
+      "gridUpdated": "2026-12-12T22:47:08+00:00"
     }
   }
 }
