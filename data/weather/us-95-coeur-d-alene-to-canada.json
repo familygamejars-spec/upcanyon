@@ -9,10 +9,10 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-12T20:11:48+00:00",
+    "forecastUpdated": "2026-12-12T22:06:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T12:00:00-08:00",
+      "startTime": "2026-12-12T14:00:00-08:00",
       "isDaytime": true,
       "temperature": 31,
       "temperatureUnit": "F",
@@ -21,35 +21,9 @@
       "windDirection": "SW",
       "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T12:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-12T13:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T14:00:00-08:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T00:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 40,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T01:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 40,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T12:00:00-08:00",
+        "startTime": "2026-12-12T14:00:00-08:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-12T20:55:00+00:00",
+      "timestamp": "2026-12-12T21:15:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 36,
       "windMph": 9,
       "windGustMph": null,
-      "windDirection": 220,
+      "windDirection": 240,
       "humidity": 48,
       "representative": true
     },
@@ -397,7 +397,7 @@
       "next24In": 2.2,
       "next48In": 2.6,
       "next72In": 2.6,
-      "gridUpdated": "2026-12-12T20:11:48+00:00"
+      "gridUpdated": "2026-12-12T22:06:08+00:00"
     }
   }
 }
