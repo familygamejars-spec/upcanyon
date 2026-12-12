@@ -25,6 +25,9 @@ export interface Location {
   slug: string;
   name: string;
   shortName: string;
+  /** Name used in the page's <title> and search description, worded the way people search
+   *  ("US-95 White Bird Hill"). Defaults to `name` without its "(...)" part. */
+  seoName?: string;
   type: LocationType;
   /** UT (default) or ID. Utah locations use `udot`, Idaho locations use `idaho`. */
   state?: 'UT' | 'ID';

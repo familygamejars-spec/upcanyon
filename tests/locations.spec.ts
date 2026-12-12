@@ -10,7 +10,16 @@ for (const loc of locations) {
     const res = await page.goto(`/${loc.slug}/`);
     expect(res?.status()).toBe(200);
 
-    await expect(page).toHaveTitle(`${loc.name} Conditions Today | UpCanyon`);
+    // Search title (site/src/lib/seo.ts): the searched name, worded per page type.
+    const searchName = (loc as { seoName?: string }).seoName ?? loc.name.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+    const expected = loc.type === 'canyon' ? `Is ${searchName} Open? Road Conditions, Traction Law & Cams | UpCanyon`
+      : loc.type === 'freeway' ? new RegExp(`^${searchName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}, (Utah|Idaho) Road Conditions Today: Closures & Cams \\| UpCanyon$`)
+      : `${searchName} Road Conditions, Webcams & Snow Forecast | UpCanyon`;
+    await expect(page).toHaveTitle(expected);
+    // The description must never state a live status: Google caches it for days.
+    const desc = await page.locator('meta[name="description"]').getAttribute('content');
+    expect(desc).toContain(searchName);
+    expect(desc).not.toMatch(/°F|Traction law in effect|\bClosed\b/);
     const h1 = page.locator('h1');
     await expect(h1).toHaveCount(1);
     await expect(h1).toContainText(loc.name);

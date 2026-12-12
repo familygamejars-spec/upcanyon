@@ -15,7 +15,8 @@ import AffiliateBox from '../components/AffiliateBox.astro';
 import Faq from '../components/Faq.astro';
 import Newsletter from '../components/Newsletter.astro';
 import { locationFaq } from '../lib/faq';
-import { STATE_NAME, formatTime, resortInfo, getWeather, levelInfo, locationRoads, locations, stateOf, summaryLine, tractionRules, typeLabel } from '../lib/data';
+import { locationDescription, locationTitle } from '../lib/seo';
+import { STATE_NAME, formatTime, resortInfo, getWeather, locationRoads, locations, stateOf, tractionRules, typeLabel } from '../lib/data';
 import type { Location } from '../lib/data';
 
 export function getStaticPaths() {
@@ -33,11 +34,8 @@ const hourLabel = (iso: string) => formatTime(iso, { month: undefined, day: unde
 const roads = locationRoads(l);
 // First traction-law route for this location (Park City has two; the checker lets people switch).
 const tractionRoute = tractionRules.routes.find((r) => r.location === l.slug);
-const title = `${l.name} Conditions Today | UpCanyon`;
-const roadPart = stateOf(l) === 'UT' ? `road ${levelInfo[roads.level].short.toLowerCase()}, ` : '';
-const description = `${l.name}, ${STATE_NAME[stateOf(l)]} conditions now: ${roadPart}${summaryLine(w)}. Road status, 7-day forecast and alerts${
-  l.resorts.length ? ` for ${l.resorts.join(' and ')}` : ''
-}, updated automatically.`;
+const title = locationTitle(l);
+const description = locationDescription(l);
 
 // Best "right now" reading: a UDOT road weather station in the canyon (measured, < 3 h old) beats
 // a nearby NWS station, which beats the NWS hourly forecast for the point (estimated).
