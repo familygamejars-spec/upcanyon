@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T11:31:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-12T06:00:00-07:00",
+      "isDaytime": true,
       "temperature": 11,
       "temperatureUnit": "F",
       "precipChance": 9,
       "windSpeed": "0 mph",
       "windDirection": "",
-      "shortForecast": "Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 11,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-12T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 6,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. Low around 6, with temperatures rising to around 11 overnight. Wind around 0 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
-      },
-      {
-        "name": "Saturday",
+        "name": "Today",
         "startTime": "2026-12-12T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 20,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
-        "name": "Saturday Night",
+        "name": "Tonight",
         "startTime": "2026-12-12T18:00:00-07:00",
         "isDaytime": false,
         "temperature": -3,
@@ -257,7 +244,7 @@
         "windSpeed": "0 to 3 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 24. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 24. Southwest wind 0 to 3 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,30?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "A slight chance of snow. Partly sunny, with a high near 28. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+      },
+      {
+        "name": "Friday Night",
+        "startTime": "2026-12-18T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 15,
+        "temperatureUnit": "F",
+        "precipChance": 34,
+        "windSpeed": "1 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 15. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-12T10:54:00+00:00",
+      "timestamp": "2026-12-12T11:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 8,
+      "temperatureF": 11,
       "windMph": 0,
-      "windGustMph": 4,
-      "windDirection": 356,
+      "windGustMph": 2,
+      "windDirection": 270,
       "humidity": 88,
       "representative": false
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 4.4,
-      "next72In": 4.9,
+      "next72In": 5.1,
       "gridUpdated": "2026-12-12T11:31:12+00:00"
     }
   }
