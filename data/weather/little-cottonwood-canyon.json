@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-12T06:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T03:00:00-07:00",
+      "startTime": "2026-12-12T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 9,
       "temperatureUnit": "F",
-      "precipChance": 39,
+      "precipChance": 35,
       "windSpeed": "6 mph",
       "windDirection": "WNW",
       "shortForecast": "Chance Light Snow",
@@ -24,32 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 9,
-        "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "6 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-12T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 10,
-        "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "6 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T05:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 15,
+        "temperatureUnit": "F",
+        "precipChance": 79,
+        "windSpeed": "8 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 79,
+        "windSpeed": "8 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-11T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-12T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 8,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "WNW",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 8. Wind chill values as low as -1. West northwest wind around 7 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,40?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,21 +370,21 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 15.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-12T10:10:00+00:00",
+      "timestamp": "2026-12-12T11:10:00+00:00",
       "textDescription": "",
-      "temperatureF": 15,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 86,
+      "temperatureF": 17,
+      "windMph": 2,
+      "windGustMph": 4,
+      "windDirection": 331.2,
+      "humidity": 88,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.5812&lon=-111.656",
     "snow": {
-      "next24In": 5,
-      "next48In": 6.6,
-      "next72In": 8.5,
+      "next24In": 4.9,
+      "next48In": 6.7,
+      "next72In": 8.4,
       "gridUpdated": "2026-12-12T06:31:22+00:00"
     }
   }

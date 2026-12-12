@@ -9,34 +9,21 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-12T10:31:33+00:00",
+    "forecastUpdated": "2026-12-12T11:51:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T03:00:00-08:00",
+      "startTime": "2026-12-12T04:00:00-08:00",
       "isDaytime": false,
       "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "0 mph",
       "windDirection": "",
-      "shortForecast": "Mostly Clear",
+      "shortForecast": "Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T03:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T04:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T15:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "SW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-12T03:00:00-08:00",
+        "startTime": "2026-12-12T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -370,7 +370,7 @@
       "stationName": "SCHWEITZER BASIN",
       "distanceKm": 13.3,
       "elevationM": 1856.232,
-      "timestamp": "2026-12-12T10:00:00+00:00",
+      "timestamp": "2026-12-12T11:00:00+00:00",
       "textDescription": "",
       "temperatureF": 11,
       "windMph": null,
@@ -382,10 +382,10 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 2.4,
       "next72In": 2.4,
-      "gridUpdated": "2026-12-12T10:31:33+00:00"
+      "gridUpdated": "2026-12-12T11:51:41+00:00"
     }
   }
 }
