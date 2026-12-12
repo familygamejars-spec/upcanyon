@@ -9,34 +9,21 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-12-12T18:31:24+00:00",
+    "forecastUpdated": "2026-12-12T19:21:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T11:00:00-07:00",
+      "startTime": "2026-12-12T12:00:00-07:00",
       "isDaytime": true,
       "temperature": 16,
       "temperatureUnit": "F",
-      "precipChance": 11,
+      "precipChance": 16,
       "windSpeed": "28 mph",
       "windDirection": "WNW",
-      "shortForecast": "Partly Sunny",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "28 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T12:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 8,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "15 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-12T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-12T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 16,
         "temperatureUnit": "F",
         "precipChance": 19,
         "windSpeed": "18 to 28 mph",
         "windDirection": "WNW",
-        "shortForecast": "Partly Sunny then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between noon and 3pm. Partly sunny. High near 16, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -3. West northwest wind 18 to 28 mph, with gusts as high as 38 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn/snow,20?size=medium"
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow before 3pm. Partly sunny. High near 16, with temperatures falling to around 14 in the afternoon. Wind chill values as low as -3. West northwest wind 18 to 28 mph, with gusts as high as 38 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,26 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 28.7,
-      "elevationM": 1260.9576,
-      "timestamp": "2026-12-12T18:10:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 30,
-      "windMph": 21,
-      "windGustMph": 33,
-      "windDirection": 270,
-      "humidity": 69,
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-12T19:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 23,
+      "windMph": null,
+      "windGustMph": 36,
+      "windDirection": null,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 0,
-      "next48In": 2.8,
-      "next72In": 3.1,
-      "gridUpdated": "2026-12-12T17:31:13+00:00"
+      "next24In": 0.1,
+      "next48In": 2.1,
+      "next72In": 2.2,
+      "gridUpdated": "2026-12-12T19:21:14+00:00"
     }
   }
 }

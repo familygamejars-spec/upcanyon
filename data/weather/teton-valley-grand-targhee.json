@@ -9,42 +9,29 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-12T17:31:17+00:00",
+    "forecastUpdated": "2026-12-12T18:47:10+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T11:00:00-07:00",
+      "startTime": "2026-12-12T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 12,
+      "temperature": 11,
       "temperatureUnit": "F",
-      "precipChance": 25,
-      "windSpeed": "7 mph",
-      "windDirection": "W",
-      "shortForecast": "Scattered Snow Showers",
+      "precipChance": 19,
+      "windSpeed": "6 mph",
+      "windDirection": "WNW",
+      "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
       {
         "name": "",
-        "startTime": "2026-12-12T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 12,
-        "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "7 mph",
-        "windDirection": "W",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
-      {
-        "name": "",
         "startTime": "2026-12-12T12:00:00-07:00",
         "isDaytime": true,
-        "temperature": 12,
+        "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 19,
-        "windSpeed": "8 mph",
+        "windSpeed": "6 mph",
         "windDirection": "WNW",
         "shortForecast": "Isolated Snow Showers",
         "detailedForecast": "",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 4,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "6 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-12T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-12T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 12,
         "temperatureUnit": "F",
-        "precipChance": 25,
+        "precipChance": 20,
         "windSpeed": "8 mph",
         "windDirection": "WNW",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "Scattered snow showers before 5pm. Mostly cloudy. High near 12, with temperatures falling to around 9 in the afternoon. Wind chill values as low as -1. West northwest wind around 8 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium"
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "Isolated snow showers before 5pm. Mostly cloudy. High near 12, with temperatures falling to around 9 in the afternoon. Wind chill values as low as -1. West northwest wind around 8 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -218,7 +218,7 @@
         "windSpeed": "8 to 12 mph",
         "windDirection": "SSW",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers after 9am. Mostly cloudy, with a high near 12. Wind chill values as low as -11. South southwest wind 8 to 12 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow showers after 9am. Mostly cloudy, with a high near 12. Wind chill values as low as -11. South southwest wind 8 to 12 mph. Chance of precipitation is 80%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,80?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "3 to 13 mph",
         "windDirection": "SSW",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers. Cloudy, with a low around 9. Wind chill values as low as -4. South southwest wind 3 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow showers. Cloudy, with a low around 9. Wind chill values as low as -4. South southwest wind 3 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,70?size=medium"
       },
       {
@@ -279,7 +279,7 @@
         "isDaytime": false,
         "temperature": 8,
         "temperatureUnit": "F",
-        "precipChance": 39,
+        "precipChance": 40,
         "windSpeed": "5 to 14 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Snow Showers then Mostly Cloudy",
@@ -293,8 +293,8 @@
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 3,
-        "windSpeed": "2 to 6 mph",
-        "windDirection": "S",
+        "windSpeed": "5 mph",
+        "windDirection": "SSW",
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "Mostly sunny, with a high near 19.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
@@ -305,8 +305,8 @@
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "6 to 9 mph",
+        "precipChance": 16,
+        "windSpeed": "7 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Cloudy then Slight Chance Snow Showers",
         "detailedForecast": "A slight chance of snow showers after 5am. Partly cloudy, with a low around 12.",
@@ -319,10 +319,10 @@
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 24,
-        "windSpeed": "3 to 9 mph",
-        "windDirection": "S",
+        "windSpeed": "2 to 7 mph",
+        "windDirection": "SSW",
         "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "A slight chance of snow showers. Mostly sunny, with a high near 24. Little or no snow accumulation expected.",
+        "detailedForecast": "A slight chance of snow showers. Mostly sunny, with a high near 24. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
@@ -331,8 +331,8 @@
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "5 mph",
+        "precipChance": 22,
+        "windSpeed": "3 mph",
         "windDirection": "SSW",
         "shortForecast": "Slight Chance Snow Showers then Mostly Cloudy",
         "detailedForecast": "A slight chance of snow showers before 11pm. Mostly cloudy, with a low around 14.",
@@ -344,8 +344,8 @@
         "isDaytime": true,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 28,
-        "windSpeed": "5 to 10 mph",
+        "precipChance": 29,
+        "windSpeed": "3 to 9 mph",
         "windDirection": "SSW",
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "A chance of snow showers after 11am. Partly sunny, with a high near 23. Little or no snow accumulation expected.",
@@ -357,8 +357,8 @@
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 61,
-        "windSpeed": "10 to 17 mph",
+        "precipChance": 63,
+        "windSpeed": "9 to 14 mph",
         "windDirection": "SSW",
         "shortForecast": "Snow Showers Likely",
         "detailedForecast": "Snow showers likely. Mostly cloudy, with a low around 20. New snow accumulation of 1 to 2 inches possible.",
@@ -382,10 +382,10 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 0.4,
-      "next48In": 5.7,
-      "next72In": 7.3,
-      "gridUpdated": "2026-12-12T17:31:17+00:00"
+      "next24In": 0.7,
+      "next48In": 7.3,
+      "next72In": 9.7,
+      "gridUpdated": "2026-12-12T18:47:10+00:00"
     }
   }
 }
