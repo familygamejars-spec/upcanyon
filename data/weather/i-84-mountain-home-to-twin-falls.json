@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T16:00:00-07:00",
+        "startTime": "2026-12-12T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "17 mph",
+        "windSpeed": "15 to 18 mph",
         "windDirection": "WNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 38. West northwest wind around 17 mph.",
+        "detailedForecast": "Sunny, with a high near 38. West northwest wind 15 to 18 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KMUO",
-      "stationName": "Mountain Home Air Force Base",
-      "distanceKm": 46.4,
-      "elevationM": 912.876,
-      "timestamp": "2026-12-12T21:55:00+00:00",
-      "textDescription": "Windy",
-      "temperatureF": 37,
-      "windMph": 22,
-      "windGustMph": null,
-      "windDirection": 300,
-      "humidity": 44,
+      "stationId": "KGNG",
+      "stationName": "Gooding Municipal Airport",
+      "distanceKm": 44.5,
+      "elevationM": 1137.5136,
+      "timestamp": "2026-12-12T22:55:00+00:00",
+      "textDescription": "Clear and Windy",
+      "temperatureF": 34,
+      "windMph": 23,
+      "windGustMph": 31,
+      "windDirection": 270,
+      "humidity": 55,
       "representative": false
     },
     "alerts": [],

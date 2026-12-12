@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T16:00:00-07:00",
+        "startTime": "2026-12-12T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "14 mph",
+        "windSpeed": "12 to 15 mph",
         "windDirection": "NNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 25, with temperatures falling to around 19 in the afternoon. North northwest wind around 14 mph, with gusts as high as 24 mph.",
+        "detailedForecast": "Sunny. High near 25, with temperatures falling to around 19 in the afternoon. North northwest wind 12 to 15 mph, with gusts as high as 24 mph.",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 30,
       "windMph": 15,
-      "windGustMph": 22,
+      "windGustMph": null,
       "windDirection": 301,
       "humidity": 44,
       "representative": false
