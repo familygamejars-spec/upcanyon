@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-11T18:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T19:00:00-07:00",
+      "startTime": "2026-12-11T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 30,
+      "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 14,
-      "windSpeed": "7 mph",
-      "windDirection": "N",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 26,
+      "windSpeed": "3 mph",
+      "windDirection": "W",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "7 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 26,
-        "windSpeed": "3 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T21:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 33,
+        "windSpeed": "2 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 37,
+        "windSpeed": "3 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-11T19:00:00-07:00",
+        "startTime": "2026-12-11T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 33,
-        "windSpeed": "2 to 7 mph",
-        "windDirection": "WSW",
+        "windSpeed": "3 mph",
+        "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 8pm. Mostly cloudy, with a low around 24. West southwest wind 2 to 7 mph. Chance of precipitation is 30%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 24. Southwest wind around 3 mph. Chance of precipitation is 30%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -366,23 +366,23 @@
       }
     ],
     "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 13.5,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-12T01:54:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 8.8,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-12T03:15:00+00:00",
+      "textDescription": "Clear",
       "temperatureF": 30,
-      "windMph": 5,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 200,
-      "humidity": 75,
-      "representative": false
+      "windDirection": 300,
+      "humidity": 59,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
     "snow": {
-      "next24In": 2.6,
+      "next24In": 2.7,
       "next48In": 2.8,
       "next72In": 2.8,
       "gridUpdated": "2026-12-11T18:31:22+00:00"

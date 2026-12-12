@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-11T18:31:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-11T19:00:00-07:00",
+      "startTime": "2026-12-11T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 24,
+      "temperature": 23,
       "temperatureUnit": "F",
-      "precipChance": 25,
-      "windSpeed": "5 mph",
-      "windDirection": "WNW",
+      "precipChance": 28,
+      "windSpeed": "2 mph",
+      "windDirection": "NNW",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-11T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "5 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-11T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 28,
-        "windSpeed": "2 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-11T21:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-12T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 27,
+        "windSpeed": "1 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-11T19:00:00-07:00",
+        "startTime": "2026-12-11T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 17,
         "temperatureUnit": "F",
         "precipChance": 28,
-        "windSpeed": "0 to 5 mph",
-        "windDirection": "NE",
+        "windSpeed": "2 mph",
+        "windDirection": "ENE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. Low around 17, with temperatures rising to around 19 overnight. Northeast wind 0 to 5 mph. Chance of precipitation is 30%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy. Low around 17, with temperatures rising to around 19 overnight. East northeast wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-12T01:53:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 29,
+      "timestamp": "2026-12-12T03:00:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 28,
       "windMph": 7,
       "windGustMph": null,
-      "windDirection": 140,
-      "humidity": 82,
+      "windDirection": 110,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {
-      "next24In": 2.6,
-      "next48In": 2.7,
-      "next72In": 3.2,
+      "next24In": 2.5,
+      "next48In": 2.6,
+      "next72In": 3.1,
       "gridUpdated": "2026-12-11T18:31:22+00:00"
     }
   }
