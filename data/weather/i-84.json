@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-12T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 37,
+        "precipChance": 60,
         "windSpeed": "3 to 7 mph",
         "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5pm. Partly sunny. High near 28, with temperatures falling to around 23 in the afternoon. West northwest wind 3 to 7 mph. Chance of precipitation is 40%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely before 5pm. Partly sunny. High near 28, with temperatures falling to around 23 in the afternoon. West northwest wind 3 to 7 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 16.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-12T21:55:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 28,
+      "timestamp": "2026-12-12T22:15:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 30,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 64,
+      "humidity": 59,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.14&lon=-111.83",
     "snow": {
-      "next24In": 0.3,
+      "next24In": 0.2,
       "next48In": 1.4,
-      "next72In": 1.5,
+      "next72In": 1.4,
       "gridUpdated": "2026-12-12T18:31:25+00:00"
     }
   }

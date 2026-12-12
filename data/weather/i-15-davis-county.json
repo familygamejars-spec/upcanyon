@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T12:00:00-07:00",
+        "startTime": "2026-12-12T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 69,
+        "precipChance": 52,
         "windSpeed": "3 to 7 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 5pm. Mostly cloudy. High near 30, with temperatures falling to around 28 in the afternoon. West northwest wind 3 to 7 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow before 5pm. Partly sunny. High near 30, with temperatures falling to around 28 in the afternoon. Northwest wind 3 to 7 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,10 +370,10 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 21.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-12T21:55:00+00:00",
-      "textDescription": "Light Snow",
+      "timestamp": "2026-12-12T22:15:00+00:00",
+      "textDescription": "Mostly Cloudy",
       "temperatureF": 28,
-      "windMph": 13,
+      "windMph": 8,
       "windGustMph": null,
       "windDirection": 20,
       "humidity": 74,
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.96&lon=-111.9",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 1.6,
-      "next72In": 1.6,
+      "next24In": 0.4,
+      "next48In": 1.5,
+      "next72In": 1.5,
       "gridUpdated": "2026-12-12T18:31:25+00:00"
     }
   }

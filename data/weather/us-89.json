@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-12T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "5 mph",
+        "precipChance": 52,
+        "windSpeed": "2 to 6 mph",
         "windDirection": "NW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5pm. Partly sunny. High near 30, with temperatures falling to around 26 in the afternoon. Northwest wind around 5 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
+        "detailedForecast": "A chance of snow before 5pm. Partly sunny. High near 30, with temperatures falling to around 26 in the afternoon. Northwest wind 2 to 6 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-12T21:55:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 28,
+      "timestamp": "2026-12-12T22:15:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 30,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 64,
+      "humidity": 59,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1&lon=-111.93",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 2,
-      "next72In": 2,
+      "next24In": 0.4,
+      "next48In": 1.9,
+      "next72In": 1.9,
       "gridUpdated": "2026-12-12T18:31:25+00:00"
     }
   }

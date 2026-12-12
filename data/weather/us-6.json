@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-12T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 34,
         "windSpeed": "9 to 13 mph",
         "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Partly sunny. High near 28, with temperatures falling to around 26 in the afternoon. West northwest wind 9 to 13 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+        "shortForecast": "Partly Sunny then Chance Light Snow",
+        "detailedForecast": "A chance of snow after 2pm. Partly sunny. High near 28, with temperatures falling to around 26 in the afternoon. West northwest wind 9 to 13 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-12T21:55:00+00:00",
+      "timestamp": "2026-12-12T22:15:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 32,
-      "windMph": 15,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": 320,
-      "humidity": 43,
+      "windDirection": 310,
+      "humidity": 47,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.98&lon=-111.35",
     "snow": {
-      "next24In": 0.4,
+      "next24In": 0.3,
       "next48In": 0.7,
-      "next72In": 0.8,
+      "next72In": 0.7,
       "gridUpdated": "2026-12-12T18:31:25+00:00"
     }
   }
