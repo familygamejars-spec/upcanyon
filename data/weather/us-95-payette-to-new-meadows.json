@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T22:00:00-07:00",
+        "startTime": "2026-12-12T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
         "precipChance": 51,
         "windSpeed": "1 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 5am. Mostly cloudy, with a low around 21. North wind around 1 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,50?size=medium"
+        "windDirection": "NNW",
+        "shortForecast": "Partly Cloudy then Chance Light Snow",
+        "detailedForecast": "A chance of snow after 5am. Partly cloudy, with a low around 21. North northwest wind around 1 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/sct/snow,50?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,19 +370,19 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-13T04:30:00+00:00",
+      "timestamp": "2026-12-13T05:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 14,
-      "windMph": 2,
-      "windGustMph": 3,
-      "windDirection": 275,
+      "temperatureF": 13,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 279,
       "humidity": 83,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.57&lon=-116.68",
     "snow": {
-      "next24In": 1.9,
+      "next24In": 2,
       "next48In": 2.3,
       "next72In": 2.3,
       "gridUpdated": "2026-12-12T19:19:32+00:00"
