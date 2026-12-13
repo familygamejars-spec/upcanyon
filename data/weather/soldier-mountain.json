@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-13T10:00:00-07:00",
+        "startTime": "2026-12-13T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 27,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "9 to 16 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 2pm. Partly sunny. High near 27, with temperatures falling to around 23 in the afternoon. East wind 9 to 16 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow after 2pm. Partly sunny. High near 27, with temperatures falling to around 23 in the afternoon. Wind chill values as low as -2. East wind 9 to 16 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-13T16:00:00+00:00",
+      "timestamp": "2026-12-13T17:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 16,
-      "windGustMph": 23,
-      "windDirection": 264.4,
-      "humidity": 70,
+      "temperatureF": 25,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 260.7,
+      "humidity": 68,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
       "next24In": 0.3,
-      "next48In": 1.2,
+      "next48In": 1.3,
       "next72In": 1.3,
       "gridUpdated": "2026-12-13T14:32:47+00:00"
     }
