@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-12T18:31:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T18:00:00-07:00",
+      "startTime": "2026-12-12T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 8,
+      "temperature": 7,
       "temperatureUnit": "F",
       "precipChance": 22,
       "windSpeed": "7 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 8,
-        "temperatureUnit": "F",
-        "precipChance": 22,
-        "windSpeed": "7 mph",
-        "windDirection": "NW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 3,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T18:00:00-07:00",
+        "startTime": "2026-12-12T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 1,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 19.3,
-      "elevationM": 1705.9656,
-      "timestamp": "2026-12-13T01:15:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 21,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 92,
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 9.5,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-13T01:20:00+00:00",
+      "textDescription": "",
+      "temperatureF": 14,
+      "windMph": 5,
+      "windGustMph": 9,
+      "windDirection": 51.52,
+      "humidity": 82,
       "representative": false
     },
     "alerts": [],
