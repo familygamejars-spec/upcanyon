@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-13T19:04:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T12:00:00-07:00",
+      "startTime": "2026-12-13T13:00:00-07:00",
       "isDaytime": true,
       "temperature": 16,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 29,
-        "windSpeed": "14 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T13:00:00-07:00",
@@ -176,6 +163,19 @@
         "precipChance": 34,
         "windSpeed": "21 mph",
         "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 34,
+        "windSpeed": "22 mph",
+        "windDirection": "WNW",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 30,
       "windMph": 5,
-      "windGustMph": null,
+      "windGustMph": 18,
       "windDirection": 15,
       "humidity": null,
       "representative": false

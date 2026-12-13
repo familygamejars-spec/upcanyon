@@ -9,12 +9,12 @@
     "gridX": 25,
     "gridY": 93,
     "elevationM": 1167.0792,
-    "forecastUpdated": "2026-12-13T18:21:54+00:00",
+    "forecastUpdated": "2026-12-13T20:01:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T12:00:00-07:00",
+      "startTime": "2026-12-13T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 29,
       "temperatureUnit": "F",
       "precipChance": 100,
       "windSpeed": "17 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/blizzard,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "17 mph",
-        "windDirection": "S",
-        "shortForecast": "Snow And Patchy Blowing Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/blizzard,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T13:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 93,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-13T12:00:00-07:00",
+        "startTime": "2026-12-13T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "12 to 17 mph",
         "windDirection": "S",
         "shortForecast": "Snow And Patchy Blowing Snow",
-        "detailedForecast": "Snow and patchy blowing snow. Cloudy, with a high near 32. South wind 12 to 17 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 6 inches possible.",
+        "detailedForecast": "Snow and patchy blowing snow. Cloudy, with a high near 32. South wind 12 to 17 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 6 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/blizzard,100?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "SCFI1",
-      "stationName": "SLATE CREEK",
-      "distanceKm": 22.6,
-      "elevationM": 477.9264,
-      "timestamp": "2026-12-13T19:10:00+00:00",
-      "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 5,
-      "windGustMph": null,
-      "windDirection": 166,
-      "humidity": 79,
+      "stationId": "KGIC",
+      "stationName": "Grangeville - Idaho County Airport",
+      "distanceKm": 15.8,
+      "elevationM": 1001.8776,
+      "timestamp": "2026-12-13T19:35:00+00:00",
+      "textDescription": "Unknown Precipitation",
+      "temperatureF": 31,
+      "windMph": null,
+      "windGustMph": 29,
+      "windDirection": null,
+      "humidity": 77,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 4,
-      "next48In": 4.2,
-      "next72In": 4.3,
-      "gridUpdated": "2026-12-13T18:21:54+00:00"
+      "next24In": 3.8,
+      "next48In": 4,
+      "next72In": 4.1,
+      "gridUpdated": "2026-12-13T20:01:00+00:00"
     }
   }
 }
