@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T19:04:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T13:00:00-07:00",
+      "startTime": "2026-12-13T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 24,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 24,
-      "windSpeed": "8 mph",
-      "windDirection": "S",
+      "windSpeed": "3 mph",
+      "windDirection": "NNW",
       "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 24,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "9 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-13T13:00:00-07:00",
+        "startTime": "2026-12-13T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KGNG",
-      "stationName": "Gooding Municipal Airport",
-      "distanceKm": 64,
-      "elevationM": 1137.5136,
-      "timestamp": "2026-12-13T19:54:00+00:00",
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 20.2,
+      "elevationM": 1535.8872,
+      "timestamp": "2026-12-13T20:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 13,
-      "windGustMph": null,
-      "windDirection": 250,
-      "humidity": 64,
+      "temperatureF": 28,
+      "windMph": 19,
+      "windGustMph": 27,
+      "windDirection": 268.6,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 0.2,
+      "next24In": 0.1,
       "next48In": 1.3,
-      "next72In": 1.5,
+      "next72In": 1.4,
       "gridUpdated": "2026-12-13T19:04:35+00:00"
     }
   }
