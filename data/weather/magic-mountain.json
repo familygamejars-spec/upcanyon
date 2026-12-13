@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-12T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-13T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 6,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "13 mph",
         "windDirection": "W",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 6. Wind chill values as low as -10. West wind around 13 mph, with gusts as high as 23 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 6. Wind chill values as low as -10. West wind around 13 mph, with gusts as high as 18 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,19 +370,19 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-13T09:58:00+00:00",
+      "timestamp": "2026-12-13T10:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 21,
-      "windMph": null,
-      "windGustMph": 16,
-      "windDirection": null,
+      "temperatureF": 20,
+      "windMph": 3,
+      "windGustMph": 13,
+      "windDirection": 50,
       "humidity": null,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 2.3,
+      "next24In": 2.4,
       "next48In": 2.9,
       "next72In": 4.1,
       "gridUpdated": "2026-12-13T06:29:35+00:00"

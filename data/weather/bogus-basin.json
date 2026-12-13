@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-12T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-13T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "1 to 7 mph",
+        "windSpeed": "7 mph",
         "windDirection": "W",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 14. West wind 1 to 7 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 14. West wind around 7 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Sunday",
@@ -382,7 +382,7 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 3.7,
+      "next24In": 3.8,
       "next48In": 4,
       "next72In": 5,
       "gridUpdated": "2026-12-13T06:29:35+00:00"

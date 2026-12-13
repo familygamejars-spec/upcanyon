@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T04:00:00-07:00",
+        "startTime": "2026-12-13T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
@@ -365,24 +365,11 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 7.9,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-13T10:20:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 23,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 86,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.72&lon=-112.03",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 0.8,
       "next72In": 0.8,
       "gridUpdated": "2026-12-13T10:06:33+00:00"
