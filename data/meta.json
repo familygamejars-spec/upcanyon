@@ -25,24 +25,24 @@
   },
   "idaho/events.json": {
     "source": "Idaho 511 (511.idaho.gov)",
-    "updatedAt": "2026-12-13T17:59:29.667Z",
-    "lastAttemptAt": "2026-12-13T17:59:29.667Z",
+    "updatedAt": "2026-12-13T18:01:55.630Z",
+    "lastAttemptAt": "2026-12-13T18:01:55.630Z",
     "lastError": null,
     "changedAt": "2026-12-13T17:51:55.899Z",
     "staleAfterMinutes": 30
   },
   "idaho/road-geometry.json": {
     "source": "Idaho 511 (511.idaho.gov)",
-    "updatedAt": "2026-12-13T17:59:23.254Z",
-    "lastAttemptAt": "2026-12-13T17:59:23.254Z",
+    "updatedAt": "2026-12-13T18:01:49.101Z",
+    "lastAttemptAt": "2026-12-13T18:01:49.101Z",
     "lastError": null,
     "changedAt": "2026-11-30T09:22:20.841Z",
     "staleAfterMinutes": 3600
   },
   "idaho/roads.json": {
     "source": "Idaho 511 (511.idaho.gov)",
-    "updatedAt": "2026-12-13T17:59:23.252Z",
-    "lastAttemptAt": "2026-12-13T17:59:23.252Z",
+    "updatedAt": "2026-12-13T18:01:49.100Z",
+    "lastAttemptAt": "2026-12-13T18:01:49.100Z",
     "lastError": null,
     "changedAt": "2026-12-13T17:59:23.252Z",
     "staleAfterMinutes": 30
@@ -66,8 +66,8 @@
   "udot/alerts.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
     "updatedAt": "2026-12-13T17:58:54.458Z",
-    "lastAttemptAt": "2026-12-13T17:58:54.458Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-13T18:01:33.894Z",
+    "lastError": "HTTP 403 for https://www.udottraffic.utah.gov/api/v2/get/alerts?key=REDACTED&format=json: <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden",
     "changedAt": "2026-12-13T02:01:27.843Z",
     "staleAfterMinutes": 30
   },
@@ -82,16 +82,16 @@
   "udot/events.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
     "updatedAt": "2026-12-13T17:58:47.608Z",
-    "lastAttemptAt": "2026-12-13T17:58:47.608Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-13T18:01:26.894Z",
+    "lastError": "HTTP 403 for https://www.udottraffic.utah.gov/api/v2/get/event?key=REDACTED&format=json: <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden",
     "changedAt": "2026-12-13T17:31:24.741Z",
     "staleAfterMinutes": 30
   },
   "udot/passes.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
     "updatedAt": "2026-12-13T17:58:40.446Z",
-    "lastAttemptAt": "2026-12-13T17:58:40.446Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-13T18:01:20.108Z",
+    "lastError": "HTTP 403 for https://www.udottraffic.utah.gov/api/v2/get/mountainpasses?key=REDACTED&format=json: <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden",
     "changedAt": "2026-12-13T17:51:20.767Z",
     "staleAfterMinutes": 30
   },
@@ -106,8 +106,8 @@
   "udot/plows.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
     "updatedAt": "2026-12-13T17:59:01.463Z",
-    "lastAttemptAt": "2026-12-13T17:59:01.463Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-13T18:01:40.960Z",
+    "lastError": "HTTP 403 for https://www.udottraffic.utah.gov/api/v2/get/servicevehicles?key=REDACTED&format=json: <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden",
     "changedAt": "2026-12-13T17:59:01.463Z",
     "staleAfterMinutes": 30
   },
@@ -122,16 +122,16 @@
   "udot/roads.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
     "updatedAt": "2026-12-13T17:58:33.576Z",
-    "lastAttemptAt": "2026-12-13T17:58:33.576Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-13T18:01:13.557Z",
+    "lastError": "HTTP 403 for https://www.udottraffic.utah.gov/api/v3/get/roadconditions?key=REDACTED&format=json: <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden",
     "changedAt": "2026-12-13T13:11:11.765Z",
     "staleAfterMinutes": 30
   },
   "udot/signs.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
     "updatedAt": "2026-12-13T17:59:08.554Z",
-    "lastAttemptAt": "2026-12-13T17:59:08.554Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-13T18:01:47.898Z",
+    "lastError": "HTTP 403 for https://www.udottraffic.utah.gov/api/v2/get/messagesigns?key=REDACTED&format=json: <!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden",
     "changedAt": "2026-12-13T17:59:08.554Z",
     "staleAfterMinutes": 30
   },
