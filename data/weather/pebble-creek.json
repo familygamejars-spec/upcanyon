@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T09:06:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T02:00:00-07:00",
+      "startTime": "2026-12-13T03:00:00-07:00",
       "isDaytime": false,
       "temperature": 6,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "3 mph",
+      "windSpeed": "5 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T02:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 6,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T03:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T14:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 26,
+        "windSpeed": "13 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T02:00:00-07:00",
+        "startTime": "2026-12-13T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 4,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "3 to 7 mph",
+        "windSpeed": "7 mph",
         "windDirection": "SW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 4, with temperatures rising to around 6 overnight. Wind chill values as low as -6. Southwest wind 3 to 7 mph.",
+        "detailedForecast": "Partly cloudy. Low around 4, with temperatures rising to around 6 overnight. Wind chill values as low as -6. Southwest wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,22 +370,22 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-13T09:00:00+00:00",
+      "timestamp": "2026-12-13T09:30:00+00:00",
       "textDescription": "",
       "temperatureF": 20,
-      "windMph": 4,
-      "windGustMph": 7,
-      "windDirection": 183,
-      "humidity": 74,
+      "windMph": 6,
+      "windGustMph": 11,
+      "windDirection": 166,
+      "humidity": 73,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 2.3,
+      "next24In": 2.4,
       "next48In": 3.1,
       "next72In": 4.4,
-      "gridUpdated": "2026-12-13T07:26:20+00:00"
+      "gridUpdated": "2026-12-13T09:06:03+00:00"
     }
   }
 }
