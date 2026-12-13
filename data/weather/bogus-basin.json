@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T02:00:00-07:00",
+        "startTime": "2026-12-13T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "3 to 7 mph",
+        "windSpeed": "2 to 7 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 14. West wind 3 to 7 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 14. West wind 2 to 7 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,7 +370,7 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-13T11:00:00+00:00",
+      "timestamp": "2026-12-13T12:00:00+00:00",
       "textDescription": "",
       "temperatureF": 13,
       "windMph": null,
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 3.8,
       "next48In": 4.1,
-      "next72In": 5,
+      "next72In": 4.9,
       "gridUpdated": "2026-12-13T06:29:35+00:00"
     }
   }
