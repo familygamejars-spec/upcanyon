@@ -370,16 +370,28 @@
       "stationName": "Mountain Home Air Force Base",
       "distanceKm": 46.4,
       "elevationM": 912.876,
-      "timestamp": "2026-12-13T17:55:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 31,
+      "timestamp": "2026-12-13T18:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 65,
+      "humidity": 49,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.d877eac8ab7872ef10f5db3cc9f901754325642f.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 13 at 12:34PM MST by NWS Boise ID",
+        "description": "Light snow will impact the area today and tonight with light\naccumulations possible this afternoon and evening. Use caution if\ntraveling today with slick roads. Warmer air aloft tonight may\nchange the precipitation briefly to freezing rain and then to rain\nbefore tapering off overnight into Monday morning. The best\nchance of freezing rain will come in the lower Treasure Valley\nnear Homedale, Ontario and Vale. Keep an eye on @NWSBoise X and\nFacebook Pages for updates.",
+        "instruction": null,
+        "onset": "2026-12-13T12:34:00-07:00",
+        "ends": "2026-12-13T17:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d877eac8ab7872ef10f5db3cc9f901754325642f.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
       "next24In": 0.1,
