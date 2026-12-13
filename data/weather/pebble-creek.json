@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-13T11:31:09+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T09:00:00-07:00",
+      "startTime": "2026-12-13T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 8,
+      "temperature": 6,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "7 mph",
@@ -24,6 +24,19 @@
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-13T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 6,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "7 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-13T09:00:00-07:00",
@@ -166,19 +179,6 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-13T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 68,
-        "windSpeed": "16 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
@@ -370,13 +370,13 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-13T15:30:00+00:00",
+      "timestamp": "2026-12-13T16:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 23,
-      "windMph": 5,
-      "windGustMph": 14,
-      "windDirection": 175,
-      "humidity": 62,
+      "temperatureF": 24,
+      "windMph": 3,
+      "windGustMph": 17,
+      "windDirection": 190,
+      "humidity": 61,
       "representative": false
     },
     "alerts": [],

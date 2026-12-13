@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-13T09:00:00-07:00",
+        "startTime": "2026-12-13T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 76,
         "windSpeed": "2 to 6 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a high near 32. South southeast wind 2 to 6 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Mostly cloudy, with a high near 32. South wind 2 to 6 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,80?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-13T15:30:00+00:00",
+      "timestamp": "2026-12-13T16:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 16,
-      "windMph": 0,
-      "windGustMph": 2,
-      "windDirection": 335,
-      "humidity": 83,
+      "temperatureF": 17,
+      "windMph": 1,
+      "windGustMph": 1,
+      "windDirection": 69,
+      "humidity": 84,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.57&lon=-116.68",
     "snow": {
       "next24In": 2.2,
-      "next48In": 2.5,
+      "next48In": 2.4,
       "next72In": 2.5,
       "gridUpdated": "2026-12-13T14:32:47+00:00"
     }
