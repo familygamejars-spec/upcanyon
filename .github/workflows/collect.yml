@@ -29,7 +29,11 @@ jobs:
       # Optional: shows the TomTom traffic layer when set (see README).
       TOMTOM_API_KEY: ${{ secrets.TOMTOM_API_KEY }}
     steps:
+      # Check out the branch head, not the commit that queued this run: runs wait in the
+      # concurrency queue, and an old checkout can't rebase its data onto newer data.
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-node@v5
         with:
