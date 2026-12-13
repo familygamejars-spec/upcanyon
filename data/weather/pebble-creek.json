@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-13T11:31:09+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T07:00:00-07:00",
+      "startTime": "2026-12-13T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 6,
+      "temperature": 8,
       "temperatureUnit": "F",
-      "precipChance": 0,
-      "windSpeed": "8 mph",
+      "precipChance": 1,
+      "windSpeed": "7 mph",
       "windDirection": "SSW",
       "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 6,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "8 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-13T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 6,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "7 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T09:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 75,
+        "windSpeed": "17 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 68,
+        "windSpeed": "16 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-13T07:00:00-07:00",
+        "startTime": "2026-12-13T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 17,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "7 to 13 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy then Light Snow Likely",
-        "detailedForecast": "Snow likely after 1pm. Mostly cloudy, with a high near 17. Wind chill values as low as -7. South southwest wind 7 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow likely after 1pm. Mostly cloudy, with a high near 17. Wind chill values as low as -3. South southwest wind 7 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,70?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-13T14:45:00+00:00",
+      "timestamp": "2026-12-13T15:30:00+00:00",
       "textDescription": "",
       "temperatureF": 23,
-      "windMph": 3,
-      "windGustMph": 9,
-      "windDirection": 184,
+      "windMph": 5,
+      "windGustMph": 14,
+      "windDirection": 175,
       "humidity": 62,
       "representative": false
     },
