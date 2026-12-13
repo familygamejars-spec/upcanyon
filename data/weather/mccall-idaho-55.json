@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "startTime": "2026-12-12T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "7 mph",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
         "windDirection": "NW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 23. Northwest wind around 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 23. Northwest wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-12T23:15:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 25,
-      "windMph": 7,
+      "timestamp": "2026-12-13T00:05:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 21,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 340,
-      "humidity": 58,
+      "windDirection": 310,
+      "humidity": 68,
       "representative": true
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 4.1,
+      "next24In": 4.2,
       "next48In": 6.6,
       "next72In": 8.1,
       "gridUpdated": "2026-12-12T19:19:32+00:00"

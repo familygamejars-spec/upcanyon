@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "startTime": "2026-12-12T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
+        "windSpeed": "1 mph",
+        "windDirection": "NNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 29. Northwest wind around 3 mph.",
+        "detailedForecast": "Sunny, with a high near 29. North northwest wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-12T23:35:00+00:00",
+      "timestamp": "2026-12-13T00:15:00+00:00",
       "textDescription": "Mostly Clear",
-      "temperatureF": 26,
-      "windMph": 3,
+      "temperatureF": 25,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 70,
+      "windDirection": 0,
+      "humidity": 66,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 3.4,
+      "next24In": 3.5,
       "next48In": 5.3,
       "next72In": 5.6,
       "gridUpdated": "2026-12-12T20:00:53+00:00"

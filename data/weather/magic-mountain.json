@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "startTime": "2026-12-12T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 18,
         "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "21 mph",
+        "precipChance": 15,
+        "windSpeed": "18 mph",
         "windDirection": "NW",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "Scattered snow showers before 5pm, then a slight chance of snow. Partly sunny. High near 18, with temperatures falling to around 15 in the afternoon. Wind chill values as low as -2. Northwest wind around 21 mph, with gusts as high as 31 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow. Partly sunny. High near 18, with temperatures falling to around 15 in the afternoon. Wind chill values as low as -2. Northwest wind around 18 mph, with gusts as high as 29 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,11 +370,11 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-12T22:58:00+00:00",
+      "timestamp": "2026-12-12T23:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 26,
+      "temperatureF": 25,
       "windMph": null,
-      "windGustMph": 22,
+      "windGustMph": null,
       "windDirection": null,
       "humidity": null,
       "representative": false
@@ -382,7 +382,7 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 2.7,
       "next72In": 3.4,
       "gridUpdated": "2026-12-12T19:19:32+00:00"

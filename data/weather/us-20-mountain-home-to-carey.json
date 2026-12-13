@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "startTime": "2026-12-12T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "12 to 15 mph",
-        "windDirection": "NW",
+        "windSpeed": "12 mph",
+        "windDirection": "WNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 27. Northwest wind 12 to 15 mph.",
+        "detailedForecast": "Sunny, with a high near 27. West northwest wind around 12 mph.",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "FAFI",
-      "stationName": "FAIRFIELD",
-      "distanceKm": 10.4,
-      "elevationM": 1535.8872,
-      "timestamp": "2026-12-12T23:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 15,
-      "windGustMph": 20,
-      "windDirection": 300.1,
-      "humidity": 45,
+      "stationId": "KGNG",
+      "stationName": "Gooding Municipal Airport",
+      "distanceKm": 48.3,
+      "elevationM": 1137.5136,
+      "timestamp": "2026-12-12T22:55:00+00:00",
+      "textDescription": "Clear and Windy",
+      "temperatureF": 34,
+      "windMph": 23,
+      "windGustMph": 31,
+      "windDirection": 270,
+      "humidity": 55,
       "representative": false
     },
     "alerts": [],

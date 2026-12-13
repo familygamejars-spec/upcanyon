@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "startTime": "2026-12-12T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 60,
-        "windSpeed": "3 to 7 mph",
-        "windDirection": "NW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. High near 31, with temperatures falling to around 29 in the afternoon. Northwest wind 3 to 7 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
+        "precipChance": 30,
+        "windSpeed": "3 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Partly sunny. High near 31, with temperatures falling to around 29 in the afternoon. North northwest wind around 3 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 11.5,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-12T23:15:00+00:00",
-      "textDescription": "Unknown Precipitation and Haze",
-      "temperatureF": 27,
-      "windMph": 9,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 12.4,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-13T00:30:00+00:00",
+      "textDescription": "Light Snow",
+      "temperatureF": 25,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 10,
-      "humidity": 80,
+      "windDirection": 110,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],

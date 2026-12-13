@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T15:00:00-07:00",
+        "startTime": "2026-12-12T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 40,
-        "windSpeed": "7 mph",
+        "windSpeed": "6 mph",
         "windDirection": "NW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Partly sunny. High near 32, with temperatures falling to around 29 in the afternoon. Northwest wind around 7 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow. Partly sunny. High near 32, with temperatures falling to around 29 in the afternoon. Northwest wind around 6 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-12T23:15:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 30,
-      "windMph": 10,
+      "timestamp": "2026-12-13T00:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 28,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 360,
-      "humidity": 64,
+      "windDirection": 10,
+      "humidity": 59,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
     "snow": {
       "next24In": 0.5,
-      "next48In": 0.9,
-      "next72In": 0.9,
+      "next48In": 0.8,
+      "next72In": 0.8,
       "gridUpdated": "2026-12-12T18:31:25+00:00"
     }
   }
