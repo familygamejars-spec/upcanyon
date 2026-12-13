@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T18:31:24+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T11:00:00-07:00",
+      "startTime": "2026-12-13T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 15,
+      "temperature": 16,
       "temperatureUnit": "F",
-      "precipChance": 12,
+      "precipChance": 16,
       "windSpeed": "15 mph",
       "windDirection": "SSW",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 15,
-        "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "15 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T12:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 29,
+        "windSpeed": "8 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-13T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-13T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 77,
         "windSpeed": "15 mph",
         "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy then Snow",
-        "detailedForecast": "Snow after noon. Mostly cloudy, with a high near 20. Wind chill values as low as 0. South southwest wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,80?size=medium"
+        "shortForecast": "Snow",
+        "detailedForecast": "Snow. Mostly cloudy, with a high near 20. South southwest wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-13T18:00:00+00:00",
+      "timestamp": "2026-12-13T18:15:00+00:00",
       "textDescription": "",
       "temperatureF": 22,
-      "windMph": null,
-      "windGustMph": 28,
-      "windDirection": null,
-      "humidity": 71,
+      "windMph": 16,
+      "windGustMph": 26,
+      "windDirection": 219,
+      "humidity": 73,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 3.1,
+      "next24In": 3,
       "next48In": 3.3,
-      "next72In": 5.2,
+      "next72In": 5.1,
       "gridUpdated": "2026-12-13T18:31:24+00:00"
     }
   }
