@@ -379,19 +379,7 @@
       "humidity": 100,
       "representative": true
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.82a2c6a8cc86df608cf97a754b532df6ae0b0b25.003.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 13 at 1:37AM PST until December 13 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow expected. Total snow accumulations of 1 to 3 inches.\n\n* WHERE...Priest River, Athol, Bonners Ferry, Eastport, Sandpoint,\nSchweitzer Mountain Road, and Clark Fork.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Plan on winter driving conditions.",
-        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
-        "onset": "2026-12-13T04:00:00-08:00",
-        "ends": "2026-12-13T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82a2c6a8cc86df608cf97a754b532df6ae0b0b25.003.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
       "next24In": 0.3,

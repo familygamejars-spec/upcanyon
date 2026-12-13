@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-13T14:00:00-07:00",
+        "startTime": "2026-12-13T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -370,33 +370,33 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-13T20:50:00+00:00",
-      "textDescription": "Light Snow and Freezing Fog",
+      "timestamp": "2026-12-13T21:05:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 19,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 260,
+      "windDirection": 0,
       "humidity": 93,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.f895d809c0d816229131f35f9d22e42eaae21de2.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.553bce6d12100d6d0af7bfa169f86e23c5bf37cf.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 13 at 3:27AM MST until December 13 at 11:00PM MST by NWS Boise ID",
-        "description": "* WHAT...Snow expected. Total snow accumulation 2 to 5 inches in\nBaker County, and 4 to 7 inches in the West Central Idaho\nMountains, except locally 6 to 10 inches on the high peaks.\n\n* WHERE...In Idaho, West Central Mountains. In Oregon, Baker County.\n\n* WHEN...Until 11 PM MST /10 PM PST/ this evening.\n\n* IMPACTS...Travel could be very difficult. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.",
+        "headline": "Winter Weather Advisory issued December 13 at 2:43PM MST until December 13 at 11:00PM MST by NWS Boise ID",
+        "description": "* WHAT...Snow. Additional snow accumulations 1 to 3 inches.\n\n* WHERE...In Idaho, West Central Mountains. In Oregon, Baker County.\n\n* WHEN...Until 11 PM MST /10 PM PST/ this evening.\n\n* IMPACTS...Travel could be very difficult. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-13T05:00:00-07:00",
+        "onset": "2026-12-13T14:43:00-07:00",
         "ends": "2026-12-13T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f895d809c0d816229131f35f9d22e42eaae21de2.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.553bce6d12100d6d0af7bfa169f86e23c5bf37cf.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 4.3,
-      "next48In": 6.1,
-      "next72In": 6.3,
+      "next24In": 4.1,
+      "next48In": 6,
+      "next72In": 6.1,
       "gridUpdated": "2026-12-13T19:04:35+00:00"
     }
   }
