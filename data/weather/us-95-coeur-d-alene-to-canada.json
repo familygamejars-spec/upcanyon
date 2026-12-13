@@ -9,7 +9,7 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-13T05:26:08+00:00",
+    "forecastUpdated": "2026-12-13T06:31:49+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-12T22:00:00-08:00",
@@ -279,7 +279,7 @@
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 8,
+        "precipChance": 7,
         "windSpeed": "3 mph",
         "windDirection": "NE",
         "shortForecast": "Partly Sunny",
@@ -292,12 +292,12 @@
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 30,
+        "precipChance": 35,
         "windSpeed": "3 mph",
-        "windDirection": "NE",
+        "windDirection": "E",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 10pm. Mostly cloudy, with a low around 29. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+        "detailedForecast": "A chance of snow after 10pm. Mostly cloudy, with a low around 29. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium"
       },
       {
         "name": "Thursday",
@@ -305,12 +305,12 @@
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 28,
+        "precipChance": 35,
         "windSpeed": "5 mph",
-        "windDirection": "SW",
+        "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 1pm, then a slight chance of rain and snow. Mostly cloudy, with a high near 36. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium"
+        "detailedForecast": "A chance of snow before 1pm, then a slight chance of rain and snow. Mostly cloudy, with a high near 36. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,20?size=medium"
       },
       {
         "name": "Thursday Night",
@@ -319,7 +319,7 @@
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 61,
-        "windSpeed": "2 to 9 mph",
+        "windSpeed": "2 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "Rain and snow likely. Mostly cloudy, with a low around 33. Chance of precipitation is 60%.",
@@ -331,8 +331,8 @@
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 84,
-        "windSpeed": "9 to 13 mph",
+        "precipChance": 83,
+        "windSpeed": "10 to 14 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Cloudy, with a high near 39. Chance of precipitation is 80%.",
@@ -344,8 +344,8 @@
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 84,
-        "windSpeed": "9 to 18 mph",
+        "precipChance": 83,
+        "windSpeed": "10 to 21 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Cloudy, with a low around 34. Chance of precipitation is 80%.",
@@ -357,8 +357,8 @@
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 81,
-        "windSpeed": "10 to 20 mph",
+        "precipChance": 79,
+        "windSpeed": "12 to 21 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Cloudy, with a high near 39. Chance of precipitation is 80%.",
@@ -397,7 +397,7 @@
       "next24In": 2.5,
       "next48In": 2.6,
       "next72In": 2.6,
-      "gridUpdated": "2026-12-13T05:26:08+00:00"
+      "gridUpdated": "2026-12-13T06:31:49+00:00"
     }
   }
 }

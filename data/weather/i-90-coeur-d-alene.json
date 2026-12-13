@@ -9,7 +9,7 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-13T05:26:08+00:00",
+    "forecastUpdated": "2026-12-13T06:31:49+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-12T22:00:00-08:00",
@@ -305,12 +305,12 @@
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 40,
+        "precipChance": 45,
         "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 34. Chance of precipitation is 40%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,30?size=medium"
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 34. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,30?size=medium"
       },
       {
         "name": "Thursday Night",
@@ -318,11 +318,11 @@
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 45,
+        "precipChance": 46,
         "windSpeed": "6 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 31. Chance of precipitation is 50%. Little or no snow accumulation expected.",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 31. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,50?size=medium"
       },
       {
@@ -334,8 +334,8 @@
         "precipChance": 88,
         "windSpeed": "7 mph",
         "windDirection": "S",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 1pm, then rain and snow. Cloudy, with a high near 37. Chance of precipitation is 90%. Little or no snow accumulation expected.",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "A chance of snow before 10am, then rain and snow. Cloudy, with a high near 37. Chance of precipitation is 90%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,90?size=medium"
       },
       {
@@ -357,7 +357,7 @@
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 87,
+        "precipChance": 86,
         "windSpeed": "9 to 13 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow",
@@ -382,9 +382,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 6,
-      "next48In": 6.4,
-      "next72In": 6.5,
-      "gridUpdated": "2026-12-13T05:26:08+00:00"
+      "next48In": 6.3,
+      "next72In": 6.4,
+      "gridUpdated": "2026-12-13T06:31:49+00:00"
     }
   }
 }
