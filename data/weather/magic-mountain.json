@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T00:00:00-07:00",
+        "startTime": "2026-12-13T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 6,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "13 mph",
         "windDirection": "W",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 6. Wind chill values as low as -10. West wind around 13 mph, with gusts as high as 21 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 6. Wind chill values as low as -10. West wind around 13 mph, with gusts as high as 18 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 58.5,
-      "elevationM": 1260.9576,
-      "timestamp": "2026-12-13T11:55:00+00:00",
-      "textDescription": "Clear",
+      "stationId": "RCKI1",
+      "stationName": "CITY OF ROCKS",
+      "distanceKm": 55.4,
+      "elevationM": 1623.06,
+      "timestamp": "2026-12-13T11:58:00+00:00",
+      "textDescription": "",
       "temperatureF": 21,
-      "windMph": 11,
-      "windGustMph": null,
-      "windDirection": 210,
-      "humidity": 73,
+      "windMph": 6,
+      "windGustMph": 19,
+      "windDirection": 33,
+      "humidity": null,
       "representative": false
     },
     "alerts": [],
