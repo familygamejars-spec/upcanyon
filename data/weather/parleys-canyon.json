@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-13T16:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-13T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 28,
         "windSpeed": "8 mph",
         "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
+        "shortForecast": "Mostly Cloudy then Chance Light Snow",
         "detailedForecast": "A chance of snow after 5pm. Mostly cloudy, with a high near 19. Wind chill values as low as 7. West wind around 8 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,20 +370,20 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 12.6,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-13T22:30:00+00:00",
+      "timestamp": "2026-12-13T23:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 20,
-      "windMph": 0,
-      "windGustMph": 6,
-      "windDirection": 83.8,
-      "humidity": 62,
+      "temperatureF": 19,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 27.95,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
       "next24In": 0.6,
-      "next48In": 1.2,
+      "next48In": 1.3,
       "next72In": 1.5,
       "gridUpdated": "2026-12-13T18:31:01+00:00"
     }

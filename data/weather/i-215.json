@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-13T16:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-13T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 22,
         "windSpeed": "3 mph",
         "windDirection": "SSE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5pm. Mostly cloudy, with a high near 31. South southeast wind around 3 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "shortForecast": "Partly Sunny then Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow after 5pm. Partly sunny, with a high near 31. South southeast wind around 3 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 12.4,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-13T22:00:00+00:00",
-      "textDescription": "Mostly Clear",
+      "timestamp": "2026-12-13T22:55:00+00:00",
+      "textDescription": "Clear",
       "temperatureF": 30,
-      "windMph": 3,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 200,
-      "humidity": null,
+      "windDirection": 180,
+      "humidity": 40,
       "representative": false
     },
     "alerts": [],
