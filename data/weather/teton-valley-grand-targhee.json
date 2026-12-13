@@ -9,15 +9,15 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-13T12:31:08+00:00",
+    "forecastUpdated": "2026-12-13T14:01:10+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T06:00:00-07:00",
+      "startTime": "2026-12-13T07:00:00-07:00",
       "isDaytime": true,
-      "temperature": 2,
+      "temperature": 4,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "7 mph",
+      "precipChance": 2,
+      "windSpeed": "8 mph",
       "windDirection": "SW",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
@@ -26,22 +26,9 @@
     "hourly": [
       {
         "name": "",
-        "startTime": "2026-12-13T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 2,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "7 mph",
-        "windDirection": "SW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
-      {
-        "name": "",
         "startTime": "2026-12-13T07:00:00-07:00",
         "isDaytime": true,
-        "temperature": 3,
+        "temperature": 4,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "8 mph",
@@ -67,7 +54,7 @@
         "name": "",
         "startTime": "2026-12-13T09:00:00-07:00",
         "isDaytime": true,
-        "temperature": 5,
+        "temperature": 6,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "8 mph",
@@ -80,7 +67,7 @@
         "name": "",
         "startTime": "2026-12-13T10:00:00-07:00",
         "isDaytime": true,
-        "temperature": 6,
+        "temperature": 7,
         "temperatureUnit": "F",
         "precipChance": 17,
         "windSpeed": "9 mph",
@@ -93,7 +80,7 @@
         "name": "",
         "startTime": "2026-12-13T11:00:00-07:00",
         "isDaytime": true,
-        "temperature": 7,
+        "temperature": 9,
         "temperatureUnit": "F",
         "precipChance": 21,
         "windSpeed": "10 mph",
@@ -106,7 +93,7 @@
         "name": "",
         "startTime": "2026-12-13T12:00:00-07:00",
         "isDaytime": true,
-        "temperature": 8,
+        "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 28,
         "windSpeed": "12 mph",
@@ -119,7 +106,7 @@
         "name": "",
         "startTime": "2026-12-13T13:00:00-07:00",
         "isDaytime": true,
-        "temperature": 9,
+        "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 57,
         "windSpeed": "12 mph",
@@ -132,7 +119,7 @@
         "name": "",
         "startTime": "2026-12-13T14:00:00-07:00",
         "isDaytime": true,
-        "temperature": 10,
+        "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 74,
         "windSpeed": "12 mph",
@@ -145,7 +132,7 @@
         "name": "",
         "startTime": "2026-12-13T15:00:00-07:00",
         "isDaytime": true,
-        "temperature": 10,
+        "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 76,
         "windSpeed": "12 mph",
@@ -158,7 +145,7 @@
         "name": "",
         "startTime": "2026-12-13T16:00:00-07:00",
         "isDaytime": true,
-        "temperature": 9,
+        "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 83,
         "windSpeed": "12 mph",
@@ -171,7 +158,7 @@
         "name": "",
         "startTime": "2026-12-13T17:00:00-07:00",
         "isDaytime": true,
-        "temperature": 9,
+        "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 89,
         "windSpeed": "13 mph",
@@ -179,20 +166,33 @@
         "shortForecast": "Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 12,
+        "temperatureUnit": "F",
+        "precipChance": 95,
+        "windSpeed": "13 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-13T06:00:00-07:00",
+        "startTime": "2026-12-13T07:00:00-07:00",
         "isDaytime": true,
-        "temperature": 10,
+        "temperature": 13,
         "temperatureUnit": "F",
         "precipChance": 89,
         "windSpeed": "7 to 13 mph",
         "windDirection": "SW",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers after 10am. Mostly cloudy, with a high near 10. Wind chill values as low as -11. Southwest wind 7 to 13 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible.",
+        "detailedForecast": "Snow showers after 10am. Mostly cloudy, with a high near 13. Wind chill values as low as -10. Southwest wind 7 to 13 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,90?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "1 to 14 mph",
         "windDirection": "SW",
         "shortForecast": "Snow Showers And Patchy Blowing Snow",
-        "detailedForecast": "Snow showers before 7pm, then snow showers and patchy blowing snow between 7pm and 5am. Cloudy, with a low around 8. Wind chill values as low as -7. Southwest wind 1 to 14 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+        "detailedForecast": "Snow showers before 7pm, then snow showers and patchy blowing snow between 7pm and 5am. Cloudy, with a low around 8. Wind chill values as low as -6. Southwest wind 1 to 14 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/blizzard,100/blizzard,30?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "3 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Partly sunny, with a high near 19. Southwest wind around 3 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "A chance of snow showers. Partly sunny, with a high near 19. Southwest wind around 3 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,40?size=medium"
       },
       {
@@ -257,7 +257,7 @@
         "windSpeed": "5 to 14 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Snow Showers then Mostly Cloudy",
-        "detailedForecast": "A chance of snow showers before 11pm. Mostly cloudy, with a low around 7. Southwest wind 5 to 14 mph, with gusts as high as 24 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow showers before 11pm. Mostly cloudy, with a low around 7. Southwest wind 5 to 14 mph, with gusts as high as 24 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/cold?size=medium"
       },
       {
@@ -366,38 +366,38 @@
       }
     ],
     "observation": {
-      "stationId": "K46U",
-      "stationName": "Alpine",
-      "distanceKm": 67.2,
-      "elevationM": 1717.2432,
-      "timestamp": "2026-12-13T13:15:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 5,
-      "windMph": 0,
+      "stationId": "D0414",
+      "stationName": "DW0414 Moran",
+      "distanceKm": 35.8,
+      "elevationM": 2057.0952,
+      "timestamp": "2026-12-13T13:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": -6,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 92,
+      "windDirection": null,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.f6149fb671219730ff4e58bc1a42528c5b747c08.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.e695fc924640791095944d808371755fb0233833.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 13 at 12:02AM MST until December 14 at 8:00AM MST by NWS Riverton WY",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 2 and 4\ninches with higher amounts of 6 to 10 inches across the Tetons.\nSome localized amounts nearing 12 inches cannot be ruled out for\nthe highest peaks of the Tetons. Winds gusting as high as 30 to 40\nmph.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 11 AM Sunday to 8 AM MST Monday.\n\n* IMPACTS...Travel could be very difficult especially in the\nbackcountry. Blowing snow and reduced visibilities will impact\ntravel along Teton and Togwotee Passes Sunday afternoon into Monday\nmorning.",
+        "headline": "Winter Weather Advisory issued December 13 at 7:09AM MST until December 14 at 8:00AM MST by NWS Riverton WY",
+        "description": "* WHAT...Snow expected. Total snow accumulations 6 to 10 inches\nacross the Tetons, otherwise widespread 2 and 4 inch accumulations.\nSome localized amounts nearing 12 inches possible for the highest\npeaks of the Tetons. Winds gusting as high as 30 to 40 mph.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 11 AM this morning to 8 AM MST Monday.\n\n* IMPACTS...Travel could be very difficult especially in the\nbackcountry. Blowing snow and reduced visibilities will impact\ntravel along Teton and Togwotee Passes Sunday afternoon into Monday\nmorning.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2026-12-13T11:00:00-07:00",
         "ends": "2026-12-14T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6149fb671219730ff4e58bc1a42528c5b747c08.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e695fc924640791095944d808371755fb0233833.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 8.4,
-      "next48In": 10.3,
-      "next72In": 17.1,
-      "gridUpdated": "2026-12-13T12:31:08+00:00"
+      "next24In": 7.6,
+      "next48In": 8.9,
+      "next72In": 15.6,
+      "gridUpdated": "2026-12-13T14:01:10+00:00"
     }
   }
 }

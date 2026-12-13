@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T11:31:09+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T06:00:00-07:00",
+      "startTime": "2026-12-13T07:00:00-07:00",
       "isDaytime": true,
       "temperature": 7,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "18 mph",
+      "windSpeed": "17 mph",
       "windDirection": "W",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 7,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "18 mph",
-        "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T07:00:00-07:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "21 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
@@ -366,23 +366,23 @@
       }
     ],
     "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-13T12:45:00+00:00",
+      "stationId": "RCKI1",
+      "stationName": "CITY OF ROCKS",
+      "distanceKm": 24.8,
+      "elevationM": 1623.06,
+      "timestamp": "2026-12-13T12:58:00+00:00",
       "textDescription": "",
       "temperatureF": 20,
-      "windMph": 9,
-      "windGustMph": 16,
-      "windDirection": 251,
-      "humidity": 68,
+      "windMph": 5,
+      "windGustMph": 12,
+      "windDirection": 24,
+      "humidity": null,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 2.2,
+      "next24In": 2.3,
       "next48In": 2.9,
       "next72In": 3.5,
       "gridUpdated": "2026-12-13T11:31:09+00:00"
