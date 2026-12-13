@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T18:00:00-07:00",
+        "startTime": "2026-12-12T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
-        "precipChance": 46,
-        "windSpeed": "1 to 7 mph",
-        "windDirection": "NW",
-        "shortForecast": "Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A chance of snow before 11pm. Mostly cloudy, with a low around 18. Northwest wind 1 to 7 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50/bkn?size=medium"
+        "precipChance": 21,
+        "windSpeed": "1 to 5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Slight Chance Light Snow then Partly Cloudy",
+        "detailedForecast": "A slight chance of snow before 11pm. Partly cloudy, with a low around 18. West northwest wind 1 to 5 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/sct?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 31.6,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-13T02:55:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 25,
-      "windMph": 7,
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 17.8,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-13T01:15:00+00:00",
+      "textDescription": "Unknown Precipitation and Fog/Mist",
+      "temperatureF": 23,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 330,
-      "humidity": 93,
+      "windDirection": 40,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.475&lon=-111.9",
     "snow": {
       "next24In": 0.4,
-      "next48In": 1,
-      "next72In": 1,
+      "next48In": 0.9,
+      "next72In": 0.9,
       "gridUpdated": "2026-12-12T18:31:25+00:00"
     }
   }

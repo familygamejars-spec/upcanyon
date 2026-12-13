@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T18:00:00-07:00",
+        "startTime": "2026-12-12T20:00:00-07:00",
         "isDaytime": false,
         "temperature": -4,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "0 to 5 mph",
-        "windDirection": "NNE",
+        "windSpeed": "0 to 3 mph",
+        "windDirection": "NE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around -4, with temperatures rising to around -1 overnight. Wind chill values as low as -3. North northeast wind 0 to 5 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Partly cloudy. Low around -4, with temperatures rising to around -1 overnight. Wind chill values as low as -3. Northeast wind 0 to 3 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-13T00:54:00+00:00",
+      "timestamp": "2026-12-13T02:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 11,
-      "windMph": 2,
-      "windGustMph": 11,
-      "windDirection": 258,
-      "humidity": 71,
+      "temperatureF": 0,
+      "windMph": 0,
+      "windGustMph": 5,
+      "windDirection": 58,
+      "humidity": 83,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
-      "next24In": 2.7,
+      "next24In": 2.8,
       "next48In": 4.7,
       "next72In": 6.7,
       "gridUpdated": "2026-12-12T23:31:04+00:00"

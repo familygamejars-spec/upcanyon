@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T18:00:00-07:00",
+        "startTime": "2026-12-12T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 9,
         "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "2 mph",
+        "precipChance": 1,
+        "windSpeed": "1 mph",
         "windDirection": "SE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 9, with temperatures rising to around 11 overnight. Southeast wind around 2 mph.",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear. Low around 9, with temperatures rising to around 11 overnight. Southeast wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,19 +370,19 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-13T02:55:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-13T03:15:00+00:00",
+      "textDescription": "Mostly Cloudy",
       "temperatureF": 25,
-      "windMph": 8,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 170,
+      "windDirection": 150,
       "humidity": 80,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {
-      "next24In": 0.3,
+      "next24In": 0.4,
       "next48In": 1.7,
       "next72In": 1.8,
       "gridUpdated": "2026-12-12T18:31:25+00:00"

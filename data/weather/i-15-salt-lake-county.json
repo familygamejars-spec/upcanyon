@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T18:00:00-07:00",
+        "startTime": "2026-12-12T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 17,
         "temperatureUnit": "F",
-        "precipChance": 32,
-        "windSpeed": "1 to 5 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow then Partly Cloudy",
-        "detailedForecast": "A chance of snow before 8pm. Partly cloudy. Low around 17, with temperatures rising to around 19 overnight. West northwest wind 1 to 5 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30/sct?size=medium"
+        "precipChance": 11,
+        "windSpeed": "2 mph",
+        "windDirection": "SW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy. Low around 17, with temperatures rising to around 19 overnight. Southwest wind around 2 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 13.5,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-13T02:55:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 25,
-      "windMph": 0,
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 8.8,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-13T01:15:00+00:00",
+      "textDescription": "Unknown Precipitation and Fog/Mist",
+      "temperatureF": 23,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 86,
-      "representative": false
+      "windDirection": 40,
+      "humidity": 100,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",

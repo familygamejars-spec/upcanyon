@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T18:00:00-07:00",
+        "startTime": "2026-12-12T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
-        "precipChance": 40,
-        "windSpeed": "1 to 6 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Chance Light Snow then Partly Cloudy",
-        "detailedForecast": "A chance of snow before 11pm. Partly cloudy, with a low around 19. East northeast wind 1 to 6 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40/sct?size=medium"
+        "precipChance": 15,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Slight Chance Light Snow then Partly Cloudy",
+        "detailedForecast": "A slight chance of snow before 11pm. Partly cloudy, with a low around 19. East southeast wind around 3 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/sct?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,12 +370,12 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-13T02:55:00+00:00",
+      "timestamp": "2026-12-13T03:15:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 25,
-      "windMph": 7,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": 330,
+      "windDirection": 310,
       "humidity": 93,
       "representative": true
     },
