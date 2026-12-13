@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T08:06:58+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T00:00:00-08:00",
+      "startTime": "2026-12-13T01:00:00-08:00",
       "isDaytime": false,
-      "temperature": 29,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 3,
+      "precipChance": 56,
       "windSpeed": "7 mph",
       "windDirection": "SW",
-      "shortForecast": "Cloudy",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "7 mph",
-        "windDirection": "SW",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T01:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "6 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T00:00:00-08:00",
+        "startTime": "2026-12-13T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "8 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 1am. Cloudy. Low around 28, with temperatures rising to around 31 overnight. Southwest wind around 8 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 31 overnight. Southwest wind around 8 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 2.4,
+      "next24In": 2.3,
       "next48In": 2.4,
       "next72In": 2.4,
       "gridUpdated": "2026-12-13T08:06:58+00:00"
