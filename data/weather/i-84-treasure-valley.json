@@ -9,7 +9,7 @@
     "gridX": 125,
     "gridY": 87,
     "elevationM": 783.9456,
-    "forecastUpdated": "2026-12-13T06:29:35+00:00",
+    "forecastUpdated": "2026-12-13T14:32:47+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-13T07:00:00-07:00",
@@ -72,7 +72,7 @@
         "precipChance": 15,
         "windSpeed": "6 mph",
         "windDirection": "SSE",
-        "shortForecast": "Slight Chance Snow Showers",
+        "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       },
@@ -85,7 +85,7 @@
         "precipChance": 24,
         "windSpeed": "6 mph",
         "windDirection": "SE",
-        "shortForecast": "Slight Chance Snow Showers",
+        "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       },
@@ -98,7 +98,7 @@
         "precipChance": 47,
         "windSpeed": "6 mph",
         "windDirection": "SE",
-        "shortForecast": "Chance Snow Showers",
+        "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
       },
@@ -111,7 +111,7 @@
         "precipChance": 72,
         "windSpeed": "6 mph",
         "windDirection": "SE",
-        "shortForecast": "Snow Showers Likely",
+        "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       },
@@ -124,7 +124,7 @@
         "precipChance": 77,
         "windSpeed": "7 mph",
         "windDirection": "ESE",
-        "shortForecast": "Snow Showers",
+        "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       },
@@ -137,7 +137,7 @@
         "precipChance": 74,
         "windSpeed": "6 mph",
         "windDirection": "ESE",
-        "shortForecast": "Snow Showers Likely",
+        "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       },
@@ -150,7 +150,7 @@
         "precipChance": 70,
         "windSpeed": "7 mph",
         "windDirection": "ESE",
-        "shortForecast": "Snow Showers Likely",
+        "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       },
@@ -163,7 +163,7 @@
         "precipChance": 42,
         "windSpeed": "7 mph",
         "windDirection": "E",
-        "shortForecast": "Chance Snow Showers",
+        "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       },
@@ -176,7 +176,7 @@
         "precipChance": 40,
         "windSpeed": "6 mph",
         "windDirection": "ESE",
-        "shortForecast": "Chance Snow Showers",
+        "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-13T06:00:00-07:00",
+        "startTime": "2026-12-13T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 77,
         "windSpeed": "7 mph",
         "windDirection": "ESE",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers after 10am. Mostly cloudy, with a high near 36. East southeast wind around 7 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow after 10am. Mostly cloudy, with a high near 36. East southeast wind around 7 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium"
       },
       {
@@ -204,8 +204,8 @@
         "precipChance": 40,
         "windSpeed": "6 mph",
         "windDirection": "ENE",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 8pm, then a chance of rain and snow showers. Mostly cloudy, with a low around 32. East northeast wind around 6 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow before 8pm, then a chance of rain and snow. Mostly cloudy, with a low around 32. East northeast wind around 6 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
@@ -217,9 +217,9 @@
         "precipChance": 25,
         "windSpeed": "5 mph",
         "windDirection": "NNW",
-        "shortForecast": "Chance Rain Showers then Partly Sunny",
-        "detailedForecast": "A chance of rain showers before 8am, then patchy fog and a slight chance of rain showers between 8am and 11am. Partly sunny, with a high near 43. North northwest wind around 5 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/day/rain_showers,30/bkn?size=medium"
+        "shortForecast": "Chance Rain And Snow then Partly Sunny",
+        "detailedForecast": "A chance of rain and snow before 8am, then patchy fog and a slight chance of rain between 8am and 11am. Partly sunny, with a high near 43. North northwest wind around 5 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30/bkn?size=medium"
       },
       {
         "name": "Monday Night",
@@ -382,10 +382,10 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
     "snow": {
-      "next24In": 0.4,
-      "next48In": 0.4,
-      "next72In": 0.4,
-      "gridUpdated": "2026-12-13T06:29:35+00:00"
+      "next24In": 0.8,
+      "next48In": 0.8,
+      "next72In": 0.8,
+      "gridUpdated": "2026-12-13T14:32:47+00:00"
     }
   }
 }

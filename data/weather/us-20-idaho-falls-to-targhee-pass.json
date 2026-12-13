@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-13T06:00:00-07:00",
+        "startTime": "2026-12-13T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 18,
         "temperatureUnit": "F",
         "precipChance": 81,
         "windSpeed": "1 to 10 mph",
-        "windDirection": "S",
+        "windDirection": "SSW",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow after 10am. Mostly cloudy. High near 18, with temperatures falling to around 16 in the afternoon. Wind chill values as low as 0. South wind 1 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow after 10am. Mostly cloudy. High near 18, with temperatures falling to around 16 in the afternoon. Wind chill values as low as 0. South southwest wind 1 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD55",
-      "stationName": "Henry's Lake",
-      "distanceKm": 42,
-      "elevationM": 2016.8616,
-      "timestamp": "2026-12-13T13:30:00+00:00",
+      "stationId": "IPFI1",
+      "stationName": "ISLAND PARK",
+      "distanceKm": 20.1,
+      "elevationM": 1931.5176,
+      "timestamp": "2026-12-13T13:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 2,
-      "windMph": 11,
-      "windGustMph": 13,
-      "windDirection": 138,
-      "humidity": 90,
+      "temperatureF": -2,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 303,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
       "next24In": 3.6,
-      "next48In": 4.5,
+      "next48In": 4.6,
       "next72In": 7.5,
       "gridUpdated": "2026-12-13T11:31:09+00:00"
     }
