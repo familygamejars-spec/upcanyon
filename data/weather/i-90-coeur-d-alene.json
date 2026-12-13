@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T22:47:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T20:00:00-08:00",
+      "startTime": "2026-12-12T21:00:00-08:00",
       "isDaytime": false,
       "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "6 mph",
       "windDirection": "S",
-      "shortForecast": "Partly Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T20:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T21:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T08:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "7 mph",
+        "windDirection": "SW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T18:00:00-08:00",
+        "startTime": "2026-12-12T21:00:00-08:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "5 to 9 mph",
+        "windSpeed": "6 to 9 mph",
         "windDirection": "S",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow after 10pm. Mostly cloudy. Low around 23, with temperatures rising to around 29 overnight. South wind 5 to 9 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow after 10pm. Mostly cloudy. Low around 23, with temperatures rising to around 29 overnight. South wind 6 to 9 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,100?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-13T04:00:00+00:00",
+      "timestamp": "2026-12-13T04:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
+      "temperatureF": 26,
       "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 335,
-      "humidity": 92,
+      "windGustMph": 3,
+      "windDirection": 6,
+      "humidity": 95,
       "representative": true
     },
     "alerts": [
