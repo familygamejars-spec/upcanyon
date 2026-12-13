@@ -9,10 +9,10 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-13T06:31:49+00:00",
+    "forecastUpdated": "2026-12-13T06:46:55+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T22:00:00-08:00",
+      "startTime": "2026-12-12T23:00:00-08:00",
       "isDaytime": false,
       "temperature": 25,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T22:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 53,
-        "windSpeed": "2 mph",
-        "windDirection": "SE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T23:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T10:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 78,
+        "windSpeed": "3 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T22:00:00-08:00",
+        "startTime": "2026-12-12T23:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-13T05:11:00+00:00",
+      "timestamp": "2026-12-13T06:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
+      "temperatureF": 27,
       "windMph": 0,
       "windGustMph": null,
-      "windDirection": 112,
-      "humidity": 85,
+      "windDirection": 64,
+      "humidity": 83,
       "representative": true
     },
     "alerts": [
@@ -397,7 +397,7 @@
       "next24In": 3.2,
       "next48In": 3.2,
       "next72In": 3.2,
-      "gridUpdated": "2026-12-13T06:31:49+00:00"
+      "gridUpdated": "2026-12-13T06:46:55+00:00"
     }
   }
 }
