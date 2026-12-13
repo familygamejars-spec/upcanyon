@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 17.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-13T01:15:00+00:00",
-      "textDescription": "Unknown Precipitation and Fog/Mist",
-      "temperatureF": 23,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 40,
-      "humidity": 100,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.d84cb510ec94253a8d55ed72285709cee0608460.001.1",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.475&lon=-111.9",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 1.1,
-      "next72In": 1.1,
+      "next24In": 0.4,
+      "next48In": 1,
+      "next72In": 1,
       "gridUpdated": "2026-12-12T18:31:25+00:00"
     }
   }
