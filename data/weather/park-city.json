@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-13T10:06:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T04:00:00-07:00",
+      "startTime": "2026-12-13T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 9,
       "temperatureUnit": "F",
-      "precipChance": 1,
+      "precipChance": 0,
       "windSpeed": "2 mph",
       "windDirection": "WNW",
       "shortForecast": "Partly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 9,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "2 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T05:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 19,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T03:00:00-07:00",
+        "startTime": "2026-12-13T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 6,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 0,
         "windSpeed": "2 mph",
         "windDirection": "WNW",
         "shortForecast": "Partly Cloudy",

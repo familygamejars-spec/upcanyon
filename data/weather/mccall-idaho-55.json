@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-13T06:29:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T04:00:00-07:00",
+      "startTime": "2026-12-13T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 12,
+      "temperature": 14,
       "temperatureUnit": "F",
-      "precipChance": 0,
+      "precipChance": 4,
       "windSpeed": "1 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 12,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 83,
+        "windSpeed": "5 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T01:00:00-07:00",
+        "startTime": "2026-12-13T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 10,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-13T11:20:00+00:00",
+      "timestamp": "2026-12-13T11:55:00+00:00",
       "textDescription": "Mostly Cloudy",
-      "temperatureF": 10,
+      "temperatureF": 9,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 78,
+      "humidity": 92,
       "representative": true
     },
     "alerts": [
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 5.5,
       "next48In": 6,
-      "next72In": 8.3,
+      "next72In": 8.2,
       "gridUpdated": "2026-12-13T06:29:35+00:00"
     }
   }
