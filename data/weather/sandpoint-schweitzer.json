@@ -381,21 +381,21 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.82a2c6a8cc86df608cf97a754b532df6ae0b0b25.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 12 at 12:08PM PST until December 13 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow expected. Total snow accumulations of 1 to 3 inches.\n\n* WHERE...Eastport, Sandpoint, Priest River, Athol, Schweitzer\nMountain Road, Clark Fork, and Bonners Ferry.\n\n* WHEN...From 4 AM to 4 PM PST Sunday.\n\n* IMPACTS...Plan on winter driving conditions.",
+        "headline": "Winter Weather Advisory issued December 13 at 1:37AM PST until December 13 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations of 1 to 3 inches.\n\n* WHERE...Priest River, Athol, Bonners Ferry, Eastport, Sandpoint,\nSchweitzer Mountain Road, and Clark Fork.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Plan on winter driving conditions.",
         "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
         "onset": "2026-12-13T04:00:00-08:00",
         "ends": "2026-12-13T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82a2c6a8cc86df608cf97a754b532df6ae0b0b25.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
       "next24In": 3.3,
-      "next48In": 4.8,
+      "next48In": 4.9,
       "next72In": 6.8,
       "gridUpdated": "2026-12-13T08:06:58+00:00"
     }
