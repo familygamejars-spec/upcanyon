@@ -72,17 +72,6 @@
       ]
     },
     {
-      "id": "ADX--71704",
-      "name": "Bangerter Hwy / SR-154 NB @ 10800 S, SJO",
-      "roadway": "SR-154",
-      "direction": "Northbound",
-      "lat": 40.55572,
-      "lon": -111.97661,
-      "messages": [
-        "CONGESTION AHEAD\nUSE CAUTION"
-      ]
-    },
-    {
       "id": "ADX--71708",
       "name": "Bangerter Hwy / SR-154 SB @ 11000 Sourth, SJO",
       "roadway": "SR-154",
@@ -112,7 +101,7 @@
       "lat": 40.47145,
       "lon": -111.90802,
       "messages": [
-        "SLIPPERY ROAD\nAHEAD"
+        "SLIPPERY ROADS\nAHEAD\nUSE CAUTION"
       ]
     },
     {
@@ -124,6 +113,17 @@
       "lon": -111.70018,
       "messages": [
         "SLIPPERY ROADS\nAHEAD\nUSE CAUTION"
+      ]
+    },
+    {
+      "id": "ADX--71746",
+      "name": "I-15 NB @ 4000 S / MP 302.45, SL",
+      "roadway": "I-15",
+      "direction": "Northbound",
+      "lat": 40.68503,
+      "lon": -111.90212,
+      "messages": [
+        "TEST"
       ]
     },
     {
@@ -387,6 +387,17 @@
       "direction": "Southbound",
       "lat": 40.7762,
       "lon": -111.94974,
+      "messages": [
+        "SLIPPERY ROADS\nAHEAD\nUSE CAUTION"
+      ]
+    },
+    {
+      "id": "ADX--71862",
+      "name": "I-215 W SB @ 2600 N / MP 26.62, SLC",
+      "roadway": "I-215",
+      "direction": "Southbound",
+      "lat": 40.82381,
+      "lon": -111.95085,
       "messages": [
         "SLIPPERY ROADS\nAHEAD\nUSE CAUTION"
       ]
