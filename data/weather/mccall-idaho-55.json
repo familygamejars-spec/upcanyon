@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T01:00:00-07:00",
+        "startTime": "2026-12-13T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 10,
         "temperatureUnit": "F",
@@ -370,32 +370,32 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-13T08:51:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 6,
-      "windMph": 3,
+      "timestamp": "2026-12-13T10:15:00+00:00",
+      "textDescription": "Partly Cloudy",
+      "temperatureF": 9,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 79,
+      "windDirection": 0,
+      "humidity": 78,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.2679cf38f18bfbba95102a474f7914723ebf3714.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.f895d809c0d816229131f35f9d22e42eaae21de2.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 12 at 2:34PM MST until December 13 at 11:00PM MST by NWS Boise ID",
-        "description": "* WHAT...Snow expected. Total snow accumulations 2 to 5 inches in\nBaker County, and 4 to 7 inches in the West Central Idaho\nMountains. Locally higher amounts of 6 to 10 inches possible on the\nhigh peaks.\n\n* WHERE...In Idaho, West Central Mountains. In Oregon, Baker County.\n\n* WHEN...From 5 AM MST /4 AM PST/ to 11 PM MST /10 PM PST/ Sunday.\n\n* IMPACTS...Travel could be very difficult. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.",
+        "headline": "Winter Weather Advisory issued December 13 at 3:27AM MST until December 13 at 11:00PM MST by NWS Boise ID",
+        "description": "* WHAT...Snow expected. Total snow accumulation 2 to 5 inches in\nBaker County, and 4 to 7 inches in the West Central Idaho\nMountains, except locally 6 to 10 inches on the high peaks.\n\n* WHERE...In Idaho, West Central Mountains. In Oregon, Baker County.\n\n* WHEN...Until 11 PM MST /10 PM PST/ this evening.\n\n* IMPACTS...Travel could be very difficult. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2026-12-13T05:00:00-07:00",
         "ends": "2026-12-13T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2679cf38f18bfbba95102a474f7914723ebf3714.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f895d809c0d816229131f35f9d22e42eaae21de2.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 5.3,
-      "next48In": 5.9,
+      "next24In": 5.4,
+      "next48In": 6,
       "next72In": 8.3,
       "gridUpdated": "2026-12-13T06:29:35+00:00"
     }

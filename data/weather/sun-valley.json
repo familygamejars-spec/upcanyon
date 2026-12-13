@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-13T03:00:00-07:00",
+        "startTime": "2026-12-13T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 2,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "9 mph",
-        "windDirection": "NNW",
+        "windDirection": "NW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 2, with temperatures rising to around 4 overnight. Wind chill values as low as -12. North northwest wind around 9 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 2, with temperatures rising to around 4 overnight. Wind chill values as low as -12. Northwest wind around 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-13T08:51:00+00:00",
-      "textDescription": "",
-      "temperatureF": -8,
-      "windMph": 0,
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-13T10:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 14,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 78,
+      "windDirection": 320,
+      "humidity": 57,
       "representative": false
     },
     "alerts": [],
