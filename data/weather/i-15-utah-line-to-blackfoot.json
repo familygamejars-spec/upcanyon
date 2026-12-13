@@ -370,19 +370,31 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-13T00:30:00+00:00",
+      "timestamp": "2026-12-13T01:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 26,
-      "windMph": 2,
-      "windGustMph": 5,
-      "windDirection": 178,
-      "humidity": 68,
+      "temperatureF": 23,
+      "windMph": 4,
+      "windGustMph": 6,
+      "windDirection": 81,
+      "humidity": 71,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.0823fcc83c52d24b1e443e10698f9d61e584faeb.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 12 at 6:29PM MST by NWS Pocatello ID",
+        "description": "At 629 PM MST, Light snow is falling along Interstate 15 from\nMcCammon to the Utah State Line resulting in slick roads. The snow\nwill end by 9pm with 1 inch or less of snow accumulation.\n\nLocations impacted include...\nMalad, McCammon, Downey, Arimo, Virginia, Pleasantview, Cherry\nCreek Rest Area, Malad Pass, Daniels Reservoir, Hawkins Reservoir,\nSamaria and Mink Creek Pass.",
+        "instruction": "Conditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+        "onset": "2026-12-12T18:29:00-07:00",
+        "ends": "2026-12-12T21:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0823fcc83c52d24b1e443e10698f9d61e584faeb.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 1,
+      "next24In": 1.1,
       "next48In": 2.9,
       "next72In": 3.3,
       "gridUpdated": "2026-12-12T23:31:04+00:00"

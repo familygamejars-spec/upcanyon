@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-12T17:00:00-08:00",
+        "startTime": "2026-12-12T15:00:00-08:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "S",
         "shortForecast": "Sunny",
         "detailedForecast": "Sunny. High near 28, with temperatures falling to around 23 in the afternoon. South wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-13T00:30:00+00:00",
+      "timestamp": "2026-12-13T01:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 1,
+      "temperatureF": 28,
+      "windMph": 2,
       "windGustMph": 4,
-      "windDirection": 115,
-      "humidity": 84,
+      "windDirection": 131,
+      "humidity": 89,
       "representative": true
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 5.2,
+      "next24In": 5.3,
       "next48In": 6.6,
       "next72In": 6.7,
       "gridUpdated": "2026-12-12T22:47:08+00:00"
