@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-12T22:47:08+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-12T19:00:00-08:00",
+      "startTime": "2026-12-12T20:00:00-08:00",
       "isDaytime": false,
       "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "3 mph",
-      "windDirection": "S",
+      "windDirection": "SE",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-12T19:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-12T20:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-13T07:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "7 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T19:00:00-08:00",
+        "startTime": "2026-12-12T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-13T03:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-13T04:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 306,
-      "humidity": 87,
+      "temperatureF": 26,
+      "windMph": 2,
+      "windGustMph": 4,
+      "windDirection": 219,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [

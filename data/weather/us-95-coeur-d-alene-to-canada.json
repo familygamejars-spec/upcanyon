@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T19:00:00-08:00",
+        "startTime": "2026-12-12T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 98,
-        "windSpeed": "8 mph",
+        "windSpeed": "5 to 8 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 10pm. Mostly cloudy. Low around 25, with temperatures rising to around 30 overnight. Southwest wind around 8 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow after 10pm. Mostly cloudy. Low around 25, with temperatures rising to around 30 overnight. Southwest wind 5 to 8 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,100?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSZT",
-      "stationName": "Sandpoint, Sandpoint Airport",
-      "distanceKm": 3.4,
-      "elevationM": 648.0048,
-      "timestamp": "2026-12-13T03:35:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 28,
-      "windMph": 3,
+      "stationId": "STZI1",
+      "stationName": "SCHWEITZER BASIN",
+      "distanceKm": 13.3,
+      "elevationM": 1856.232,
+      "timestamp": "2026-12-13T03:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 11,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 240,
-      "humidity": 64,
-      "representative": true
+      "windDirection": null,
+      "humidity": null,
+      "representative": false
     },
     "alerts": [
       {

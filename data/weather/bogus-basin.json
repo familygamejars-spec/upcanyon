@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T21:00:00-07:00",
+        "startTime": "2026-12-12T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
         "precipChance": 29,
-        "windSpeed": "6 mph",
+        "windSpeed": "3 to 7 mph",
         "windDirection": "WNW",
         "shortForecast": "Partly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 5am. Partly cloudy, with a low around 14. West northwest wind around 6 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow after 5am. Partly cloudy, with a low around 14. West northwest wind 3 to 7 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/sct/snow,30?size=medium"
       },
       {
@@ -382,7 +382,7 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 3,
+      "next24In": 3.1,
       "next48In": 4.2,
       "next72In": 4.9,
       "gridUpdated": "2026-12-12T19:19:32+00:00"

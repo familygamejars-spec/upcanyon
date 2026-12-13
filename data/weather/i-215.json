@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-12T21:00:00-07:00",
+        "startTime": "2026-12-12T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "2 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 18. South southeast wind around 2 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "precipChance": 30,
+        "windSpeed": "3 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow then Partly Cloudy",
+        "detailedForecast": "A chance of snow before 8pm. Partly cloudy, with a low around 18. South wind around 3 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30/sct?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 11.5,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-13T03:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 23,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 12.4,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-13T04:20:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 25,
       "windMph": 3,
       "windGustMph": null,
-      "windDirection": 20,
-      "humidity": 93,
+      "windDirection": 160,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
