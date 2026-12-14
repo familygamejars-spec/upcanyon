@@ -12,18 +12,31 @@
     "forecastUpdated": "2026-12-14T18:56:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T12:00:00-07:00",
+      "startTime": "2026-12-14T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 3,
-      "windSpeed": "14 mph",
+      "windSpeed": "13 mph",
       "windDirection": "W",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-14T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "13 mph",
+        "windDirection": "W",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-14T12:00:00-07:00",
@@ -35,7 +48,7 @@
         "windDirection": "W",
         "shortForecast": "Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       },
       {
         "name": "",
@@ -48,7 +61,7 @@
         "windDirection": "W",
         "shortForecast": "Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       },
       {
         "name": "",
@@ -58,10 +71,10 @@
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "14 mph",
-        "windDirection": "WNW",
+        "windDirection": "W",
         "shortForecast": "Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       },
       {
         "name": "",
@@ -74,7 +87,7 @@
         "windDirection": "W",
         "shortForecast": "Sunny",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       },
       {
         "name": "",
@@ -83,7 +96,7 @@
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 3,
-        "windSpeed": "13 mph",
+        "windSpeed": "12 mph",
         "windDirection": "WSW",
         "shortForecast": "Sunny",
         "detailedForecast": "",
@@ -124,9 +137,9 @@
         "precipChance": 1,
         "windSpeed": "10 mph",
         "windDirection": "W",
-        "shortForecast": "Clear",
+        "shortForecast": "Mostly Clear",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       },
       {
         "name": "",
@@ -137,9 +150,9 @@
         "precipChance": 1,
         "windSpeed": "8 mph",
         "windDirection": "W",
-        "shortForecast": "Clear",
+        "shortForecast": "Mostly Clear",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       },
       {
         "name": "",
@@ -150,9 +163,9 @@
         "precipChance": 1,
         "windSpeed": "8 mph",
         "windDirection": "WSW",
-        "shortForecast": "Clear",
+        "shortForecast": "Mostly Clear",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       },
       {
         "name": "",
@@ -163,22 +176,9 @@
         "precipChance": 1,
         "windSpeed": "7 mph",
         "windDirection": "WSW",
-        "shortForecast": "Mostly Clear",
+        "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-14T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "6 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
@@ -370,10 +370,10 @@
       "stationName": "Jerome County Airport",
       "distanceKm": 78.2,
       "elevationM": 1225.9056,
-      "timestamp": "2026-12-14T18:10:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-14T18:53:00+00:00",
+      "textDescription": "",
       "temperatureF": 34,
-      "windMph": 13,
+      "windMph": 14,
       "windGustMph": null,
       "windDirection": 280,
       "humidity": 100,
@@ -383,9 +383,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0.4,
-      "next48In": 0.6,
-      "next72In": 0.6,
-      "gridUpdated": "2026-12-14T18:56:48+00:00"
+      "next48In": 0.4,
+      "next72In": 0.4,
+      "gridUpdated": "2026-12-14T18:29:35+00:00"
     }
   }
 }
