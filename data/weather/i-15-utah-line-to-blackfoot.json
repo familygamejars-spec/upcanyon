@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-13T21:00:00-07:00",
+        "startTime": "2026-12-13T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
-        "precipChance": 57,
-        "windSpeed": "1 to 16 mph",
+        "precipChance": 68,
+        "windSpeed": "1 to 18 mph",
         "windDirection": "WSW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. Low around 19, with temperatures rising to around 22 overnight. West southwest wind 1 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,30?size=medium"
+        "detailedForecast": "Snow likely. Cloudy. Low around 19, with temperatures rising to around 22 overnight. West southwest wind 1 to 18 mph, with gusts as high as 29 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,30?size=medium"
       },
       {
         "name": "Monday",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 41.9,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-14T03:30:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 27,
-      "windMph": 17,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 34,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-14T04:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 26,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": 200,
-      "humidity": 68,
+      "windDirection": 138,
+      "humidity": 73,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 1.3,
-      "next48In": 2,
-      "next72In": 2,
+      "next24In": 1.2,
+      "next48In": 1.9,
+      "next72In": 1.9,
       "gridUpdated": "2026-12-13T23:31:09+00:00"
     }
   }

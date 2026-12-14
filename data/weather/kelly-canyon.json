@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-13T21:00:00-07:00",
+        "startTime": "2026-12-13T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
-        "precipChance": 54,
-        "windSpeed": "5 to 12 mph",
+        "precipChance": 61,
+        "windSpeed": "5 to 13 mph",
         "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 2am. Mostly cloudy. Low around 18, with temperatures rising to around 21 overnight. Southwest wind 5 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,20?size=medium"
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely before 2am. Mostly cloudy. Low around 18, with temperatures rising to around 21 overnight. Southwest wind 5 to 13 mph, with gusts as high as 25 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,20?size=medium"
       },
       {
         "name": "Monday",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-14T03:30:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 25,
-      "windMph": 14,
-      "windGustMph": 20,
-      "windDirection": 210,
-      "humidity": 80,
-      "representative": false
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-14T04:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 24,
+      "windMph": 8,
+      "windGustMph": null,
+      "windDirection": 177,
+      "humidity": 83,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 3.1,
-      "next72In": 3.2,
+      "next24In": 1,
+      "next48In": 3,
+      "next72In": 3.1,
       "gridUpdated": "2026-12-13T23:31:09+00:00"
     }
   }
