@@ -370,33 +370,21 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-14T02:30:00+00:00",
+      "timestamp": "2026-12-14T03:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 24,
-      "windMph": null,
-      "windGustMph": 26,
-      "windDirection": null,
-      "humidity": 72,
+      "temperatureF": 25,
+      "windMph": 14,
+      "windGustMph": 23,
+      "windDirection": 135,
+      "humidity": 69,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.b1c09e8d0fd4dc630e1ce5e44e2bcf8e98a3814a.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 13 at 5:46PM MST by NWS Pocatello ID",
-        "description": "At 546 PM MST, Light snow will fall this evening resulting in 1 to 3\ninches of accumulation tonight. Slick roads are possible along\nportions of Interstates 15 and 84 tonight, along with U.S. Highways\n30 and 93.\n\nLocations impacted include...\nPreston, Soda Springs, Malad, McCammon, Lava Hot Springs, Malta,\nSwanlake, Grace, Franklin, Downey, Arimo, Rockland, Albion,\nPleasantview, Holbrook Summit, Virginia, Cherry Creek Rest Area,\nFort Hall Bannock Peak, Juniper and Oneida Narrows Reservoir.",
-        "instruction": "Conditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
-        "onset": "2026-12-13T17:46:00-07:00",
-        "ends": "2026-12-13T20:45:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1c09e8d0fd4dc630e1ce5e44e2bcf8e98a3814a.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 1.6,
-      "next48In": 2.3,
-      "next72In": 2.3,
+      "next24In": 1.5,
+      "next48In": 2.2,
+      "next72In": 2.2,
       "gridUpdated": "2026-12-13T23:31:09+00:00"
     }
   }
