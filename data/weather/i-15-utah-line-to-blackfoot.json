@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T23:31:09+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 20,
+      "startTime": "2026-12-13T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 19,
       "temperatureUnit": "F",
-      "precipChance": 70,
-      "windSpeed": "12 mph",
+      "precipChance": 71,
+      "windSpeed": "14 mph",
       "windDirection": "SSW",
       "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 70,
-        "windSpeed": "12 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 17,
+        "windSpeed": "1 mph",
+        "windDirection": "W",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-13T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 70,
-        "windSpeed": "12 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Cloudy, with a high near 21. South southwest wind around 12 mph, with gusts as high as 21 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-13T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "5 to 15 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy, with a low around 27. South wind 5 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy. Low around 27, with temperatures rising to around 29 overnight. South wind 5 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "0 to 23 mph",
         "windDirection": "SW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 12.",
+        "detailedForecast": "Partly cloudy, with a low around 12. Southwest wind 0 to 23 mph, with gusts as high as 39 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 26. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,30?size=medium"
+      },
+      {
+        "name": "Sunday",
+        "startTime": "2026-12-20T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "8 to 15 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Partly sunny, with a high near 34. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,21 +370,33 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-14T00:00:00+00:00",
+      "timestamp": "2026-12-14T00:30:00+00:00",
       "textDescription": "",
       "temperatureF": 23,
       "windMph": 14,
-      "windGustMph": null,
-      "windDirection": 127,
-      "humidity": 88,
+      "windGustMph": 20,
+      "windDirection": 133,
+      "humidity": 83,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.b1c09e8d0fd4dc630e1ce5e44e2bcf8e98a3814a.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 13 at 5:46PM MST by NWS Pocatello ID",
+        "description": "At 546 PM MST, Light snow will fall this evening resulting in 1 to 3\ninches of accumulation tonight. Slick roads are possible along\nportions of Interstates 15 and 84 tonight, along with U.S. Highways\n30 and 93.\n\nLocations impacted include...\nPreston, Soda Springs, Malad, McCammon, Lava Hot Springs, Malta,\nSwanlake, Grace, Franklin, Downey, Arimo, Rockland, Albion,\nPleasantview, Holbrook Summit, Virginia, Cherry Creek Rest Area,\nFort Hall Bannock Peak, Juniper and Oneida Narrows Reservoir.",
+        "instruction": "Conditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+        "onset": "2026-12-13T17:46:00-07:00",
+        "ends": "2026-12-13T20:45:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1c09e8d0fd4dc630e1ce5e44e2bcf8e98a3814a.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 2.2,
-      "next48In": 2.9,
-      "next72In": 2.9,
+      "next24In": 2.1,
+      "next48In": 2.8,
+      "next72In": 2.8,
       "gridUpdated": "2026-12-13T23:31:09+00:00"
     }
   }
