@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T11:31:15+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T06:00:00-07:00",
+      "startTime": "2026-12-14T07:00:00-07:00",
       "isDaytime": true,
       "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 23,
-      "windSpeed": "23 mph",
+      "precipChance": 18,
+      "windSpeed": "21 mph",
       "windDirection": "WNW",
       "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "23 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T07:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "14 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-14T06:00:00-07:00",
+        "startTime": "2026-12-14T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "13 to 23 mph",
+        "precipChance": 19,
+        "windSpeed": "13 to 21 mph",
         "windDirection": "WNW",
         "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow before 2pm. Mostly cloudy. High near 29, with temperatures falling to around 27 in the afternoon. West northwest wind 13 to 23 mph, with gusts as high as 37 mph. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "A slight chance of snow before 2pm. Mostly cloudy. High near 29, with temperatures falling to around 27 in the afternoon. West northwest wind 13 to 21 mph, with gusts as high as 35 mph. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
@@ -370,11 +370,11 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-14T13:00:00+00:00",
+      "timestamp": "2026-12-14T13:30:00+00:00",
       "textDescription": "",
       "temperatureF": 30,
       "windMph": null,
-      "windGustMph": 34,
+      "windGustMph": 32,
       "windDirection": null,
       "humidity": 100,
       "representative": false
@@ -383,8 +383,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
       "next24In": 0.9,
-      "next48In": 3.3,
-      "next72In": 3.3,
+      "next48In": 3.2,
+      "next72In": 3.2,
       "gridUpdated": "2026-12-14T11:31:15+00:00"
     }
   }

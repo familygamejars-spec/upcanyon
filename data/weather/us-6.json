@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-14T06:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 18,
+      "startTime": "2026-12-14T07:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 17,
       "temperatureUnit": "F",
       "precipChance": 8,
       "windSpeed": "1 mph",
       "windDirection": "WSW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "1 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-14T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "1 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T07:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "6 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "6 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-14T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 15,
-        "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "1 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 15, with temperatures rising to around 18 overnight. West southwest wind around 1 mph. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Monday",
-        "startTime": "2026-12-14T06:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-14T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
-        "name": "Monday Night",
+        "name": "Tonight",
         "startTime": "2026-12-14T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
@@ -231,7 +218,7 @@
         "windSpeed": "1 to 22 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Sunny then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 2pm. Mostly sunny, with a high near 44. Southwest wind 1 to 22 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow after 2pm. Mostly sunny. High near 44, with temperatures falling to around 39 in the afternoon. Southwest wind 1 to 22 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/wind_sct/snow,40?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "1 to 5 mph",
         "windDirection": "SW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 39.",
+        "detailedForecast": "Sunny, with a high near 39. Southwest wind 1 to 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "Partly sunny, with a high near 52.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+      },
+      {
+        "name": "Sunday Night",
+        "startTime": "2026-12-20T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 44,
+        "windSpeed": "12 to 21 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow after 11pm. Mostly cloudy, with a low around 27. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-14T13:07:00+00:00",
+      "timestamp": "2026-12-14T13:50:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 28,
-      "windMph": 3,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 120,
-      "humidity": 64,
+      "windDirection": 150,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
