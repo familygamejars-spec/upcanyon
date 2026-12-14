@@ -183,7 +183,20 @@
     ],
     "periods": [
       {
-        "name": "Today",
+        "name": "Overnight",
+        "startTime": "2026-12-14T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 27,
+        "windSpeed": "5 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Cloudy. Low around 26, with temperatures rising to around 30 overnight. South southeast wind around 5 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+      },
+      {
+        "name": "Monday",
         "startTime": "2026-12-14T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
@@ -196,7 +209,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium"
       },
       {
-        "name": "Tonight",
+        "name": "Monday Night",
         "startTime": "2026-12-14T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
@@ -218,7 +231,7 @@
         "windSpeed": "10 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow after 11am. Mostly sunny. High near 43, with temperatures falling to around 38 in the afternoon. Southwest wind around 10 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of rain and snow after 11am. Mostly sunny, with a high near 43. Southwest wind around 10 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,40?size=medium"
       },
       {
@@ -244,7 +257,7 @@
         "windSpeed": "3 mph",
         "windDirection": "SSE",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 39. South southeast wind around 3 mph.",
+        "detailedForecast": "Sunny, with a high near 39.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -350,19 +363,6 @@
         "shortForecast": "Partly Sunny then Slight Chance Light Rain",
         "detailedForecast": "A slight chance of rain after 5pm. Partly sunny, with a high near 50.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/rain,20?size=medium"
-      },
-      {
-        "name": "Sunday Night",
-        "startTime": "2026-12-20T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 37,
-        "windSpeed": "9 to 15 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A slight chance of rain before 8pm, then a chance of rain and snow. Mostly cloudy, with a low around 33.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 7.9,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-14T12:20:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-14T13:05:00+00:00",
+      "textDescription": "Light Snow",
       "temperatureF": 28,
-      "windMph": 8,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 150,
+      "windDirection": 170,
       "humidity": 64,
       "representative": true
     },

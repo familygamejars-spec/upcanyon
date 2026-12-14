@@ -12,8 +12,8 @@
     "forecastUpdated": "2026-12-14T06:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T06:00:00-07:00",
-      "isDaytime": true,
+      "startTime": "2026-12-14T05:00:00-07:00",
+      "isDaytime": false,
       "temperature": 19,
       "temperatureUnit": "F",
       "precipChance": 7,
@@ -21,9 +21,22 @@
       "windDirection": "NW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-14T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 19,
+        "temperatureUnit": "F",
+        "precipChance": 7,
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-14T06:00:00-07:00",
@@ -162,19 +175,6 @@
         "temperatureUnit": "F",
         "precipChance": 5,
         "windSpeed": "5 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-14T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "3 mph",
         "windDirection": "NW",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 20,
-      "elevationM": 1530.7056,
-      "timestamp": "2026-12-14T12:15:00+00:00",
-      "textDescription": "",
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 36.2,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-14T13:07:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 28,
-      "windMph": 5,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 140,
-      "humidity": 59,
+      "windDirection": 120,
+      "humidity": 64,
       "representative": false
     },
     "alerts": [],

@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-14T12:06:51+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T05:00:00-08:00",
+      "startTime": "2026-12-14T04:00:00-08:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 56,
       "windSpeed": "2 mph",
@@ -24,6 +24,19 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-14T04:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 56,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-14T05:00:00-08:00",
@@ -163,19 +176,6 @@
         "precipChance": 17,
         "windSpeed": "3 mph",
         "windDirection": "SE",
-        "shortForecast": "Slight Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-14T16:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 18,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
         "shortForecast": "Slight Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-14T12:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-14T13:00:00+00:00",
       "textDescription": "",
       "temperatureF": 30,
       "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 36,
-      "humidity": 93,
+      "windGustMph": 3,
+      "windDirection": 38,
+      "humidity": 97,
       "representative": true
     },
     "alerts": [

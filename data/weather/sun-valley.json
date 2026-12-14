@@ -183,7 +183,20 @@
     ],
     "periods": [
       {
-        "name": "Today",
+        "name": "Overnight",
+        "startTime": "2026-12-14T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "7 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy. Low around 21, with temperatures rising to around 24 overnight. North northwest wind around 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Monday",
         "startTime": "2026-12-14T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 43,
@@ -196,7 +209,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
-        "name": "Tonight",
+        "name": "Monday Night",
         "startTime": "2026-12-14T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
@@ -218,7 +231,7 @@
         "windSpeed": "6 to 16 mph",
         "windDirection": "W",
         "shortForecast": "Light Snow then Partly Sunny",
-        "detailedForecast": "Snow between 7am and noon. Partly sunny. High near 34, with temperatures falling to around 26 in the afternoon. West wind 6 to 16 mph, with gusts as high as 29 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Snow between 7am and noon. Partly sunny, with a high near 34. West wind 6 to 16 mph, with gusts as high as 29 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80/bkn?size=medium"
       },
       {
@@ -244,7 +257,7 @@
         "windSpeed": "1 to 7 mph",
         "windDirection": "NE",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 37. Northeast wind 1 to 7 mph.",
+        "detailedForecast": "Sunny, with a high near 37.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -350,19 +363,6 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a high near 41. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
-      },
-      {
-        "name": "Sunday Night",
-        "startTime": "2026-12-20T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 49,
-        "windSpeed": "13 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 18. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -370,19 +370,19 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-14T12:15:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-14T12:55:00+00:00",
+      "textDescription": "Clear",
       "temperatureF": 18,
       "windMph": 7,
       "windGustMph": null,
-      "windDirection": 320,
+      "windDirection": 330,
       "humidity": 86,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 0.1,
+      "next24In": 0.2,
       "next48In": 0.9,
       "next72In": 0.9,
       "gridUpdated": "2026-12-14T11:31:15+00:00"
