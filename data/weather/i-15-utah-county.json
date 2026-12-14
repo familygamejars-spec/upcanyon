@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T03:46:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T22:00:00-07:00",
+      "startTime": "2026-12-13T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 26,
+      "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 15,
+      "precipChance": 35,
       "windSpeed": "2 mph",
       "windDirection": "NE",
-      "shortForecast": "Slight Chance Light Snow",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "2 mph",
-        "windDirection": "NE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "1 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-13T22:00:00-07:00",
+        "startTime": "2026-12-13T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",

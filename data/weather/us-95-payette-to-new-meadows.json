@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T19:04:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T22:00:00-07:00",
+      "startTime": "2026-12-13T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 83,
+      "precipChance": 61,
       "windSpeed": "0 mph",
       "windDirection": "",
-      "shortForecast": "Light Snow",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 83,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T23:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Areas Of Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-13T22:00:00-07:00",
+        "startTime": "2026-12-13T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 83,
+        "precipChance": 61,
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow and areas of fog. Mostly cloudy, with a low around 28. Wind around 0 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,60?size=medium"
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely and areas of fog. Mostly cloudy, with a low around 28. Wind around 0 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       },
       {
         "name": "Monday",
@@ -370,13 +370,13 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-14T05:00:00+00:00",
+      "timestamp": "2026-12-14T05:30:00+00:00",
       "textDescription": "",
       "temperatureF": 24,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 208,
-      "humidity": 91,
+      "windMph": 1,
+      "windGustMph": 1,
+      "windDirection": 353,
+      "humidity": 92,
       "representative": false
     },
     "alerts": [],
