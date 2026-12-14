@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-13T18:31:01+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T18:00:00-07:00",
+      "startTime": "2026-12-13T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 18,
+      "temperature": 19,
       "temperatureUnit": "F",
       "precipChance": 31,
       "windSpeed": "3 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 31,
-        "windSpeed": "3 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 12,
+        "windSpeed": "1 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-13T18:00:00-07:00",
+        "startTime": "2026-12-13T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 3.8,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-14T01:00:00+00:00",
+      "timestamp": "2026-12-14T01:20:00+00:00",
       "textDescription": "",
       "temperatureF": 9,
-      "windMph": 0,
-      "windGustMph": 2,
-      "windDirection": 345.7,
-      "humidity": 83,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 315.6,
+      "humidity": 85,
       "representative": true
     },
     "alerts": [],
