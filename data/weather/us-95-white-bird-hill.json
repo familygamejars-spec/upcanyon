@@ -184,11 +184,11 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-14T04:00:00-07:00",
+        "startTime": "2026-12-14T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 96,
+        "precipChance": 99,
         "windSpeed": "10 mph",
         "windDirection": "SSE",
         "shortForecast": "Light Snow",
@@ -370,8 +370,8 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-14T10:35:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "timestamp": "2026-12-14T11:15:00+00:00",
+      "textDescription": "",
       "temperatureF": 29,
       "windMph": 0,
       "windGustMph": null,
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.2,
-      "next72In": 0.2,
+      "next24In": 0,
+      "next48In": 0.1,
+      "next72In": 0.1,
       "gridUpdated": "2026-12-14T08:00:57+00:00"
     }
   }

@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-14T04:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-13T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
-        "precipChance": 19,
-        "windSpeed": "2 mph",
+        "precipChance": 30,
+        "windSpeed": "3 mph",
         "windDirection": "ESE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5am. Cloudy. Low around 26, with temperatures rising to around 30 overnight. East southeast wind around 2 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Cloudy. Low around 26, with temperatures rising to around 30 overnight. East southeast wind around 3 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
         "name": "Monday",
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 11.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-14T10:10:00+00:00",
+      "timestamp": "2026-12-14T11:00:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 27,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 80,
-      "humidity": 74,
+      "windDirection": 60,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],

@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-14T00:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-13T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -370,21 +370,21 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-14T10:10:00+00:00",
+      "timestamp": "2026-12-14T11:00:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 27,
+      "temperatureF": 28,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 68,
+      "humidity": 64,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 0.2,
-      "next72In": 0.2,
+      "next24In": 0.1,
+      "next48In": 0.1,
+      "next72In": 0.1,
       "gridUpdated": "2026-12-14T06:31:23+00:00"
     }
   }
