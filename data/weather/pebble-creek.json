@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-14T07:00:00-07:00",
+        "startTime": "2026-12-14T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
-        "precipChance": 20,
+        "precipChance": 28,
         "windSpeed": "7 mph",
         "windDirection": "WSW",
-        "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A slight chance of snow before 9am. Mostly cloudy, with a high near 26. West southwest wind around 7 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20/bkn?size=medium"
+        "shortForecast": "Chance Light Snow then Mostly Cloudy",
+        "detailedForecast": "A chance of snow before 9am. Mostly cloudy, with a high near 26. West southwest wind around 7 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-14T13:30:00+00:00",
+      "timestamp": "2026-12-14T14:00:00+00:00",
       "textDescription": "",
       "temperatureF": 26,
       "windMph": 4,
-      "windGustMph": 6,
-      "windDirection": 141,
-      "humidity": 93,
+      "windGustMph": 7,
+      "windDirection": 142,
+      "humidity": 94,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
       "next24In": 0.5,
-      "next48In": 2.8,
-      "next72In": 2.8,
+      "next48In": 2.7,
+      "next72In": 2.7,
       "gridUpdated": "2026-12-14T11:31:15+00:00"
     }
   }
