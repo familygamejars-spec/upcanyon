@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-13T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-14T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "WNW",
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Cloudy. Low around 12, with temperatures rising to around 18 overnight. Wind chill values as low as 5. West northwest wind around 5 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,70?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
       },
       {
         "name": "Monday",
@@ -370,13 +370,13 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 15.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-14T11:00:00+00:00",
+      "timestamp": "2026-12-14T11:30:00+00:00",
       "textDescription": "",
       "temperatureF": 17,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 116,
-      "humidity": 89,
+      "windMph": 2,
+      "windGustMph": 5,
+      "windDirection": 118.1,
+      "humidity": 88,
       "representative": false
     },
     "alerts": [],

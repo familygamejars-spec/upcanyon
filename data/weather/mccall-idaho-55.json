@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-14T03:00:00-07:00",
+        "startTime": "2026-12-14T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
-        "precipChance": 67,
+        "precipChance": 63,
         "windSpeed": "1 mph",
-        "windDirection": "NNE",
+        "windDirection": "N",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely and areas of fog. Mostly cloudy, with a low around 19. North northeast wind around 1 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
+        "detailedForecast": "Snow likely and areas of fog. Mostly cloudy, with a low around 19. North wind around 1 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       },
       {
         "name": "Monday",
@@ -381,15 +381,15 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.1644394a6a57047006aed4211b381beff2c958a7.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.423a14227abe87607c2e19a9fc5b5f5bdf9bac05.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 13 at 10:08PM MST until December 14 at 8:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow. Additional snow accumulations up to 3 inches.\n\n* WHERE...In Idaho, West Central Mountains. In Oregon, Baker County.\n\n* WHEN...Until 8 AM MST /7 AM PST/ Monday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
+        "headline": "Winter Weather Advisory issued December 14 at 4:49AM MST until December 14 at 8:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Light snow continuing with further accumulation up to one\ninch.  Light freezing rain possible in the Lower Treasure Valley.\n\n* WHERE...In Idaho, Lower Treasure Valley and West Central Mountains.\nIn Oregon, Baker County and Oregon Lower Treasure Valley.\n\n* WHEN...Until 8 AM MST /7 AM PST/ this morning.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-13T22:08:00-07:00",
+        "onset": "2026-12-14T04:49:00-07:00",
         "ends": "2026-12-14T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1644394a6a57047006aed4211b381beff2c958a7.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.423a14227abe87607c2e19a9fc5b5f5bdf9bac05.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
