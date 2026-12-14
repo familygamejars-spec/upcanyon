@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T08:00:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T07:00:00-07:00",
+      "startTime": "2026-12-14T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 32,
-      "windSpeed": "10 mph",
+      "precipChance": 22,
+      "windSpeed": "12 mph",
       "windDirection": "SSE",
-      "shortForecast": "Chance Rain And Snow",
+      "shortForecast": "Slight Chance Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 32,
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T08:00:00-07:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "10 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
@@ -366,32 +366,20 @@
       }
     ],
     "observation": {
-      "stationId": "PLFI1",
-      "stationName": "PITTSBURG LANDING",
-      "distanceKm": 27,
-      "elevationM": 413.6136,
-      "timestamp": "2026-12-14T14:11:00+00:00",
-      "textDescription": "",
-      "temperatureF": 35,
-      "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 48,
-      "humidity": 95,
+      "stationId": "KGIC",
+      "stationName": "Grangeville - Idaho County Airport",
+      "distanceKm": 15.8,
+      "elevationM": 1001.8776,
+      "timestamp": "2026-12-14T14:15:00+00:00",
+      "textDescription": "Fog/Mist",
+      "temperatureF": 30,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 20,
+      "humidity": 100,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.36a4ea2a8e64cc4d52699a8cc1588bf5c54add43.004.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 14 at 12:29AM MST until December 14 at 8:00AM MST by NWS Missoula MT",
-        "description": "* WHAT...Wet snow. Additional snow accumulations up to one inch.\n\n* WHERE...Greer Grade, White Bird Grade, Grangeville and vicinity,\nCamas Prairie, and Highway 95 Slate Creek to Riggins.\n\n* WHEN...Until 7 AM PST Monday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning commute.",
-        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-14T00:29:00-07:00",
-        "ends": "2026-12-14T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36a4ea2a8e64cc4d52699a8cc1588bf5c54add43.004.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
       "next24In": 0,
