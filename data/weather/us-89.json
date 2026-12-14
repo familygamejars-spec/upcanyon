@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-14T18:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T16:00:00-07:00",
+      "startTime": "2026-12-14T15:00:00-07:00",
       "isDaytime": true,
       "temperature": 36,
       "temperatureUnit": "F",
@@ -24,6 +24,19 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-14T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "2 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-14T16:00:00-07:00",
@@ -166,34 +179,21 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-15T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-14T12:00:00-07:00",
+        "startTime": "2026-12-14T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 13,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 2pm. Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. South wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/snow?size=medium"
+        "windSpeed": "2 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 36 in the afternoon. North northwest wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,7 +370,7 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-14T22:55:00+00:00",
+      "timestamp": "2026-12-14T23:05:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 34,
       "windMph": 0,

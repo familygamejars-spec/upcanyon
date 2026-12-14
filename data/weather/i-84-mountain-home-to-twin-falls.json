@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-14T12:00:00-07:00",
+        "startTime": "2026-12-14T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 3,
-        "windSpeed": "10 to 17 mph",
+        "windSpeed": "10 to 16 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 41. West wind 10 to 17 mph, with gusts as high as 28 mph.",
+        "detailedForecast": "Sunny, with a high near 41. West wind 10 to 16 mph, with gusts as high as 25 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,30/snow,30?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KMUO",
+      "stationName": "Mountain Home Air Force Base",
+      "distanceKm": 46.4,
+      "elevationM": 912.876,
+      "timestamp": "2026-12-14T22:55:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 44,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 250,
+      "humidity": 70,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
