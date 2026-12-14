@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KMYL",
-      "stationName": "McCall Airport",
-      "distanceKm": 1.8,
-      "elevationM": 1530.096,
-      "timestamp": "2026-12-14T07:40:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 19,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 93,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.1644394a6a57047006aed4211b381beff2c958a7.002.1",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 3,
-      "next72In": 3,
+      "next24In": 1,
+      "next48In": 2.9,
+      "next72In": 2.9,
       "gridUpdated": "2026-12-14T06:29:34+00:00"
     }
   }
