@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T09:12:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T03:00:00-07:00",
+      "startTime": "2026-12-14T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 46,
-      "windSpeed": "12 mph",
+      "precipChance": 38,
+      "windSpeed": "13 mph",
       "windDirection": "NW",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 46,
-        "windSpeed": "12 mph",
-        "windDirection": "NW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T04:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "7 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-14T03:00:00-07:00",
+        "startTime": "2026-12-14T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
-        "precipChance": 46,
+        "precipChance": 38,
         "windSpeed": "13 mph",
         "windDirection": "NW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. Low around 22, with temperatures rising to around 28 overnight. Northwest wind around 13 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
+        "detailedForecast": "A chance of snow. Mostly cloudy. Low around 22, with temperatures rising to around 28 overnight. Northwest wind around 13 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
         "name": "Monday",
@@ -370,9 +370,9 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-14T08:00:00+00:00",
+      "timestamp": "2026-12-14T10:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
+      "temperatureF": 26,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,

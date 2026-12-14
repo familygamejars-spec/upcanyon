@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T09:12:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T03:00:00-07:00",
+      "startTime": "2026-12-14T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 20,
       "temperatureUnit": "F",
-      "precipChance": 67,
-      "windSpeed": "0 mph",
-      "windDirection": "",
+      "precipChance": 63,
+      "windSpeed": "1 mph",
+      "windDirection": "N",
       "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 67,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T04:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-14T03:00:00-07:00",
+        "startTime": "2026-12-14T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
-        "precipChance": 67,
+        "precipChance": 63,
         "windSpeed": "1 mph",
-        "windDirection": "NNE",
+        "windDirection": "N",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely and areas of fog. Mostly cloudy, with a low around 19. North northeast wind around 1 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
+        "detailedForecast": "Snow likely and areas of fog. Mostly cloudy, with a low around 19. North wind around 1 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       },
       {
         "name": "Monday",
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 0.6,
-      "next48In": 2.4,
+      "next24In": 0.5,
+      "next48In": 2.3,
       "next72In": 2.6,
       "gridUpdated": "2026-12-14T09:12:41+00:00"
     }
