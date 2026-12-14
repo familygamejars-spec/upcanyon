@@ -1162,25 +1162,6 @@
       "plannedEnd": "2027-01-01T06:59:00.000Z"
     },
     {
-      "id": 40189,
-      "roadway": "US 6;US 50",
-      "direction": "EB",
-      "type": "roadwork",
-      "subType": "traffic construction",
-      "category": "Road Maintenance",
-      "description": "Nighttime lane closures for paving.",
-      "location": "US-6 near the Nevada stateline | PIN 12345",
-      "county": "Millard",
-      "lanesAffected": "No Data",
-      "fullClosure": false,
-      "severity": "Unknown",
-      "lat": 39.05462,
-      "lon": -114.01595,
-      "reported": "2026-12-09T07:00:00.000Z",
-      "start": "2026-12-09T07:00:00.000Z",
-      "plannedEnd": "2027-01-07T06:59:00.000Z"
-    },
-    {
       "id": 40357,
       "roadway": "",
       "direction": "EB",
@@ -1311,6 +1292,25 @@
       "lon": -111.97551,
       "reported": "2026-12-14T21:45:45.000Z",
       "start": "2026-12-14T21:45:45.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 40905,
+      "roadway": "SR 73",
+      "direction": "EB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, EB E Main St at 1200 E (Lehi). Right Shoulder Blocked.",
+      "location": "",
+      "county": "Utah",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 40.38839,
+      "lon": -111.83004,
+      "reported": "2026-12-14T22:27:37.000Z",
+      "start": "2026-12-14T22:27:37.000Z",
       "plannedEnd": null
     }
   ]
