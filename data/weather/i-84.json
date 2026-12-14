@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-13T18:31:01+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-13T19:00:00-07:00",
+      "startTime": "2026-12-13T20:00:00-07:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 24,
       "temperatureUnit": "F",
-      "precipChance": 51,
-      "windSpeed": "5 mph",
+      "precipChance": 81,
+      "windSpeed": "3 mph",
       "windDirection": "W",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-13T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "5 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-13T20:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-13T19:00:00-07:00",
+        "startTime": "2026-12-13T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 81,
-        "windSpeed": "0 to 5 mph",
-        "windDirection": "WSW",
+        "windSpeed": "0 to 3 mph",
+        "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. Low around 20, with temperatures rising to around 23 overnight. West southwest wind 0 to 5 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow. Cloudy. Low around 20, with temperatures rising to around 23 overnight. Southwest wind 0 to 3 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,50?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 16.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-14T02:25:00+00:00",
+      "timestamp": "2026-12-14T02:40:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 28,
-      "windMph": 5,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 140,
+      "windDirection": 200,
       "humidity": 43,
       "representative": false
     },
