@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T06:29:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T00:00:00-07:00",
+      "startTime": "2026-12-14T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 7,
-      "windSpeed": "9 mph",
+      "windSpeed": "10 mph",
       "windDirection": "W",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "9 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T01:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-14T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "14 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-14T00:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-13T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 32,
         "windSpeed": "10 mph",
         "windDirection": "W",
-        "shortForecast": "Chance Freezing Rain",
+        "shortForecast": "Mostly Cloudy then Chance Freezing Rain",
         "detailedForecast": "A chance of freezing rain and a chance of rain and snow showers after 5am. Mostly cloudy, with a low around 31. West wind around 10 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow_fzra,30?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow_fzra,30?size=medium"
       },
       {
         "name": "Monday",
@@ -370,10 +370,10 @@
       "stationName": "Mountain Home Air Force Base",
       "distanceKm": 46.4,
       "elevationM": 912.876,
-      "timestamp": "2026-12-14T07:06:00+00:00",
+      "timestamp": "2026-12-14T07:28:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 8,
+      "temperatureF": 28,
+      "windMph": 7,
       "windGustMph": null,
       "windDirection": 230,
       "humidity": 93,
