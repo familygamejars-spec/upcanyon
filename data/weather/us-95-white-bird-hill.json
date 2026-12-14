@@ -370,33 +370,33 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-14T06:35:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 29,
-      "windMph": 6,
+      "timestamp": "2026-12-14T07:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 28,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 99,
+      "windDirection": 0,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.93c373205ac2fc0ffb115749d5cc03e26454e7c5.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.36a4ea2a8e64cc4d52699a8cc1588bf5c54add43.004.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 12 at 12:50PM MST until December 14 at 8:00AM MST by NWS Missoula MT",
-        "description": "* WHAT...Snow expected. Total snow accumulations 2 to 5 inches. Up to\n8 inches in the terrain above Highway 95.\n\n* WHERE...Greer Grade, Highway 95 Slate Creek to Riggins, Camas\nPrairie, White Bird Grade, and Grangeville and vicinity.\n\n* WHEN...From 4 AM Sunday to 7 AM PST Monday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Monday morning commute.",
+        "headline": "Winter Weather Advisory issued December 14 at 12:29AM MST until December 14 at 8:00AM MST by NWS Missoula MT",
+        "description": "* WHAT...Wet snow. Additional snow accumulations up to one inch.\n\n* WHERE...Greer Grade, White Bird Grade, Grangeville and vicinity,\nCamas Prairie, and Highway 95 Slate Creek to Riggins.\n\n* WHEN...Until 7 AM PST Monday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning commute.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-13T05:00:00-07:00",
+        "onset": "2026-12-14T00:29:00-07:00",
         "ends": "2026-12-14T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93c373205ac2fc0ffb115749d5cc03e26454e7c5.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36a4ea2a8e64cc4d52699a8cc1588bf5c54add43.004.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 0.6,
-      "next72In": 0.6,
+      "next24In": 0.4,
+      "next48In": 0.5,
+      "next72In": 0.5,
       "gridUpdated": "2026-12-14T06:21:49+00:00"
     }
   }
