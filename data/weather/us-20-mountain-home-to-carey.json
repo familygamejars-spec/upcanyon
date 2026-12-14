@@ -145,7 +145,7 @@
         "name": "",
         "startTime": "2026-12-14T20:00:00-07:00",
         "isDaytime": false,
-        "temperature": 28,
+        "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "8 mph",
@@ -158,7 +158,7 @@
         "name": "",
         "startTime": "2026-12-14T21:00:00-07:00",
         "isDaytime": false,
-        "temperature": 26,
+        "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "8 mph",
@@ -171,7 +171,7 @@
         "name": "",
         "startTime": "2026-12-14T22:00:00-07:00",
         "isDaytime": false,
-        "temperature": 25,
+        "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "7 mph",
@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-14T08:00:00-07:00",
+        "startTime": "2026-12-14T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "10 to 15 mph",
+        "precipChance": 3,
+        "windSpeed": "12 to 15 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 36, with temperatures falling to around 30 in the afternoon. West wind 10 to 15 mph, with gusts as high as 24 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "detailedForecast": "Sunny. High near 36, with temperatures falling to around 30 in the afternoon. West wind 12 to 15 mph, with gusts as high as 24 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,14 +365,27 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,30?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 78.2,
+      "elevationM": 1225.9056,
+      "timestamp": "2026-12-14T18:10:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 34,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 280,
+      "humidity": 100,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0.4,
-      "next48In": 0.5,
-      "next72In": 0.6,
-      "gridUpdated": "2026-12-14T14:38:50+00:00"
+      "next48In": 0.4,
+      "next72In": 0.4,
+      "gridUpdated": "2026-12-14T18:29:35+00:00"
     }
   }
 }

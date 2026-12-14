@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 90.4,
+      "elevationM": 1225.9056,
+      "timestamp": "2026-12-14T18:10:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 34,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 280,
+      "humidity": 100,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
