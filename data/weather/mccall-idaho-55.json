@@ -366,37 +366,37 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 67.7,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-14T04:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 24,
-      "windMph": 1,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 1.8,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-14T04:45:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
+      "temperatureF": 23,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 262,
-      "humidity": 91,
-      "representative": false
+      "windDirection": 0,
+      "humidity": 86,
+      "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.553bce6d12100d6d0af7bfa169f86e23c5bf37cf.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.1644394a6a57047006aed4211b381beff2c958a7.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 13 at 2:43PM MST until December 13 at 11:00PM MST by NWS Boise ID",
-        "description": "* WHAT...Snow. Additional snow accumulations 1 to 3 inches.\n\n* WHERE...In Idaho, West Central Mountains. In Oregon, Baker County.\n\n* WHEN...Until 11 PM MST /10 PM PST/ this evening.\n\n* IMPACTS...Travel could be very difficult. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.",
+        "headline": "Winter Weather Advisory issued December 13 at 10:08PM MST until December 14 at 8:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Snow. Additional snow accumulations up to 3 inches.\n\n* WHERE...In Idaho, West Central Mountains. In Oregon, Baker County.\n\n* WHEN...Until 8 AM MST /7 AM PST/ Monday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-13T14:43:00-07:00",
-        "ends": "2026-12-13T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.553bce6d12100d6d0af7bfa169f86e23c5bf37cf.001.1"
+        "onset": "2026-12-13T22:08:00-07:00",
+        "ends": "2026-12-14T08:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1644394a6a57047006aed4211b381beff2c958a7.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 1.9,
-      "next48In": 3.9,
-      "next72In": 3.9,
+      "next24In": 1.7,
+      "next48In": 3.7,
+      "next72In": 3.7,
       "gridUpdated": "2026-12-13T19:04:35+00:00"
     }
   }
