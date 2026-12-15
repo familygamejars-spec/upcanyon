@@ -370,16 +370,28 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-15T09:35:00+00:00",
+      "timestamp": "2026-12-15T09:53:00+00:00",
       "textDescription": "Fog/Mist",
-      "temperatureF": 28,
+      "temperatureF": 29,
       "windMph": 3,
       "windGustMph": null,
-      "windDirection": 290,
-      "humidity": 100,
+      "windDirection": 280,
+      "humidity": 96,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.b8cd88df1eb1a04cb0c58db7766b74830c9044f6.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 15 at 3:28AM MST by NWS Pocatello ID",
+        "description": "We continue to see pockets of freezing drizzle this morning across\nportions of the Upper Snake Plain, into portions of the Teton\nValley, and Island Park. This is creating a thin sheet of ice on\nmultiple surfaces, including black ice on roadways. Slow down and\nallow extra time when encountering these conditions.",
+        "instruction": null,
+        "onset": "2026-12-15T03:28:00-07:00",
+        "ends": "2026-12-15T07:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8cd88df1eb1a04cb0c58db7766b74830c9044f6.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
     "snow": {
       "next24In": 0.5,
