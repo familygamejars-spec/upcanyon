@@ -3,6 +3,84 @@
   "staleAfterMinutes": 90,
   "data": [
     {
+      "id": "urn:oid:2.49.0.1.840.0.d9b0a1ab9f5c4588012102e955acafc21f69775b.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "headline": "Special Weather Statement issued December 15 at 2:03PM MST by NWS Salt Lake City UT",
+      "onset": "2026-12-15T14:03:00-07:00",
+      "ends": "2026-12-15T15:15:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9b0a1ab9f5c4588012102e955acafc21f69775b.001.1",
+      "zones": [
+        "UTZ101",
+        "UTZ102",
+        "UTZ103",
+        "UTZ104",
+        "UTZ107",
+        "UTZ108",
+        "UTZ110"
+      ],
+      "rings": [
+        [
+          [
+            -113.31,
+            41.12
+          ],
+          [
+            -112.57,
+            41.51
+          ],
+          [
+            -112.19,
+            41.76
+          ],
+          [
+            -111.85,
+            42
+          ],
+          [
+            -111.78,
+            42
+          ],
+          [
+            -111.2,
+            41.47
+          ],
+          [
+            -111.2,
+            41.46
+          ],
+          [
+            -111.22,
+            41.41
+          ],
+          [
+            -111.22,
+            41.37
+          ],
+          [
+            -111.51,
+            41.14
+          ],
+          [
+            -112,
+            40.92
+          ],
+          [
+            -112.01,
+            40.92
+          ],
+          [
+            -112.69,
+            40.58
+          ],
+          [
+            -113.31,
+            41.12
+          ]
+        ]
+      ]
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.aeba7b25e375660345e96b178b12193ed5e43640.001.1",
       "event": "Wind Advisory",
       "severity": "Moderate",

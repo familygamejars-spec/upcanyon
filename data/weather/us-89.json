@@ -370,7 +370,7 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-15T19:55:00+00:00",
+      "timestamp": "2026-12-15T20:20:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 43,
       "windMph": 17,
@@ -379,12 +379,24 @@
       "humidity": 57,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.d9b0a1ab9f5c4588012102e955acafc21f69775b.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 15 at 2:03PM MST by NWS Salt Lake City UT",
+        "description": "At 203 PM MST, Doppler radar was tracking an area of heavy snow along\na line from 6 miles east of Utah State University to 12 miles east of\nUtah Test and Training Range North, moving southeast at 35 mph.\nExpect a rapid onset o snow with visibility dropping to 1 mile or\nless and wind gusts of 30 to 50 mph.\n\nLocations impacted include...\nOgden, Layton, Logan, Farmington, Brigham City, Tremonton, Hill Air\nForce Base, Cache, Roy, Clearfield, Kaysville, Syracuse, Clinton,\nNorth Ogden, South Ogden, Smithfield, Washington Terrace, Riverdale\nand Hyrum.\n\nThis includes the following highways...\nInterstate 84 between mile markers 39 and 42...and between mile\nmarkers 82 and 102. US Route 89 between mile markers 459 and 475.\nInterstate 80 in Utah between mile markers 60 and 87. Interstate 15\nbetween mile markers 323 and 384.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nThis area of heavy snow may intensify. Continue to monitor this\nsituation for potential warnings.",
+        "onset": "2026-12-15T14:03:00-07:00",
+        "ends": "2026-12-15T15:15:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9b0a1ab9f5c4588012102e955acafc21f69775b.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1&lon=-111.93",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 0.2,
-      "next72In": 0.2,
+      "next24In": 0.1,
+      "next48In": 0.1,
+      "next72In": 0.1,
       "gridUpdated": "2026-12-15T16:51:03+00:00"
     }
   }

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-15T13:00:00-07:00",
+        "startTime": "2026-12-15T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
         "precipChance": 59,
-        "windSpeed": "9 to 13 mph",
-        "windDirection": "WNW",
+        "windSpeed": "12 mph",
+        "windDirection": "NW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely after 2pm. Partly sunny. High near 45, with temperatures falling to around 32 in the afternoon. West northwest wind 9 to 13 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow likely. Mostly cloudy. High near 45, with temperatures falling to around 32 in the afternoon. Northwest wind around 12 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 8.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-15T19:35:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 41,
-      "windMph": null,
-      "windGustMph": 33,
-      "windDirection": null,
-      "humidity": 65,
-      "representative": true
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 13.5,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-15T20:20:00+00:00",
+      "textDescription": "Clear and Windy",
+      "temperatureF": 46,
+      "windMph": 22,
+      "windGustMph": null,
+      "windDirection": 180,
+      "humidity": 49,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
