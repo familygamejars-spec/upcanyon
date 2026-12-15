@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-15T08:51:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T03:00:00-07:00",
+      "startTime": "2026-12-15T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 22,
+      "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 26,
-      "windSpeed": "1 mph",
+      "precipChance": 30,
+      "windSpeed": "2 mph",
       "windDirection": "SSE",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 26,
-        "windSpeed": "1 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T04:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 33,
+        "windSpeed": "10 mph",
+        "windDirection": "W",
+        "shortForecast": "Scattered Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-15T03:00:00-07:00",
+        "startTime": "2026-12-15T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 30,
         "windSpeed": "2 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5am. Cloudy. Low around 20, with temperatures rising to around 23 overnight. South southeast wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "A chance of snow before 5am. Cloudy. Low around 20, with temperatures rising to around 23 overnight. South wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
