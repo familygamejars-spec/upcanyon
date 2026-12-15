@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-15T16:16:51+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T09:00:00-08:00",
+      "startTime": "2026-12-15T10:00:00-08:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 100,
-      "windSpeed": "20 mph",
-      "windDirection": "SW",
+      "precipChance": 91,
+      "windSpeed": "17 mph",
+      "windDirection": "W",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T09:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "20 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T10:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T21:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T09:00:00-08:00",
+        "startTime": "2026-12-15T08:00:00-08:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "LKTI1",
-      "stationName": "LOOKOUT",
-      "distanceKm": 16.8,
-      "elevationM": 1566.672,
-      "timestamp": "2026-12-15T15:00:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-15T17:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": null,
-      "representative": false
+      "temperatureF": 33,
+      "windMph": 4,
+      "windGustMph": 9,
+      "windDirection": 186,
+      "humidity": 96,
+      "representative": true
     },
     "alerts": [
       {
