@@ -12,18 +12,31 @@
     "forecastUpdated": "2026-12-15T06:31:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T01:00:00-07:00",
+      "startTime": "2026-12-15T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 22,
+      "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 13,
+      "precipChance": 7,
       "windSpeed": "1 mph",
-      "windDirection": "ESE",
-      "shortForecast": "Mostly Cloudy",
+      "windDirection": "E",
+      "shortForecast": "Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-15T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 7,
+        "windSpeed": "1 mph",
+        "windDirection": "E",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-15T01:00:00-07:00",
@@ -166,34 +179,21 @@
         "shortForecast": "Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-15T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 90,
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-15T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-14T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 30,
         "windSpeed": "2 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow between 2am and 5am. Cloudy. Low around 20, with temperatures rising to around 23 overnight. South southeast wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+        "windDirection": "SE",
+        "shortForecast": "Cloudy then Chance Light Snow",
+        "detailedForecast": "A chance of snow between 2am and 5am. Cloudy. Low around 20, with temperatures rising to around 23 overnight. Southeast wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/ovc/snow,30?size=medium"
       },
       {
         "name": "Tuesday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD55",
-      "stationName": "Henry's Lake",
-      "distanceKm": 42,
-      "elevationM": 2016.8616,
-      "timestamp": "2026-12-15T07:30:00+00:00",
+      "stationId": "IPFI1",
+      "stationName": "ISLAND PARK",
+      "distanceKm": 20.1,
+      "elevationM": 1931.5176,
+      "timestamp": "2026-12-15T07:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 9,
-      "windGustMph": 13,
-      "windDirection": 128,
-      "humidity": 96,
+      "temperatureF": 23,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 249,
+      "humidity": 97,
       "representative": false
     },
     "alerts": [],

@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-15T00:00:00-08:00",
+        "name": "Tonight",
+        "startTime": "2026-12-14T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 100,
         "windSpeed": "6 to 15 mph",
         "windDirection": "SW",
-        "shortForecast": "Rain And Snow",
+        "shortForecast": "Light Rain",
         "detailedForecast": "Rain before 3am, then rain and snow between 3am and 4am, then rain and snow. Cloudy. Low around 33, with temperatures rising to around 37 overnight. Southwest wind 6 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/rain,80/snow,100?size=medium"
       },
       {
         "name": "Tuesday",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-15T07:30:00+00:00",
+      "timestamp": "2026-12-15T07:45:00+00:00",
       "textDescription": "",
       "temperatureF": 33,
       "windMph": 2,
-      "windGustMph": 6,
-      "windDirection": 41,
+      "windGustMph": 4,
+      "windDirection": 358,
       "humidity": 99,
       "representative": true
     },
