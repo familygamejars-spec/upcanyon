@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-15T18:31:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T11:00:00-07:00",
+      "startTime": "2026-12-15T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 78,
-      "windSpeed": "16 mph",
-      "windDirection": "SW",
+      "precipChance": 89,
+      "windSpeed": "18 mph",
+      "windDirection": "WSW",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "16 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T12:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "14 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-15T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-15T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 89,
-        "windSpeed": "16 to 24 mph",
-        "windDirection": "WSW",
+        "windSpeed": "18 to 24 mph",
+        "windDirection": "W",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 2pm. Mostly cloudy. High near 28, with temperatures falling to around 23 in the afternoon. West southwest wind 16 to 24 mph, with gusts as high as 41 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,90?size=medium"
+        "detailedForecast": "Snow before 2pm. Mostly cloudy. High near 28, with temperatures falling to around 23 in the afternoon. West wind 18 to 24 mph, with gusts as high as 41 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,26 +370,26 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-15T17:45:00+00:00",
+      "timestamp": "2026-12-15T19:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
-      "windMph": null,
-      "windGustMph": 31,
-      "windDirection": null,
-      "humidity": 73,
+      "temperatureF": 33,
+      "windMph": 7,
+      "windGustMph": 23,
+      "windDirection": 204,
+      "humidity": 94,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.2b0a61d35b98e6374f2dbf3d28e6930af3525242.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.183fb9eee479ac7204f28336cade61735646e21c.002.1",
         "event": "Snow Squall Warning",
         "severity": "Severe",
-        "headline": "Snow Squall Warning issued December 15 at 11:37AM MST until December 15 at 12:45PM MST by NWS Pocatello ID",
-        "description": "The National Weather Service in Pocatello has issued a\n\n* Snow Squall Warning for...\nSoutheastern Blaine County in central Idaho...\nCentral Bannock County in southeastern Idaho...\nSouthwestern Bingham County in southeastern Idaho...\nEastern Cassia County in southeastern Idaho...\nCentral Oneida County in southeastern Idaho...\nPower County in southeastern Idaho...\n\n* Until 1245 PM MST.\n\n* At 1137 AM MST, A dangerous snow squall was located along a line\nfrom 9 miles southwest of Aberdeen to 11 miles northeast of\nJuniper, or along a line from 10 miles northwest of American Falls\nto 29 miles west of Malad, moving east at 45 mph.\n\nHAZARD...Intense bursts of heavy snow and gusty winds leading to\nblowing snow and rapidly falling visibility. Winds will\ngust upwards of 40 to 50 mph with visibility nearing 1/4\nmile for brief periods.\n\nSOURCE...Radar indicated.\n\nIMPACT...Travel will become difficult and potentially dangerous\nwithin minutes.\n\n* Locations impacted include...\nPocatello, American Falls, McCammon, Neeley, American Falls\nReservoir, Chubbuck, Aberdeen, Inkom, Rockland, Fort Hall Bannock\nPeak, Fort Hall Bannock Creek Lodge, Cold Water Rest Area,\nPocatello Airport, Juniper, Holbrook Summit, Portneuf Gap, Fort\nHall Buffalo Lodge, Pauline and Roy.",
+        "headline": "Snow Squall Warning issued December 15 at 12:19PM MST until December 15 at 12:45PM MST by NWS Pocatello ID",
+        "description": "At 1219 PM MST, a dangerous snow squall was located along a line from\nnear Fort Hall Townsite to 6 miles southwest of Downey, or along a\nline from 9 miles northeast of Pocatello to 9 miles west of Swanlake,\nmoving east at 45 mph.\n\nHAZARD...Intense bursts of heavy snow and gusty winds leading to\nblowing snow and rapidly falling visibility. Winds will gust\nupwards of 40 to 50 mph with visibility nearing 1/4 mile for\nbrief periods.\n\nSOURCE...Radar indicated.\n\nIMPACT...Travel will become difficult and potentially dangerous\nwithin minutes.\n\nLocations impacted include...\nPocatello, McCammon, Inkom, Rockland, Fort Hall Bannock Peak,\nPortneuf Gap, Pauline, Arbon, Daniels Reservoir, Mink Creek Pass,\nHawkins Reservoir and Roy.",
         "instruction": "Slow Down! Rapid changes in visibility and road conditions are\nexpected with this dangerous snow squall. Be alert for sudden\nwhiteout conditions.",
-        "onset": "2026-12-15T11:37:00-07:00",
+        "onset": "2026-12-15T12:19:00-07:00",
         "ends": "2026-12-15T12:45:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b0a61d35b98e6374f2dbf3d28e6930af3525242.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.183fb9eee479ac7204f28336cade61735646e21c.002.1"
       },
       {
         "id": "urn:oid:2.49.0.1.840.0.8cb579dbef47ace7225b19e9a7c96ca67454392e.001.1",

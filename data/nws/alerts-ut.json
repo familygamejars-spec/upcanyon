@@ -3,134 +3,31 @@
   "staleAfterMinutes": 90,
   "data": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.066d26efede3c39d1e1e91641af633e8bf773ea3.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.183fb9eee479ac7204f28336cade61735646e21c.002.1",
       "event": "Snow Squall Warning",
       "severity": "Severe",
-      "headline": "Snow Squall Warning issued December 15 at 11:47AM MST until December 15 at 12:30PM MST by NWS Pocatello ID",
-      "onset": "2026-12-15T11:47:00-07:00",
-      "ends": "2026-12-15T12:30:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.066d26efede3c39d1e1e91641af633e8bf773ea3.001.1",
-      "zones": [
-        "IDC023",
-        "IDC033",
-        "IDC043",
-        "IDC051",
-        "IDC065"
-      ],
-      "rings": [
-        [
-          [
-            -113.08,
-            43.87
-          ],
-          [
-            -112.5,
-            44.36
-          ],
-          [
-            -112.46,
-            44.48
-          ],
-          [
-            -112.38,
-            44.46
-          ],
-          [
-            -112.35,
-            44.54
-          ],
-          [
-            -112.26,
-            44.57
-          ],
-          [
-            -112.11,
-            44.52
-          ],
-          [
-            -111.87,
-            44.56
-          ],
-          [
-            -111.82,
-            44.51
-          ],
-          [
-            -111.7,
-            44.56
-          ],
-          [
-            -111.46,
-            44.54
-          ],
-          [
-            -111.51,
-            44.56
-          ],
-          [
-            -111.52,
-            44.64
-          ],
-          [
-            -111.47,
-            44.67
-          ],
-          [
-            -111.49,
-            44.71
-          ],
-          [
-            -111.43,
-            44.72
-          ],
-          [
-            -111.47,
-            44.4
-          ],
-          [
-            -111.64,
-            43.9
-          ],
-          [
-            -113.08,
-            43.87
-          ]
-        ]
-      ]
-    },
-    {
-      "id": "urn:oid:2.49.0.1.840.0.2b0a61d35b98e6374f2dbf3d28e6930af3525242.001.1",
-      "event": "Snow Squall Warning",
-      "severity": "Severe",
-      "headline": "Snow Squall Warning issued December 15 at 11:37AM MST until December 15 at 12:45PM MST by NWS Pocatello ID",
-      "onset": "2026-12-15T11:37:00-07:00",
+      "headline": "Snow Squall Warning issued December 15 at 12:19PM MST until December 15 at 12:45PM MST by NWS Pocatello ID",
+      "onset": "2026-12-15T12:19:00-07:00",
       "ends": "2026-12-15T12:45:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b0a61d35b98e6374f2dbf3d28e6930af3525242.001.1",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.183fb9eee479ac7204f28336cade61735646e21c.002.1",
       "zones": [
         "IDC005",
-        "IDC011",
-        "IDC013",
-        "IDC031",
         "IDC071",
         "IDC077"
       ],
       "rings": [
         [
           [
-            -113.31,
-            42
-          ],
-          [
-            -113.26,
+            -112.98,
             42.24
           ],
           [
-            -113.31,
-            42.93
+            -113,
+            42.47
           ],
           [
-            -112.57,
-            43.07
+            -113,
+            42.55
           ],
           [
             -112.32,
@@ -145,12 +42,61 @@
             42.21
           ],
           [
-            -113.29,
+            -112.98,
+            42.24
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "urn:oid:2.49.0.1.840.0.92c6c59fe3d8c13a0f9d807f750e28ee6a26c95a.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "headline": "Special Weather Statement issued December 15 at 12:08PM MST by NWS Salt Lake City UT",
+      "onset": "2026-12-15T12:08:00-07:00",
+      "ends": "2026-12-15T13:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92c6c59fe3d8c13a0f9d807f750e28ee6a26c95a.001.1",
+      "zones": [
+        "UTZ101",
+        "UTZ103"
+      ],
+      "rings": [
+        [
+          [
+            -114.04,
+            41.74
+          ],
+          [
+            -113.57,
+            41.99
+          ],
+          [
+            -113,
             42
           ],
           [
-            -113.31,
+            -112.39,
             42
+          ],
+          [
+            -112.17,
+            41.76
+          ],
+          [
+            -113.09,
+            41.37
+          ],
+          [
+            -113.81,
+            41.13
+          ],
+          [
+            -114.04,
+            41.58
+          ],
+          [
+            -114.04,
+            41.74
           ]
         ]
       ]
