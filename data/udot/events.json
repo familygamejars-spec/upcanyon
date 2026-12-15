@@ -1320,7 +1320,7 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, NB US-89 at MP 398 (S of 400 N, Fruit Heights). 2 Left Lanes (of 3 Lanes) Blocked, Left Shoulder Blocked, Right Shoulder Blocked.",
+      "description": "Crash, NB US-89 at MP 398 (S of 400 N, Fruit Heights). Left Lane (of 3 Lanes) Blocked, Left Shoulder Blocked, Right Shoulder Blocked.",
       "location": "",
       "county": "Davis",
       "lanesAffected": "Blocked",
@@ -1349,6 +1349,25 @@
       "lon": -111.90428,
       "reported": "2026-12-15T15:25:05.000Z",
       "start": "2026-12-15T15:25:05.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 40956,
+      "roadway": "SR 193",
+      "direction": "EB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, EB SR-193 at MP 2.7 (1000 W, Clearfield). Right Shoulder Blocked.",
+      "location": "",
+      "county": "Davis",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 41.11065,
+      "lon": -112.04504,
+      "reported": "2026-12-15T15:36:15.000Z",
+      "start": "2026-12-15T15:36:15.000Z",
       "plannedEnd": null
     }
   ]
