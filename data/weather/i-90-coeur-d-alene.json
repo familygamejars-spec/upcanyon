@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-15T06:31:16+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T22:00:00-08:00",
+      "startTime": "2026-12-14T23:00:00-08:00",
       "isDaytime": false,
       "temperature": 37,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T22:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 92,
-        "windSpeed": "8 mph",
-        "windDirection": "SE",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T23:00:00-08:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T10:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "16 mph",
+        "windDirection": "SW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-15T06:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 3,
-      "windGustMph": 9,
-      "windDirection": 315,
-      "humidity": 99,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.d1058d25839a5edf0d163f58ce1c6b975ac90cfd.002.1",
@@ -395,7 +382,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0.7,
-      "next48In": 0.8,
+      "next48In": 0.9,
       "next72In": 1.7,
       "gridUpdated": "2026-12-15T06:31:16+00:00"
     }
