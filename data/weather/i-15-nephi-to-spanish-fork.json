@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T18:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T16:00:00-07:00",
+      "startTime": "2026-12-14T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 21,
       "temperatureUnit": "F",
       "precipChance": 2,
       "windSpeed": "5 mph",
       "windDirection": "NW",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "5 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "7 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-14T16:00:00-07:00",
+        "startTime": "2026-12-14T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 20,
-      "elevationM": 1530.7056,
-      "timestamp": "2026-12-14T23:15:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 36,
+      "stationId": "K41U",
+      "stationName": "Manti-Ephraim Airport",
+      "distanceKm": 64.7,
+      "elevationM": 1676.4,
+      "timestamp": "2026-12-15T00:15:00+00:00",
+      "textDescription": "Partly Cloudy",
+      "temperatureF": 30,
       "windMph": 7,
       "windGustMph": null,
-      "windDirection": 180,
-      "humidity": 60,
+      "windDirection": 190,
+      "humidity": 73,
       "representative": false
     },
     "alerts": [],

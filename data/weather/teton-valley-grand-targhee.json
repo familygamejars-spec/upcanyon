@@ -9,7 +9,7 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-14T21:31:26+00:00",
+    "forecastUpdated": "2026-12-14T23:47:23+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-14T17:00:00-07:00",
@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-14T15:00:00-07:00",
+        "startTime": "2026-12-14T17:00:00-07:00",
         "isDaytime": true,
-        "temperature": 20,
+        "temperature": 22,
         "temperatureUnit": "F",
-        "precipChance": 71,
-        "windSpeed": "8 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Snow Showers Likely",
-        "detailedForecast": "Snow showers likely. Mostly cloudy, with a high near 20. North northwest wind around 8 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
+        "precipChance": 30,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "A chance of snow showers. Mostly cloudy. High near 22, with temperatures falling to around 19 in the afternoon. West northwest wind around 5 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KJAC",
-      "stationName": "Jackson, Jackson Hole Airport",
-      "distanceKm": 26.8,
-      "elevationM": 1965.96,
-      "timestamp": "2026-12-14T21:19:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "stationId": "K46U",
+      "stationName": "Alpine",
+      "distanceKm": 67.2,
+      "elevationM": 1717.2432,
+      "timestamp": "2026-12-15T00:15:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 27,
-      "windMph": 8,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 340,
-      "humidity": 80,
+      "windDirection": 0,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [],

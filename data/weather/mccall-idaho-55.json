@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-14T16:00:00-07:00",
+        "startTime": "2026-12-14T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 15,
+        "precipChance": 5,
         "windSpeed": "1 mph",
         "windDirection": "W",
         "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog and a slight chance of snow showers. Cloudy, with a high near 29. West wind around 1 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "detailedForecast": "Areas of fog. Cloudy, with a high near 29. West wind around 1 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-14T23:50:00+00:00",
+      "timestamp": "2026-12-14T23:51:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 30,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 86,
+      "humidity": 85,
       "representative": true
     },
     "alerts": [],
