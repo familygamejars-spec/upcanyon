@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-14T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-15T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 0,
         "windSpeed": "7 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 20. West wind around 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 20. West wind around 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Tuesday",
@@ -370,13 +370,13 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-15T10:20:00+00:00",
+      "timestamp": "2026-12-15T11:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 43.51,
-      "humidity": 90,
+      "temperatureF": 26,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 83.2,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [],
