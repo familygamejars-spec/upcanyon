@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-15T13:29:52+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T07:00:00-07:00",
+      "startTime": "2026-12-15T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 14,
+      "precipChance": 21,
       "windSpeed": "9 mph",
       "windDirection": "W",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Slight Chance Rain Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "9 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "6 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T07:00:00-07:00",
+        "startTime": "2026-12-15T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "9 to 16 mph",
         "windDirection": "WNW",
         "shortForecast": "Chance Rain Showers then Mostly Sunny",
-        "detailedForecast": "A chance of rain showers between 8am and 11am. Mostly sunny, with a high near 44. West northwest wind 9 to 16 mph, with gusts as high as 28 mph. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of rain showers before 11am. Mostly sunny, with a high near 44. West northwest wind 9 to 16 mph, with gusts as high as 28 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/day/rain_showers,30/sct?size=medium"
       },
       {
@@ -366,32 +366,20 @@
       }
     ],
     "observation": {
-      "stationId": "KMAN",
-      "stationName": "Nampa Municipal Airport",
-      "distanceKm": 7.3,
-      "elevationM": 772.9728,
-      "timestamp": "2026-12-15T13:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 5,
+      "stationId": "KEUL",
+      "stationName": "Caldwell - Caldwell Industrial Airport",
+      "distanceKm": 14.7,
+      "elevationM": 737.9208,
+      "timestamp": "2026-12-15T14:24:00+00:00",
+      "textDescription": "Light Rain",
+      "temperatureF": 34,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 160,
+      "windDirection": 310,
       "humidity": 100,
-      "representative": true
+      "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.def0265936b964c4fbe61e812ab58976947f4c76.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 15 at 7:08AM MST by NWS Boise ID",
-        "description": "At 708 AM MST, Doppler radar was tracking a gust front along a line\nextending from near Placerville to near Squaw Butte. Movement was\nsoutheast at 35 mph.\n\nHAZARD...Wind gusts up to 40 mph.\n\nSOURCE...Radar indicated.\n\nIMPACT...Gusty winds could knock down tree limbs and blow around\nunsecured objects. Areas of blowing dust possible.\n\nLocations impacted include...\nBoise, Nampa, Meridian, Eagle, Kuna, Garden City, Star, Melba, Swan\nFalls, Murphy, Arrowrock Dam, Lucky Peak Reservoir, Guffey, Cinder\nCone Butte, Hidden Springs, Givens Hot Springs, Lucky Peak Dam,\nOreana, Boise Stage Stop, and Blacks Creek Reservoir.",
-        "instruction": "If outdoors, consider seeking shelter inside a building.",
-        "onset": "2026-12-15T07:08:00-07:00",
-        "ends": "2026-12-15T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.def0265936b964c4fbe61e812ab58976947f4c76.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
     "snow": {
       "next24In": 0,

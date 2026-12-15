@@ -9,34 +9,21 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-15T12:21:41+00:00",
+    "forecastUpdated": "2026-12-15T15:02:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T06:00:00-08:00",
+      "startTime": "2026-12-15T07:00:00-08:00",
       "isDaytime": true,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 94,
-      "windSpeed": "18 mph",
+      "windSpeed": "20 mph",
       "windDirection": "SW",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T06:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 94,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T07:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "7 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T06:00:00-08:00",
+        "startTime": "2026-12-15T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -365,39 +365,26 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-15T14:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 13,
-      "windGustMph": null,
-      "windDirection": 201,
-      "humidity": 84,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.80160ab62ac1b8ef569827f3d8626ef83e304e2f.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.2b441903b68d56d5fd8638e629bf0c1dfefc70d3.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 15 at 2:11AM PST until December 15 at 12:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow expected above 4000 feet in elevation. Total snow\naccumulations between 2 and 4 inches.  Winds gusting to 40 mph.\n\n* WHERE...Lookout Pass.\n\n* WHEN...Until noon PST today.\n\n* IMPACTS...Plan on slippery road conditions. Moderate snow showers\ncould produce periods of very low visibility and a flash freeze on\nroads.\n\n* ADDITIONAL DETAILS...Periods of moderate snowfall rates between 1/2\nto 1 inch per hour are expected between 4 AM and 8 AM.",
+        "headline": "Winter Weather Advisory issued December 15 at 6:59AM PST until December 15 at 12:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow above 4000 feet in elevation. Additional snow\naccumulations up to two inches.\n\n* WHERE...Lookout Pass.\n\n* WHEN...Until noon PST today.\n\n* IMPACTS...Plan on slippery road conditions. Moderate snow showers\ncould produce periods of very low visibility and a flash freeze on\nroads.",
         "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
-        "onset": "2026-12-15T02:11:00-08:00",
+        "onset": "2026-12-15T06:59:00-08:00",
         "ends": "2026-12-15T12:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80160ab62ac1b8ef569827f3d8626ef83e304e2f.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b441903b68d56d5fd8638e629bf0c1dfefc70d3.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 1.4,
-      "next72In": 1.7,
-      "gridUpdated": "2026-12-15T12:21:41+00:00"
+      "next24In": 0.4,
+      "next48In": 1.3,
+      "next72In": 1.6,
+      "gridUpdated": "2026-12-15T15:02:13+00:00"
     }
   }
 }

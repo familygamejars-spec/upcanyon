@@ -9,10 +9,10 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-15T12:21:41+00:00",
+    "forecastUpdated": "2026-12-15T15:02:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T06:00:00-08:00",
+      "startTime": "2026-12-15T07:00:00-08:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T06:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 94,
-        "windSpeed": "17 mph",
-        "windDirection": "W",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T07:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T06:00:00-08:00",
+        "startTime": "2026-12-15T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "7 to 17 mph",
         "windDirection": "W",
         "shortForecast": "Rain And Snow then Partly Sunny",
-        "detailedForecast": "Rain and snow before 7am, then rain and snow between 7am and 10am. Partly sunny. High near 39, with temperatures falling to around 35 in the afternoon. West wind 7 to 17 mph, with gusts as high as 29 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain and snow before 10am. Partly sunny. High near 39, with temperatures falling to around 35 in the afternoon. West wind 7 to 17 mph, with gusts as high as 29 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90/bkn?size=medium"
       },
       {
@@ -381,15 +381,15 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.a4b1472a68e98cbdcfd05830179099daef251872.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.b16a6eb0a7b1b8d3c77c1141337986bb1b3657d0.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 14 at 1:40PM PST until December 15 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...West winds 20 to 30 mph with gusts 40 to 50 mph expected.\n\n* WHERE...Portions of North and North Central Idaho and Central, East\nCentral, North Central, Northeast, and Southeast Washington.\n\n* WHEN...From 1 AM to 4 PM PST Tuesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "headline": "Wind Advisory issued December 15 at 6:59AM PST until December 15 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...West winds 20 to 30 mph with gusts 40 to 50 mph expected.\n\n* WHERE...Portions of North and North Central Idaho and Central, East\nCentral, North Central, Northeast, and Southeast Washington.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "onset": "2026-12-15T01:00:00-08:00",
+        "onset": "2026-12-15T06:59:00-08:00",
         "ends": "2026-12-15T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4b1472a68e98cbdcfd05830179099daef251872.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b16a6eb0a7b1b8d3c77c1141337986bb1b3657d0.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
@@ -397,7 +397,7 @@
       "next24In": 0,
       "next48In": 0.7,
       "next72In": 0.7,
-      "gridUpdated": "2026-12-15T12:21:41+00:00"
+      "gridUpdated": "2026-12-15T15:02:13+00:00"
     }
   }
 }
