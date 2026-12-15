@@ -9,7 +9,7 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-15T16:16:51+00:00",
+    "forecastUpdated": "2026-12-15T18:31:42+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-15T10:00:00-08:00",
@@ -41,7 +41,7 @@
         "name": "",
         "startTime": "2026-12-15T11:00:00-08:00",
         "isDaytime": true,
-        "temperature": 37,
+        "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 21,
         "windSpeed": "16 mph",
@@ -54,7 +54,7 @@
         "name": "",
         "startTime": "2026-12-15T12:00:00-08:00",
         "isDaytime": true,
-        "temperature": 38,
+        "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 21,
         "windSpeed": "16 mph",
@@ -98,7 +98,7 @@
         "precipChance": 21,
         "windSpeed": "14 mph",
         "windDirection": "W",
-        "shortForecast": "Slight Chance Rain And Snow",
+        "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       },
@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T08:00:00-08:00",
+        "startTime": "2026-12-15T10:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 66,
-        "windSpeed": "7 to 17 mph",
+        "precipChance": 21,
+        "windSpeed": "7 to 16 mph",
         "windDirection": "W",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 2pm, then a slight chance of rain and snow between 2pm and 4pm. Partly sunny. High near 39, with temperatures falling to around 34 in the afternoon. West wind 7 to 17 mph, with gusts as high as 29 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,20?size=medium"
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow before 2pm, then a slight chance of rain and snow between 2pm and 4pm. Mostly sunny. High near 39, with temperatures falling to around 34 in the afternoon. West wind 7 to 16 mph, with gusts as high as 26 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -218,7 +218,7 @@
         "windSpeed": "3 to 7 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Sunny then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 4pm. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. Southeast wind 3 to 7 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of snow after 4pm. Partly sunny. High near 37, with temperatures falling to around 34 in the afternoon. Southeast wind 3 to 7 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,40?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "3 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 4am. Mostly cloudy, with a low around 32. South wind around 3 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "Snow likely before 1am, then snow likely and patchy freezing fog between 1am and 4am, then patchy fog. Mostly cloudy, with a low around 32. South wind around 3 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       },
       {
@@ -243,9 +243,9 @@
         "precipChance": 4,
         "windSpeed": "3 mph",
         "windDirection": "S",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy, with a high near 39. South wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/ovc?size=medium"
+        "shortForecast": "Areas Of Fog then Cloudy",
+        "detailedForecast": "Areas of fog before 10am. Cloudy, with a high near 39. South wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/fog/ovc?size=medium"
       },
       {
         "name": "Thursday Night",
@@ -266,8 +266,8 @@
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
-        "precipChance": 80,
-        "windSpeed": "6 mph",
+        "precipChance": 83,
+        "windSpeed": "3 to 9 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Cloudy, with a high near 41. Chance of precipitation is 80%.",
@@ -280,7 +280,7 @@
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 86,
-        "windSpeed": "8 mph",
+        "windSpeed": "9 to 15 mph",
         "windDirection": "SW",
         "shortForecast": "Light Rain",
         "detailedForecast": "Rain before 4am, then rain and snow. Cloudy, with a low around 36. Chance of precipitation is 90%.",
@@ -293,7 +293,7 @@
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 75,
-        "windSpeed": "7 mph",
+        "windSpeed": "9 to 16 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow before 7am, then rain and snow between 7am and 1pm, then rain and snow likely between 1pm and 4pm, then rain and snow likely. Mostly cloudy, with a high near 39. Chance of precipitation is 80%.",
@@ -306,7 +306,7 @@
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 75,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 to 9 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Cloudy, with a low around 33. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
@@ -319,10 +319,10 @@
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 75,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 to 10 mph",
         "windDirection": "SE",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Mostly cloudy, with a high near 39. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Rain and snow. Mostly cloudy, with a high near 39. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,70?size=medium"
       },
       {
@@ -332,10 +332,10 @@
         "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 57,
-        "windSpeed": "3 to 8 mph",
+        "windSpeed": "8 to 15 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain and snow likely. Mostly cloudy, with a low around 27. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Rain and snow likely. Mostly cloudy, with a low around 27. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,30?size=medium"
       },
       {
@@ -345,7 +345,7 @@
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 44,
-        "windSpeed": "3 mph",
+        "windSpeed": "6 to 9 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 31. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
@@ -357,8 +357,8 @@
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
-        "precipChance": 33,
-        "windSpeed": "2 mph",
+        "precipChance": 32,
+        "windSpeed": "1 to 6 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 21. Chance of precipitation is 30%.",
@@ -397,7 +397,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-15T16:16:51+00:00"
+      "gridUpdated": "2026-12-15T18:31:42+00:00"
     }
   }
 }
