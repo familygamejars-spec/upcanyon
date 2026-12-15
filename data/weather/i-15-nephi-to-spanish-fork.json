@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-15T06:31:20+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T08:00:00-07:00",
+      "startTime": "2026-12-15T09:00:00-07:00",
       "isDaytime": true,
       "temperature": 21,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "13 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "14 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T06:00:00-07:00",
+        "startTime": "2026-12-15T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "12 to 16 mph",
         "windDirection": "WSW",
         "shortForecast": "Sunny then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5pm. Sunny. High near 32, with temperatures falling to around 27 in the afternoon. Wind chill values as low as 8. West southwest wind 12 to 16 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow after 5pm. Sunny. High near 32, with temperatures falling to around 27 in the afternoon. Wind chill values as low as 9. West southwest wind 12 to 16 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/few/snow,20?size=medium"
       },
       {
