@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-15T16:51:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T15:00:00-07:00",
+      "startTime": "2026-12-15T16:00:00-07:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 55,
       "windSpeed": "13 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 55,
-        "windSpeed": "13 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T16:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-15T10:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-15T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
         "precipChance": 57,
         "windSpeed": "15 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Sunny then Light Snow Likely",
-        "detailedForecast": "Snow likely after 2pm. Mostly sunny. High near 45, with temperatures falling to around 30 in the afternoon. Southeast wind around 15 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/sct/snow,60?size=medium"
+        "windDirection": "N",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy. High near 45, with temperatures falling to around 30 in the afternoon. North wind around 15 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,32 +366,20 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 17.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-15T21:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 45,
-      "windMph": 18,
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 31.6,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-15T22:00:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 48,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 57,
+      "windDirection": 280,
+      "humidity": 46,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.e356d6c03531ba9151b67755f9760f38034e0f9e.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 15 at 2:54PM MST by NWS Salt Lake City UT",
-        "description": "At 254 PM MST, Doppler radar was tracking an area of heavy snow and\ngusty winds along a line from 12 miles southwest of Woodruff to 9\nmiles southeast of Delle, moving southeast at 35 mph. Expect\nvisibility reductions below 1 mile, to briefly as low as 1/2 to 1/4\nmile, and gusty winds of 30 to 50 mph.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Sandy, Layton, Murray, Bountiful,\nTooele, Farmington, Evanston, Grantsville, Park City, Morgan,\nCoalville, West Jordan, Taylorsville, South Jordan, Lehi, Draper\nand Riverton.\n\nVisibilities will drop quickly to less than a quarter of a mile in\nthis heavy snow.\n\nThis includes the following highways...\nInterstate 84 between mile markers 89 and 119. Interstate 80 in Utah\nbetween mile markers 73 and 119...and between mile markers 123 and\n196. Interstate 15 between mile markers 281 and 333. US Route 40\nbetween mile markers 0 and 9. Interstate 80 in Wyoming between mile\nmarkers 1 and 9.",
-        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.",
-        "onset": "2026-12-15T14:54:00-07:00",
-        "ends": "2026-12-15T16:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e356d6c03531ba9151b67755f9760f38034e0f9e.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.475&lon=-111.9",
     "snow": {
       "next24In": 0.2,

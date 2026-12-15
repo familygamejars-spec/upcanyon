@@ -3,63 +3,66 @@
   "staleAfterMinutes": 90,
   "data": [
     {
-      "id": "urn:oid:2.49.0.1.840.0.e356d6c03531ba9151b67755f9760f38034e0f9e.001.1",
+      "id": "urn:oid:2.49.0.1.840.0.6f9edb1f7a9f2b1cd643125be2c65e97cd7812b2.001.1",
       "event": "Special Weather Statement",
       "severity": "Moderate",
-      "headline": "Special Weather Statement issued December 15 at 2:54PM MST by NWS Salt Lake City UT",
-      "onset": "2026-12-15T14:54:00-07:00",
-      "ends": "2026-12-15T16:00:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e356d6c03531ba9151b67755f9760f38034e0f9e.001.1",
+      "headline": "Special Weather Statement issued December 15 at 3:48PM MST by NWS Salt Lake City UT",
+      "onset": "2026-12-15T15:48:00-07:00",
+      "ends": "2026-12-15T16:45:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f9edb1f7a9f2b1cd643125be2c65e97cd7812b2.001.1",
       "zones": [
-        "UTZ101",
-        "UTZ102",
-        "UTZ104",
-        "UTZ105",
-        "UTZ106",
         "UTZ108",
-        "UTZ109",
-        "UTZ110",
         "UTZ111",
         "UTZ112",
+        "UTZ113",
+        "UTZ114",
         "WYZ021"
       ],
       "rings": [
         [
           [
-            -112.83,
-            40.71
+            -111.76,
+            40.55
           ],
           [
-            -112.11,
-            41.04
+            -111.33,
+            40.74
           ],
           [
-            -111.72,
-            41.23
+            -111.16,
+            40.82
           ],
           [
-            -111.32,
-            41.6
+            -111.05,
+            41.09
           ],
           [
-            -110.68,
-            41.13
+            -110,
+            40.98
           ],
           [
-            -111.15,
-            40.77
+            -110,
+            40.91
           ],
           [
-            -111.61,
-            40.5
+            -110.43,
+            40.41
           ],
           [
-            -112.37,
-            40.18
+            -110.78,
+            40.19
           ],
           [
-            -112.83,
-            40.71
+            -111.14,
+            40.01
+          ],
+          [
+            -111.6,
+            40.32
+          ],
+          [
+            -111.76,
+            40.55
           ]
         ]
       ]

@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-15T16:51:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T15:00:00-07:00",
+      "startTime": "2026-12-15T16:00:00-07:00",
       "isDaytime": true,
       "temperature": 32,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 69,
-        "windSpeed": "9 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T16:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-15T12:00:00-07:00",
+        "startTime": "2026-12-15T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 69,
         "windSpeed": "9 mph",
-        "windDirection": "WNW",
+        "windDirection": "NW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 5pm. Partly sunny. High near 41, with temperatures falling to around 32 in the afternoon. West northwest wind around 9 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
+        "detailedForecast": "Snow likely before 5pm. Partly sunny. High near 41, with temperatures falling to around 32 in the afternoon. Northwest wind around 9 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KBMC",
-      "stationName": "Brigham City Regional Airport",
-      "distanceKm": 27.5,
-      "elevationM": 1289.304,
-      "timestamp": "2026-12-15T21:55:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 32,
-      "windMph": 17,
-      "windGustMph": 30,
-      "windDirection": 320,
-      "humidity": 80,
+      "stationId": "KOGD",
+      "stationName": "Ogden-Hinckley Airport",
+      "distanceKm": 11.8,
+      "elevationM": 1353.312,
+      "timestamp": "2026-12-15T22:36:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
+      "temperatureF": 30,
+      "windMph": 16,
+      "windGustMph": null,
+      "windDirection": 350,
+      "humidity": 92,
       "representative": false
     },
     "alerts": [],
