@@ -370,16 +370,27 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-15T16:50:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-15T17:25:00+00:00",
+      "textDescription": "Light Rain",
       "temperatureF": 39,
-      "windMph": 17,
-      "windGustMph": null,
-      "windDirection": 220,
-      "humidity": 65,
+      "windMph": 20,
+      "windGustMph": 33,
+      "windDirection": 270,
+      "humidity": 70,
       "representative": false
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.887dbf29066842b8ac309ef3b7e2fc63130dc8e0.001.1",
+        "event": "Snow Squall Warning",
+        "severity": "Severe",
+        "headline": "Snow Squall Warning issued December 15 at 10:44AM MST until December 15 at 11:45AM MST by NWS Pocatello ID",
+        "description": "The National Weather Service in Pocatello has issued a\n\n* Snow Squall Warning for...\nSoutheastern Blaine County in central Idaho...\nSoutheastern Lincoln County in south central Idaho...\nMinidoka County in south central Idaho...\nCassia County in southeastern Idaho...\n\n* Until 1145 AM MST.\n\n* At 1044 AM MST, a dangerous snow squall was located over Paul, or 6\nmiles north of Heyburn, moving east at 50 mph.\n\nHAZARD...Intense bursts of heavy snow and gusty winds leading to\nblowing snow and rapidly falling visibility. Winds could\ngust upwards of 40 to 50 mph.\n\nSOURCE...Radar indicated.\n\nIMPACT...Travel will become difficult and potentially dangerous\nwithin minutes.\n\n* Locations impacted include...\nBurley, Rupert, Heyburn, Malta, Oakley Reservoir, Lake Walcott,\nPaul, Oakley, Declo, Albion, Minidoka, Elba, Almo, Acequia, Mt\nHarrison, Interstate 84 And 86 Junction, Yale Rest Area, Idahome,\nCity Of Rocks and Kimama.",
+        "instruction": "Slow Down! Rapid changes in visibility and road conditions are\nexpected with this dangerous snow squall. Be alert for sudden\nwhiteout conditions.",
+        "onset": "2026-12-15T10:44:00-07:00",
+        "ends": "2026-12-15T11:45:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.887dbf29066842b8ac309ef3b7e2fc63130dc8e0.001.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.8cb579dbef47ace7225b19e9a7c96ca67454392e.001.1",
         "event": "Wind Advisory",
