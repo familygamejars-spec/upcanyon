@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-15T06:31:20+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 26,
+      "startTime": "2026-12-15T06:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
       "windDirection": "SE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 30,
+        "windSpeed": "22 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-15T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 23, with temperatures rising to around 26 overnight. Southeast wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Tuesday",
+        "name": "Today",
         "startTime": "2026-12-15T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 46,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/wind_sct/snow,30?size=medium"
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-15T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
@@ -231,7 +218,7 @@
         "windSpeed": "1 to 5 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 38. West wind 1 to 5 mph.",
+        "detailedForecast": "Sunny. High near 38, with temperatures falling to around 32 in the afternoon. West wind 1 to 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -244,7 +231,7 @@
         "windSpeed": "1 to 6 mph",
         "windDirection": "E",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 15. East wind 1 to 6 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 15. Wind chill values as low as 9. East wind 1 to 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "3 to 9 mph",
         "windDirection": "WSW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 43.",
+        "detailedForecast": "Sunny, with a high near 43. West southwest wind 3 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Partly sunny, with a high near 47. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,70?size=medium"
+      },
+      {
+        "name": "Monday Night",
+        "startTime": "2026-12-21T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 68,
+        "windSpeed": "8 to 15 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 14. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,50?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-15T12:35:00+00:00",
+      "timestamp": "2026-12-15T13:00:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 32,
-      "windMph": 3,
+      "temperatureF": 30,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 120,
-      "humidity": 80,
+      "windDirection": 0,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
