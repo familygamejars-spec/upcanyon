@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-15T14:00:00-07:00",
+        "startTime": "2026-12-15T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 18,
-        "windSpeed": "5 to 8 mph",
+        "precipChance": 3,
+        "windSpeed": "6 mph",
         "windDirection": "W",
-        "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "A slight chance of snow showers before 3pm. Mostly cloudy. High near 32, with temperatures falling to around 24 in the afternoon. West wind 5 to 8 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. High near 32, with temperatures falling to around 24 in the afternoon. West wind around 6 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-15T22:00:00+00:00",
+      "timestamp": "2026-12-15T22:55:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 28,
-      "windMph": 7,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 270,
+      "windDirection": 340,
       "humidity": 74,
       "representative": true
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.8,
+      "next72In": 0.9,
       "gridUpdated": "2026-12-15T18:29:33+00:00"
     }
   }

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-15T16:00:00-07:00",
+        "startTime": "2026-12-15T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 59,
-        "windSpeed": "16 mph",
-        "windDirection": "WNW",
+        "windSpeed": "12 to 16 mph",
+        "windDirection": "W",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. High near 36, with temperatures falling to around 23 in the afternoon. Wind chill values as low as 10. West northwest wind around 16 mph, with gusts as high as 35 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow likely after 2pm. Partly sunny. High near 36, with temperatures falling to around 23 in the afternoon. Wind chill values as low as 10. West wind 12 to 16 mph, with gusts as high as 35 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
@@ -369,9 +369,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 1.1,
-      "next72In": 1.1,
+      "next24In": 1,
+      "next48In": 1,
+      "next72In": 1,
       "gridUpdated": "2026-12-15T16:51:03+00:00"
     }
   }

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-15T14:00:00-07:00",
+        "startTime": "2026-12-15T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "2 to 6 mph",
-        "windDirection": "W",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "WSW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 40, with temperatures falling to around 34 in the afternoon. West wind 2 to 6 mph.",
+        "detailedForecast": "Sunny. High near 40, with temperatures falling to around 34 in the afternoon. West southwest wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-15T22:15:00+00:00",
+      "timestamp": "2026-12-15T23:00:00+00:00",
       "textDescription": "",
       "temperatureF": 31,
       "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 236,
-      "humidity": 65,
+      "windGustMph": 11,
+      "windDirection": 44,
+      "humidity": 62,
       "representative": false
     },
     "alerts": [],
