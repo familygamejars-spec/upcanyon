@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-15T15:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-15T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
         "precipChance": 61,
         "windSpeed": "7 to 10 mph",
-        "windDirection": "NW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 5pm. Mostly cloudy. High near 43, with temperatures falling to around 32 in the afternoon. Northwest wind 7 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
+        "windDirection": "WNW",
+        "shortForecast": "Partly Sunny then Light Snow Likely",
+        "detailedForecast": "Snow likely between 2pm and 5pm. Partly sunny. High near 43, with temperatures falling to around 32 in the afternoon. West northwest wind 7 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KOGD",
-      "stationName": "Ogden-Hinckley Airport",
-      "distanceKm": 12.7,
-      "elevationM": 1353.312,
-      "timestamp": "2026-12-15T21:15:00+00:00",
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 36.7,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-15T22:00:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 43,
-      "windMph": 7,
-      "windGustMph": null,
-      "windDirection": 250,
-      "humidity": 61,
+      "temperatureF": 46,
+      "windMph": null,
+      "windGustMph": 45,
+      "windDirection": null,
+      "humidity": 49,
       "representative": false
     },
     "alerts": [
@@ -390,17 +390,6 @@
         "onset": "2026-12-15T14:54:00-07:00",
         "ends": "2026-12-15T16:00:00-07:00",
         "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e356d6c03531ba9151b67755f9760f38034e0f9e.001.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.d9b0a1ab9f5c4588012102e955acafc21f69775b.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 15 at 2:03PM MST by NWS Salt Lake City UT",
-        "description": "At 203 PM MST, Doppler radar was tracking an area of heavy snow along\na line from 6 miles east of Utah State University to 12 miles east of\nUtah Test and Training Range North, moving southeast at 35 mph.\nExpect a rapid onset o snow with visibility dropping to 1 mile or\nless and wind gusts of 30 to 50 mph.\n\nLocations impacted include...\nOgden, Layton, Logan, Farmington, Brigham City, Tremonton, Hill Air\nForce Base, Cache, Roy, Clearfield, Kaysville, Syracuse, Clinton,\nNorth Ogden, South Ogden, Smithfield, Washington Terrace, Riverdale\nand Hyrum.\n\nThis includes the following highways...\nInterstate 84 between mile markers 39 and 42...and between mile\nmarkers 82 and 102. US Route 89 between mile markers 459 and 475.\nInterstate 80 in Utah between mile markers 60 and 87. Interstate 15\nbetween mile markers 323 and 384.",
-        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nThis area of heavy snow may intensify. Continue to monitor this\nsituation for potential warnings.",
-        "onset": "2026-12-15T14:03:00-07:00",
-        "ends": "2026-12-15T15:15:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9b0a1ab9f5c4588012102e955acafc21f69775b.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1&lon=-111.93",
