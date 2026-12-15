@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-15T13:00:00-07:00",
+        "startTime": "2026-12-15T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 29,
+        "precipChance": 4,
         "windSpeed": "24 mph",
         "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 2pm. Partly sunny. High near 28, with temperatures falling to around 23 in the afternoon. West wind around 24 mph, with gusts as high as 41 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 28, with temperatures falling to around 23 in the afternoon. West wind around 24 mph, with gusts as high as 41 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 41.9,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-15T20:55:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 34,
-      "windMph": null,
-      "windGustMph": 45,
-      "windDirection": null,
-      "humidity": 80,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 34,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-15T20:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 32,
+      "windMph": 8,
+      "windGustMph": 25,
+      "windDirection": 209,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [
