@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-15T13:29:52+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T09:00:00-07:00",
+      "startTime": "2026-12-15T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 25,
+      "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 22,
+      "precipChance": 30,
       "windSpeed": "20 mph",
-      "windDirection": "SW",
-      "shortForecast": "Slight Chance Snow Showers",
+      "windDirection": "W",
+      "shortForecast": "Chance Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 22,
-        "windSpeed": "20 mph",
-        "windDirection": "SW",
-        "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T10:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "16 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T09:00:00-07:00",
+        "startTime": "2026-12-15T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 57,
         "windSpeed": "20 to 25 mph",
-        "windDirection": "W",
+        "windDirection": "WSW",
         "shortForecast": "Snow Showers Likely",
-        "detailedForecast": "Snow showers likely before 5pm. Mostly cloudy. High near 29, with temperatures falling to around 22 in the afternoon. West wind 20 to 25 mph, with gusts as high as 43 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow showers likely before 5pm. Mostly cloudy. High near 29, with temperatures falling to around 22 in the afternoon. West southwest wind 20 to 25 mph, with gusts as high as 43 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,60?size=medium"
       },
       {
@@ -370,16 +370,28 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 58.5,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-15T15:55:00+00:00",
-      "textDescription": "Cloudy and Windy",
+      "timestamp": "2026-12-15T16:50:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 39,
-      "windMph": 23,
+      "windMph": 17,
       "windGustMph": null,
       "windDirection": 220,
       "humidity": 65,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.b9a75745a59c65406c437bf516fe4e1cb27a212d.001.1",
+        "event": "Snow Squall Warning",
+        "severity": "Severe",
+        "headline": "Snow Squall Warning issued December 15 at 10:09AM MST until December 15 at 11:00AM MST by NWS Boise ID",
+        "description": "The National Weather Service in Boise has issued a\n\n* Snow Squall Warning for...\nCentral Twin Falls County in south central Idaho...\nJerome County in south central Idaho...\nSoutheastern Gooding County in south central Idaho...\n\n* Until 1100 AM MST.\n\n* At 1007 AM MST, a dangerous snow squall was located over Magic\nValley Regional Airport, or near Twin Falls, moving southeast at 55\nmph.\n\nHAZARD...Bursts of heavy snow. Gusty winds leading to blowing snow\nand visibility rapidly falling to less than one-quarter\nmile. Wind gusts greater than 35 mph.\n\nSOURCE...Radar indicated.\n\nIMPACT...Travel will become difficult and potentially dangerous\nwithin minutes.\n\nLocations impacted include...\nTwin Falls, Jerome, Kimberly, Filer, Hansen, Hazelton, Eden,\nRogerson, Hollister, Murtaugh, Rock Creek, Timber Butte, Salmon Falls\nDam, Magic Valley Regional Airport, Winter Spring, Minidoka National\nMonument, Milner Dam, Cedar Creek Reservoir, and northern Salmon\nFalls Reservoir.",
+        "instruction": "Slow Down! Rapid changes in visibility and road conditions are\nexpected with this dangerous snow squall. Be alert for sudden\nwhiteout conditions.",
+        "onset": "2026-12-15T10:09:00-07:00",
+        "ends": "2026-12-15T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b9a75745a59c65406c437bf516fe4e1cb27a212d.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
       "next24In": 1.4,
