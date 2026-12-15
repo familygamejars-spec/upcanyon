@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T08:00:00-07:00",
+        "startTime": "2026-12-15T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "TCFI1",
-      "stationName": "TOWN CREEK",
-      "distanceKm": 108.9,
-      "elevationM": 1415.796,
-      "timestamp": "2026-12-15T14:19:00+00:00",
-      "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 2,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 1.8,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-15T15:35:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 28,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 125,
-      "humidity": 100,
-      "representative": false
+      "windDirection": 330,
+      "humidity": 86,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 0.8,
-      "next48In": 1,
-      "next72In": 1.2,
+      "next24In": 0.7,
+      "next48In": 0.9,
+      "next72In": 1.1,
       "gridUpdated": "2026-12-15T13:29:52+00:00"
     }
   }

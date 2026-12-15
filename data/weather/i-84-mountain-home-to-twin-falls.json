@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T08:00:00-07:00",
+        "startTime": "2026-12-15T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
         "precipChance": 12,
         "windSpeed": "7 to 26 mph",
-        "windDirection": "NW",
+        "windDirection": "NNW",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 44, with temperatures falling to around 40 in the afternoon. Northwest wind 7 to 26 mph, with gusts as high as 40 mph.",
+        "detailedForecast": "Mostly sunny. High near 44, with temperatures falling to around 40 in the afternoon. North northwest wind 7 to 26 mph, with gusts as high as 40 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=medium"
       },
       {
@@ -370,16 +370,28 @@
       "stationName": "Mountain Home Air Force Base",
       "distanceKm": 46.4,
       "elevationM": 912.876,
-      "timestamp": "2026-12-15T13:55:00+00:00",
+      "timestamp": "2026-12-15T14:56:00+00:00",
       "textDescription": "",
-      "temperatureF": 35,
-      "windMph": 9,
+      "temperatureF": 36,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 110,
-      "humidity": 81,
+      "windDirection": null,
+      "humidity": 87,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.4a50e99e751a6da93d87d9588a459439d52de62b.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 15 at 8:32AM MST by NWS Boise ID",
+        "description": "At 832 AM MST, Doppler radar was tracking gusts along a cold front\nextending from near Bennett Mountain to near Hinton Reservoir.\nMovement was southeast at 35 mph.\n\nHAZARD...Wind gusts up to 40 mph. Snowfall reducing visibility to\nless than 1 mile.\n\nSOURCE...Radar indicated.\n\nIMPACT...Gusty winds could knock down tree limbs and blow around\nunsecured objects. Areas of blowing dust possible.\n\nLocations impacted include...\nMountain Home, Glenns Ferry, Mountain Home Air Force Base, Bruneau,\nBliss, Bennett Mountain, Bruneau Sand Dunes, C J Strike Reservoir,\nWinter Camp Butte, Bruneau Canyon Viewpoint, Hinton Reservoir, Hot\nSpring, Twentymile Butte, Deadman Flat, C J Strike Dam, Pot Hole\nButte, Hammett, Chalk Hills, King Hill, and Hot Springs Creek\nReservoir.",
+        "instruction": "If outdoors, consider seeking shelter inside a building.",
+        "onset": "2026-12-15T08:32:00-07:00",
+        "ends": "2026-12-15T09:15:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4a50e99e751a6da93d87d9588a459439d52de62b.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
       "next24In": 0,

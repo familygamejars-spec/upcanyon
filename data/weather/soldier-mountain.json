@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T08:00:00-07:00",
+        "startTime": "2026-12-15T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 70,
-        "windSpeed": "8 to 28 mph",
-        "windDirection": "WNW",
+        "windSpeed": "3 to 28 mph",
+        "windDirection": "W",
         "shortForecast": "Snow Showers Likely",
-        "detailedForecast": "Snow showers likely before 4pm. Partly sunny. High near 32, with temperatures falling to around 26 in the afternoon. West northwest wind 8 to 28 mph, with gusts as high as 49 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow showers likely before 4pm. Partly sunny. High near 32, with temperatures falling to around 26 in the afternoon. West wind 3 to 28 mph, with gusts as high as 49 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,30?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-15T14:00:00+00:00",
+      "timestamp": "2026-12-15T15:00:00+00:00",
       "textDescription": "",
       "temperatureF": 28,
-      "windMph": 4,
+      "windMph": 2,
       "windGustMph": null,
-      "windDirection": 82.3,
+      "windDirection": 85.3,
       "humidity": 95,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 0.8,
-      "next48In": 0.8,
-      "next72In": 0.8,
+      "next24In": 0.7,
+      "next48In": 0.7,
+      "next72In": 0.7,
       "gridUpdated": "2026-12-15T13:29:52+00:00"
     }
   }

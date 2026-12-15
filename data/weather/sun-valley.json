@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T08:00:00-07:00",
+        "startTime": "2026-12-15T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 85,
-        "windSpeed": "8 to 17 mph",
-        "windDirection": "W",
+        "windSpeed": "5 to 17 mph",
+        "windDirection": "WSW",
         "shortForecast": "Snow Showers then Partly Sunny",
-        "detailedForecast": "Snow showers before noon. Partly sunny. High near 35, with temperatures falling to around 26 in the afternoon. West wind 8 to 17 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow showers before noon. Partly sunny. High near 35, with temperatures falling to around 26 in the afternoon. West southwest wind 5 to 17 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSUN",
-      "stationName": "Hailey, Friedman Memorial Airport",
-      "distanceKm": 20.7,
-      "elevationM": 1620.9264,
-      "timestamp": "2026-12-15T13:47:00+00:00",
+      "stationId": "KSNT",
+      "stationName": "Stanley, Stanley Ranger Station",
+      "distanceKm": 74.4,
+      "elevationM": 1979.9808,
+      "timestamp": "2026-12-15T14:51:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 0,
+      "temperatureF": 32,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 93,
+      "windDirection": 250,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [],

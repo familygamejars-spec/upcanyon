@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-15T08:00:00-07:00",
+        "startTime": "2026-12-15T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 63,
-        "windSpeed": "6 to 18 mph",
-        "windDirection": "WSW",
+        "windSpeed": "3 to 18 mph",
+        "windDirection": "SW",
         "shortForecast": "Mostly Sunny then Light Snow Likely",
-        "detailedForecast": "Snow likely after 2pm. Mostly sunny. High near 37, with temperatures falling to around 29 in the afternoon. West southwest wind 6 to 18 mph, with gusts as high as 38 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
+        "detailedForecast": "Snow likely after 2pm. Mostly sunny. High near 37, with temperatures falling to around 29 in the afternoon. Southwest wind 3 to 18 mph, with gusts as high as 38 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/day/sct/snow,60?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 41.6,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-15T14:15:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 36,
-      "windMph": 15,
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 3.8,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-15T15:10:00+00:00",
+      "textDescription": "",
+      "temperatureF": 26,
+      "windMph": 1,
       "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 69,
-      "representative": false
+      "windDirection": 90.3,
+      "humidity": 92,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.646&lon=-111.498",
