@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-14T19:00:00-07:00",
+        "startTime": "2026-12-14T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 54,
-        "windSpeed": "1 to 8 mph",
+        "windSpeed": "2 to 8 mph",
         "windDirection": "SE",
         "shortForecast": "Patchy Fog then Chance Rain Showers",
-        "detailedForecast": "Patchy fog before 10pm, then a chance of rain showers. Mostly cloudy, with a low around 31. Southeast wind 1 to 8 mph. Chance of precipitation is 50%.",
+        "detailedForecast": "Patchy fog before 10pm, then a chance of rain showers. Mostly cloudy, with a low around 31. Southeast wind 2 to 8 mph. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/night/fog/rain_showers,50?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KEUL",
-      "stationName": "Caldwell - Caldwell Industrial Airport",
-      "distanceKm": 14.7,
-      "elevationM": 737.9208,
-      "timestamp": "2026-12-15T02:55:00+00:00",
-      "textDescription": "Fog/Mist",
-      "temperatureF": 34,
-      "windMph": 0,
+      "stationId": "KMAN",
+      "stationName": "Nampa Municipal Airport",
+      "distanceKm": 7.3,
+      "elevationM": 772.9728,
+      "timestamp": "2026-12-15T03:15:00+00:00",
+      "textDescription": "Fog",
+      "temperatureF": 32,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 93,
-      "representative": false
+      "windDirection": 300,
+      "humidity": 100,
+      "representative": true
     },
     "alerts": [
       {

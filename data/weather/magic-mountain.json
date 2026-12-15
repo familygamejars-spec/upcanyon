@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-14T18:56:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T19:00:00-07:00",
+      "startTime": "2026-12-14T20:00:00-07:00",
       "isDaytime": false,
-      "temperature": 29,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 15,
-      "windSpeed": "13 mph",
+      "windSpeed": "12 mph",
       "windDirection": "W",
       "shortForecast": "Slight Chance Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "13 mph",
-        "windDirection": "W",
-        "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T20:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 21,
+        "windSpeed": "17 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-14T18:00:00-07:00",
+        "startTime": "2026-12-14T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "CITY OF ROCKS",
       "distanceKm": 55.4,
       "elevationM": 1623.06,
-      "timestamp": "2026-12-15T01:58:00+00:00",
+      "timestamp": "2026-12-15T02:58:00+00:00",
       "textDescription": "",
       "temperatureF": 36,
       "windMph": 5,
-      "windGustMph": 9,
-      "windDirection": 56,
+      "windGustMph": 10,
+      "windDirection": 32,
       "humidity": null,
       "representative": false
     },
