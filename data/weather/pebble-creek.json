@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-15T06:31:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T00:00:00-07:00",
+      "startTime": "2026-12-15T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 2,
-      "windSpeed": "15 mph",
+      "windSpeed": "16 mph",
       "windDirection": "S",
-      "shortForecast": "Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "15 mph",
-        "windDirection": "S",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T01:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 84,
+        "windSpeed": "23 mph",
+        "windDirection": "SW",
+        "shortForecast": "Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-14T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-15T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 3,
-        "windSpeed": "13 to 17 mph",
+        "windSpeed": "17 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 24, with temperatures rising to around 26 overnight. South southwest wind 13 to 17 mph, with gusts as high as 25 mph. Little or no snow accumulation expected.",
+        "detailedForecast": "Mostly cloudy. Low around 24, with temperatures rising to around 26 overnight. South southwest wind around 17 mph, with gusts as high as 25 mph. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 37.8,
-      "elevationM": 1356.0552,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 26.2,
+      "elevationM": 1403.604,
       "timestamp": "2026-12-15T07:30:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 36,
-      "windMph": 9,
-      "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 75,
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 12,
+      "windGustMph": 17,
+      "windDirection": 123,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [
