@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-14T23:47:23+00:00",
+    "forecastUpdated": "2026-12-15T01:01:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-14T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 19,
+      "startTime": "2026-12-14T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 20,
       "temperatureUnit": "F",
-      "precipChance": 30,
-      "windSpeed": "5 mph",
-      "windDirection": "WNW",
+      "precipChance": 28,
+      "windSpeed": "6 mph",
+      "windDirection": "NW",
       "shortForecast": "Chance Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-14T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 30,
-        "windSpeed": "5 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-14T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-15T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "12 mph",
+        "windDirection": "SW",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-14T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 30,
-        "windSpeed": "5 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Mostly cloudy. High near 22, with temperatures falling to around 19 in the afternoon. West northwest wind around 5 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-14T18:00:00-07:00",
@@ -218,7 +205,7 @@
         "windSpeed": "13 to 22 mph",
         "windDirection": "WSW",
         "shortForecast": "Snow Showers And Blowing Snow",
-        "detailedForecast": "Snow showers likely before noon, then snow showers and blowing snow between noon and 5pm, then patchy blowing snow and a slight chance of snow showers. Mostly cloudy, with a high near 24. Wind chill values as low as -2. West southwest wind 13 to 22 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow showers likely before noon, then snow showers and blowing snow between noon and 5pm, then patchy blowing snow and a slight chance of snow showers. Mostly cloudy. High near 24, with temperatures falling to around 15 in the afternoon. Wind chill values as low as -2. West southwest wind 13 to 22 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/blizzard,100?size=medium"
       },
       {
@@ -244,7 +231,7 @@
         "windSpeed": "3 mph",
         "windDirection": "SSW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 18. South southwest wind around 3 mph.",
+        "detailedForecast": "Sunny, with a high near 18. Wind chill values as low as -1. South southwest wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -283,7 +270,7 @@
         "windSpeed": "6 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 12.",
+        "detailedForecast": "Mostly cloudy, with a low around 12. South wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -309,7 +296,7 @@
         "windSpeed": "13 to 20 mph",
         "windDirection": "SW",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers. Mostly cloudy, with a low around 21. New snow accumulation of 5 to 9 inches possible.",
+        "detailedForecast": "Snow showers. Mostly cloudy, with a low around 21. Chance of precipitation is 90%. New snow accumulation of 5 to 9 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,90?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Snow Showers",
         "detailedForecast": "Snow showers. Mostly cloudy, with a low around 13. New snow accumulation of 3 to 7 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,80?size=medium"
+      },
+      {
+        "name": "Monday",
+        "startTime": "2026-12-21T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 75,
+        "windSpeed": "10 to 22 mph",
+        "windDirection": "SW",
+        "shortForecast": "Snow Showers",
+        "detailedForecast": "Snow showers. Mostly cloudy, with a high near 16. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,70?size=medium"
       }
     ],
     "observation": {
-      "stationId": "K46U",
-      "stationName": "Alpine",
-      "distanceKm": 67.2,
-      "elevationM": 1717.2432,
-      "timestamp": "2026-12-15T00:15:00+00:00",
+      "stationId": "KJAC",
+      "stationName": "Jackson, Jackson Hole Airport",
+      "distanceKm": 26.8,
+      "elevationM": 1965.96,
+      "timestamp": "2026-12-15T00:00:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 27,
-      "windMph": 0,
+      "temperatureF": 25,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
+      "windDirection": 320,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
