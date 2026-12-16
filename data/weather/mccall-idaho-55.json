@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-16T09:00:00-07:00",
+        "startTime": "2026-12-16T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
@@ -366,24 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 67.7,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-16T15:30:00+00:00",
-      "textDescription": "",
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 1.8,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-16T16:00:00+00:00",
+      "textDescription": "Fog/Mist",
       "temperatureF": 5,
-      "windMph": 1,
-      "windGustMph": 2,
-      "windDirection": 126,
-      "humidity": null,
-      "representative": false
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 85,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
       "next24In": 0,
-      "next48In": 0.1,
+      "next48In": 0.2,
       "next72In": 2.2,
       "gridUpdated": "2026-12-16T09:55:44+00:00"
     }
