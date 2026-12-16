@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-16T01:00:00-08:00",
+        "startTime": "2026-12-16T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "3 mph",
         "windDirection": "SE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 24. Southeast wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 24. Southeast wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
         "name": "Wednesday",
@@ -370,19 +370,19 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-16T08:30:00+00:00",
+      "timestamp": "2026-12-16T09:00:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
-      "windMph": 3,
-      "windGustMph": 6,
-      "windDirection": 55,
-      "humidity": 99,
+      "windMph": 2,
+      "windGustMph": 4,
+      "windDirection": 67,
+      "humidity": 98,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 0.8,
       "next72In": 0.8,
       "gridUpdated": "2026-12-16T06:31:16+00:00"
