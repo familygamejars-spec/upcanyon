@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-16T12:46:30+00:00",
+    "forecastUpdated": "2026-12-16T14:47:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T07:00:00-07:00",
+      "startTime": "2026-12-16T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 6,
+      "temperature": 4,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "5 mph",
-      "windDirection": "ENE",
+      "windSpeed": "3 mph",
+      "windDirection": "ESE",
       "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 6,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 8,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "SE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-16T07:00:00-07:00",
+        "startTime": "2026-12-16T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 17,
         "temperatureUnit": "F",
@@ -365,27 +365,14 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "K46U",
-      "stationName": "Alpine",
-      "distanceKm": 67.2,
-      "elevationM": 1717.2432,
-      "timestamp": "2026-12-16T13:35:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 7,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 92,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
       "next24In": 0.1,
       "next48In": 0.2,
-      "next72In": 2.6,
-      "gridUpdated": "2026-12-16T12:46:30+00:00"
+      "next72In": 2.7,
+      "gridUpdated": "2026-12-16T14:47:13+00:00"
     }
   }
 }
