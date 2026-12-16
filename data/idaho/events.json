@@ -839,25 +839,6 @@
       "plannedEnd": "2027-05-31T11:00:00.000Z"
     },
     {
-      "id": 56960,
-      "roadway": "River Rd",
-      "direction": "Both",
-      "type": "roadwork",
-      "subType": "bridgeMaintenanceOperations",
-      "category": "roadwork",
-      "description": "Road Closure. Bridge Closed. Road Construction. Bridge Construction. ROAD CLOSURE at bridge location 12/09/2026 through 12/11/2026 to complete roadway approach work. Detour routes will be signed. After 12/11/2026, traffic will be routed to new bridge. Bridge will be restricted to one lane. Drivers must yield to oncoming traffic. Reduced to One Lane in both directions. Right Lane Closed. Left Lane Closed. Delays of up to 10 Minutes. Detour in Operation. Consider Alternate Route. Width Limit of 10 ft. Length Limit of 30 ft.",
-      "location": "",
-      "county": "",
-      "lanesAffected": "Lane Affected",
-      "fullClosure": false,
-      "severity": "None",
-      "lat": 46.52636,
-      "lon": -116.64629,
-      "reported": "2026-10-05T12:00:00.000Z",
-      "start": "2026-10-05T12:00:00.000Z",
-      "plannedEnd": "2026-12-16T01:00:00.000Z"
-    },
-    {
       "id": 57117,
       "roadway": "US-93-BR",
       "direction": "Both",
@@ -1960,44 +1941,6 @@
       "plannedEnd": "2026-12-23T23:00:00.000Z"
     },
     {
-      "id": 63573,
-      "roadway": "SH-33",
-      "direction": "Both",
-      "type": "other",
-      "subType": "2",
-      "category": "closures",
-      "description": "Blowing snow on SH-33 Both Directions from Newdale (MP 106) to Tetonia (MP 133). All lanes closed. Activities: Consider Alternative Route.",
-      "location": "",
-      "county": "",
-      "lanesAffected": "All lanes closed",
-      "fullClosure": true,
-      "severity": "None",
-      "lat": 43.88326,
-      "lon": -111.62061,
-      "reported": "2026-12-15T20:54:00.000Z",
-      "start": "2026-12-15T20:54:00.000Z",
-      "plannedEnd": null
-    },
-    {
-      "id": 63575,
-      "roadway": "US-26",
-      "direction": "Both",
-      "type": "other",
-      "subType": "2",
-      "category": "closures",
-      "description": "Blowing snow on US-26 Both Directions from Ririe (MP 350.0) to Swan Valley (MP 377). All lanes closed. Activities: Consider Alternative Route.",
-      "location": "",
-      "county": "",
-      "lanesAffected": "All lanes closed",
-      "fullClosure": true,
-      "severity": "None",
-      "lat": 43.61254,
-      "lon": -111.76132,
-      "reported": "2026-12-15T21:08:00.000Z",
-      "start": "2026-12-15T21:08:00.000Z",
-      "plannedEnd": null
-    },
-    {
       "id": 63587,
       "roadway": "I-90",
       "direction": "West",
@@ -2015,6 +1958,25 @@
       "reported": "2026-12-16T15:30:00.000Z",
       "start": "2026-12-16T15:30:00.000Z",
       "plannedEnd": "2026-12-17T01:00:00.000Z"
+    },
+    {
+      "id": 63595,
+      "roadway": "US-89",
+      "direction": "East",
+      "type": "incident",
+      "subType": "ClosedAhead",
+      "category": "accidentsAndIncidents",
+      "description": "Closure ahead on US-89 Eastbound Near Idaho Wyoming Border (MP 44). Lane Blocked.",
+      "location": "",
+      "county": "",
+      "lanesAffected": "Lane Blocked",
+      "fullClosure": false,
+      "severity": "None",
+      "lat": 42.40063,
+      "lon": -111.04731,
+      "reported": "2026-12-16T00:49:00.000Z",
+      "start": "2026-12-16T00:49:00.000Z",
+      "plannedEnd": null
     }
   ]
 }
