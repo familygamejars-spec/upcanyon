@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-16T06:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T08:00:00-07:00",
+      "startTime": "2026-12-16T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 9,
+      "temperature": 11,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "8 mph",
       "windDirection": "NNW",
       "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 9,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "8 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-16T07:00:00-07:00",
+        "startTime": "2026-12-16T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
@@ -192,8 +192,8 @@
         "windSpeed": "3 to 8 mph",
         "windDirection": "NW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 22, with temperatures falling to around 17 in the afternoon. Wind chill values as low as -3. Northwest wind 3 to 8 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "detailedForecast": "Sunny. High near 22, with temperatures falling to around 17 in the afternoon. Wind chill values as low as -1. Northwest wind 3 to 8 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-16T15:10:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 21,
-      "windMph": 0,
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-16T15:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 18,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 86,
+      "windDirection": 180,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [],
