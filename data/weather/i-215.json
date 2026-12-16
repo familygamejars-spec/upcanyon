@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 12.4,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-15T23:50:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
+      "temperatureF": 32,
+      "windMph": 5,
+      "windGustMph": null,
+      "windDirection": 350,
+      "humidity": 93,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.68&lon=-111.88",
     "snow": {

@@ -379,19 +379,7 @@
       "humidity": 69,
       "representative": true
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.b16a6eb0a7b1b8d3c77c1141337986bb1b3657d0.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 15 at 6:59AM PST until December 15 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...West winds 20 to 30 mph with gusts 40 to 50 mph expected.\n\n* WHERE...Portions of North and North Central Idaho and Central, East\nCentral, North Central, Northeast, and Southeast Washington.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "onset": "2026-12-15T06:59:00-08:00",
-        "ends": "2026-12-15T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b16a6eb0a7b1b8d3c77c1141337986bb1b3657d0.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0,
