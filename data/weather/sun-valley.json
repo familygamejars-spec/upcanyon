@@ -9,34 +9,21 @@
     "gridX": 48,
     "gridY": 94,
     "elevationM": 1829.1048,
-    "forecastUpdated": "2026-12-16T18:31:00+00:00",
+    "forecastUpdated": "2026-12-16T19:51:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T12:00:00-07:00",
+      "startTime": "2026-12-16T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 31,
+      "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
       "windDirection": "SSE",
-      "shortForecast": "Sunny",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T13:00:00-07:00",
@@ -179,33 +166,46 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-16T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-16T13:00:00-07:00",
         "isDaytime": true,
-        "temperature": 35,
+        "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "SE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 35, with temperatures falling to around 27 in the afternoon. Southeast wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 23. Southeast wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
         "startTime": "2026-12-16T18:00:00-07:00",
         "isDaytime": false,
-        "temperature": 14,
+        "temperature": 13,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 to 6 mph",
         "windDirection": "NE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 14, with temperatures rising to around 16 overnight. Northeast wind 2 to 6 mph.",
+        "detailedForecast": "Partly cloudy. Low around 13, with temperatures rising to around 16 overnight. Northeast wind 2 to 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KLLJ",
-      "stationName": "Challis - Challis Airport",
-      "distanceKm": 94.5,
-      "elevationM": 1531.9248,
-      "timestamp": "2026-12-16T18:00:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 21,
-      "windMph": 0,
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-16T18:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 27,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 58,
+      "windDirection": 120,
+      "humidity": 50,
       "representative": false
     },
     "alerts": [],
