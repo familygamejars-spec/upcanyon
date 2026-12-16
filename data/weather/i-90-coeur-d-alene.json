@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-16T09:57:37+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T05:00:00-08:00",
-      "isDaytime": false,
+      "startTime": "2026-12-16T06:00:00-08:00",
+      "isDaytime": true,
       "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "5 mph",
       "windDirection": "E",
-      "shortForecast": "Partly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T06:00:00-08:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T17:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 98,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-16T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 23. East wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
-      },
-      {
-        "name": "Wednesday",
+        "name": "Today",
         "startTime": "2026-12-16T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 34,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,100?size=medium"
       },
       {
-        "name": "Wednesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-16T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 28,
@@ -257,7 +244,7 @@
         "windSpeed": "8 to 12 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 10am, then rain and snow between 10am and 4pm, then rain and snow likely. Cloudy, with a high near 36. Chance of precipitation is 90%.",
+        "detailedForecast": "Snow before 10am, then rain and snow between 10am and 4pm, then rain and snow likely. Cloudy, with a high near 36. Southwest wind 8 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,80?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "Mostly cloudy, with a high near 22.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+      },
+      {
+        "name": "Tuesday Night",
+        "startTime": "2026-12-22T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 13,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "3 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 13.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-16T12:45:00+00:00",
+      "timestamp": "2026-12-16T13:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 3,
-      "windGustMph": 6,
-      "windDirection": 360,
+      "temperatureF": 26,
+      "windMph": 6,
+      "windGustMph": 8,
+      "windDirection": 344,
       "humidity": 99,
       "representative": true
     },
