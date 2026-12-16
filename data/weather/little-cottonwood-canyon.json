@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-16T06:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T00:00:00-07:00",
+      "startTime": "2026-12-16T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 13,
+      "temperature": 12,
       "temperatureUnit": "F",
       "precipChance": 4,
       "windSpeed": "20 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 13,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "20 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "W",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-16T00:00:00-07:00",
+        "startTime": "2026-12-16T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 7,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 15.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-16T06:30:00+00:00",
+      "timestamp": "2026-12-16T07:20:00+00:00",
       "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 2,
-      "windGustMph": 9,
-      "windDirection": 305.1,
-      "humidity": 70,
+      "temperatureF": 21,
+      "windMph": 12,
+      "windGustMph": 16,
+      "windDirection": 294.8,
+      "humidity": 68,
       "representative": false
     },
     "alerts": [],

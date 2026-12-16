@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-16T06:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T00:00:00-07:00",
+      "startTime": "2026-12-16T01:00:00-07:00",
       "isDaytime": false,
       "temperature": 20,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "14 mph",
-      "windDirection": "W",
+      "windSpeed": "12 mph",
+      "windDirection": "WSW",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "14 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T01:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "E",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-16T00:00:00-07:00",
+        "startTime": "2026-12-16T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 13,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "8 to 14 mph",
+        "windSpeed": "8 to 12 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 13. West southwest wind 8 to 14 mph.",
+        "detailedForecast": "Mostly clear, with a low around 13. West southwest wind 8 to 12 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "FAFI",
-      "stationName": "FAIRFIELD",
-      "distanceKm": 10.4,
-      "elevationM": 1535.8872,
-      "timestamp": "2026-12-16T06:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 21,
-      "windMph": 11,
-      "windGustMph": 15,
-      "windDirection": 265,
-      "humidity": 78,
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 78.2,
+      "elevationM": 1225.9056,
+      "timestamp": "2026-12-16T07:45:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 27,
+      "windMph": 16,
+      "windGustMph": 22,
+      "windDirection": 260,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
