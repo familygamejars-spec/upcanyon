@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-16T03:00:00-07:00",
+        "startTime": "2026-12-16T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 7,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "9 mph",
+        "windSpeed": "7 to 13 mph",
         "windDirection": "NW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 7. Wind chill values as low as -5. Northwest wind around 9 mph.",
+        "detailedForecast": "Mostly clear, with a low around 7. Wind chill values as low as -5. Northwest wind 7 to 13 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -371,7 +371,7 @@
       "distanceKm": 36.2,
       "elevationM": 1370.076,
       "timestamp": "2026-12-16T09:56:00+00:00",
-      "textDescription": "Clear",
+      "textDescription": "",
       "temperatureF": 29,
       "windMph": 5,
       "windGustMph": null,
