@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-16T09:00:00-07:00",
+        "startTime": "2026-12-16T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "8 to 14 mph",
-        "windDirection": "ESE",
+        "windSpeed": "9 to 14 mph",
+        "windDirection": "SE",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 30. East southeast wind 8 to 14 mph.",
+        "detailedForecast": "Sunny, with a high near 30. Southeast wind 9 to 14 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "BOGI1",
-      "stationName": "BOGUS BASIN",
-      "distanceKm": 0.3,
-      "elevationM": 1932.432,
-      "timestamp": "2026-12-16T15:00:00+00:00",
+      "stationId": "TCFI1",
+      "stationName": "TOWN CREEK",
+      "distanceKm": 24.4,
+      "elevationM": 1415.796,
+      "timestamp": "2026-12-16T16:19:00+00:00",
       "textDescription": "",
       "temperatureF": 13,
-      "windMph": null,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": null,
-      "representative": true
+      "windDirection": 138,
+      "humidity": 91,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
