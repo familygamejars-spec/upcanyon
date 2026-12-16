@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-16T15:00:00-07:00",
+        "startTime": "2026-12-16T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "SE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 32, with temperatures falling to around 27 in the afternoon. Southeast wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 32, with temperatures falling to around 27 in the afternoon. Southeast wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 1.8,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-16T22:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 19,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 79,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
