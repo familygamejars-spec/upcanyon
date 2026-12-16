@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-16T08:00:00-07:00",
+        "startTime": "2026-12-16T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "NW",
         "shortForecast": "Sunny",
         "detailedForecast": "Sunny. High near 22, with temperatures falling to around 17 in the afternoon. Wind chill values as low as -3. Northwest wind 3 to 8 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 20,
-      "elevationM": 1530.7056,
-      "timestamp": "2026-12-16T14:15:00+00:00",
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 36.2,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-16T15:10:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 16,
-      "windMph": 7,
+      "temperatureF": 21,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 92,
+      "windDirection": 0,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
