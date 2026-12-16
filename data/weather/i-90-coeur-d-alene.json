@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-16T03:00:00-08:00",
+        "startTime": "2026-12-16T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-16T11:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 2,
-      "windGustMph": 6,
-      "windDirection": 5,
-      "humidity": 99,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
