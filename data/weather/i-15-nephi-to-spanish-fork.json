@@ -9,47 +9,21 @@
     "gridX": 100,
     "gridY": 136,
     "elevationM": 2339.0352,
-    "forecastUpdated": "2026-12-15T16:51:03+00:00",
+    "forecastUpdated": "2026-12-16T01:46:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-15T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 29,
+      "startTime": "2026-12-15T19:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 22,
       "temperatureUnit": "F",
       "precipChance": 25,
       "windSpeed": "17 mph",
       "windDirection": "WNW",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-15T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "17 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-15T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "17 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-15T19:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 8,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 7,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "N",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-15T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "13 to 17 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Sunny then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 5pm. Mostly sunny. High near 32, with temperatures falling to around 29 in the afternoon. West wind 13 to 17 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/sct/snow,30?size=medium"
-      },
-      {
         "name": "Tonight",
-        "startTime": "2026-12-15T18:00:00-07:00",
+        "startTime": "2026-12-15T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 7,
         "temperatureUnit": "F",
@@ -244,7 +231,7 @@
         "windSpeed": "3 to 9 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 26. West wind 3 to 9 mph.",
+        "detailedForecast": "Mostly sunny, with a high near 26. Wind chill values as low as 2. West wind 3 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 14.",
+        "detailedForecast": "Mostly clear, with a low around 14. West southwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -363,19 +350,32 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a low around 12. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
+      },
+      {
+        "name": "Tuesday",
+        "startTime": "2026-12-22T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 40,
+        "windSpeed": "8 to 16 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Partly sunny, with a high near 14. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,30?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-16T01:10:00+00:00",
-      "textDescription": "Mostly Cloudy and Windy",
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-16T01:15:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 34,
-      "windMph": 21,
-      "windGustMph": null,
-      "windDirection": 330,
+      "windMph": null,
+      "windGustMph": 31,
+      "windDirection": null,
       "humidity": 75,
       "representative": false
     },
@@ -385,7 +385,7 @@
       "next24In": 0.3,
       "next48In": 0.3,
       "next72In": 0.3,
-      "gridUpdated": "2026-12-15T16:51:03+00:00"
+      "gridUpdated": "2026-12-16T01:46:57+00:00"
     }
   }
 }
