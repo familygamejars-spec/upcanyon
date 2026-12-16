@@ -183,6 +183,19 @@
     ],
     "periods": [
       {
+        "name": "This Afternoon",
+        "startTime": "2026-12-15T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "9 mph",
+        "windDirection": "SW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 36, with temperatures falling to around 29 in the afternoon. Southwest wind around 9 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+      },
+      {
         "name": "Tonight",
         "startTime": "2026-12-15T18:00:00-07:00",
         "isDaytime": false,
@@ -244,7 +257,7 @@
         "windSpeed": "5 to 14 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy, with a low around 30. South wind 5 to 14 mph, with gusts as high as 21 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy, with a low around 30. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       },
       {
@@ -257,7 +270,7 @@
         "windSpeed": "14 to 17 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 2pm, then rain and snow. Mostly cloudy, with a high near 38. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Snow likely before 2pm, then rain and snow. Mostly cloudy, with a high near 38. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,90?size=medium"
       },
       {
@@ -350,33 +363,20 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a low around 20. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
-      },
-      {
-        "name": "Tuesday",
-        "startTime": "2026-12-22T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 44,
-        "windSpeed": "2 to 7 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5pm. Partly sunny, with a high near 24. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KGIC",
-      "stationName": "Grangeville - Idaho County Airport",
-      "distanceKm": 15.8,
-      "elevationM": 1001.8776,
-      "timestamp": "2026-12-16T00:15:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 34,
-      "windMph": 7,
-      "windGustMph": null,
-      "windDirection": 240,
-      "humidity": 68,
+      "stationId": "SCFI1",
+      "stationName": "SLATE CREEK",
+      "distanceKm": 22.6,
+      "elevationM": 477.9264,
+      "timestamp": "2026-12-16T01:10:00+00:00",
+      "textDescription": "",
+      "temperatureF": 40,
+      "windMph": 1,
+      "windGustMph": 8,
+      "windDirection": 275,
+      "humidity": 58,
       "representative": false
     },
     "alerts": [],
