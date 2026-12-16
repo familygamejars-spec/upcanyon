@@ -9,7 +9,7 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-16T20:16:39+00:00",
+    "forecastUpdated": "2026-12-16T18:31:00+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-16T13:00:00-07:00",
@@ -17,8 +17,8 @@
       "temperature": 15,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "6 mph",
-      "windDirection": "SSW",
+      "windSpeed": "5 mph",
+      "windDirection": "W",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
@@ -31,8 +31,8 @@
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "SSW",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
@@ -80,7 +80,7 @@
         "name": "",
         "startTime": "2026-12-16T17:00:00-07:00",
         "isDaytime": true,
-        "temperature": 7,
+        "temperature": 9,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "5 mph",
@@ -192,7 +192,7 @@
         "windSpeed": "6 mph",
         "windDirection": "SW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 16, with temperatures falling to around 7 in the afternoon. Wind chill values as low as -2. Southwest wind around 6 mph.",
+        "detailedForecast": "Sunny. High near 16, with temperatures falling to around 9 in the afternoon. Southwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "D0414",
-      "stationName": "DW0414 Moran",
-      "distanceKm": 35.8,
-      "elevationM": 2057.0952,
+      "stationId": "KJAC",
+      "stationName": "Jackson, Jackson Hole Airport",
+      "distanceKm": 26.8,
+      "elevationM": 1965.96,
       "timestamp": "2026-12-16T20:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 22,
-      "windMph": null,
+      "textDescription": "Clear",
+      "temperatureF": 32,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 70,
+      "windDirection": 180,
+      "humidity": 47,
       "representative": false
     },
     "alerts": [],
@@ -384,8 +384,8 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 2,
-      "gridUpdated": "2026-12-16T20:02:10+00:00"
+      "next72In": 2.1,
+      "gridUpdated": "2026-12-16T20:46:44+00:00"
     }
   }
 }
