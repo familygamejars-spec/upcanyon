@@ -3,6 +3,18 @@
   "staleAfterMinutes": 30,
   "data": [
     {
+      "id": "ADX--105373",
+      "name": "SR-9 WB @ MP 56.3, KN",
+      "roadway": "SR-9",
+      "direction": "Westbound",
+      "lat": 37.224,
+      "lon": -112.69097,
+      "messages": [
+        "ZION NP\nVEH SIZE\nLIMITS",
+        "W 7 FT-10 IN\nH 11 FT-4 IN\nL 35 FT-9 IN"
+      ]
+    },
+    {
       "id": "ADX--238242",
       "name": "Logan Rd / US-89 EB @ MP 497.15, GRC",
       "roadway": "US-89",
@@ -58,8 +70,67 @@
       "lat": 40.61884,
       "lon": -111.78767,
       "messages": [
-        "4X4/CHAINS\nREQUIRED",
-        "ALL VEHICLES"
+        "CHAINS/4X4\nREQUIRED",
+        "TRACTION\nDEVICES REQ"
+      ]
+    },
+    {
+      "id": "ADX--71770",
+      "name": "I-15 NB @ East Bay / MP 262.4, UT",
+      "roadway": "I-15",
+      "direction": "Northbound",
+      "lat": 40.19583,
+      "lon": -111.64881,
+      "messages": [
+        "US-189\nUNIVERSITY AVENUE\nUNDER CONSTRUCTION",
+        "US-189\nPROVO CANYON TRAFFIC\nUSE 800 N EXIT 272"
+      ]
+    },
+    {
+      "id": "ADX--71830",
+      "name": "I-15 SB @ Milepost 29.45, TOQ",
+      "roadway": "I-15",
+      "direction": "Southbound",
+      "lat": 37.30975,
+      "lon": -113.29729,
+      "messages": [
+        "ZION NATL PARK\nVEHICLE SIZE LIMITS\nVISIT ZION NP WEBSITE"
+      ]
+    },
+    {
+      "id": "ADX--71842",
+      "name": "I-215 E SB @ 4800 S / MP 4.39, HDY",
+      "roadway": "I-215",
+      "direction": "Southbound",
+      "lat": 40.66428,
+      "lon": -111.80625,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
+      ]
+    },
+    {
+      "id": "ADX--71844",
+      "name": "I-215 S EB @ 2300 E / MP 7.3, CWH",
+      "roadway": "I-215",
+      "direction": "Eastbound",
+      "lat": 40.63422,
+      "lon": -111.82472,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
+      ]
+    },
+    {
+      "id": "ADX--71958",
+      "name": "I-84 / Weber Canyon WB @ Milepost 91.35, MN",
+      "roadway": "I-84",
+      "direction": "Westbound",
+      "lat": 41.14015,
+      "lon": -111.84943,
+      "messages": [
+        "TRUCKS / SEMIS\nSLOW DOWN",
+        "TRUCKS / SEMIS\nSHARP CURVES AHEAD"
       ]
     },
     {
@@ -70,8 +141,8 @@
       "lat": 40.57217,
       "lon": -111.77541,
       "messages": [
-        "4X4/CHAINS\nREQUIRED",
-        "ALL VEHICLES"
+        "CHAINS/4X4\nREQUIRED",
+        "TRACTION\nDEVICES REQ"
       ]
     },
     {
@@ -82,8 +153,8 @@
       "lat": 40.57659,
       "lon": -111.80158,
       "messages": [
-        "4X4/CHAINS\nREQUIRED",
-        "ALL VEHICLES"
+        "CHAINS/4X4\nREQUIRED",
+        "TRACTION\nDEVICES REQ"
       ]
     },
     {
@@ -122,14 +193,39 @@
       ]
     },
     {
-      "id": "ADX--72091",
-      "name": "West Davis Hwy / SR-177 SB @ Milepost 3.06.FRM",
-      "roadway": "SR-177",
-      "direction": "Southbound",
-      "lat": 40.9822,
-      "lon": -111.93781,
+      "id": "ADX--72029",
+      "name": "State St / SR-9 EB @ Milepost 1.42, HRC",
+      "roadway": "SR-9",
+      "direction": "Eastbound",
+      "lat": 37.16108,
+      "lon": -113.42999,
       "messages": [
-        "TEST"
+        "ZION NP\nVEH SIZE\nLIMITS",
+        "ZION NP\nWEBSITE\nFOR INFO"
+      ]
+    },
+    {
+      "id": "ADX--73246",
+      "name": "9400 S / SR-209 @ 1700 E, SND",
+      "roadway": "SR-209",
+      "direction": "Eastbound",
+      "lat": 40.58029,
+      "lon": -111.84118,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
+      ]
+    },
+    {
+      "id": "ADX--73247",
+      "name": "6200 S / SR-190 @ 3200 E, HDY",
+      "roadway": "SR-190",
+      "direction": "Southbound",
+      "lat": 40.63532,
+      "lon": -111.80322,
+      "messages": [
+        "CHAINS/4X4\nREQUIRED\nSR-190 / SR-210",
+        "TRACTION DEVICES\nREQUIRED\nSR-190 / SR-210"
       ]
     },
     {
