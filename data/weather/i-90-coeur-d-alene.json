@@ -370,26 +370,26 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-16T19:30:00+00:00",
+      "timestamp": "2026-12-16T20:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 10,
-      "windGustMph": 17,
-      "windDirection": 38,
+      "temperatureF": 34,
+      "windMph": 11,
+      "windGustMph": null,
+      "windDirection": 34,
       "humidity": 85,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.0d7c427eaca4f817de3424e6e2ab944e3a47d951.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.517049b0be55de352d5fa5a42cb00f82e70e371d.003.1",
         "event": "Winter Storm Watch",
         "severity": "Severe",
-        "headline": "Winter Storm Watch issued December 16 at 11:54AM PST until December 21 at 4:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow possible. Total snow accumulations 8 to 18 inches\npossible, with higher amounts toward Lookout Pass. Winds could gust\nas high as 40 mph.\n\n* WHERE...Genesee, Fourth Of July Pass, Fernwood, Bonners Ferry,\nWorley, Coeur d'Alene, Kellogg, Sandpoint, Moscow, Dobson Pass,\nSchweitzer Mountain Road, Hayden, Plummer, Lookout Pass, Post\nFalls, Pinehurst, Clark Fork, Eastport, Wallace, Mullan, Potlatch,\nAthol, St. Maries, Osburn, and Priest River.\n\n* WHEN...From late Thursday night through late Sunday night.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions could impact the Friday morning and evening\ncommutes.\n\n* ADDITIONAL DETAILS...Expect mountain-only snow Friday and Saturday\nwith snow levels at 3000 to 4000 feet. Snow levels then drop to the\nvalley floors Sunday into Sunday night, bringing snow to all\nelevations.",
+        "headline": "Winter Storm Watch issued December 16 at 12:16PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Heavy snow possible. Total snow accumulations 8 to 18 inches\npossible, with higher amounts toward Lookout Pass. Winds could gust\nas high as 40 mph.\n\n* WHERE...St. Maries, Osburn, Bonners Ferry, Dobson Pass, Clark Fork,\nPinehurst, Priest River, Lookout Pass, Eastport, Wallace, Fourth Of\nJuly Pass, Athol, Schweitzer Mountain Road, Sandpoint, Fernwood,\nMullan, and Kellogg.\n\n* WHEN...From late Thursday night through late Sunday night.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions could impact the Friday morning and evening\ncommutes.\n\n* ADDITIONAL DETAILS...Expect mountain-only snow Friday and Saturday\nwith snow levels at 3000 to 4000 feet. Snow levels then drop to the\nvalley floors Sunday into Sunday night, bringing snow to all\nelevations.",
         "instruction": "Monitor the latest forecasts for updates on this situation.",
         "onset": "2026-12-18T04:00:00-08:00",
         "ends": "2026-12-21T04:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d7c427eaca4f817de3424e6e2ab944e3a47d951.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.517049b0be55de352d5fa5a42cb00f82e70e371d.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
