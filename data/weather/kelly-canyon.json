@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-15T19:00:00-07:00",
+        "startTime": "2026-12-15T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "8 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 12. West southwest wind around 8 mph, with gusts as high as 18 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly cloudy, with a low around 12. West southwest wind around 8 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-16T01:15:00+00:00",
-      "textDescription": "Partly Cloudy",
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-16T02:30:00+00:00",
+      "textDescription": "",
       "temperatureF": 25,
-      "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 180,
-      "humidity": 86,
-      "representative": false
+      "windMph": 8,
+      "windGustMph": 11,
+      "windDirection": 220,
+      "humidity": 69,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",

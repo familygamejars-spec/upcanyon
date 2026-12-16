@@ -370,28 +370,16 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-16T01:53:00+00:00",
+      "timestamp": "2026-12-16T02:40:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 29,
-      "windMph": 13,
+      "temperatureF": 27,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 250,
-      "humidity": 69,
+      "windDirection": null,
+      "humidity": 80,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.aeba7b25e375660345e96b178b12193ed5e43640.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 15 at 1:07PM MST until December 15 at 8:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Southwest to west winds 25 to 35 mph with gusts of 40 to 50\nmph expected.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Marsh and Arbon Highlands, Raft\nRiver Region, and Southern Hills/Albion Mountains.\n\n* WHEN...Until 8 PM MST this evening.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
-        "onset": "2026-12-15T13:07:00-07:00",
-        "ends": "2026-12-15T20:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aeba7b25e375660345e96b178b12193ed5e43640.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",
     "snow": {
       "next24In": 0,

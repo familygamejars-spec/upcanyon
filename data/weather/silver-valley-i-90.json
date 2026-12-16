@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-15T18:00:00-08:00",
+        "startTime": "2026-12-15T19:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "2 to 7 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Clear then Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog after midnight. Mostly clear, with a low around 24. Southeast wind 2 to 7 mph.",
+        "detailedForecast": "Patchy freezing fog after midnight. Mostly clear, with a low around 24. Southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few/fog?size=medium"
       },
       {
@@ -366,23 +366,23 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-16T02:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-16T02:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 3,
-      "windGustMph": 7,
-      "windDirection": 289,
-      "humidity": 86,
+      "temperatureF": 32,
+      "windMph": 0,
+      "windGustMph": 4,
+      "windDirection": 320,
+      "humidity": 99,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 0,
+      "next24In": 0.1,
       "next48In": 1.6,
       "next72In": 1.7,
       "gridUpdated": "2026-12-15T23:06:54+00:00"
