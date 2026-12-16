@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-15T19:00:00-07:00",
+        "startTime": "2026-12-15T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 7,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "12 to 31 mph",
+        "windSpeed": "12 to 30 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 7, with temperatures rising to around 9 overnight. Wind chill values as low as -8. West wind 12 to 31 mph, with gusts as high as 47 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly clear. Low around 7, with temperatures rising to around 9 overnight. Wind chill values as low as -8. West wind 12 to 30 mph, with gusts as high as 44 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-16T03:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 26,
-      "windMph": null,
-      "windGustMph": 52,
-      "windDirection": null,
-      "humidity": 66,
+      "stationId": "KBYI",
+      "stationName": "Burley Municipal Airport",
+      "distanceKm": 28.7,
+      "elevationM": 1260.9576,
+      "timestamp": "2026-12-16T04:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 28,
+      "windMph": 13,
+      "windGustMph": 18,
+      "windDirection": 260,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 0.1,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
       "gridUpdated": "2026-12-15T23:30:55+00:00"
     }
   }

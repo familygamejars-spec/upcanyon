@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-15T19:00:00-07:00",
+        "startTime": "2026-12-15T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 9,
         "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "0 to 24 mph",
+        "precipChance": 0,
+        "windSpeed": "0 to 22 mph",
         "windDirection": "WNW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 9, with temperatures rising to around 12 overnight. West northwest wind 0 to 24 mph, with gusts as high as 40 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly clear. Low around 9, with temperatures rising to around 12 overnight. West northwest wind 0 to 22 mph, with gusts as high as 36 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-16T03:30:00+00:00",
-      "textDescription": "",
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-16T04:15:00+00:00",
+      "textDescription": "Clear",
       "temperatureF": 28,
-      "windMph": 5,
-      "windGustMph": 10,
-      "windDirection": 248,
-      "humidity": 67,
+      "windMph": 15,
+      "windGustMph": null,
+      "windDirection": 240,
+      "humidity": 69,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 0.1,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
       "gridUpdated": "2026-12-15T23:30:55+00:00"
     }
   }
