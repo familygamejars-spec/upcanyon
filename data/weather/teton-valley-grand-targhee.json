@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-16T15:16:47+00:00",
+    "forecastUpdated": "2026-12-16T17:47:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T10:00:00-07:00",
+      "startTime": "2026-12-16T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 11,
+      "temperature": 14,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "5 mph",
+      "windSpeed": "3 mph",
       "windDirection": "S",
       "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 11,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T11:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-16T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 6,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "8 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-16T09:00:00-07:00",
+        "startTime": "2026-12-16T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 17,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "6 mph",
-        "windDirection": "SSW",
+        "windDirection": "SW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 17, with temperatures falling to around 9 in the afternoon. South southwest wind around 6 mph.",
+        "detailedForecast": "Sunny. High near 17, with temperatures falling to around 9 in the afternoon. Southwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -384,8 +384,8 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 2.9,
-      "gridUpdated": "2026-12-16T15:16:47+00:00"
+      "next72In": 3,
+      "gridUpdated": "2026-12-16T17:47:00+00:00"
     }
   }
 }
