@@ -366,21 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 20,
-      "elevationM": 1530.7056,
-      "timestamp": "2026-12-16T03:15:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 30,
-      "windMph": 15,
-      "windGustMph": 22,
-      "windDirection": 340,
-      "humidity": 74,
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 36.2,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-16T04:56:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 32,
+      "windMph": 14,
+      "windGustMph": null,
+      "windDirection": 330,
+      "humidity": 66,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
-    "snow": null
+    "snow": {
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
+      "gridUpdated": "2026-12-16T02:16:37+00:00"
+    }
   }
 }
