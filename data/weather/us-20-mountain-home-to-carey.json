@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 10.4,
+      "elevationM": 1535.8872,
+      "timestamp": "2026-12-17T18:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 28,
+      "windMph": 5,
+      "windGustMph": 7,
+      "windDirection": 256.1,
+      "humidity": 74,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
