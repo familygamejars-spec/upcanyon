@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-17T11:30:59+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-17T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 14,
+      "startTime": "2026-12-17T06:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 13,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
       "windDirection": "NNW",
-      "shortForecast": "Partly Cloudy",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-17T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-17T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-17T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 13,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 13. North northwest wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
-      },
-      {
-        "name": "Thursday",
+        "name": "Today",
         "startTime": "2026-12-17T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 25,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
-        "name": "Thursday Night",
+        "name": "Tonight",
         "startTime": "2026-12-17T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
@@ -231,7 +218,7 @@
         "windSpeed": "3 mph",
         "windDirection": "NNW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 30. North northwest wind around 3 mph.",
+        "detailedForecast": "Mostly cloudy. High near 30, with temperatures falling to around 28 in the afternoon. North northwest wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "6 to 24 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 41.",
+        "detailedForecast": "Mostly cloudy, with a high near 41. Southwest wind 6 to 24 mph, with gusts as high as 38 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "Mostly sunny, with a high near 20.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+      },
+      {
+        "name": "Wednesday Night",
+        "startTime": "2026-12-23T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 8,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "5 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 8.",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-17T11:50:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 9,
-      "windMph": 5,
+      "timestamp": "2026-12-17T12:45:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 12,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 60,
-      "humidity": 78,
+      "windDirection": 30,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [],
