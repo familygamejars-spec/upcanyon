@@ -9,34 +9,21 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-17T05:07:15+00:00",
+    "forecastUpdated": "2026-12-17T05:36:20+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T21:00:00-08:00",
+      "startTime": "2026-12-16T22:00:00-08:00",
       "isDaytime": false,
       "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 74,
-      "windSpeed": "2 mph",
-      "windDirection": "S",
+      "precipChance": 65,
+      "windSpeed": "3 mph",
+      "windDirection": "SW",
       "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T21:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 74,
-        "windSpeed": "2 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T22:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T09:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-16T21:00:00-08:00",
+        "startTime": "2026-12-16T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 74,
+        "precipChance": 65,
         "windSpeed": "3 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before midnight, then snow likely and patchy fog between midnight and 2am, then snow likely and patchy freezing fog between 2am and 4am, then patchy fog. Mostly cloudy, with a low around 32. Southwest wind around 3 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow likely before midnight, then snow likely and patchy fog between midnight and 2am, then snow likely and patchy freezing fog between 2am and 4am, then patchy fog. Mostly cloudy, with a low around 32. Southwest wind around 3 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
       },
       {
@@ -365,27 +365,14 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,20/bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
-      "elevationM": 774.8016,
-      "timestamp": "2026-12-17T05:11:00+00:00",
-      "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 0,
-      "windGustMph": 4,
-      "windDirection": 138,
-      "humidity": 97,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-17T05:07:15+00:00"
+      "gridUpdated": "2026-12-17T05:36:20+00:00"
     }
   }
 }
