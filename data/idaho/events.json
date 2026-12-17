@@ -670,14 +670,14 @@
     {
       "id": 53745,
       "roadway": "SH-21",
-      "direction": "Unknown",
+      "direction": "Both",
       "type": "roadwork",
       "subType": "bridgeMaintenanceOperations",
       "category": "roadwork",
-      "description": "Bridge Work on SH-21 At Mores Creek Br. MM 17 (MP 17). Lane Shift. 9/11/2026 7:00 AM MT to 5/28/2027 5:00 PM MT Width Restriction: 12ft Activities: Expect Delays, Reduced to Single Lane, Alternating Direction of Travel, Traffic Signals in Use.",
+      "description": "Bridge Work on SH-21 Both Directions At Mores Creek Br. MM 17 (MP 17). 9/11/2026 7:00 AM MT to 5/28/2027 5:00 PM MT",
       "location": "",
       "county": "",
-      "lanesAffected": "Lane Shift",
+      "lanesAffected": "No Data",
       "fullClosure": false,
       "severity": "None",
       "lat": 43.59254,
@@ -1770,25 +1770,6 @@
       "plannedEnd": "2026-12-22T12:00:00.000Z"
     },
     {
-      "id": 63421,
-      "roadway": "I-15",
-      "direction": "South",
-      "type": "roadwork",
-      "subType": "bridgeMaintenanceOperations",
-      "category": "roadwork",
-      "description": "Bridge Work on I-15 Southbound from MP 91.4 to MP 90.9. 1 Left lane closed. 12/16/2026 10:00 AM MT to 12/17/2026 3:00 PM MT Width Restriction: 20ft Speed Restriction: 65mph Activities: Reduced to Single Lane.",
-      "location": "",
-      "county": "",
-      "lanesAffected": "1 Left lane closed",
-      "fullClosure": false,
-      "severity": "None",
-      "lat": 43.18511,
-      "lon": -112.37591,
-      "reported": "2026-12-16T17:00:00.000Z",
-      "start": "2026-12-16T17:00:00.000Z",
-      "plannedEnd": "2026-12-17T22:00:00.000Z"
-    },
-    {
       "id": 63473,
       "roadway": "US-95",
       "direction": "North",
@@ -1996,6 +1977,25 @@
       "reported": "2027-01-04T15:00:00.000Z",
       "start": "2027-01-04T15:00:00.000Z",
       "plannedEnd": "2027-01-09T00:00:00.000Z"
+    },
+    {
+      "id": 63811,
+      "roadway": "I-15",
+      "direction": "North",
+      "type": "roadwork",
+      "subType": "roadMaintenanceOperations",
+      "category": "roadwork",
+      "description": "Road Maintenance on I-15 Northbound from E Center St (MP 69) to E Center St (MP 69). 12/17/2026 2:57 PM MT to 12/17/2026 4:57 PM MT",
+      "location": "",
+      "county": "",
+      "lanesAffected": "No Data",
+      "fullClosure": false,
+      "severity": "None",
+      "lat": 42.87259,
+      "lon": -112.42348,
+      "reported": "2026-12-17T21:57:00.000Z",
+      "start": "2026-12-17T21:57:00.000Z",
+      "plannedEnd": "2026-12-17T23:57:00.000Z"
     }
   ]
 }
