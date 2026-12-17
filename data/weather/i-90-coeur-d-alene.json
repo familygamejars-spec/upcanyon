@@ -365,18 +365,42 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-17T05:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 31,
+      "windMph": 2,
+      "windGustMph": 4,
+      "windDirection": 160,
+      "humidity": 98,
+      "representative": true
+    },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.aa2944f1a4272bb01614c0d8496ac5fef9996a55.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.850843d04634433f07af6a1d6ee5437f90cbb4ff.001.2",
         "event": "Winter Storm Watch",
         "severity": "Severe",
-        "headline": "Winter Storm Watch issued December 16 at 3:59PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow possible. Total snow accumulations 8 to 18 inches\npossible above 3000 feet, with higher amounts toward Lookout Pass.\nSnow accumulations up to 6 inches below 3000 feet. Winds could gust\nas high as 40 mph.\n\n* WHERE...Eastport, Fourth Of July Pass, Lookout Pass, Priest River,\nDobson Pass, Fernwood, Kellogg, Mullan, Clark Fork, Wallace,\nSchweitzer Mountain Road, Athol, Osburn, St. Maries, Sandpoint,\nPinehurst, and Bonners Ferry.\n\n* WHEN...From late Thursday night through late Sunday night.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains\nThursday Night through the weekend. Expected difficult travel in\nthe valleys Sunday and Sunday Night. Gusty winds could bring down\ntree branches.\n\n* ADDITIONAL DETAILS...Expect mountain-only snow Friday and Saturday\nwith snow levels at 3000 to 4000 feet. Snow levels then drop to the\nvalley floors Sunday into Sunday night, bringing snow to all\nelevations.",
-        "instruction": "Monitor the latest forecasts for updates on this situation.",
+        "headline": "Winter Storm Watch issued December 16 at 9:34PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...For the Winter Weather Advisory, snow expected. Total snow\naccumulations of 2 to 4 inches. For the Winter Storm Watch, heavy\nsnow possible. Total snow accumulations 8 to 18 inches possible\nabove 3000 feet, with higher amounts toward Lookout Pass. Snow\naccumulations up to 6 inches below 3000 feet. Winds could gust as\nhigh as 40 mph.\n\n* WHERE...Osburn, Lookout Pass, Dobson Pass, Pinehurst, St. Maries,\nMullan, Fernwood, Fourth Of July Pass, Wallace, and Kellogg.\n\n* WHEN...For the Winter Weather Advisory, until 3 AM PST Thursday.\nFor the Winter Storm Watch, from late Thursday night through late\nSunday night.\n\n* IMPACTS...Winter travel expected Wednesday evening. Hazardous\ndriving conditions in the mountains Thursday Night through the\nweekend. Expected difficult travel in the valleys Sunday and Sunday\nNight. Gusty winds could bring down tree branches.\n\n* ADDITIONAL DETAILS...Expect mountain-only snow Friday and Saturday\nwith snow levels at 3000 to 4000 feet. Snow levels then drop to the\nvalley floors Sunday into Sunday night, bringing snow to all\nelevations.",
+        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.\n\nMonitor the latest forecasts for updates on this situation.",
         "onset": "2026-12-18T04:00:00-08:00",
         "ends": "2026-12-21T04:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa2944f1a4272bb01614c0d8496ac5fef9996a55.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.850843d04634433f07af6a1d6ee5437f90cbb4ff.001.2"
+      },
+      {
+        "id": "urn:oid:2.49.0.1.840.0.850843d04634433f07af6a1d6ee5437f90cbb4ff.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 16 at 9:34PM PST until December 17 at 3:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...For the Winter Weather Advisory, snow expected. Total snow\naccumulations of 2 to 4 inches. For the Winter Storm Watch, heavy\nsnow possible. Total snow accumulations 8 to 18 inches possible\nabove 3000 feet, with higher amounts toward Lookout Pass. Snow\naccumulations up to 6 inches below 3000 feet. Winds could gust as\nhigh as 40 mph.\n\n* WHERE...Osburn, Lookout Pass, Dobson Pass, Pinehurst, St. Maries,\nMullan, Fernwood, Fourth Of July Pass, Wallace, and Kellogg.\n\n* WHEN...For the Winter Weather Advisory, until 3 AM PST Thursday.\nFor the Winter Storm Watch, from late Thursday night through late\nSunday night.\n\n* IMPACTS...Winter travel expected Wednesday evening. Hazardous\ndriving conditions in the mountains Thursday Night through the\nweekend. Expected difficult travel in the valleys Sunday and Sunday\nNight. Gusty winds could bring down tree branches.\n\n* ADDITIONAL DETAILS...Expect mountain-only snow Friday and Saturday\nwith snow levels at 3000 to 4000 feet. Snow levels then drop to the\nvalley floors Sunday into Sunday night, bringing snow to all\nelevations.",
+        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.\n\nMonitor the latest forecasts for updates on this situation.",
+        "onset": "2026-12-16T22:00:00-08:00",
+        "ends": "2026-12-17T03:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.850843d04634433f07af6a1d6ee5437f90cbb4ff.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",

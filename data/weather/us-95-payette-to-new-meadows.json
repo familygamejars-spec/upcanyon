@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-16T22:00:00-07:00",
+        "startTime": "2026-12-16T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
-        "precipChance": 12,
+        "precipChance": 16,
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 24. Wind around 0 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "shortForecast": "Slight Chance Snow Showers then Partly Cloudy",
+        "detailedForecast": "A slight chance of snow showers before 10pm. Partly cloudy, with a low around 24. Wind around 0 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/sct?size=medium"
       },
       {
         "name": "Thursday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KMYL",
-      "stationName": "McCall Airport",
-      "distanceKm": 58.3,
-      "elevationM": 1530.096,
-      "timestamp": "2026-12-17T04:55:00+00:00",
-      "textDescription": "Light Snow",
+      "stationId": "ITD36",
+      "stationName": "Smiths Ferry",
+      "distanceKm": 55.6,
+      "elevationM": 1402.9944,
+      "timestamp": "2026-12-17T05:15:00+00:00",
+      "textDescription": "",
       "temperatureF": 23,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 30,
-      "humidity": 79,
+      "windMph": 2,
+      "windGustMph": 2,
+      "windDirection": 297,
+      "humidity": 88,
       "representative": false
     },
     "alerts": [],

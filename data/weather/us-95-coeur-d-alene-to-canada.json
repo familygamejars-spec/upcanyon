@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "STZI1",
-      "stationName": "SCHWEITZER BASIN",
-      "distanceKm": 13.3,
-      "elevationM": 1856.232,
-      "timestamp": "2026-12-17T04:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 20,
-      "windMph": null,
+      "stationId": "KSZT",
+      "stationName": "Sandpoint, Sandpoint Airport",
+      "distanceKm": 3.4,
+      "elevationM": 648.0048,
+      "timestamp": "2026-12-17T05:15:00+00:00",
+      "textDescription": "Light Snow",
+      "temperatureF": 32,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": null,
-      "representative": false
+      "windDirection": 0,
+      "humidity": 100,
+      "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.aa2944f1a4272bb01614c0d8496ac5fef9996a55.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.850843d04634433f07af6a1d6ee5437f90cbb4ff.003.1",
         "event": "Winter Storm Watch",
         "severity": "Severe",
-        "headline": "Winter Storm Watch issued December 16 at 3:59PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow possible. Total snow accumulations 8 to 18 inches\npossible above 3000 feet, with higher amounts toward Lookout Pass.\nSnow accumulations up to 6 inches below 3000 feet. Winds could gust\nas high as 40 mph.\n\n* WHERE...Eastport, Fourth Of July Pass, Lookout Pass, Priest River,\nDobson Pass, Fernwood, Kellogg, Mullan, Clark Fork, Wallace,\nSchweitzer Mountain Road, Athol, Osburn, St. Maries, Sandpoint,\nPinehurst, and Bonners Ferry.\n\n* WHEN...From late Thursday night through late Sunday night.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains\nThursday Night through the weekend. Expected difficult travel in\nthe valleys Sunday and Sunday Night. Gusty winds could bring down\ntree branches.\n\n* ADDITIONAL DETAILS...Expect mountain-only snow Friday and Saturday\nwith snow levels at 3000 to 4000 feet. Snow levels then drop to the\nvalley floors Sunday into Sunday night, bringing snow to all\nelevations.",
+        "headline": "Winter Storm Watch issued December 16 at 9:34PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Heavy snow possible. Total snow accumulations 8 to 18 inches\npossible above 3000 feet. Snow accumulations up to 6 inches below\n3000 feet. Winds could gust as high as 40 mph.\n\n* WHERE...Sandpoint, Schweitzer Mountain Road, Bonners Ferry, Athol,\nEastport, Priest River, and Clark Fork.\n\n* WHEN...From late Thursday night through late Sunday night.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains\nThursday Night through the weekend. Expected difficult travel in\nthe valleys Sunday and Sunday Night. Gusty winds could bring down\ntree branches.\n\n* ADDITIONAL DETAILS...Expect mountain-only snow Friday and Saturday\nwith snow levels at 3000 to 4000 feet. Snow levels then drop to the\nvalley floors Sunday into Sunday night, bringing snow to all\nelevations.",
         "instruction": "Monitor the latest forecasts for updates on this situation.",
         "onset": "2026-12-18T04:00:00-08:00",
         "ends": "2026-12-21T04:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa2944f1a4272bb01614c0d8496ac5fef9996a55.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.850843d04634433f07af6a1d6ee5437f90cbb4ff.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
