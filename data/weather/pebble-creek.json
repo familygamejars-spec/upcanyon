@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-16T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-17T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 10,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "9 to 14 mph",
+        "windSpeed": "12 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 10, with temperatures rising to around 13 overnight. Wind chill values as low as -6. South wind 9 to 14 mph, with gusts as high as 20 mph.",
+        "detailedForecast": "Mostly clear. Low around 10, with temperatures rising to around 13 overnight. Wind chill values as low as -3. South wind around 12 mph, with gusts as high as 18 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITDC3",
-      "stationName": "Gem Valley",
-      "distanceKm": 30,
-      "elevationM": 1683.4104,
-      "timestamp": "2026-12-17T08:45:00+00:00",
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 26.2,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-17T09:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 17,
-      "windMph": 14,
+      "temperatureF": 26,
+      "windMph": 2,
       "windGustMph": null,
-      "windDirection": 212,
-      "humidity": 76,
+      "windDirection": 268,
+      "humidity": 62,
       "representative": false
     },
     "alerts": [],
