@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T09:00:00-07:00",
+        "startTime": "2026-12-17T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 27,
         "temperatureUnit": "F",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KTWF",
+      "stationName": "Joslin Field - Magic Valley Regional Airport",
+      "distanceKm": 35.9,
+      "elevationM": 1268.8824,
+      "timestamp": "2026-12-17T16:20:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 30,
+      "windMph": 9,
+      "windGustMph": null,
+      "windDirection": 230,
+      "humidity": 69,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {

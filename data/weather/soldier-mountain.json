@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T09:00:00-07:00",
+        "startTime": "2026-12-17T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 90.4,
+      "elevationM": 1225.9056,
+      "timestamp": "2026-12-17T16:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 25,
+      "windMph": 10,
+      "windGustMph": null,
+      "windDirection": 80,
+      "humidity": 74,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
