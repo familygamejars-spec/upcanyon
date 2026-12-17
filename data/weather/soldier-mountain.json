@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-17T09:39:45+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-17T09:00:00-07:00",
+      "startTime": "2026-12-17T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 17,
+      "temperature": 22,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "7 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-17T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "N",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-17T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "7 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T08:00:00-07:00",
+        "startTime": "2026-12-17T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KJER",
-      "stationName": "Jerome County Airport",
-      "distanceKm": 90.4,
-      "elevationM": 1225.9056,
-      "timestamp": "2026-12-17T16:15:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 25,
-      "windMph": 10,
-      "windGustMph": null,
-      "windDirection": 80,
-      "humidity": 74,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {

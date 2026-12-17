@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-17T10:56:34+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-17T08:00:00-08:00",
+      "startTime": "2026-12-17T09:00:00-08:00",
       "isDaytime": true,
       "temperature": 33,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-17T08:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 36,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-17T09:00:00-08:00",
@@ -175,6 +162,19 @@
         "temperatureUnit": "F",
         "precipChance": 6,
         "windSpeed": "3 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T20:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 6,
+        "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2026-12-17T16:00:00+00:00",
+      "stationId": "NUCI1",
+      "stationName": "NUCKOLS",
+      "distanceKm": 3.4,
+      "elevationM": 1219.2,
+      "timestamp": "2026-12-17T16:08:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 1,
+      "temperatureF": 28,
+      "windMph": 0,
       "windGustMph": 2,
-      "windDirection": 192,
-      "humidity": 98,
+      "windDirection": 271,
+      "humidity": 99,
       "representative": true
     },
     "alerts": [
