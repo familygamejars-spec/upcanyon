@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-17T09:39:45+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-17T03:00:00-07:00",
+      "startTime": "2026-12-17T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 16,
+      "temperature": 17,
       "temperatureUnit": "F",
-      "precipChance": 3,
-      "windSpeed": "6 mph",
+      "precipChance": 2,
+      "windSpeed": "7 mph",
       "windDirection": "NNE",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-17T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "6 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-17T04:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-17T03:00:00-07:00",
+        "startTime": "2026-12-17T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 10,
         "temperatureUnit": "F",
-        "precipChance": 3,
+        "precipChance": 2,
         "windSpeed": "8 mph",
         "windDirection": "NNE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 10, with temperatures rising to around 17 overnight. North northeast wind around 8 mph.",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear. Low around 10, with temperatures rising to around 17 overnight. North northeast wind around 8 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 20.2,
+      "elevationM": 1535.8872,
+      "timestamp": "2026-12-17T10:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 15,
+      "windMph": 3,
+      "windGustMph": 4,
+      "windDirection": 273.3,
+      "humidity": 90,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
