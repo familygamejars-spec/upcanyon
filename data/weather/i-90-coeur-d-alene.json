@@ -9,7 +9,7 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-17T05:36:20+00:00",
+    "forecastUpdated": "2026-12-17T06:31:57+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-16T22:00:00-08:00",
@@ -283,7 +283,7 @@
         "windSpeed": "6 to 10 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 37. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Rain and snow. Cloudy, with a high near 37. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -296,8 +296,8 @@
         "windSpeed": "10 to 15 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 23. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,50?size=medium"
+        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 23. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       },
       {
         "name": "Monday",
@@ -305,7 +305,7 @@
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
-        "precipChance": 61,
+        "precipChance": 59,
         "windSpeed": "5 to 13 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
@@ -322,7 +322,7 @@
         "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A slight chance of snow before 10pm. Mostly cloudy, with a low around 16. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A slight chance of snow before 10pm. Mostly cloudy, with a low around 16. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
       },
       {
@@ -392,10 +392,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0.9,
-      "next48In": 0.9,
-      "next72In": 2,
-      "gridUpdated": "2026-12-17T05:36:20+00:00"
+      "next24In": 0.8,
+      "next48In": 0.8,
+      "next72In": 1.9,
+      "gridUpdated": "2026-12-17T06:31:57+00:00"
     }
   }
 }
