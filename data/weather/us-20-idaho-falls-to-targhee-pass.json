@@ -9,47 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-17T19:31:13+00:00",
+    "forecastUpdated": "2026-12-17T20:01:18+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-17T12:00:00-07:00",
+      "startTime": "2026-12-17T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 21,
+      "temperature": 22,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "2 mph",
+      "precipChance": 0,
+      "windSpeed": "3 mph",
       "windDirection": "SSW",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-17T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "2 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-17T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "3 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-17T14:00:00-07:00",
@@ -179,16 +153,42 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-18T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 6,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-18T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 7,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-17T12:00:00-07:00",
+        "startTime": "2026-12-17T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
-        "precipChance": 1,
+        "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "S",
         "shortForecast": "Sunny",
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-17T19:31:13+00:00"
+      "gridUpdated": "2026-12-17T20:01:18+00:00"
     }
   }
 }
