@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-17T04:00:00-08:00",
+        "startTime": "2026-12-17T03:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 2,
+        "precipChance": 100,
         "windSpeed": "2 mph",
         "windDirection": "W",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog. Mostly cloudy. Low around 31, with temperatures rising to around 33 overnight. West wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow before 4am, then patchy fog. Mostly cloudy. Low around 31, with temperatures rising to around 33 overnight. West wind around 2 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
         "name": "Thursday",

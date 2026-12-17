@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-17T04:00:00-08:00",
+        "startTime": "2026-12-17T03:00:00-08:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "6 mph",
+        "precipChance": 100,
+        "windSpeed": "7 mph",
         "windDirection": "SW",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog after 5am. Cloudy. Low around 29, with temperatures rising to around 31 overnight. Southwest wind around 6 mph. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow before 4am, then patchy freezing fog. Cloudy. Low around 29, with temperatures rising to around 31 overnight. Southwest wind around 7 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
         "name": "Thursday",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-17T11:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 33,
+      "windMph": 3,
+      "windGustMph": 6,
+      "windDirection": 243,
+      "humidity": 95,
+      "representative": true
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.31c9704ad18cabff3b3e9ba5d15d6ac3c2707c82.001.2",
