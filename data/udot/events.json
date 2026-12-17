@@ -1320,16 +1320,16 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, NB I-15 at 600 N, SLC. Right Lane (of 5 Lanes) Blocked, Right Shoulder Blocked.",
+      "description": "Crash, NB I-15 at 600 N, SLC. Right Shoulder Blocked.",
       "location": "",
       "county": "Salt Lake",
       "lanesAffected": "Blocked",
       "fullClosure": false,
-      "severity": "Minor",
+      "severity": "Intermediate",
       "lat": 40.78563,
       "lon": -111.91229,
-      "reported": "2026-12-16T23:43:11.000Z",
-      "start": "2026-12-16T23:43:11.000Z",
+      "reported": "2026-12-17T00:23:36.000Z",
+      "start": "2026-12-17T00:23:36.000Z",
       "plannedEnd": null
     },
     {
@@ -1406,6 +1406,25 @@
       "lon": -111.49395,
       "reported": "2026-12-17T00:12:29.000Z",
       "start": "2026-12-17T00:12:29.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41045,
+      "roadway": "I-15",
+      "direction": "SB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, SB I-15 at SR-104 (21st St, Ogden). Left Lane (of 4 Lanes) Blocked.",
+      "location": "",
+      "county": "Weber",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 41.2319,
+      "lon": -112.01303,
+      "reported": "2026-12-17T00:30:40.000Z",
+      "start": "2026-12-17T00:30:40.000Z",
       "plannedEnd": null
     }
   ]
