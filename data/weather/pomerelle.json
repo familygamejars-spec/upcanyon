@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-17T01:00:00-07:00",
+        "startTime": "2026-12-17T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 13,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "13 to 16 mph",
+        "windSpeed": "13 to 17 mph",
         "windDirection": "WSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 13, with temperatures rising to around 17 overnight. Wind chill values as low as -1. West southwest wind 13 to 16 mph, with gusts as high as 22 mph.",
+        "detailedForecast": "Partly cloudy. Low around 13, with temperatures rising to around 17 overnight. Wind chill values as low as -3. West southwest wind 13 to 17 mph, with gusts as high as 23 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KBYI",
+      "stationName": "Burley Municipal Airport",
+      "distanceKm": 28.7,
+      "elevationM": 1260.9576,
+      "timestamp": "2026-12-17T08:40:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 27,
+      "windMph": 7,
+      "windGustMph": null,
+      "windDirection": 250,
+      "humidity": 68,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
