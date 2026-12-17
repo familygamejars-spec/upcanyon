@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,20/cold?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KHCR",
+      "stationName": "Heber Valley Airport",
+      "distanceKm": 19.3,
+      "elevationM": 1705.9656,
+      "timestamp": "2026-12-17T03:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 17,
+      "windMph": 5,
+      "windGustMph": null,
+      "windDirection": 130,
+      "humidity": 83,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
