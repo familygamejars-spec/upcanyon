@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KGIC",
+      "stationName": "Grangeville - Idaho County Airport",
+      "distanceKm": 15.8,
+      "elevationM": 1001.8776,
+      "timestamp": "2026-12-17T13:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 37,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": 62,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
