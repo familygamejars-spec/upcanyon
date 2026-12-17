@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-16T19:51:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 29,
+      "startTime": "2026-12-16T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "9 mph",
       "windDirection": "SE",
-      "shortForecast": "Mostly Sunny",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "9 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-16T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 36, with temperatures falling to around 29 in the afternoon. South southeast wind around 10 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-16T18:00:00-07:00",
@@ -257,7 +244,7 @@
         "windSpeed": "13 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 32.",
+        "detailedForecast": "Mostly cloudy, with a low around 32. South wind around 13 mph, with gusts as high as 21 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 15.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Wednesday",
+        "startTime": "2026-12-23T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "10 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 25.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-16T23:53:00+00:00",
+      "timestamp": "2026-12-17T00:55:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 31,
-      "windMph": 7,
+      "temperatureF": 27,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 56,
+      "windDirection": 80,
+      "humidity": 68,
       "representative": false
     },
     "alerts": [],
