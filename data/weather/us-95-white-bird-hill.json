@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-17T08:01:14+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-17T07:00:00-07:00",
+      "startTime": "2026-12-17T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 30,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-17T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-17T08:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "10 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T07:00:00-07:00",
+        "startTime": "2026-12-17T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "5 to 10 mph",
+        "windSpeed": "5 to 12 mph",
         "windDirection": "S",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 38. South wind 5 to 10 mph.",
+        "detailedForecast": "Partly sunny, with a high near 38. South wind 5 to 12 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-17T13:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 37,
-      "windMph": null,
+      "timestamp": "2026-12-17T14:35:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 36,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 62,
+      "windDirection": 220,
+      "humidity": 64,
       "representative": false
     },
     "alerts": [],
