@@ -183,19 +183,6 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-16T17:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 21,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow. Mostly cloudy. High near 37, with temperatures falling to around 34 in the afternoon. Southeast wind around 5 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
-      },
-      {
         "name": "Tonight",
         "startTime": "2026-12-16T18:00:00-08:00",
         "isDaytime": false,
@@ -231,7 +218,7 @@
         "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Cloudy then Light Rain",
-        "detailedForecast": "Rain after 4am. Cloudy, with a low around 35. South wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "Rain after 4am. Cloudy. Low around 35, with temperatures rising to around 37 overnight. South wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/ovc/rain,80?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "7 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain likely before 4am, then rain and snow. Cloudy, with a low around 36. Chance of precipitation is 80%.",
+        "detailedForecast": "Rain likely before 4am, then rain and snow. Cloudy, with a low around 36. Southwest wind around 7 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/rain,70/snow,80?size=medium"
       },
       {
@@ -363,22 +350,22 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "Mostly cloudy, with a low around 18.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+      },
+      {
+        "name": "Wednesday",
+        "startTime": "2026-12-23T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 14,
+        "windSpeed": "1 to 5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny, with a high near 26.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
-      "elevationM": 774.8016,
-      "timestamp": "2026-12-17T01:11:00+00:00",
-      "textDescription": "",
-      "temperatureF": 37,
-      "windMph": 1,
-      "windGustMph": 17,
-      "windDirection": 56,
-      "humidity": 59,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {

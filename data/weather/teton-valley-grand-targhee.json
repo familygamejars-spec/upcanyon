@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-16T20:46:44+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T18:00:00-07:00",
+      "startTime": "2026-12-16T19:00:00-07:00",
       "isDaytime": false,
       "temperature": 6,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "6 mph",
-      "windDirection": "S",
+      "windSpeed": "7 mph",
+      "windDirection": "ESE",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 6,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T19:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 10,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "7 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-16T18:00:00-07:00",
+        "startTime": "2026-12-16T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 6,
         "temperatureUnit": "F",
         "precipChance": 10,
-        "windSpeed": "6 to 10 mph",
+        "windSpeed": "7 to 10 mph",
         "windDirection": "SSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 6, with temperatures rising to around 9 overnight. Wind chill values as low as -8. South southwest wind 6 to 10 mph.",
+        "detailedForecast": "Partly cloudy. Low around 6, with temperatures rising to around 9 overnight. Wind chill values as low as -8. South southwest wind 7 to 10 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
