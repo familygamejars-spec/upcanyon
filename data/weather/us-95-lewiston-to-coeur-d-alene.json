@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-16T22:06:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T18:00:00-08:00",
+      "startTime": "2026-12-16T19:00:00-08:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 21,
+      "precipChance": 63,
       "windSpeed": "5 mph",
-      "windDirection": "SE",
-      "shortForecast": "Slight Chance Light Snow",
+      "windDirection": "S",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T18:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 21,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T19:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 9,
+        "windSpeed": "3 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-16T18:00:00-08:00",
+        "startTime": "2026-12-16T19:00:00-08:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 63,
         "windSpeed": "7 mph",
-        "windDirection": "S",
+        "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 9pm, then rain and snow likely between 9pm and 4am. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. South wind around 7 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow likely before 9pm, then rain and snow likely between 9pm and 4am. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Southwest wind around 7 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,50?size=medium"
       },
       {
@@ -365,13 +365,26 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "POTI1",
+      "stationName": "POTLATCH",
+      "distanceKm": 0.8,
+      "elevationM": 774.8016,
+      "timestamp": "2026-12-17T02:11:00+00:00",
+      "textDescription": "",
+      "temperatureF": 37,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 60,
+      "humidity": 58,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 0.2,
-      "next72In": 0.2,
+      "next24In": 0.1,
+      "next48In": 0.1,
+      "next72In": 0.1,
       "gridUpdated": "2026-12-16T22:06:22+00:00"
     }
   }
