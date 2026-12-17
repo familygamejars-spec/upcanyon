@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T10:00:00-07:00",
+        "startTime": "2026-12-17T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "WNW",
+        "windDirection": "W",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 39, with temperatures falling to around 34 in the afternoon. West northwest wind around 3 mph.",
+        "detailedForecast": "Mostly sunny. High near 39, with temperatures falling to around 34 in the afternoon. West wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 7.9,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-17T16:45:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 30,
-      "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 59,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.72&lon=-112.03",
     "snow": {

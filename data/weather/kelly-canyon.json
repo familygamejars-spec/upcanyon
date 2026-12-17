@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T08:00:00-07:00",
+        "startTime": "2026-12-17T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "2 to 8 mph",
+        "windSpeed": "2 to 7 mph",
         "windDirection": "SW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 20, with temperatures falling to around 16 in the afternoon. Wind chill values as low as 0. Southwest wind 2 to 8 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=medium"
+        "detailedForecast": "Sunny. High near 20, with temperatures falling to around 16 in the afternoon. Southwest wind 2 to 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-17T16:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 18,
+      "windMph": null,
+      "windGustMph": 24,
+      "windDirection": null,
+      "humidity": 74,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T10:00:00-07:00",
+        "startTime": "2026-12-17T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 40, with temperatures falling to around 35 in the afternoon. North northwest wind around 1 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "windSpeed": "2 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 40, with temperatures falling to around 35 in the afternoon. North wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -368,6 +368,11 @@
     "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
-    "snow": null
+    "snow": {
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
+      "gridUpdated": "2026-12-17T06:31:24+00:00"
+    }
   }
 }

@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T08:00:00-07:00",
+        "startTime": "2026-12-17T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "TCFI1",
+      "stationName": "TOWN CREEK",
+      "distanceKm": 24.4,
+      "elevationM": 1415.796,
+      "timestamp": "2026-12-17T16:19:00+00:00",
+      "textDescription": "",
+      "temperatureF": 17,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 296,
+      "humidity": 93,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-17T10:00:00-07:00",
+        "startTime": "2026-12-17T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "1 mph",
-        "windDirection": "NW",
+        "windDirection": "NNW",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 35, with temperatures falling to around 29 in the afternoon. Northwest wind around 1 mph.",
+        "detailedForecast": "Mostly sunny. High near 35, with temperatures falling to around 29 in the afternoon. North northwest wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KOGD",
+      "stationName": "Ogden-Hinckley Airport",
+      "distanceKm": 19.8,
+      "elevationM": 1353.312,
+      "timestamp": "2026-12-17T17:10:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 28,
+      "windMph": 7,
+      "windGustMph": null,
+      "windDirection": 160,
+      "humidity": 50,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {

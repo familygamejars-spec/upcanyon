@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-17T16:35:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 28,
+      "windMph": 9,
+      "windGustMph": null,
+      "windDirection": 160,
+      "humidity": 59,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
