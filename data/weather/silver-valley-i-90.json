@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-16T22:06:22+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-16T20:00:00-08:00",
+      "startTime": "2026-12-16T21:00:00-08:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 31,
       "temperatureUnit": "F",
       "precipChance": 68,
-      "windSpeed": "7 mph",
-      "windDirection": "E",
+      "windSpeed": "8 mph",
+      "windDirection": "S",
       "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-16T20:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 68,
-        "windSpeed": "7 mph",
-        "windDirection": "E",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-16T21:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-17T08:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 30,
+        "windSpeed": "6 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-16T20:00:00-08:00",
+        "startTime": "2026-12-16T21:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2026-12-17T04:00:00+00:00",
+      "stationId": "NUCI1",
+      "stationName": "NUCKOLS",
+      "distanceKm": 3.4,
+      "elevationM": 1219.2,
+      "timestamp": "2026-12-17T04:08:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 1,
+      "temperatureF": 32,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 305,
-      "humidity": 95,
+      "windDirection": 271,
+      "humidity": 67,
       "representative": true
     },
     "alerts": [
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 1.3,
-      "next48In": 1.3,
+      "next24In": 1.2,
+      "next48In": 1.2,
       "next72In": 1.3,
       "gridUpdated": "2026-12-16T22:06:22+00:00"
     }
