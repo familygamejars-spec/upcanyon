@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T01:00:00-08:00",
+        "startTime": "2026-12-18T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 99,
         "windSpeed": "5 to 8 mph",
         "windDirection": "SE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow before 4am, then rain and snow between 4am and 5am, then rain and snow. Cloudy. Low around 33, with temperatures rising to around 35 overnight. Southeast wind 5 to 8 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow before 1am, then rain and snow between 1am and 4am, then rain and snow between 4am and 5am, then rain and snow. Cloudy. Low around 33, with temperatures rising to around 35 overnight. Southeast wind 5 to 8 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-18T08:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 33,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 12,
+      "humidity": 99,
+      "representative": true
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.6a2cb5350ff7e3285b6e435388bb4579aa07aef1.002.1",
@@ -382,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0,
-      "next48In": 3.6,
-      "next72In": 9,
+      "next48In": 3.7,
+      "next72In": 9.1,
       "gridUpdated": "2026-12-18T07:31:47+00:00"
     }
   }

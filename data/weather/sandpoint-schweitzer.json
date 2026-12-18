@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T01:00:00-08:00",
+        "startTime": "2026-12-18T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 98,
-        "windSpeed": "18 mph",
+        "windSpeed": "15 to 18 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 25, with temperatures rising to around 28 overnight. Southwest wind around 18 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+        "detailedForecast": "Snow. Cloudy. Low around 25, with temperatures rising to around 28 overnight. Southwest wind 15 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 4.3,
+      "next24In": 4.2,
       "next48In": 7.5,
       "next72In": 16.1,
       "gridUpdated": "2026-12-18T07:31:47+00:00"

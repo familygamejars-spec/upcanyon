@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T02:00:00-07:00",
+        "startTime": "2026-12-18T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "2 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 21. North northeast wind around 2 mph. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "windDirection": "NNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 21. North northwest wind around 2 mph. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Friday",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 28,
       "windMph": 1,
-      "windGustMph": 3,
+      "windGustMph": null,
       "windDirection": 340.5,
       "humidity": 83,
       "representative": false
