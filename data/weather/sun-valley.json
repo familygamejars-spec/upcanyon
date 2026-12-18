@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T03:00:00-07:00",
+        "startTime": "2026-12-18T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "5 mph",
-        "windDirection": "NNW",
+        "windDirection": "N",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 19, with temperatures rising to around 21 overnight. North northwest wind around 5 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 19, with temperatures rising to around 21 overnight. North wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -366,23 +366,23 @@
       }
     ],
     "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-18T07:51:00+00:00",
-      "textDescription": "",
-      "temperatureF": 21,
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-18T09:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 30,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 74,
+      "humidity": 64,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 0.3,
+      "next24In": 0.4,
       "next48In": 0.4,
       "next72In": 0.9,
       "gridUpdated": "2026-12-18T07:50:55+00:00"

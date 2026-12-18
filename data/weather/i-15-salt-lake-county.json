@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T03:00:00-07:00",
+        "startTime": "2026-12-18T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
         "windDirection": "SSE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 27, with temperatures rising to around 29 overnight. South southeast wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy. Low around 27, with temperatures rising to around 29 overnight. South southeast wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Friday",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 8.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-18T09:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 28,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 13.5,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-18T09:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 30,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 230,
-      "humidity": 80,
-      "representative": true
+      "windDirection": 170,
+      "humidity": 69,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
