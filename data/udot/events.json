@@ -1396,7 +1396,7 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, NB I-15 at SR-151 (10600 S, Sandy). 2 Left Lanes (of 6 Lanes) Blocked.",
+      "description": "Crash, NB I-15 at SR-151 (10600 S, Sandy). 2 Left Lanes (of 6 Lanes) Blocked, Left Shoulder Blocked.",
       "location": "",
       "county": "Salt Lake",
       "lanesAffected": "Blocked",
@@ -1404,8 +1404,8 @@
       "severity": "Major",
       "lat": 40.55532,
       "lon": -111.89722,
-      "reported": "2026-12-18T22:09:23.000Z",
-      "start": "2026-12-18T22:09:23.000Z",
+      "reported": "2026-12-18T22:10:41.000Z",
+      "start": "2026-12-18T22:10:41.000Z",
       "plannedEnd": null
     },
     {
@@ -1501,6 +1501,25 @@
       "lon": -111.89854,
       "reported": "2026-12-18T21:55:02.000Z",
       "start": "2026-12-18T21:55:02.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41158,
+      "roadway": "SR 154",
+      "direction": "SB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, SB Bangerter Hwy at 3500 S (SR-154, WVC). Exit Ramp Closed, Right Shoulder Blocked.",
+      "location": "",
+      "county": "Salt Lake",
+      "lanesAffected": "Closed,Blocked",
+      "fullClosure": false,
+      "severity": "Major",
+      "lat": 40.69735,
+      "lon": -111.98051,
+      "reported": "2026-12-18T22:13:24.000Z",
+      "start": "2026-12-18T22:13:24.000Z",
       "plannedEnd": null
     }
   ]
