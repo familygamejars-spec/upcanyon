@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-18T08:00:00-07:00",
+        "startTime": "2026-12-18T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "6 mph",
         "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 30, with temperatures falling to around 26 in the afternoon. West wind around 6 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 30, with temperatures falling to around 26 in the afternoon. West wind around 6 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.6,
+      "next72In": 0.7,
       "gridUpdated": "2026-12-18T06:31:27+00:00"
     }
   }

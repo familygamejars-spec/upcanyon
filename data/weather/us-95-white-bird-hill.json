@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-18T08:00:00-07:00",
+        "startTime": "2026-12-18T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 89,
         "windSpeed": "12 to 18 mph",
         "windDirection": "SSW",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 38. South southwest wind 12 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,90?size=medium"
+        "shortForecast": "Rain And Snow Likely then Rain And Snow",
+        "detailedForecast": "Rain and snow likely before 8am, then rain and snow. Cloudy, with a high near 38. South southwest wind 12 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,90?size=medium"
       },
       {
         "name": "Tonight",
@@ -371,7 +371,7 @@
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
       "timestamp": "2026-12-18T14:35:00+00:00",
-      "textDescription": "",
+      "textDescription": "Clear",
       "temperatureF": 40,
       "windMph": null,
       "windGustMph": null,
