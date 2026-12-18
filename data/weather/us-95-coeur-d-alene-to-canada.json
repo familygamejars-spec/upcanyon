@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-18T19:52:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T12:00:00-08:00",
+      "startTime": "2026-12-18T13:00:00-08:00",
       "isDaytime": true,
-      "temperature": 39,
+      "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 39,
-      "windSpeed": "12 mph",
+      "windSpeed": "10 mph",
       "windDirection": "SW",
       "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/rain,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T12:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "12 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T13:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T00:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 81,
+        "windSpeed": "15 mph",
+        "windDirection": "SW",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-18T12:00:00-08:00",
+        "startTime": "2026-12-18T13:00:00-08:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 39,
-        "windSpeed": "8 to 12 mph",
+        "windSpeed": "10 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain. Cloudy, with a high near 40. Southwest wind 8 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "A chance of rain. Cloudy, with a high near 40. Southwest wind around 10 mph, with gusts as high as 20 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,40?size=medium"
       },
       {
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
       "next24In": 0,
-      "next48In": 1.6,
-      "next72In": 7.6,
+      "next48In": 1.7,
+      "next72In": 7.7,
       "gridUpdated": "2026-12-18T19:52:06+00:00"
     }
   }
