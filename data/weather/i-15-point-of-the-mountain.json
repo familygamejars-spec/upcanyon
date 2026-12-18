@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-18T15:00:00-07:00",
+        "startTime": "2026-12-18T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "6 mph",
+        "windSpeed": "8 mph",
         "windDirection": "SSE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. South southeast wind around 6 mph.",
+        "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. South southeast wind around 8 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "South Valley Regional Airport",
       "distanceKm": 17.8,
       "elevationM": 1400.8608,
-      "timestamp": "2026-12-18T21:15:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "timestamp": "2026-12-18T21:35:00+00:00",
+      "textDescription": "",
       "temperatureF": 45,
-      "windMph": 13,
-      "windGustMph": null,
-      "windDirection": 170,
+      "windMph": null,
+      "windGustMph": 20,
+      "windDirection": null,
       "humidity": 36,
       "representative": false
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.4,
+      "next72In": 0.5,
       "gridUpdated": "2026-12-18T18:31:27+00:00"
     }
   }

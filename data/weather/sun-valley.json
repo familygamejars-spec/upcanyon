@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-18T15:00:00-07:00",
+        "startTime": "2026-12-18T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. High near 41, with temperatures falling to around 38 in the afternoon. Southeast wind around 5 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow likely after 3pm. Mostly cloudy. High near 41, with temperatures falling to around 38 in the afternoon. Southeast wind around 5 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSUN",
-      "stationName": "Hailey, Friedman Memorial Airport",
-      "distanceKm": 20.7,
-      "elevationM": 1620.9264,
-      "timestamp": "2026-12-18T20:00:00+00:00",
-      "textDescription": "Partly Cloudy",
+      "stationId": "KLLJ",
+      "stationName": "Challis - Challis Airport",
+      "distanceKm": 94.5,
+      "elevationM": 1531.9248,
+      "timestamp": "2026-12-18T21:55:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 37,
-      "windMph": null,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 70,
+      "windDirection": 20,
+      "humidity": 52,
       "representative": false
     },
     "alerts": [],
