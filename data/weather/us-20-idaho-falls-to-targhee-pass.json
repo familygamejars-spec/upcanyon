@@ -9,34 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-18T06:31:18+00:00",
+    "forecastUpdated": "2026-12-18T07:50:55+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T00:00:00-07:00",
+      "startTime": "2026-12-18T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 8,
+      "temperature": 6,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
-      "windDirection": "ENE",
+      "windDirection": "NE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 8,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-18T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T00:00:00-07:00",
+        "startTime": "2026-12-18T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 5,
         "temperatureUnit": "F",
@@ -385,7 +385,7 @@
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.2,
-      "gridUpdated": "2026-12-18T06:31:18+00:00"
+      "gridUpdated": "2026-12-18T07:50:55+00:00"
     }
   }
 }
