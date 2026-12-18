@@ -12,18 +12,31 @@
     "forecastUpdated": "2026-12-18T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T09:00:00-07:00",
+      "startTime": "2026-12-18T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 30,
+      "precipChance": 44,
       "windSpeed": "8 mph",
-      "windDirection": "SW",
+      "windDirection": "S",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-18T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 44,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-18T09:00:00-07:00",
@@ -166,25 +179,12 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-18T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 35,
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-18T09:00:00-07:00",
+        "startTime": "2026-12-18T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "SSW",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 34. South southwest wind 5 to 8 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,50?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,20 +370,20 @@
       "stationName": "Boise Air Terminal",
       "distanceKm": 24.9,
       "elevationM": 860.1456,
-      "timestamp": "2026-12-18T15:40:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-18T16:15:00+00:00",
+      "textDescription": "Unknown Precipitation",
       "temperatureF": 36,
-      "windMph": 3,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 40,
-      "humidity": 69,
+      "windDirection": 110,
+      "humidity": 75,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 0.8,
-      "next48In": 0.8,
+      "next24In": 0.7,
+      "next48In": 0.7,
       "next72In": 1.3,
       "gridUpdated": "2026-12-18T06:29:33+00:00"
     }
