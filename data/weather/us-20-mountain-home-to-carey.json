@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-18T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T11:00:00-07:00",
+      "startTime": "2026-12-18T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 32,
+      "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 23,
-      "windSpeed": "1 mph",
-      "windDirection": "NE",
+      "windSpeed": "2 mph",
+      "windDirection": "ENE",
       "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "1 mph",
-        "windDirection": "NE",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T12:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Rain And Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-18T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 28,
+        "windSpeed": "7 mph",
+        "windDirection": "W",
+        "shortForecast": "Scattered Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,30?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-18T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-18T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 65,
         "windSpeed": "2 mph",
-        "windDirection": "N",
+        "windDirection": "NNW",
         "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "Isolated snow showers before 5pm, then a chance of rain and snow showers. Mostly cloudy, with a high near 39. North wind around 2 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,70?size=medium"
+        "detailedForecast": "Isolated snow showers before 5pm, then a chance of rain and snow showers. Mostly cloudy, with a high near 39. North northwest wind around 2 mph. Chance of precipitation is 70%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-18T17:00:00+00:00",
+      "timestamp": "2026-12-18T18:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 29,
-      "windMph": 3,
-      "windGustMph": 5,
-      "windDirection": 316.1,
-      "humidity": 82,
+      "temperatureF": 31,
+      "windMph": 6,
+      "windGustMph": 8,
+      "windDirection": 258.1,
+      "humidity": 83,
       "representative": false
     },
     "alerts": [],
