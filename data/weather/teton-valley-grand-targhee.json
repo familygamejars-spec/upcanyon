@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T00:00:00-07:00",
+        "startTime": "2026-12-18T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 8,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "8 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 8, with temperatures rising to around 13 overnight. Wind chill values as low as -2. South southeast wind around 8 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 8, with temperatures rising to around 13 overnight. Wind chill values as low as -2. South wind around 8 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -371,7 +371,7 @@
     "snow": {
       "next24In": 0.4,
       "next48In": 3,
-      "next72In": 4.6,
+      "next72In": 4.7,
       "gridUpdated": "2026-12-18T06:30:56+00:00"
     }
   }
