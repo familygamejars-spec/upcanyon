@@ -379,12 +379,24 @@
       "humidity": 68,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.8af4d62e15a981662691d5c30c7afc4fded53fad.003.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 18 at 12:27PM MST until December 20 at 5:00AM MST by NWS Riverton WY",
+        "description": "* WHAT...Snow expected. Total snow accumulations of 6 to 10 inches\nacross the Tetons and up to 18 inches across the Gros Ventre Range.\n2 to 4 inches along Teton Pass. Winds gusting as high as 55 mph.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...From 7 PM this evening to 5 AM MST Sunday.\n\n* IMPACTS...Travel could be difficult. Strong wind will lead to\nblowing snow and low visibility at times.",
+        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
+        "onset": "2026-12-18T19:00:00-07:00",
+        "ends": "2026-12-20T05:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8af4d62e15a981662691d5c30c7afc4fded53fad.003.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 4.5,
-      "next72In": 9.8,
+      "next24In": 1.2,
+      "next48In": 4.6,
+      "next72In": 9.9,
       "gridUpdated": "2026-12-18T18:17:07+00:00"
     }
   }
