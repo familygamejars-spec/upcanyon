@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-18T12:00:00-07:00",
+        "startTime": "2026-12-18T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "1 to 5 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 38, with temperatures falling to around 32 in the afternoon. Southeast wind 1 to 5 mph.",
+        "detailedForecast": "Mostly sunny. High near 38, with temperatures falling to around 32 in the afternoon. Southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 3,
+      "next72In": 3.1,
       "gridUpdated": "2026-12-18T18:31:27+00:00"
     }
   }
