@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T05:00:00-08:00",
+        "startTime": "2026-12-18T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 91,
-        "windSpeed": "12 mph",
+        "windSpeed": "13 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy. Low around 35, with temperatures rising to around 38 overnight. Southwest wind around 12 mph, with gusts as high as 24 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain and snow. Cloudy. Low around 35, with temperatures rising to around 38 overnight. Southwest wind around 13 mph, with gusts as high as 24 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "STZI1",
-      "stationName": "SCHWEITZER BASIN",
-      "distanceKm": 13.3,
-      "elevationM": 1856.232,
-      "timestamp": "2026-12-18T12:00:00+00:00",
+      "stationId": "KSZT",
+      "stationName": "Sandpoint, Sandpoint Airport",
+      "distanceKm": 3.4,
+      "elevationM": 648.0048,
+      "timestamp": "2026-12-18T12:35:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
-      "windMph": null,
+      "temperatureF": 34,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": null,
-      "representative": false
+      "windDirection": 230,
+      "humidity": 100,
+      "representative": true
     },
     "alerts": [
       {
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
       "next24In": 0,
-      "next48In": 1.1,
+      "next48In": 1.2,
       "next72In": 4.7,
       "gridUpdated": "2026-12-18T10:31:55+00:00"
     }

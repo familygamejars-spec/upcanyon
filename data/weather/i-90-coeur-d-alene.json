@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T05:00:00-08:00",
+        "startTime": "2026-12-18T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 99,
         "windSpeed": "8 mph",
-        "windDirection": "S",
+        "windDirection": "SE",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy. Low around 33, with temperatures rising to around 35 overnight. South wind around 8 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "detailedForecast": "Rain and snow before 5am, then rain and snow. Cloudy. Low around 33, with temperatures rising to around 35 overnight. Southeast wind around 8 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-18T12:15:00+00:00",
+      "timestamp": "2026-12-18T12:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 150,
+      "temperatureF": 33,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 197,
       "humidity": 100,
       "representative": true
     },
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0,
-      "next48In": 4.6,
+      "next24In": 0.1,
+      "next48In": 4.8,
       "next72In": 9.8,
       "gridUpdated": "2026-12-18T10:31:55+00:00"
     }
