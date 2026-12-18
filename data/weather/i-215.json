@@ -183,19 +183,6 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-17T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "NW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 41, with temperatures falling to around 35 in the afternoon. Northwest wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
-      },
-      {
         "name": "Tonight",
         "startTime": "2026-12-17T18:00:00-07:00",
         "isDaytime": false,
@@ -231,7 +218,7 @@
         "windSpeed": "3 mph",
         "windDirection": "ESE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 33. East southeast wind around 3 mph.",
+        "detailedForecast": "Partly cloudy. Low around 33, with temperatures rising to around 35 overnight. East southeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "3 to 7 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 39.",
+        "detailedForecast": "Mostly cloudy, with a low around 39. South southeast wind 3 to 7 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 13.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Thursday",
+        "startTime": "2026-12-24T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "5 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 33.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "South Valley Regional Airport",
       "distanceKm": 11.5,
       "elevationM": 1400.8608,
-      "timestamp": "2026-12-17T23:15:00+00:00",
+      "timestamp": "2026-12-18T00:15:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 36,
-      "windMph": 8,
+      "temperatureF": 32,
+      "windMph": 6,
       "windGustMph": null,
       "windDirection": 330,
-      "humidity": 64,
+      "humidity": 69,
       "representative": false
     },
     "alerts": [],

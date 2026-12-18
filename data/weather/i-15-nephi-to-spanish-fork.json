@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-17T18:31:28+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-17T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 20,
+      "startTime": "2026-12-17T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 19,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
       "windDirection": "NW",
-      "shortForecast": "Sunny",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-17T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-17T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-18T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-17T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 27, with temperatures falling to around 20 in the afternoon. Northwest wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-17T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "SSE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 25. South southeast wind 5 to 9 mph.",
+        "detailedForecast": "Partly cloudy. Low around 25, with temperatures rising to around 27 overnight. South southeast wind 5 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "6 to 17 mph",
         "windDirection": "S",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 29.",
+        "detailedForecast": "Partly cloudy, with a low around 29. South wind 6 to 17 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 2.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
+      },
+      {
+        "name": "Thursday",
+        "startTime": "2026-12-24T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "5 to 12 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 17.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Nephi Municipal Airport",
       "distanceKm": 20,
       "elevationM": 1530.7056,
-      "timestamp": "2026-12-17T23:15:00+00:00",
+      "timestamp": "2026-12-18T00:15:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 37,
-      "windMph": 13,
+      "temperatureF": 34,
+      "windMph": 2,
       "windGustMph": null,
-      "windDirection": 10,
-      "humidity": 41,
+      "windDirection": 40,
+      "humidity": 51,
       "representative": false
     },
     "alerts": [],

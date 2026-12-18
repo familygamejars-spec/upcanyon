@@ -183,19 +183,6 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-17T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 39, with temperatures falling to around 35 in the afternoon. West northwest wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
-      },
-      {
         "name": "Tonight",
         "startTime": "2026-12-17T18:00:00-07:00",
         "isDaytime": false,
@@ -231,7 +218,7 @@
         "windSpeed": "3 mph",
         "windDirection": "S",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 32. South wind around 3 mph.",
+        "detailedForecast": "Partly cloudy. Low around 32, with temperatures rising to around 34 overnight. South wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "3 to 9 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 38.",
+        "detailedForecast": "Mostly cloudy, with a low around 38. South southeast wind 3 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "Partly cloudy, with a low around 14.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+      },
+      {
+        "name": "Thursday",
+        "startTime": "2026-12-24T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 12,
+        "windSpeed": "7 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 32.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 7.9,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-18T00:05:00+00:00",
+      "timestamp": "2026-12-18T00:15:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 34,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 330,
+      "windDirection": 320,
       "humidity": 60,
       "representative": true
     },
