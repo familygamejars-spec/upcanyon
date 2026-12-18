@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-18T10:00:00-08:00",
+        "startTime": "2026-12-18T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 69,
-        "windSpeed": "14 to 20 mph",
+        "precipChance": 91,
+        "windSpeed": "14 to 21 mph",
         "windDirection": "SW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Cloudy. High near 29, with temperatures falling to around 27 in the afternoon. Southwest wind 14 to 20 mph, with gusts as high as 38 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium"
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow. Cloudy. High near 29, with temperatures falling to around 27 in the afternoon. Southwest wind 14 to 21 mph, with gusts as high as 38 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,70?size=medium"
       },
       {
         "name": "Tonight",
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
       "next24In": 2.2,
-      "next48In": 7.1,
+      "next48In": 7.3,
       "next72In": 14.8,
       "gridUpdated": "2026-12-18T10:31:55+00:00"
     }

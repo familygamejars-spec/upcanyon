@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-18T10:00:00-08:00",
+        "startTime": "2026-12-18T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 80,
-        "windSpeed": "7 to 13 mph",
+        "precipChance": 99,
+        "windSpeed": "7 to 14 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 36. South wind 7 to 13 mph, with gusts as high as 33 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
+        "detailedForecast": "Rain and snow. Cloudy, with a high near 36. South wind 7 to 14 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-18T18:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 4,
+      "windGustMph": 6,
+      "windDirection": 349,
+      "humidity": 100,
+      "representative": true
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.6a2cb5350ff7e3285b6e435388bb4579aa07aef1.002.1",
@@ -381,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 6.1,
-      "next72In": 10.2,
+      "next24In": 0.3,
+      "next48In": 6.2,
+      "next72In": 10.3,
       "gridUpdated": "2026-12-18T10:31:55+00:00"
     }
   }

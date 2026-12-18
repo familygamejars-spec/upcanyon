@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-18T10:00:00-08:00",
+        "startTime": "2026-12-18T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
-        "precipChance": 64,
-        "windSpeed": "14 mph",
+        "precipChance": 91,
+        "windSpeed": "12 to 15 mph",
         "windDirection": "SW",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Cloudy, with a high near 40. Southwest wind around 14 mph, with gusts as high as 35 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium"
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain and snow. Cloudy, with a high near 40. Southwest wind 12 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-18T17:15:00+00:00",
+      "timestamp": "2026-12-18T17:55:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 10,
+      "temperatureF": 39,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 240,
-      "humidity": 93,
+      "windDirection": 220,
+      "humidity": 87,
       "representative": true
     },
     "alerts": [
