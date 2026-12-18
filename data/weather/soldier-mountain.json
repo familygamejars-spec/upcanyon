@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-18T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T07:00:00-07:00",
+      "startTime": "2026-12-18T08:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 27,
       "temperatureUnit": "F",
-      "precipChance": 15,
-      "windSpeed": "3 mph",
+      "precipChance": 45,
+      "windSpeed": "2 mph",
       "windDirection": "NNE",
-      "shortForecast": "Slight Chance Light Snow",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "3 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T08:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-18T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 60,
+        "windSpeed": "7 mph",
+        "windDirection": "NE",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-18T07:00:00-07:00",
+        "startTime": "2026-12-18T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 57,
         "windSpeed": "0 to 5 mph",
-        "windDirection": "NNE",
+        "windDirection": "NE",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Partly sunny, with a high near 39. North northeast wind 0 to 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow likely. Partly sunny, with a high near 39. Northeast wind 0 to 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,40?size=medium"
       },
       {
