@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-18T05:00:00-07:00",
+        "startTime": "2026-12-18T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "1 mph",
-        "windDirection": "SE",
+        "windDirection": "ESE",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 18. Southeast wind around 1 mph.",
+        "detailedForecast": "Mostly clear, with a low around 18. East southeast wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-18T12:05:00+00:00",
+      "timestamp": "2026-12-18T12:40:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 25,
       "windMph": 3,
       "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 80,
+      "windDirection": 90,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0,
+      "next72In": 0.1,
       "gridUpdated": "2026-12-18T06:31:27+00:00"
     }
   }
