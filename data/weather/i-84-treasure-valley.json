@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-17T18:00:00-07:00",
+        "startTime": "2026-12-17T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 15,
         "windSpeed": "1 to 6 mph",
-        "windDirection": "ESE",
+        "windDirection": "SE",
         "shortForecast": "Mostly Cloudy then Slight Chance Snow Showers",
-        "detailedForecast": "A slight chance of snow showers after 5am. Mostly cloudy, with a low around 30. East southeast wind 1 to 6 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow showers after 5am. Mostly cloudy, with a low around 30. Southeast wind 1 to 6 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KEUL",
-      "stationName": "Caldwell - Caldwell Industrial Airport",
-      "distanceKm": 14.7,
-      "elevationM": 737.9208,
-      "timestamp": "2026-12-18T01:40:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "stationId": "KMAN",
+      "stationName": "Nampa Municipal Airport",
+      "distanceKm": 7.3,
+      "elevationM": 772.9728,
+      "timestamp": "2026-12-18T01:55:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 36,
-      "windMph": 0,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 60,
       "humidity": 75,
-      "representative": false
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
