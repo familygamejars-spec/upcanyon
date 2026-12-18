@@ -368,22 +368,22 @@
     "observation": null,
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.6a2cb5350ff7e3285b6e435388bb4579aa07aef1.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.b5b275cd7dd77806b93a1a158d018a77747fd8e1.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 17 at 11:29PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow expected. Total snow accumulations of 1 to 2 feet\nabove 3000 feet, with higher amounts toward Lookout Pass. Snow\naccumulations up to 6 inches in the valleys. Winds could gust as\nhigh as 40 mph.\n\n* WHERE...Dobson Pass, Fourth Of July Pass, Fernwood, Kellogg,\nLookout Pass, Bonners Ferry, Wallace, Osburn, Schweitzer Mountain\nRoad, Priest River, Pinehurst, Athol, Sandpoint, Eastport, Mullan,\nSt. Maries, and Clark Fork.\n\n* WHEN...From 4 AM Friday to 4 AM PST Monday.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpected difficult travel in the valleys Sunday and Sunday Night.\nGusty winds could bring down tree branches.\n\n* ADDITIONAL DETAILS...The highest snow intensity is expected\nSaturday and Sunday. Expect snow levels of 2500 to 4000 feet Friday\nand Saturday. Snow levels then drop to the valley floors Sunday\ninto Sunday night, bringing snow to all elevations.",
+        "headline": "Winter Storm Warning issued December 18 at 11:47AM PST until December 21 at 4:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Heavy snow expected. Total snow accumulations of 1 to 2 feet\nabove 3000 feet, with higher amounts toward Lookout Pass. Snow\naccumulations 4 to 8 inches in the valleys. Winds could gust as\nhigh as 30 to 40 mph.\n\n* WHERE...Pinehurst, Mullan, Kellogg, Clark Fork, Schweitzer Mountain\nRoad, St. Maries, Athol, Wallace, Lookout Pass, Fernwood, Fourth Of\nJuly Pass, Bonners Ferry, Dobson Pass, Osburn, Priest River,\nEastport, and Sandpoint.\n\n* WHEN...Until 4 AM PST Monday.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpected difficult travel in the valleys Sunday and Sunday Night.\nGusty winds could bring down tree branches.\n\n* ADDITIONAL DETAILS...The highest snow intensity is expected\nSaturday and Sunday. Expect snow levels of 2500 to 4000 through\nSaturday. Snow levels then drop to the valley floors Sunday into\nSunday night, bringing snow to all elevations.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
-        "onset": "2026-12-18T04:00:00-08:00",
+        "onset": "2026-12-18T11:47:00-08:00",
         "ends": "2026-12-21T04:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a2cb5350ff7e3285b6e435388bb4579aa07aef1.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5b275cd7dd77806b93a1a158d018a77747fd8e1.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0.1,
-      "next48In": 3.7,
-      "next72In": 8.2,
+      "next48In": 3.8,
+      "next72In": 8.3,
       "gridUpdated": "2026-12-18T18:46:38+00:00"
     }
   }
