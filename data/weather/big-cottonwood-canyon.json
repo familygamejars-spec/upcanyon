@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-19T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-19T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "9 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 36, with temperatures falling to around 31 in the afternoon. West wind around 9 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "windDirection": "WSW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny. High near 36, with temperatures falling to around 31 in the afternoon. West southwest wind around 9 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-19T22:30:00+00:00",
+      "timestamp": "2026-12-19T23:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 47,
-      "windMph": 5,
-      "windGustMph": 10,
-      "windDirection": 299.3,
-      "humidity": 47,
+      "temperatureF": 46,
+      "windMph": 3,
+      "windGustMph": 9,
+      "windDirection": 297.6,
+      "humidity": 46,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
       "next24In": 0,
-      "next48In": 5.8,
-      "next72In": 7.9,
+      "next48In": 6,
+      "next72In": 8,
       "gridUpdated": "2026-12-19T18:31:24+00:00"
     }
   }

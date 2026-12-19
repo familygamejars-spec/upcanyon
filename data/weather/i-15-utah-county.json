@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-19T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-19T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 51,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
-        "windDirection": "SE",
+        "windDirection": "E",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 51, with temperatures falling to around 46 in the afternoon. Southeast wind around 2 mph.",
+        "detailedForecast": "Mostly sunny. High near 51, with temperatures falling to around 46 in the afternoon. East wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 5.3,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-19T22:40:00+00:00",
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 45.5,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-19T22:55:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 46,
-      "windMph": 5,
+      "temperatureF": 52,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": 300,
-      "humidity": 46,
-      "representative": true
+      "windDirection": 190,
+      "humidity": 40,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
     "snow": {
       "next24In": 0,
       "next48In": 0.2,
-      "next72In": 0.9,
+      "next72In": 1,
       "gridUpdated": "2026-12-19T18:31:24+00:00"
     }
   }

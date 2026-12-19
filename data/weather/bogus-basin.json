@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-19T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-19T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 68,
-        "windSpeed": "8 to 12 mph",
+        "precipChance": 61,
+        "windSpeed": "8 mph",
         "windDirection": "W",
         "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Cloudy, with a high near 38. West wind 8 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,50/rain,70?size=medium"
+        "detailedForecast": "Rain likely. Cloudy, with a high near 38. West wind around 8 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Boise Air Terminal",
       "distanceKm": 24.9,
       "elevationM": 860.1456,
-      "timestamp": "2026-12-19T22:55:00+00:00",
+      "timestamp": "2026-12-19T23:25:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 52,
-      "windMph": 11,
+      "temperatureF": 54,
+      "windMph": 9,
       "windGustMph": null,
       "windDirection": 120,
-      "humidity": 67,
+      "humidity": 58,
       "representative": false
     },
     "alerts": [],

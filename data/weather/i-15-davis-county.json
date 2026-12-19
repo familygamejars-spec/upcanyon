@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-19T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-19T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 50,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "5 mph",
-        "windDirection": "S",
+        "windDirection": "SSE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 50, with temperatures falling to around 46 in the afternoon. South wind around 5 mph.",
+        "detailedForecast": "Mostly sunny. High near 50, with temperatures falling to around 46 in the afternoon. South southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 21.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-19T22:55:00+00:00",
+      "timestamp": "2026-12-19T23:25:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 46,
+      "temperatureF": 45,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 61,
+      "humidity": 70,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0.3,
-      "next72In": 2.4,
+      "next72In": 2.5,
       "gridUpdated": "2026-12-19T18:31:24+00:00"
     }
   }
