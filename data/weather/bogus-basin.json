@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-18T23:00:00-07:00",
+        "startTime": "2026-12-18T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -192,8 +192,8 @@
         "windSpeed": "13 mph",
         "windDirection": "WSW",
         "shortForecast": "Chance Rain And Snow Showers",
-        "detailedForecast": "A chance of rain and snow showers. Mostly cloudy, with a low around 31. West southwest wind around 13 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,70?size=medium"
+        "detailedForecast": "A chance of rain and snow showers. Mostly cloudy, with a low around 31. West southwest wind around 13 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,70?size=medium"
       },
       {
         "name": "Saturday",
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
       "next24In": 0.4,
-      "next48In": 0.4,
+      "next48In": 0.5,
       "next72In": 4.3,
       "gridUpdated": "2026-12-18T18:29:29+00:00"
     }
