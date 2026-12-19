@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-19T11:31:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-19T08:00:00-07:00",
+      "startTime": "2026-12-19T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 34,
+      "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 13,
+      "precipChance": 15,
       "windSpeed": "22 mph",
       "windDirection": "SSW",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-19T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 13,
-        "windSpeed": "22 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-19T09:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 22,
+        "windSpeed": "22 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-19T06:00:00-07:00",
+        "startTime": "2026-12-19T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 22,
-        "windSpeed": "17 to 23 mph",
+        "windSpeed": "17 to 22 mph",
         "windDirection": "SSW",
         "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between 9am and noon, then a slight chance of rain and snow. Mostly cloudy, with a high near 37. South southwest wind 17 to 23 mph, with gusts as high as 48 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow before noon, then a slight chance of rain and snow. Mostly cloudy, with a high near 37. South southwest wind 17 to 22 mph, with gusts as high as 46 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
@@ -366,24 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "ITD18",
-      "stationName": "Ririe",
-      "distanceKm": 7.4,
-      "elevationM": 1556.3088,
-      "timestamp": "2026-12-19T14:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 39,
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 26,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-19T15:50:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 41,
       "windMph": 15,
-      "windGustMph": null,
-      "windDirection": 166,
-      "humidity": 73,
-      "representative": true
+      "windGustMph": 21,
+      "windDirection": 200,
+      "humidity": 65,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
       "next24In": 0,
-      "next48In": 0.3,
+      "next48In": 0.4,
       "next72In": 0.8,
       "gridUpdated": "2026-12-19T11:31:07+00:00"
     }
