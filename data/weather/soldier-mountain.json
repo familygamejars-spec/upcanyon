@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-19T04:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-18T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 77,
-        "windSpeed": "16 mph",
+        "windSpeed": "10 to 16 mph",
         "windDirection": "W",
         "shortForecast": "Chance Rain And Snow Showers",
-        "detailedForecast": "A chance of rain and snow showers before 5am, then rain. Mostly cloudy, with a low around 32. West wind around 16 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
+        "detailedForecast": "A chance of rain and snow showers before 5am, then rain. Mostly cloudy, with a low around 32. West wind 10 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,80?size=medium"
       },
       {
         "name": "Saturday",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 35,
       "windMph": 7,
-      "windGustMph": 9,
+      "windGustMph": null,
       "windDirection": 282.6,
       "humidity": 94,
       "representative": false

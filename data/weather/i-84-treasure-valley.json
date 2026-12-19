@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-19T04:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-18T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 45,
-        "windSpeed": "6 mph",
+        "windSpeed": "7 mph",
         "windDirection": "SE",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain after 5am. Mostly cloudy, with a low around 36. Southeast wind around 6 mph. Chance of precipitation is 50%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,50?size=medium"
+        "shortForecast": "Mostly Cloudy then Chance Light Rain",
+        "detailedForecast": "A chance of rain after 5am. Mostly cloudy, with a low around 36. Southeast wind around 7 mph. Chance of precipitation is 50%.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/rain,50?size=medium"
       },
       {
         "name": "Saturday",
@@ -371,7 +371,7 @@
       "distanceKm": 7.3,
       "elevationM": 772.9728,
       "timestamp": "2026-12-19T10:35:00+00:00",
-      "textDescription": "Cloudy",
+      "textDescription": "",
       "temperatureF": 41,
       "windMph": 7,
       "windGustMph": null,
