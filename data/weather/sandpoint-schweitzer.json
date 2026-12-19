@@ -9,34 +9,21 @@
     "gridX": 171,
     "gridY": 119,
     "elevationM": 1457.8584,
-    "forecastUpdated": "2026-12-19T05:06:44+00:00",
+    "forecastUpdated": "2026-12-19T06:46:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T22:00:00-08:00",
+      "startTime": "2026-12-18T23:00:00-08:00",
       "isDaytime": false,
       "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 72,
-      "windSpeed": "21 mph",
+      "windSpeed": "23 mph",
       "windDirection": "SW",
       "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T22:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 72,
-        "windSpeed": "21 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T23:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T10:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 23,
+        "windSpeed": "10 mph",
+        "windDirection": "W",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-18T22:00:00-08:00",
+        "startTime": "2026-12-18T23:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "18 to 23 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. Low around 24, with temperatures rising to around 26 overnight. Southwest wind 18 to 23 mph, with gusts as high as 40 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow likely. Mostly cloudy. Low around 24, with temperatures rising to around 26 overnight. Southwest wind 18 to 23 mph, with gusts as high as 40 mph. Chance of precipitation is 70%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "7 to 16 mph",
         "windDirection": "W",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. High near 26, with temperatures falling to around 21 in the afternoon. West wind 7 to 16 mph, with gusts as high as 29 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 26, with temperatures falling to around 21 in the afternoon. West wind 7 to 16 mph, with gusts as high as 29 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,20?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "NW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Cloudy, with a low around 18. Northwest wind 5 to 9 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow likely. Cloudy, with a low around 18. Northwest wind 5 to 9 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,60?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "9 to 16 mph",
         "windDirection": "NE",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy, with a high near 22. Northeast wind 9 to 16 mph, with gusts as high as 31 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a high near 22. Northeast wind 9 to 16 mph, with gusts as high as 31 mph. Chance of precipitation is 90%. New snow accumulation of 5 to 9 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -244,7 +244,7 @@
         "windSpeed": "13 to 21 mph",
         "windDirection": "N",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 18. North wind 13 to 21 mph, with gusts as high as 36 mph. Chance of precipitation is 90%. New snow accumulation of 7 to 11 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 18. North wind 13 to 21 mph, with gusts as high as 36 mph. Chance of precipitation is 90%. New snow accumulation of 8 to 12 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,80?size=medium"
       },
       {
@@ -257,7 +257,7 @@
         "windSpeed": "6 to 20 mph",
         "windDirection": "SW",
         "shortForecast": "Snow Likely",
-        "detailedForecast": "Snow likely before 4pm. Mostly cloudy, with a high near 19. Chance of precipitation is 70%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow likely before 4pm. Mostly cloudy, with a high near 19. Chance of precipitation is 70%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,50?size=medium"
       },
       {
@@ -270,7 +270,7 @@
         "windSpeed": "7 mph",
         "windDirection": "NW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 6.",
+        "detailedForecast": "Mostly cloudy, with a low around 6. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -292,7 +292,7 @@
         "isDaytime": false,
         "temperature": 1,
         "temperatureUnit": "F",
-        "precipChance": 0,
+        "precipChance": 8,
         "windSpeed": "5 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Cloudy",
@@ -305,12 +305,12 @@
         "isDaytime": true,
         "temperature": 13,
         "temperatureUnit": "F",
-        "precipChance": 17,
+        "precipChance": 16,
         "windSpeed": "5 mph",
         "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 4pm. Mostly cloudy, with a high near 13. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow after 10am. Mostly cloudy, with a high near 13. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Wednesday Night",
@@ -322,7 +322,7 @@
         "windSpeed": "2 to 6 mph",
         "windDirection": "NE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 9. Chance of precipitation is 40%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 9. Chance of precipitation is 40%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,40?size=medium"
       },
       {
@@ -334,8 +334,8 @@
         "precipChance": 65,
         "windSpeed": "6 mph",
         "windDirection": "SE",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 20. Chance of precipitation is 70%. New snow accumulation of 3 to 7 inches possible.",
+        "shortForecast": "Snow Likely",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 20. Chance of precipitation is 70%. New snow accumulation of 6 to 10 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,70?size=medium"
       },
       {
@@ -347,7 +347,7 @@
         "precipChance": 65,
         "windSpeed": "3 to 7 mph",
         "windDirection": "S",
-        "shortForecast": "Light Snow Likely",
+        "shortForecast": "Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a low around 17. Chance of precipitation is 70%. New snow accumulation of 3 to 7 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       },
@@ -381,22 +381,22 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8217e5d48690bc7929641020fb251f0f54e773bf.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.3fda3068706c5975436f1d82b727d565c78c697f.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 18 at 5:54PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow expected. Total snow accumulations of 1 to 2 feet\nabove 3000 feet, with higher amounts toward Lookout Pass. Snow\naccumulations 4 to 8 inches in the valleys. Winds could gust as\nhigh as 30 to 40 mph.\n\n* WHERE...Kellogg, Lookout Pass, Pinehurst, Fernwood, Priest River,\nEastport, Fourth Of July Pass, Mullan, St. Maries, Sandpoint,\nBonners Ferry, Schweitzer Mountain Road, Athol, Osburn, Clark Fork,\nDobson Pass, and Wallace.\n\n* WHEN...Until 4 AM PST Monday.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpected difficult travel in the valleys Sunday and Sunday Night.\nGusty winds could bring down tree branches.\n\n* ADDITIONAL DETAILS...The highest snow intensity is expected\nSaturday and Sunday. Expect snow levels of 2500 to 4000 feet\nthrough Saturday. Snow levels then drop to the valley floors Sunday\ninto Sunday night, bringing snow to all elevations.",
+        "headline": "Winter Storm Warning issued December 18 at 10:43PM PST until December 21 at 4:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Heavy snow expected. Total snow accumulations of 1 to 2 feet\nabove 3000 feet, with higher amounts toward Lookout Pass. Snow\naccumulations 4 to 8 inches in the valleys. Winds could gust as\nhigh as 30 to 40 mph.\n\n* WHERE...Priest River, Osburn, Eastport, Bonners Ferry, Fernwood,\nWallace, Pinehurst, Lookout Pass, Fourth Of July Pass, St. Maries,\nClark Fork, Schweitzer Mountain Road, Kellogg, Sandpoint, Dobson\nPass, Athol, and Mullan.\n\n* WHEN...Until 4 AM PST Monday.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpected difficult travel in the valleys Sunday and Sunday Night.\nGusty winds could bring down tree branches.\n\n* ADDITIONAL DETAILS...The highest snow intensity is expected\nSaturday and Sunday. Expect snow levels of 2500 to 4000 feet\nthrough Saturday. Snow levels then drop to the valley floors Sunday\ninto Sunday night, bringing snow to all elevations.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
-        "onset": "2026-12-18T17:54:00-08:00",
+        "onset": "2026-12-18T22:43:00-08:00",
         "ends": "2026-12-21T04:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8217e5d48690bc7929641020fb251f0f54e773bf.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3fda3068706c5975436f1d82b727d565c78c697f.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 1.2,
-      "next48In": 7,
-      "next72In": 13.2,
+      "next24In": 1.1,
+      "next48In": 7.2,
+      "next72In": 13.1,
       "gridUpdated": "2026-12-19T05:06:44+00:00"
     }
   }
