@@ -1301,7 +1301,7 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, SB SR-36 at Canyon Rd (Tooele County). Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
+      "description": "Crash, SB SR-36 at Canyon Rd (Tooele County). 2 Right Lanes (of 3 Lanes) Blocked, Right Shoulder Blocked.",
       "location": "",
       "county": "Tooele",
       "lanesAffected": "Blocked",
@@ -1309,8 +1309,27 @@
       "severity": "Minor",
       "lat": 40.66832,
       "lon": -112.28381,
-      "reported": "2026-12-19T22:39:14.000Z",
-      "start": "2026-12-19T22:39:14.000Z",
+      "reported": "2026-12-19T22:42:15.000Z",
+      "start": "2026-12-19T22:42:15.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41213,
+      "roadway": "I-15",
+      "direction": "SB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, SB I-15 at MP 186 (2 Mi S of Scipio, Millard County). Right Shoulder Blocked.",
+      "location": "",
+      "county": "Millard",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 39.22754,
+      "lon": -112.14526,
+      "reported": "2026-12-19T22:42:15.000Z",
+      "start": "2026-12-19T22:42:15.000Z",
       "plannedEnd": null
     }
   ]
