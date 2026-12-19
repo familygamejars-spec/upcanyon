@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-19T12:46:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-19T06:00:00-07:00",
+      "startTime": "2026-12-19T07:00:00-07:00",
       "isDaytime": true,
-      "temperature": 27,
+      "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 35,
-      "windSpeed": "25 mph",
+      "precipChance": 41,
+      "windSpeed": "24 mph",
       "windDirection": "SW",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-19T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 35,
-        "windSpeed": "25 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-19T07:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "25 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-19T06:00:00-07:00",
+        "startTime": "2026-12-19T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 66,
-        "windSpeed": "17 to 25 mph",
+        "windSpeed": "17 to 24 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 30. Southwest wind 17 to 25 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New snow accumulation of 3 to 5 inches possible.",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 30. Southwest wind 17 to 24 mph, with gusts as high as 39 mph. Chance of precipitation is 70%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Alpine",
       "distanceKm": 67.2,
       "elevationM": 1717.2432,
-      "timestamp": "2026-12-19T12:55:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 32,
+      "timestamp": "2026-12-19T13:35:00+00:00",
+      "textDescription": "Fog/Mist",
+      "temperatureF": 34,
       "windMph": 0,
-      "windGustMph": null,
+      "windGustMph": 13,
       "windDirection": 0,
-      "humidity": 100,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 5,
-      "next48In": 6.5,
+      "next24In": 4.9,
+      "next48In": 6.7,
       "next72In": 11.7,
-      "gridUpdated": "2026-12-19T12:16:49+00:00"
+      "gridUpdated": "2026-12-19T12:46:33+00:00"
     }
   }
 }
