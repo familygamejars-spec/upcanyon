@@ -366,36 +366,36 @@
       }
     ],
     "observation": {
-      "stationId": "K46U",
-      "stationName": "Alpine",
-      "distanceKm": 67.2,
-      "elevationM": 1717.2432,
-      "timestamp": "2026-12-19T14:15:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 36,
-      "windMph": 7,
-      "windGustMph": 15,
+      "stationId": "KJAC",
+      "stationName": "Jackson, Jackson Hole Airport",
+      "distanceKm": 26.8,
+      "elevationM": 1965.96,
+      "timestamp": "2026-12-19T14:27:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
+      "windMph": null,
+      "windGustMph": null,
       "windDirection": null,
-      "humidity": 87,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8e16cf1206854ee49063ff781312b0f7d2770ab9.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.9d97b160c74e74897011e1737ec5c8f448c2b666.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 19 at 3:35AM MST until December 20 at 5:00AM MST by NWS Riverton WY",
-        "description": "* WHAT...Snow expected. Total snow accumulations of 6 to 10 inches\nacross the Tetons and up to 18 inches across the Gros Ventre Range.\n2 to 4 inches along Teton Pass. Winds gusting as high as 55 mph.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Travel could be difficult. Strong wind will lead to\nblowing snow and low visibility at times.\n\n* ADDITIONAL DETAILS...Little to no snow is expected along Highway 28\nacross South Pass.",
+        "headline": "Winter Weather Advisory issued December 19 at 8:15AM MST until December 20 at 5:00AM MST by NWS Riverton WY",
+        "description": "* WHAT...Snow expected. Total snow accumulations of 6 to 10 inches\nacross the Tetons and up to 18 inches across the Gros Ventre Range.\n8 to 12 inches expected along Togwotee Pass. 2 to 4 inches along\nTeton Pass. Winds gusting as high as 55 mph.\n\n* WHERE...Teton and Gros Ventre Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Travel could be difficult, including along Togwotee Pass.\nStrong wind will lead to blowing snow and low visibility at times.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-19T03:35:00-07:00",
+        "onset": "2026-12-19T08:15:00-07:00",
         "ends": "2026-12-20T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e16cf1206854ee49063ff781312b0f7d2770ab9.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d97b160c74e74897011e1737ec5c8f448c2b666.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 4.8,
-      "next48In": 7.1,
+      "next24In": 4.7,
+      "next48In": 7.3,
       "next72In": 11.7,
       "gridUpdated": "2026-12-19T12:46:33+00:00"
     }
