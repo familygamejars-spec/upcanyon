@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-18T18:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T18:00:00-07:00",
+      "startTime": "2026-12-18T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 35,
+      "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "2 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-18T18:00:00-07:00",
+        "startTime": "2026-12-18T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 16.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-19T00:15:00+00:00",
+      "timestamp": "2026-12-19T01:15:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 5,
+      "temperatureF": 36,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 340,
-      "humidity": 60,
+      "windDirection": 0,
+      "humidity": 69,
       "representative": false
     },
     "alerts": [],
