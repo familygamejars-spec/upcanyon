@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-18T22:56:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T16:00:00-08:00",
+      "startTime": "2026-12-18T17:00:00-08:00",
       "isDaytime": true,
       "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 55,
       "windSpeed": "9 mph",
       "windDirection": "SW",
-      "shortForecast": "Light Rain Likely",
+      "shortForecast": "Rain And Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T16:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 55,
-        "windSpeed": "9 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T17:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T04:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 78,
+        "windSpeed": "14 mph",
+        "windDirection": "SW",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-18T16:00:00-08:00",
+        "startTime": "2026-12-18T17:00:00-08:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "9 mph",
         "windDirection": "SW",
         "shortForecast": "Rain And Snow Likely",
-        "detailedForecast": "Rain likely before 5pm, then rain and snow likely. Cloudy, with a high near 36. Southwest wind around 9 mph, with gusts as high as 20 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "Rain and snow likely. Cloudy, with a high near 36. Southwest wind around 9 mph, with gusts as high as 20 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,70?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-18T23:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 44,
-      "windMph": 9,
-      "windGustMph": 23,
-      "windDirection": 213,
-      "humidity": 69,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.b5b275cd7dd77806b93a1a158d018a77747fd8e1.001.1",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0.2,
-      "next48In": 4.5,
-      "next72In": 8.8,
+      "next24In": 0.3,
+      "next48In": 4.6,
+      "next72In": 8.9,
       "gridUpdated": "2026-12-18T22:56:57+00:00"
     }
   }
