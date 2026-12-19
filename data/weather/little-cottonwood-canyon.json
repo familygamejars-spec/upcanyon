@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-18T19:00:00-07:00",
+        "startTime": "2026-12-18T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "7 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. West wind around 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy. Low around 25, with temperatures rising to around 27 overnight. West wind around 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Saturday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 28.5,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-19T01:35:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 36,
-      "windMph": 7,
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 15.5,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-19T02:20:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 330,
-      "humidity": 75,
+      "windDirection": 33.16,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 6.7,
+      "next72In": 6.8,
       "gridUpdated": "2026-12-18T18:31:27+00:00"
     }
   }
