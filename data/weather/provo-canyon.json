@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-19T03:00:00-07:00",
+        "startTime": "2026-12-19T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
+        "windSpeed": "6 mph",
+        "windDirection": "SSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 30. South wind around 5 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 30. South southwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 16.1,
-      "elevationM": 1705.9656,
-      "timestamp": "2026-12-19T09:35:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 25,
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 22.1,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-19T09:40:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 27,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 78,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
