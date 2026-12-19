@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-19T05:06:44+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-18T21:00:00-08:00",
+      "startTime": "2026-12-18T22:00:00-08:00",
       "isDaytime": false,
       "temperature": 39,
       "temperatureUnit": "F",
-      "precipChance": 78,
+      "precipChance": 94,
       "windSpeed": "10 mph",
       "windDirection": "S",
       "shortForecast": "Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-18T21:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-18T22:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T09:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 64,
+        "windSpeed": "8 mph",
+        "windDirection": "N",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-18T21:00:00-08:00",
+        "startTime": "2026-12-18T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "NUCKOLS",
       "distanceKm": 3.4,
       "elevationM": 1219.2,
-      "timestamp": "2026-12-19T03:08:00+00:00",
+      "timestamp": "2026-12-19T05:08:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 4,
+      "temperatureF": 35,
+      "windMph": 12,
       "windGustMph": null,
-      "windDirection": 279,
-      "humidity": 88,
+      "windDirection": 278,
+      "humidity": 85,
       "representative": true
     },
     "alerts": [
