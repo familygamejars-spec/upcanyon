@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-19T08:16:58+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-19T00:00:00-08:00",
+      "startTime": "2026-12-19T01:00:00-08:00",
       "isDaytime": false,
       "temperature": 29,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-19T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 72,
-        "windSpeed": "23 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-19T01:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 23,
+        "windSpeed": "9 mph",
+        "windDirection": "W",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-19T00:00:00-08:00",
+        "startTime": "2026-12-19T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 2.7,
-      "next48In": 11.4,
-      "next72In": 17.6,
-      "gridUpdated": "2026-12-19T07:56:50+00:00"
+      "next24In": 2.6,
+      "next48In": 11.6,
+      "next72In": 17.4,
+      "gridUpdated": "2026-12-19T08:16:58+00:00"
     }
   }
 }
