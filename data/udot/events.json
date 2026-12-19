@@ -1320,7 +1320,7 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, WB I-80 at MP 171 (4 Mi E of I-84 / Echo Jct). Closed. I-80 WB: Closed. I-80 EB: Closed.",
+      "description": "Crash, WB I-80 at MP 171 (4 Mi E of I-84 / Echo Jct). Closed. I-80 WB: Closed. I-80 EB: Left Lane (of 2 Lanes) Blocked, Left Shoulder Blocked.",
       "location": "",
       "county": "Summit",
       "lanesAffected": "Closed",
@@ -1328,8 +1328,8 @@
       "severity": "Major",
       "lat": 41.00424,
       "lon": -111.38523,
-      "reported": "2026-12-19T04:00:39.000Z",
-      "start": "2026-12-19T04:00:39.000Z",
+      "reported": "2026-12-19T05:12:33.000Z",
+      "start": "2026-12-19T05:12:33.000Z",
       "plannedEnd": null
     },
     {
@@ -1406,6 +1406,25 @@
       "lon": -111.90931,
       "reported": "2026-12-19T05:09:22.000Z",
       "start": "2026-12-19T05:09:22.000Z",
+      "plannedEnd": "2026-12-19T14:20:59.000Z"
+    },
+    {
+      "id": 41197,
+      "roadway": "2100 North",
+      "direction": "Unknown",
+      "type": "roadwork",
+      "subType": "traffic construction",
+      "category": "Road Maintenance",
+      "description": "Lane closure scheduled 12/18/2026 - 12/19/2026 due to Roadworks / License - Roadworks works (Utah DOT)",
+      "location": "Lane Closure 2100 North,3600 West",
+      "county": "Utah",
+      "lanesAffected": "No Data",
+      "fullClosure": false,
+      "severity": "Unknown",
+      "lat": 40.41318,
+      "lon": -111.90508,
+      "reported": "2026-12-19T05:10:50.000Z",
+      "start": "2026-12-19T05:10:50.000Z",
       "plannedEnd": "2026-12-19T14:20:59.000Z"
     }
   ]
