@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-19T12:00:00-07:00",
+        "startTime": "2026-12-19T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 55,
         "temperatureUnit": "F",
         "precipChance": 31,
-        "windSpeed": "7 to 10 mph",
+        "windSpeed": "9 mph",
         "windDirection": "SE",
         "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain. Mostly cloudy, with a high near 55. Southeast wind 7 to 10 mph. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of rain. Mostly cloudy, with a high near 55. Southeast wind around 9 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/day/rain,30?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KMAN",
-      "stationName": "Nampa Municipal Airport",
-      "distanceKm": 7.3,
-      "elevationM": 772.9728,
-      "timestamp": "2026-12-19T20:35:00+00:00",
-      "textDescription": "",
+      "stationId": "KEUL",
+      "stationName": "Caldwell - Caldwell Industrial Airport",
+      "distanceKm": 14.7,
+      "elevationM": 737.9208,
+      "timestamp": "2026-12-19T21:05:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 54,
-      "windMph": 14,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 62,
-      "representative": true
+      "windDirection": 100,
+      "humidity": 67,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
