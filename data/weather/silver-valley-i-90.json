@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-18T15:00:00-08:00",
+        "startTime": "2026-12-18T17:00:00-08:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 91,
+        "precipChance": 65,
         "windSpeed": "8 mph",
         "windDirection": "S",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 38. South wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "Rain and snow likely. Cloudy, with a high near 38. South wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "NUCKOLS",
       "distanceKm": 3.4,
       "elevationM": 1219.2,
-      "timestamp": "2026-12-19T00:08:00+00:00",
+      "timestamp": "2026-12-19T01:08:00+00:00",
       "textDescription": "",
       "temperatureF": 35,
-      "windMph": 4,
-      "windGustMph": null,
-      "windDirection": 288,
-      "humidity": 86,
+      "windMph": 2,
+      "windGustMph": 12,
+      "windDirection": 289,
+      "humidity": 82,
       "representative": true
     },
     "alerts": [
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 0,
+      "next24In": 0.1,
       "next48In": 4.7,
-      "next72In": 9.4,
+      "next72In": 9.5,
       "gridUpdated": "2026-12-18T22:56:57+00:00"
     }
   }
