@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-19T06:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-19T07:00:00-07:00",
+      "startTime": "2026-12-19T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 3,
-      "windSpeed": "0 mph",
-      "windDirection": "",
+      "windSpeed": "1 mph",
+      "windDirection": "SSW",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-19T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-19T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-19T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "3 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-19T07:00:00-07:00",
+        "startTime": "2026-12-19T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 48,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KOGD",
-      "stationName": "Ogden-Hinckley Airport",
-      "distanceKm": 16.8,
-      "elevationM": 1353.312,
-      "timestamp": "2026-12-19T14:20:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 32,
-      "windMph": 8,
+      "stationId": "KBMC",
+      "stationName": "Brigham City Regional Airport",
+      "distanceKm": 49.1,
+      "elevationM": 1289.304,
+      "timestamp": "2026-12-19T14:35:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 64,
+      "windDirection": 330,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
