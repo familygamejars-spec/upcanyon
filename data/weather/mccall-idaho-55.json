@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-19T05:00:00-07:00",
+        "startTime": "2026-12-19T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 90,
-        "windSpeed": "7 mph",
+        "windSpeed": "9 mph",
         "windDirection": "SSW",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a low around 29. South southwest wind around 7 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "shortForecast": "Rain And Snow Showers",
+        "detailedForecast": "Rain and snow showers before 5am, then rain and snow. Cloudy, with a low around 29. South southwest wind around 9 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-19T11:15:00+00:00",
+      "timestamp": "2026-12-19T12:05:00+00:00",
       "textDescription": "Light Rain",
       "temperatureF": 36,
-      "windMph": 3,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 210,
+      "windDirection": 200,
       "humidity": 93,
       "representative": true
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
       "next24In": 0,
-      "next48In": 2.3,
+      "next48In": 2.4,
       "next72In": 5,
       "gridUpdated": "2026-12-19T06:29:32+00:00"
     }

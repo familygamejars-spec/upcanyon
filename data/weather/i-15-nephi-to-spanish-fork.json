@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-19T05:00:00-07:00",
+        "startTime": "2026-12-19T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
+      "next48In": 0.2,
       "next72In": 4.1,
       "gridUpdated": "2026-12-19T06:31:26+00:00"
     }
