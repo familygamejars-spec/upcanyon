@@ -17,11 +17,12 @@ const browser = await chromium.launch({
   args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
 });
 let ok = false;
+// 16:9 suits X, Facebook and Bluesky link previews.
+const page = await browser.newPage({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
 try {
-  // 16:9 suits X, Facebook and Bluesky link previews.
-  const page = await browser.newPage({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
   await page.goto(site + '/', { waitUntil: 'domcontentloaded', timeout: 60_000 });
   const map = page.locator('#live-map');
+  await map.waitFor({ state: 'attached', timeout: 60_000 });
   await map.evaluate((el) => el.scrollIntoView({ block: 'start', behavior: 'instant' }));
   await page.waitForFunction(() => {
     const r = document.querySelector('#live-map')?.getAttribute('data-ready');
@@ -51,6 +52,12 @@ try {
   await page.waitForTimeout(settleMs);
   await page.screenshot({ path: join(outDir, 'map.png') });
   ok = true;
+} catch (err) {
+  // Show what the page was instead (e.g. a bot check), and keep a picture of it for the run's artifact.
+  console.error('Page title:', await page.title().catch(() => '?'));
+  console.error((await page.locator('body').innerText().catch(() => '')).slice(0, 500));
+  await page.screenshot({ path: join(outDir, 'failed.png') }).catch(() => {});
+  throw err;
 } finally {
   await browser.close();
 }
