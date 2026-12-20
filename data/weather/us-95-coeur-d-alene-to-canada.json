@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-20T18:31:11+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T10:00:00-08:00",
+      "startTime": "2026-12-20T12:00:00-08:00",
       "isDaytime": true,
       "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 97,
-      "windSpeed": "8 mph",
+      "windSpeed": "9 mph",
       "windDirection": "N",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T10:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 97,
-        "windSpeed": "8 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-20T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 97,
-        "windSpeed": "8 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T12:00:00-08:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T22:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "14 mph",
+        "windDirection": "NE",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "12 mph",
+        "windDirection": "NE",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-20T10:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-20T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 97,
-        "windSpeed": "8 to 14 mph",
+        "windSpeed": "9 to 14 mph",
         "windDirection": "N",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a high near 33. North wind 8 to 14 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a high near 33. North wind 9 to 14 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-20T18:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 14,
-      "windGustMph": null,
+      "timestamp": "2026-12-20T19:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 32,
+      "windMph": 17,
+      "windGustMph": 22,
       "windDirection": 30,
-      "humidity": 86,
+      "humidity": 74,
       "representative": true
     },
     "alerts": [
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 9.5,
-      "next48In": 9.7,
-      "next72In": 9.7,
+      "next24In": 9.4,
+      "next48In": 9.6,
+      "next72In": 9.6,
       "gridUpdated": "2026-12-20T18:31:11+00:00"
     }
   }

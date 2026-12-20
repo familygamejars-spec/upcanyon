@@ -9,10 +9,10 @@
     "gridX": 110,
     "gridY": 167,
     "elevationM": 2669.1336,
-    "forecastUpdated": "2026-12-20T18:31:28+00:00",
+    "forecastUpdated": "2026-12-20T19:41:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T12:00:00-07:00",
+      "startTime": "2026-12-20T13:00:00-07:00",
       "isDaytime": true,
       "temperature": 38,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T13:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "22 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-20T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-20T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 19.3,
-      "elevationM": 1705.9656,
-      "timestamp": "2026-12-20T18:55:00+00:00",
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 9.5,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-20T19:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 48,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 47,
+      "temperatureF": 51,
+      "windMph": 4,
+      "windGustMph": 12,
+      "windDirection": 222.2,
+      "humidity": 25,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 4.1,
-      "next48In": 7.9,
+      "next24In": 4.3,
+      "next48In": 8,
       "next72In": 10.1,
-      "gridUpdated": "2026-12-20T18:31:28+00:00"
+      "gridUpdated": "2026-12-20T19:41:40+00:00"
     }
   }
 }

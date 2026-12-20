@@ -9,47 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-20T18:31:10+00:00",
+    "forecastUpdated": "2026-12-20T20:01:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T11:00:00-07:00",
+      "startTime": "2026-12-20T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 3,
-      "windSpeed": "3 mph",
+      "windSpeed": "5 mph",
       "windDirection": "SSW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "3 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-20T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "3 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T13:00:00-07:00",
@@ -179,12 +153,38 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "3 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-20T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-20T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
@@ -379,13 +379,25 @@
       "humidity": 63,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.f1f245284c3d9aff02a191438865f1082aae89ab.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 20 at 12:58PM MST until December 21 at 8:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations of 2 to 4 inches\nexpected with 4 to 8 inches across the highest terrain. Winds\ngusting as high as 55 mph will create blowing and drifting snow\nconcerns across the advised area, even after the snow has stopped\nfalling.\n\n* WHERE...Big Hole Mountains, Centennial Mountains - Island Park,\nTeton Valley, Bear Lake Valley, Bear River Range, Blackfoot\nMountains, and Caribou Range.\n\n* WHEN...From 3 AM to 8 PM MST Monday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning and evening commutes.\nStrong winds could cause extensive damage to trees and power lines.",
+        "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
+        "onset": "2026-12-21T03:00:00-07:00",
+        "ends": "2026-12-21T20:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1f245284c3d9aff02a191438865f1082aae89ab.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-20T18:31:10+00:00"
+      "gridUpdated": "2026-12-20T20:01:04+00:00"
     }
   }
 }
