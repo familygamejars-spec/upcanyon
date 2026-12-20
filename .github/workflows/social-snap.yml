@@ -35,8 +35,16 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
 
+      # goupcanyon.com shows GitHub runners Cloudflare's bot check, so build the same site
+      # from the repo's latest data and take the picture from a local copy instead.
+      - run: npm run build
       - name: Take the map picture
-        run: node scripts/social-snap.ts social-out
+        env:
+          SNAP_URL: http://localhost:4321
+        run: |
+          npm run preview > preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:4321/ >/dev/null && break; sleep 2; done
+          node scripts/social-snap.ts social-out
 
       - name: Upload to Cloudflare Pages (upcanyon-social)
         run: |

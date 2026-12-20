@@ -8,7 +8,9 @@ import { mkdirSync, writeFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 const outDir = process.argv[2] ?? 'social-out';
-const site = (process.env.SITE_URL || 'https://goupcanyon.com').replace(/\/$/, '');
+// SNAP_URL: where to take the picture. CI uses a local build (Cloudflare's bot check blocks
+// GitHub runners from goupcanyon.com); locally it defaults to the live site.
+const site = (process.env.SNAP_URL || 'https://goupcanyon.com').replace(/\/$/, '');
 const settleMs = Number(process.env.SNAP_SETTLE_MS || 20_000);
 
 mkdirSync(outDir, { recursive: true });
