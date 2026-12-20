@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-20T14:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-20T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 55,
         "temperatureUnit": "F",
         "precipChance": 4,
-        "windSpeed": "8 mph",
+        "windSpeed": "3 to 8 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 55. Southeast wind around 8 mph.",
+        "detailedForecast": "Mostly cloudy, with a high near 55. Southeast wind 3 to 8 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 55.6,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-20T20:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 268,
-      "humidity": 96,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 58.3,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-20T20:40:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 45,
+      "windMph": 13,
+      "windGustMph": 20,
+      "windDirection": 170,
+      "humidity": 53,
       "representative": false
     },
     "alerts": [
