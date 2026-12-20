@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,40?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDB4",
+      "stationName": "Granite Hill",
+      "distanceKm": 32.4,
+      "elevationM": 657.4536,
+      "timestamp": "2026-12-20T07:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 44,
+      "windMph": null,
+      "windGustMph": 37,
+      "windDirection": null,
+      "humidity": 55,
+      "representative": false
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.001.1",
@@ -381,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 4.9,
+      "next24In": 5.2,
       "next48In": 9.8,
       "next72In": 9.8,
       "gridUpdated": "2026-12-20T06:46:43+00:00"
