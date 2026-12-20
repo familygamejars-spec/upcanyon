@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T11:31:01+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T08:00:00-07:00",
+      "startTime": "2026-12-20T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 39,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "12 mph",
+      "windSpeed": "13 mph",
       "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "12 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T09:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "24 mph",
+        "windDirection": "S",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-20T08:00:00-07:00",
+        "startTime": "2026-12-20T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 49,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "12 to 21 mph",
+        "windSpeed": "13 to 21 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 49, with temperatures falling to around 45 in the afternoon. South wind 12 to 21 mph, with gusts as high as 31 mph.",
+        "detailedForecast": "Mostly cloudy. High near 49, with temperatures falling to around 45 in the afternoon. South wind 13 to 21 mph, with gusts as high as 31 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T06:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T08:00:00-07:00",
+      "startTime": "2026-12-20T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 37,
+      "temperature": 38,
       "temperatureUnit": "F",
       "precipChance": 2,
       "windSpeed": "3 mph",
-      "windDirection": "ENE",
+      "windDirection": "E",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "3 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T09:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 48,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "14 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-20T08:00:00-07:00",
+        "startTime": "2026-12-20T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 55,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "3 to 10 mph",
-        "windDirection": "ESE",
+        "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 55. East southeast wind 3 to 10 mph.",
+        "detailedForecast": "Mostly cloudy, with a high near 55. East wind 3 to 10 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 55.6,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-20T15:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 1,
-      "windGustMph": 2,
-      "windDirection": 250,
-      "humidity": 96,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 58.3,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-20T15:55:00+00:00",
+      "textDescription": "Partly Cloudy",
+      "temperatureF": 43,
+      "windMph": 8,
+      "windGustMph": null,
+      "windDirection": 120,
+      "humidity": 57,
       "representative": false
     },
     "alerts": [
