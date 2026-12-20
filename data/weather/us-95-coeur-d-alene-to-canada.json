@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KSZT",
+      "stationName": "Sandpoint, Sandpoint Airport",
+      "distanceKm": 3.4,
+      "elevationM": 648.0048,
+      "timestamp": "2026-12-20T02:35:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 32,
+      "windMph": 7,
+      "windGustMph": null,
+      "windDirection": 210,
+      "humidity": 100,
+      "representative": true
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.f3fc87c0ae29aea742358285558c184847f08eb9.001.1",
@@ -381,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 3,
+      "next24In": 3.2,
       "next48In": 10.2,
       "next72In": 10.2,
       "gridUpdated": "2026-12-20T02:46:23+00:00"
