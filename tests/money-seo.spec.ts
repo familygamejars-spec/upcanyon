@@ -61,8 +61,8 @@ test('money hooks are off by default', async ({ page }) => {
   await page.goto('/little-cottonwood-canyon/');
   await expect(page.locator('[data-ad-slot]')).toHaveCount(0);
   await expect(page.locator('[data-affiliate-box]')).toHaveCount(0);
-  await expect(page.locator('[data-newsletter]')).toBeVisible();
-  await expect(page.locator('[data-newsletter] form, [data-newsletter] input')).toHaveCount(0);
+  // The storm-alert signup placeholder is off the page until the alerts actually exist (SEO audit 2026-12-20).
+  await expect(page.locator('[data-newsletter]')).toHaveCount(0);
 });
 
 for (const path of ['/privacy/', '/disclosure/', '/sources/', '/passes/']) {

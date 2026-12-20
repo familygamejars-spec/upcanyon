@@ -8,6 +8,16 @@ import type { Location } from './data';
 
 export interface Faq { q: string; a: string }
 
+/** UDOT location text without its internal project number: "SB I-15 at 200 N | PIN 22727" -> "SB I-15 at 200 N". */
+export function cleanLocation(s: string | null | undefined): string {
+  return (s ?? '').replace(/\s*\|\s*PIN\s*\d+\s*$/i, '').trim();
+}
+
+/** Full closures on this location right now, from the state 511 feed (UDOT or Idaho 511). */
+export function closuresNow(l: Location) {
+  return locationRoads(l).events.filter((e) => e.fullClosure);
+}
+
 export function locationFaq(l: Location): Faq[] {
   const out: Faq[] = [];
   for (const f of l.faq ?? []) if (f.q && f.a) out.push({ q: f.q, a: f.a });
@@ -32,12 +42,26 @@ export function locationFaq(l: Location): Faq[] {
     });
   }
 
+  // Resort pages: people asking "is Pomerelle open" may mean the ski area, and we only know the road.
   out.push({
-    q: `Is ${l.name} open right now?`,
+    q: l.type === 'resort' ? `Is the road to ${l.name} open right now?` : `Is ${l.name} open right now?`,
     a: roads.roads.length
       ? `${levelInfo[roads.level].label}${asOf}, based on ${roadSource} road reports for ${roads.roads.length === 1 ? 'the road' : `${roads.roads.length} road segments`} in this area. The status refreshes automatically, usually within the hour; the time above shows how fresh it is.`
-      : `${roadSource} isn't reporting road conditions for this area at the moment. Check the cameras and forecast on this page.`,
+      : l.roadNote ?? `${roadSource} isn't reporting road conditions for this area at the moment. Check the cameras and forecast on this page.`,
   });
+
+  // Freeways: "when will I-15 reopen" is the top closure-day search. Answer from live closure events.
+  if (l.type === 'freeway') {
+    const closures = closuresNow(l);
+    const name = l.name.replace(/\s*\(.*\)$/, '');
+    out.push({
+      q: `When will ${name} reopen?`,
+      a: closures.length === 0
+        ? `${roadSource} isn't reporting any full closure on ${name}${asOf}. If you're stuck in a backup, it's likely a crash or lane closure: see "Incidents & roadwork nearby" on this page.`
+        : closures.map((e) => `${cleanLocation(e.location) || `${e.roadway}${e.direction ? ` ${e.direction}` : ''}`} is closed (${e.description.replace(/\.$/, '')}). ${e.plannedEnd ? `${roadSource} expects it to reopen by ${formatTime(e.plannedEnd)}.` : `${roadSource} hasn't posted a reopening time.`}`).join(' ')
+          + ' Times are estimates and can change; this page refreshes about every 10 minutes.',
+    });
+  }
 
   const snow = w?.data.snow;
   if (snow) {
@@ -59,7 +83,8 @@ export function locationFaq(l: Location): Faq[] {
     });
   }
 
-  if (l.resorts.length) {
+  // Skip on single-resort pages, where the answer would just repeat the page name.
+  if (l.resorts.length && !(l.type === 'resort' && l.resorts.length === 1)) {
     out.push({
       q: `Which ski resorts are reached through ${l.name}?`,
       a: `${l.resorts.join(', ')}. See "Which passes work here?" on this page for the season passes each one takes.`,

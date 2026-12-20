@@ -27,7 +27,9 @@ const src = idaho
   )}
 
   {r.roads.length === 0 ? (
-    <p class="mt-3 text-sm">No {idaho ? 'Idaho 511' : 'UDOT'} road report for this area yet. Check <a class="underline" href={src.url} rel="noopener" target="_blank">{src.name}</a>.</p>
+    l.roadNote
+      ? <p class="mt-3 text-sm" data-road-note>{l.roadNote}</p>
+      : <p class="mt-3 text-sm">No {idaho ? 'Idaho 511' : 'UDOT'} road report for this area yet. Check <a class="underline" href={src.url} rel="noopener" target="_blank">{src.name}</a>.</p>
   ) : (
     <ul class="mt-3 divide-y divide-slate-200 dark:divide-slate-800">
       {r.roads.map((road) => (

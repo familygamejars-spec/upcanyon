@@ -45,6 +45,9 @@ export interface Location {
   routes: string[];
   resorts: string[];
   intro: string;
+  /** Hand-written road answer for places the state 511 feed doesn't cover (e.g. Bogus Basin Road,
+   *  a county road the resort plows). Shown in Road status and the FAQ when there are no 511 segments. */
+  roadNote?: string;
   faq: FaqItem[];
   udot?: LocationUdot;
   /** The owner's own videos (GoPro runs etc.), newest first. */
