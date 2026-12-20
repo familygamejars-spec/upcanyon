@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T06:31:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T04:00:00-07:00",
+      "startTime": "2026-12-20T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 37,
+      "temperature": 38,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "5 mph",
       "windDirection": "ESE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-20T04:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-19T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "5 mph",
         "windDirection": "ESE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. Low around 36, with temperatures rising to around 38 overnight. East southeast wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 36, with temperatures rising to around 38 overnight. East southeast wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Sunday",

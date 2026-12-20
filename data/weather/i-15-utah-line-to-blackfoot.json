@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-20T11:31:01+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T04:00:00-07:00",
+      "startTime": "2026-12-20T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 29,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "13 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "13 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T04:00:00-07:00",
+        "startTime": "2026-12-20T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-20T11:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 45,
-      "windMph": 16,
-      "windGustMph": 31,
-      "windDirection": 118,
-      "humidity": 48,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-20T11:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 52,
+      "windMph": 14,
+      "windGustMph": null,
+      "windDirection": 200,
+      "humidity": 37,
       "representative": false
     },
     "alerts": [

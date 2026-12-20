@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T06:31:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T04:00:00-07:00",
+      "startTime": "2026-12-20T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 41,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "6 mph",
-      "windDirection": "SE",
+      "precipChance": 0,
+      "windSpeed": "7 mph",
+      "windDirection": "SSE",
       "shortForecast": "Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T05:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 53,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "9 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-20T04:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-19T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "7 mph",
-        "windDirection": "SE",
+        "windDirection": "SSE",
         "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. Southeast wind around 7 mph.",
+        "detailedForecast": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. South southeast wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium"
       },
       {
