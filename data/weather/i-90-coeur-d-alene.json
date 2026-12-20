@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T03:00:00-08:00",
+        "startTime": "2026-12-20T02:00:00-08:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 99,
         "windSpeed": "3 mph",
-        "windDirection": "NE",
+        "windDirection": "E",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 28. Northeast wind around 3 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 28. East wind around 3 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,40?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-20T12:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 32,
+      "windMph": 3,
+      "windGustMph": 4,
+      "windDirection": 321,
+      "humidity": 100,
+      "representative": true
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.001.1",
@@ -382,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 4.6,
-      "next48In": 7,
-      "next72In": 7,
+      "next48In": 6.9,
+      "next72In": 6.9,
       "gridUpdated": "2026-12-20T10:06:11+00:00"
     }
   }

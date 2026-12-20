@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-19T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-20T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "6 to 9 mph",
+        "windSpeed": "9 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 39, with temperatures rising to around 41 overnight. South southeast wind 6 to 9 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 39, with temperatures rising to around 41 overnight. South southeast wind around 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "South Valley Regional Airport",
       "distanceKm": 8.8,
       "elevationM": 1400.8608,
-      "timestamp": "2026-12-20T11:15:00+00:00",
+      "timestamp": "2026-12-20T12:15:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 48,
-      "windMph": 14,
-      "windGustMph": null,
-      "windDirection": 180,
+      "windMph": null,
+      "windGustMph": 28,
+      "windDirection": null,
       "humidity": 40,
       "representative": true
     },
