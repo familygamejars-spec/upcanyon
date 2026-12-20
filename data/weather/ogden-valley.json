@@ -370,20 +370,32 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-20T18:55:00+00:00",
+      "timestamp": "2026-12-20T19:30:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 50,
-      "windMph": 5,
+      "temperatureF": 46,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 40,
+      "windDirection": 140,
+      "humidity": 53,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.80647be9b925c605949445d0746b13d8556abf61.002.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 20 at 12:37PM MST until December 21 at 5:00PM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow expected. Snow accumulations of 4 to 8 inches for the\nmountains through Monday afternoon with locally higher amounts in\nthe Upper Cottonwoods. Snow accumulations of 2 to 5 inches for the\nWasatch Back through Monday afternoon.\n\n* WHERE...The Wasatch Mountains, Wasatch Back, and Western Uinta\nMountains.\n\n* WHEN...From 5 AM to 5 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves across northern Utah, most\nlikely during the Monday morning commute. The combination of heavy\nsnow and blowing snow will reduce visibilities to 1/4 mile or less,\nwith snow on the roads making travel hazardous. After a lull in\nprecipitation Monday evening into Monday night, additional snow\nwill develop beginning Tuesday morning, with the potential for\nsignificant accumulations, particularly for areas south and\nsoutheast of the Great Salt Lake.",
+        "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
+        "onset": "2026-12-21T05:00:00-07:00",
+        "ends": "2026-12-21T17:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80647be9b925c605949445d0746b13d8556abf61.002.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {
-      "next24In": 1.9,
-      "next48In": 3.5,
+      "next24In": 2.1,
+      "next48In": 3.6,
       "next72In": 4.3,
       "gridUpdated": "2026-12-20T18:31:28+00:00"
     }

@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-20T12:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-20T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
@@ -370,19 +370,31 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 21.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-20T18:55:00+00:00",
+      "timestamp": "2026-12-20T19:15:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 57,
-      "windMph": 17,
-      "windGustMph": null,
+      "temperatureF": 59,
+      "windMph": 16,
+      "windGustMph": 22,
       "windDirection": 180,
-      "humidity": 25,
+      "humidity": 23,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.80647be9b925c605949445d0746b13d8556abf61.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 20 at 12:37PM MST until December 21 at 2:00PM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow expected. Total snow accumulations of one to two inches\nfor valley floors and up to four inches on the benches through\nMonday afternoon.\n\n* WHERE...Northern Wasatch Front, Salt Lake Valley, Tooele and Rush\nValleys, and Utah Valley.\n\n* WHEN...From 5 AM to 2 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves into the Wasatch Front and\nTooele Valley, most likely during the Monday morning commute. Given\nmild temperatures ahead of the front, snow may not immediately\nstick to valley roadways but the combination of snow and wind will\nsignificantly reduce visibility, causing travel impacts. After a\nlull in precipitation Monday evening and overnight, additional snow\nwill develop, with the potential for significant accumulations\nsouth and southeast of the Great Salt Lake.",
+        "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
+        "onset": "2026-12-21T05:00:00-07:00",
+        "ends": "2026-12-21T14:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80647be9b925c605949445d0746b13d8556abf61.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.96&lon=-111.9",
     "snow": {
-      "next24In": 0.8,
+      "next24In": 0.9,
       "next48In": 1.9,
       "next72In": 3.2,
       "gridUpdated": "2026-12-20T18:31:28+00:00"
