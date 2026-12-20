@@ -9,47 +9,21 @@
     "gridX": 25,
     "gridY": 93,
     "elevationM": 1167.0792,
-    "forecastUpdated": "2026-12-20T18:21:12+00:00",
+    "forecastUpdated": "2026-12-20T20:01:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T12:00:00-07:00",
+      "startTime": "2026-12-20T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 39,
+      "temperature": 43,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "5 mph",
+      "windSpeed": "9 mph",
       "windDirection": "S",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-20T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T14:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "23 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "23 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-20T12:00:00-07:00",
+        "startTime": "2026-12-20T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "5 to 15 mph",
+        "windSpeed": "9 to 15 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 44. South wind 5 to 15 mph, with gusts as high as 21 mph.",
+        "detailedForecast": "Mostly cloudy, with a high near 44. South wind 9 to 15 mph, with gusts as high as 21 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-20T19:35:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 29,
-      "windMph": 0,
+      "timestamp": "2026-12-20T20:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 30,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
+      "windDirection": null,
+      "humidity": 99,
       "representative": false
     },
     "alerts": [
@@ -397,7 +397,7 @@
       "next24In": 0.2,
       "next48In": 0.8,
       "next72In": 0.8,
-      "gridUpdated": "2026-12-20T18:21:12+00:00"
+      "gridUpdated": "2026-12-20T20:01:40+00:00"
     }
   }
 }
