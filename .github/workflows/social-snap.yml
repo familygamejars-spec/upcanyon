@@ -8,7 +8,7 @@ name: Social map picture
 # If the map doesn't draw, nothing is uploaded and yesterday's picture stays (check takenAt).
 on:
   schedule:
-    - cron: '15 13 * * *' # 6:15 AM MST (GitHub may start it up to ~1 hour late)
+    - cron: '45 10 * * *' # 3:45 AM MST, so even ~1 hour late it is ready for the 5:13 AM storm-check post
   workflow_dispatch:
 
 permissions:
