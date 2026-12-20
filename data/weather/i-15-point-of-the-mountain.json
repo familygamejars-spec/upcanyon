@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-19T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-20T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "12 to 17 mph",
+        "windSpeed": "17 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 39, with temperatures rising to around 41 overnight. South southeast wind 12 to 17 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 39, with temperatures rising to around 41 overnight. South southeast wind around 17 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 31.6,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-20T10:15:00+00:00",
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 17.8,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-20T10:55:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 34,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 360,
-      "humidity": 80,
+      "temperatureF": 48,
+      "windMph": null,
+      "windGustMph": 23,
+      "windDirection": null,
+      "humidity": 40,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 1.8,
+      "next72In": 1.9,
       "gridUpdated": "2026-12-20T06:31:04+00:00"
     }
   }

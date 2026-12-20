@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-19T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-20T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 18,
+        "precipChance": 2,
         "windSpeed": "18 mph",
         "windDirection": "SW",
-        "shortForecast": "Slight Chance Light Rain then Mostly Cloudy",
-        "detailedForecast": "A slight chance of rain before midnight. Mostly cloudy, with a low around 36. Southwest wind around 18 mph, with gusts as high as 31 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20/bkn?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 36. Southwest wind around 18 mph, with gusts as high as 30 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "TCFI1",
-      "stationName": "TOWN CREEK",
-      "distanceKm": 24.4,
-      "elevationM": 1415.796,
-      "timestamp": "2026-12-20T10:19:00+00:00",
-      "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 107,
-      "humidity": 100,
+      "stationId": "KBOI",
+      "stationName": "Boise Air Terminal",
+      "distanceKm": 24.9,
+      "elevationM": 860.1456,
+      "timestamp": "2026-12-20T11:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 48,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 110,
+      "humidity": 66,
       "representative": false
     },
     "alerts": [
