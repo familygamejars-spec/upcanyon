@@ -1244,6 +1244,11 @@ async function start() {
       return xy ? { x: xy.x, y: xy.y } : null;
     },
   };
+  // data-tiles="true" once every terrain + imagery tile in view has loaded (scripts/social-snap.ts waits on it).
+  scene.postRender.addEventListener(() => {
+    const t = String(scene.globe.tilesLoaded);
+    if (root.dataset.tiles !== t) root.dataset.tiles = t;
+  });
   root.dataset.ready = 'true';
   render();
 }

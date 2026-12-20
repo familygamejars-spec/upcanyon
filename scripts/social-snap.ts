@@ -11,7 +11,7 @@ const outDir = process.argv[2] ?? 'social-out';
 // SNAP_URL: where to take the picture. CI uses a local build (Cloudflare's bot check blocks
 // GitHub runners from goupcanyon.com); locally it defaults to the live site.
 const site = (process.env.SNAP_URL || 'https://goupcanyon.com').replace(/\/$/, '');
-const settleMs = Number(process.env.SNAP_SETTLE_MS || 20_000);
+const settleMs = Number(process.env.SNAP_SETTLE_MS || 3_000);
 
 mkdirSync(outDir, { recursive: true });
 const browser = await chromium.launch({
@@ -51,6 +51,17 @@ try {
     document.body.append(tag);
   }, stamp);
   // data-ready fires once the viewer exists; terrain, imagery and radar keep streaming in after.
+  // Wait until the map reports every tile loaded and it stays that way for 5 s (software
+  // WebGL on CI is slow). If it never settles, fail: a blurry picture is worse than yesterday's.
+  const deadline = Date.now() + Number(process.env.SNAP_TILES_MS || 240_000);
+  let steadySince = 0;
+  while (true) {
+    const done = (await map.getAttribute('data-tiles')) === 'true';
+    steadySince = done ? steadySince || Date.now() : 0;
+    if (steadySince && Date.now() - steadySince >= 5_000) break;
+    if (Date.now() > deadline) throw new Error('map tiles never finished loading');
+    await page.waitForTimeout(1_000);
+  }
   await page.waitForTimeout(settleMs);
   // Software WebGL on CI runners is slow to hand over a frame; give it time.
   await page.screenshot({ path: join(outDir, 'map.png'), timeout: 120_000 });
