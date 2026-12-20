@@ -52,7 +52,8 @@ try {
   }, stamp);
   // data-ready fires once the viewer exists; terrain, imagery and radar keep streaming in after.
   await page.waitForTimeout(settleMs);
-  await page.screenshot({ path: join(outDir, 'map.png') });
+  // Software WebGL on CI runners is slow to hand over a frame; give it time.
+  await page.screenshot({ path: join(outDir, 'map.png'), timeout: 120_000 });
   ok = true;
 } catch (err) {
   // Show what the page was instead (e.g. a bot check), and keep a picture of it for the run's artifact.
