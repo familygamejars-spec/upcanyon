@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T01:00:00-07:00",
+        "startTime": "2026-12-20T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 21,
-        "windSpeed": "6 to 9 mph",
+        "precipChance": 38,
+        "windSpeed": "6 to 12 mph",
         "windDirection": "WSW",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain before 2am. Mostly cloudy, with a low around 34. West southwest wind 6 to 9 mph, with gusts as high as 22 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium"
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "A chance of rain before 2am. Mostly cloudy, with a low around 34. West southwest wind 6 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/night/rain,40?size=medium"
       },
       {
         "name": "Sunday",
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 2.9,
       "next72In": 2.9,
       "gridUpdated": "2026-12-20T06:29:31+00:00"

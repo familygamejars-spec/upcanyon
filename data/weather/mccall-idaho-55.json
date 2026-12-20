@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T01:00:00-07:00",
+        "startTime": "2026-12-20T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
-        "precipChance": 57,
-        "windSpeed": "10 to 14 mph",
+        "precipChance": 66,
+        "windSpeed": "9 to 14 mph",
         "windDirection": "SSW",
         "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Cloudy, with a low around 33. South southwest wind 10 to 14 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,60?size=medium"
+        "detailedForecast": "Rain likely. Cloudy, with a low around 33. South southwest wind 9 to 14 mph. Chance of precipitation is 70%.",
+        "icon": "https://api.weather.gov/icons/land/night/rain,70?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-20T09:15:00+00:00",
+      "timestamp": "2026-12-20T09:50:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 39,
-      "windMph": 8,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": 210,
-      "humidity": 87,
+      "windDirection": 200,
+      "humidity": 81,
       "representative": true
     },
     "alerts": [
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 0.9,
-      "next48In": 4.4,
+      "next24In": 1.1,
+      "next48In": 4.5,
       "next72In": 4.7,
       "gridUpdated": "2026-12-20T06:29:31+00:00"
     }

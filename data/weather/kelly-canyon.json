@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T01:00:00-07:00",
+        "startTime": "2026-12-20T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "18 to 22 mph",
         "windDirection": "SSW",
         "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. Low around 35, with temperatures rising to around 37 overnight. South southwest wind 18 to 22 mph, with gusts as high as 45 mph.",
+        "detailedForecast": "Cloudy. Low around 35, with temperatures rising to around 37 overnight. South southwest wind 18 to 22 mph, with gusts as high as 46 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITD18",
-      "stationName": "Ririe",
-      "distanceKm": 7.4,
-      "elevationM": 1556.3088,
-      "timestamp": "2026-12-20T09:00:00+00:00",
-      "textDescription": "Windy",
-      "temperatureF": 46,
-      "windMph": 21,
-      "windGustMph": 29,
-      "windDirection": 204,
-      "humidity": 55,
-      "representative": true
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 26,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-20T09:50:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 43,
+      "windMph": 11,
+      "windGustMph": 17,
+      "windDirection": 210,
+      "humidity": 57,
+      "representative": false
     },
     "alerts": [
       {
