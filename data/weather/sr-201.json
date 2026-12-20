@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-20T06:31:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T06:00:00-07:00",
+      "startTime": "2026-12-20T07:00:00-07:00",
       "isDaytime": true,
-      "temperature": 40,
+      "temperature": 42,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "13 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "13 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 50,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "16 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-20T06:00:00-07:00",
+        "startTime": "2026-12-20T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 7.9,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-20T12:40:00+00:00",
+      "timestamp": "2026-12-20T13:35:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 46,
       "windMph": 9,
       "windGustMph": null,
-      "windDirection": 130,
+      "windDirection": 140,
       "humidity": 42,
       "representative": true
     },
