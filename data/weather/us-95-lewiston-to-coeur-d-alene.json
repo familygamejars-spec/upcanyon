@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-19T15:00:00-08:00",
+        "startTime": "2026-12-19T17:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 98,
+        "precipChance": 39,
         "windSpeed": "5 mph",
         "windDirection": "W",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy. High near 39, with temperatures falling to around 36 in the afternoon. West wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow. Mostly cloudy. High near 39, with temperatures falling to around 36 in the afternoon. West wind around 5 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
         "name": "Tonight",
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 2.1,
-      "next48In": 4.4,
+      "next48In": 4.5,
       "next72In": 5.4,
       "gridUpdated": "2026-12-19T22:16:15+00:00"
     }
