@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-19T21:00:00-07:00",
+        "startTime": "2026-12-19T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "8 mph",
+        "windSpeed": "5 to 8 mph",
         "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. South southwest wind around 8 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy. Low around 35, with temperatures rising to around 37 overnight. South southwest wind 5 to 8 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 22.1,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-20T04:10:00+00:00",
+      "timestamp": "2026-12-20T04:56:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 34,
+      "temperatureF": 33,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 80,
+      "humidity": 82,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 3.2,
-      "next72In": 4.8,
+      "next72In": 4.9,
       "gridUpdated": "2026-12-19T18:31:24+00:00"
     }
   }
