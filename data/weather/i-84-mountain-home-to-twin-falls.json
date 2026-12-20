@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-19T19:00:00-07:00",
+        "startTime": "2026-12-19T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 12,
         "windSpeed": "3 to 7 mph",
-        "windDirection": "SE",
+        "windDirection": "ESE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 41. Southeast wind 3 to 7 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 41. East southeast wind 3 to 7 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KMUO",
+      "stationName": "Mountain Home Air Force Base",
+      "distanceKm": 46.4,
+      "elevationM": 912.876,
+      "timestamp": "2026-12-20T03:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 48,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 130,
+      "humidity": 57,
+      "representative": false
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.3fdf39d4886f0925245a91e181e4b755fbb2e7a0.002.1",

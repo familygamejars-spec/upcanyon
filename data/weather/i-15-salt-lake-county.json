@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-19T19:00:00-07:00",
+        "startTime": "2026-12-19T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 8.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-20T01:35:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 48,
-      "windMph": null,
-      "windGustMph": 20,
-      "windDirection": null,
-      "humidity": 46,
-      "representative": true
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 13.5,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-20T03:54:00+00:00",
+      "textDescription": "",
+      "temperatureF": 43,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 57,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
     "snow": {
       "next24In": 0,
       "next48In": 0.2,
-      "next72In": 1.6,
+      "next72In": 1.7,
       "gridUpdated": "2026-12-19T18:31:24+00:00"
     }
   }
