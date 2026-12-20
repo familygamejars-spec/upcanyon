@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-19T18:29:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-19T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 53,
+      "startTime": "2026-12-19T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 51,
       "temperatureUnit": "F",
       "precipChance": 10,
       "windSpeed": "5 mph",
-      "windDirection": "N",
+      "windDirection": "W",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-19T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 53,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "5 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-19T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "7 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-19T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 56,
-        "temperatureUnit": "F",
-        "precipChance": 17,
-        "windSpeed": "6 mph",
-        "windDirection": "NE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain between 3pm and 5pm. Mostly cloudy, with a high near 56. Northeast wind around 6 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-19T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "9 to 24 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Cloudy then Slight Chance Rain And Snow",
-        "detailedForecast": "A slight chance of rain and snow after 5am. Mostly cloudy, with a low around 33. West southwest wind 9 to 24 mph, with gusts as high as 37 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A slight chance of rain and snow after 5am. Mostly cloudy. Low around 33, with temperatures rising to around 38 overnight. West southwest wind 9 to 24 mph, with gusts as high as 37 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn/snow,20?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "7 to 13 mph",
         "windDirection": "WNW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 5am. Mostly cloudy, with a low around 26. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of snow showers before 5am. Mostly cloudy, with a low around 26. West northwest wind 7 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "NE",
         "shortForecast": "Slight Chance Rain And Snow Showers then Mostly Cloudy",
-        "detailedForecast": "A slight chance of rain and snow showers before 11pm. Mostly cloudy, with a low around 27.",
+        "detailedForecast": "A slight chance of rain and snow showers before 11pm. Mostly cloudy, with a low around 27. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
+      },
+      {
+        "name": "Saturday",
+        "startTime": "2026-12-26T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 45,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "9 to 22 mph",
+        "windDirection": "E",
+        "shortForecast": "Partly Sunny then Slight Chance Rain And Snow Showers",
+        "detailedForecast": "A slight chance of rain and snow showers after 5pm. Partly sunny, with a high near 45.",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn/snow,20?size=medium"
       }
     ],
     "observation": {
@@ -379,7 +379,19 @@
       "humidity": 45,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.3fdf39d4886f0925245a91e181e4b755fbb2e7a0.002.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "headline": "Wind Advisory issued December 19 at 6:08PM MST until December 21 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Southwest to west winds 25 to 35 mph, with gusts 45 to 55\nmph expected.\n\n* WHERE...In Oregon, Baker County and the Lower Treasure Valley. In\nIdaho, the Treasure and Magic Valleys, Southern Twin Falls County,\nUpper Weiser River Basin, and the Camas Prairie.\n\n* WHEN...From 8 PM MST /7 PM PST/ Sunday to 11 AM MST /10 AM PST/\nMonday.\n\n* IMPACTS...Travel may become difficult, especially for high profile\nvehicles. Hazardous crosswinds are possible across I-84. Gusty\nwinds will blow around unsecured objects.",
+        "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
+        "onset": "2026-12-20T20:00:00-07:00",
+        "ends": "2026-12-21T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3fdf39d4886f0925245a91e181e4b755fbb2e7a0.002.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
       "next24In": 0,
