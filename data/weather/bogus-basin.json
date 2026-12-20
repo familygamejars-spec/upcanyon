@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-19T18:29:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-19T16:00:00-07:00",
+      "startTime": "2026-12-19T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 61,
+      "precipChance": 52,
       "windSpeed": "8 mph",
       "windDirection": "W",
-      "shortForecast": "Light Rain Likely",
+      "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-19T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 61,
-        "windSpeed": "8 mph",
-        "windDirection": "W",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-19T17:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Slight Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "18 mph",
+        "windDirection": "SW",
+        "shortForecast": "Slight Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-19T16:00:00-07:00",
+        "startTime": "2026-12-19T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 61,
-        "windSpeed": "8 mph",
+        "precipChance": 68,
+        "windSpeed": "10 mph",
         "windDirection": "W",
         "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Cloudy, with a high near 38. West wind around 8 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=medium"
+        "detailedForecast": "Rain likely. Cloudy, with a high near 38. West wind around 10 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/rain,70?size=medium"
       },
       {
         "name": "Tonight",
@@ -379,7 +379,19 @@
       "humidity": 58,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.408290c4c1c4db090908887e19ab5163f77cfc7f.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 19 at 5:00PM MST until December 21 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Snow accumulations of 3 to 6 inches in valleys, with 7 to 10\ninches above 7000 feet, through Monday morning. Gusty winds of 35\nto 45 mph early Monday morning, with ridgetop gusts up to 55 mph.\n\n* WHERE...Boise Mountains, including Highway 21.\n\n* WHEN...From 11 PM Sunday to 11 AM MST Monday.\n\n* IMPACTS...Travel could be very difficult and will impact the Monday\nmorning commute. Gusty winds could create difficult travel\nconditions especially for high profile vehicles. Roads and\noverpasses, will likely become slick and hazardous with reduced\nvisibility due to blowing snow.",
+        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
+        "onset": "2026-12-20T23:00:00-07:00",
+        "ends": "2026-12-21T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.408290c4c1c4db090908887e19ab5163f77cfc7f.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
       "next24In": 0,
