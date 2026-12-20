@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-20T06:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T01:00:00-07:00",
+      "startTime": "2026-12-20T02:00:00-07:00",
       "isDaytime": false,
-      "temperature": 39,
+      "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 7,
+      "precipChance": 3,
       "windSpeed": "18 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T02:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "15 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T01:00:00-07:00",
+        "startTime": "2026-12-20T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 7,
+        "precipChance": 10,
         "windSpeed": "18 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 36. Southwest wind around 18 mph, with gusts as high as 30 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 36. Southwest wind around 18 mph, with gusts as high as 31 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,32 +370,32 @@
       "stationName": "Boise Air Terminal",
       "distanceKm": 24.9,
       "elevationM": 860.1456,
-      "timestamp": "2026-12-20T08:05:00+00:00",
+      "timestamp": "2026-12-20T08:30:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 46,
+      "temperatureF": 48,
       "windMph": 11,
       "windGustMph": null,
       "windDirection": 110,
-      "humidity": 71,
+      "humidity": 66,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.408290c4c1c4db090908887e19ab5163f77cfc7f.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.5283eb75d9329407157c1249a7ad8271c4ee5b5b.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 19 at 5:00PM MST until December 21 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow accumulations of 3 to 6 inches in valleys, with 7 to 10\ninches above 7000 feet, through Monday morning. Gusty winds of 35\nto 45 mph early Monday morning, with ridgetop gusts up to 55 mph.\n\n* WHERE...Boise Mountains, including Highway 21.\n\n* WHEN...From 11 PM Sunday to 11 AM MST Monday.\n\n* IMPACTS...Travel could be very difficult and will impact the Monday\nmorning commute. Gusty winds could create difficult travel\nconditions especially for high profile vehicles. Roads and\noverpasses, will likely become slick and hazardous with reduced\nvisibility due to blowing snow.",
+        "headline": "Winter Weather Advisory issued December 20 at 1:49AM MST until December 21 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Snow accumulations of 3 to 5 inches in valleys, with 6 to 8\ninches above 7000 feet, through Monday morning. Gusty winds of 25\nto 35 mph early Monday morning.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...From 11 PM this evening to 11 AM MST Monday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Monday morning commute. Gusty winds could bring\ndown tree branches. Roads, and especially bridges and overpasses,\nwill likely become slick and hazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2026-12-20T23:00:00-07:00",
         "ends": "2026-12-21T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.408290c4c1c4db090908887e19ab5163f77cfc7f.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5283eb75d9329407157c1249a7ad8271c4ee5b5b.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
       "next24In": 0.1,
-      "next48In": 3.7,
+      "next48In": 3.8,
       "next72In": 4,
       "gridUpdated": "2026-12-20T06:29:31+00:00"
     }
