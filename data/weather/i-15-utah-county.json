@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-19T14:00:00-07:00",
+        "startTime": "2026-12-19T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 51,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "2 mph",
-        "windDirection": "E",
+        "windDirection": "SE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 51, with temperatures falling to around 46 in the afternoon. East wind around 2 mph.",
+        "detailedForecast": "Mostly sunny. High near 51, with temperatures falling to around 46 in the afternoon. Southeast wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 32.9,
-      "elevationM": 1705.9656,
-      "timestamp": "2026-12-19T23:35:00+00:00",
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 5.3,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-20T00:00:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 49,
-      "windMph": 6,
+      "temperatureF": 43,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 210,
-      "humidity": 32,
-      "representative": false
+      "windDirection": 300,
+      "humidity": 52,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
