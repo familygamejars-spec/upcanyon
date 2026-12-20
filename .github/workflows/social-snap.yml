@@ -1,0 +1,51 @@
+name: Social map picture
+
+# Every morning: takes a picture of the live 3D map (scripts/social-snap.ts) and uploads it
+# to its own small Cloudflare Pages project, so it is never committed to git and the
+# 10-minute data deploys don't touch it:
+#   https://upcanyon-social.pages.dev/map.png   (1600x900, labeled with goupcanyon.com + time)
+#   https://upcanyon-social.pages.dev/map.json  ({ takenAt, ... } so a poster can skip a stale picture)
+# If the map doesn't draw, nothing is uploaded and yesterday's picture stays (check takenAt).
+on:
+  schedule:
+    - cron: '15 13 * * *' # 6:15 AM MST (GitHub may start it up to ~1 hour late)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: social-snap
+  cancel-in-progress: true
+
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      SITE_URL: ${{ vars.SITE_URL || 'https://goupcanyon.com' }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+
+      - name: Take the map picture
+        run: node scripts/social-snap.ts social-out
+
+      - name: Upload to Cloudflare Pages (upcanyon-social)
+        run: |
+          npx wrangler pages project create upcanyon-social --production-branch=main >/dev/null 2>&1 || true
+          npx wrangler pages deploy social-out --project-name=upcanyon-social --branch=main --commit-dirty=true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: social-map
+          path: social-out/
+          retention-days: 7
