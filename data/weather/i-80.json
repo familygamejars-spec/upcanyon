@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T06:31:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 41,
+      "startTime": "2026-12-20T06:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 39,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "10 mph",
       "windDirection": "SE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "10 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "14 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-20T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "10 mph",
-        "windDirection": "SE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. Low around 38, with temperatures rising to around 41 overnight. Southeast wind around 10 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium"
-      },
-      {
-        "name": "Sunday",
+        "name": "Today",
         "startTime": "2026-12-20T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 55,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
-        "name": "Sunday Night",
+        "name": "Tonight",
         "startTime": "2026-12-20T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 37,
@@ -231,7 +218,7 @@
         "windSpeed": "5 to 15 mph",
         "windDirection": "WNW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Mostly cloudy, with a high near 45. West northwest wind 5 to 15 mph, with gusts as high as 33 mph. Chance of precipitation is 100%.",
+        "detailedForecast": "Rain and snow. Mostly cloudy. High near 45, with temperatures falling to around 34 in the afternoon. West northwest wind 5 to 15 mph, with gusts as high as 33 mph. Chance of precipitation is 100%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,50?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "2 to 12 mph",
         "windDirection": "NW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 32. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 32. Northwest wind 2 to 12 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium"
       },
       {
@@ -270,7 +257,7 @@
         "windSpeed": "2 to 6 mph",
         "windDirection": "NW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 18. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 18. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,50?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "Partly sunny, with a high near 42.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+      },
+      {
+        "name": "Saturday Night",
+        "startTime": "2026-12-26T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "7 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy, with a low around 29.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       }
     ],
     "observation": {
@@ -370,20 +370,20 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 1.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-20T11:05:00+00:00",
+      "timestamp": "2026-12-20T12:40:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 45,
-      "windMph": 10,
+      "temperatureF": 46,
+      "windMph": 9,
       "windGustMph": null,
       "windDirection": 130,
-      "humidity": 49,
+      "humidity": 42,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.76&lon=-111.95",
     "snow": {
       "next24In": 0,
-      "next48In": 0.2,
+      "next48In": 0.3,
       "next72In": 2.5,
       "gridUpdated": "2026-12-20T06:31:04+00:00"
     }
