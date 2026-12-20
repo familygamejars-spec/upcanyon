@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T06:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T03:00:00-07:00",
+      "startTime": "2026-12-20T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 36,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 3,
-      "windSpeed": "3 mph",
-      "windDirection": "NNW",
+      "precipChance": 2,
+      "windSpeed": "5 mph",
+      "windDirection": "NNE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "3 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T04:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 45,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "10 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T03:00:00-07:00",
+        "startTime": "2026-12-20T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 3,
+        "precipChance": 2,
         "windSpeed": "5 mph",
-        "windDirection": "N",
+        "windDirection": "NNE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 34. North wind around 5 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 34. North northeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {

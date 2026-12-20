@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T07:10:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T03:00:00-07:00",
+      "startTime": "2026-12-20T04:00:00-07:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 16,
-      "windSpeed": "9 mph",
+      "precipChance": 8,
+      "windSpeed": "7 mph",
       "windDirection": "SE",
-      "shortForecast": "Slight Chance Rain And Snow",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "9 mph",
-        "windDirection": "SE",
-        "shortForecast": "Slight Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T04:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 8,
+        "windSpeed": "6 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T03:00:00-07:00",
+        "startTime": "2026-12-20T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "9 mph",
+        "precipChance": 8,
+        "windSpeed": "7 mph",
         "windDirection": "SE",
-        "shortForecast": "Slight Chance Rain And Snow",
-        "detailedForecast": "A slight chance of rain and snow before 4am. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Southeast wind around 9 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Southeast wind around 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-20T09:51:00+00:00",
-      "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 7,
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-20T10:35:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 45,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 180,
-      "humidity": 76,
+      "windDirection": 170,
+      "humidity": 61,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 0.6,
+      "next24In": 0.7,
       "next48In": 1.6,
       "next72In": 1.6,
       "gridUpdated": "2026-12-20T07:10:36+00:00"
