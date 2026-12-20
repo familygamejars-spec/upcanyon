@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-20T10:00:00-07:00",
+        "startTime": "2026-12-20T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "21 to 24 mph",
+        "precipChance": 1,
+        "windSpeed": "21 to 25 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 34 in the afternoon. South wind 21 to 24 mph, with gusts as high as 37 mph.",
+        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 34 in the afternoon. South wind 21 to 25 mph, with gusts as high as 37 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
       "next24In": 0.8,
-      "next48In": 3,
+      "next48In": 3.1,
       "next72In": 3.8,
       "gridUpdated": "2026-12-20T06:29:31+00:00"
     }
