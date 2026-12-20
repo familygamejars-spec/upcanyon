@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T00:00:00-07:00",
+        "startTime": "2026-12-20T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 28,
+        "precipChance": 11,
         "windSpeed": "5 mph",
         "windDirection": "SE",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain before 3am. Mostly cloudy, with a low around 37. Southeast wind around 5 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,30?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 37. Southeast wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KMYL",
-      "stationName": "McCall Airport",
-      "distanceKm": 58.3,
-      "elevationM": 1530.096,
-      "timestamp": "2026-12-20T09:50:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 39,
-      "windMph": 11,
-      "windGustMph": null,
-      "windDirection": 200,
-      "humidity": 81,
+      "stationId": "ITD36",
+      "stationName": "Smiths Ferry",
+      "distanceKm": 55.6,
+      "elevationM": 1402.9944,
+      "timestamp": "2026-12-20T10:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 1,
+      "windGustMph": 2,
+      "windDirection": 273,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [
