@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T18:21:12+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T11:00:00-07:00",
+      "startTime": "2026-12-20T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 39,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "3 mph",
+      "windSpeed": "5 mph",
       "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T12:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "23 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-20T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-20T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "3 to 15 mph",
+        "windSpeed": "5 to 15 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 44. South wind 3 to 15 mph, with gusts as high as 21 mph.",
+        "detailedForecast": "Mostly cloudy, with a high near 44. South wind 5 to 15 mph, with gusts as high as 21 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,8 +370,8 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-20T17:55:00+00:00",
-      "textDescription": "Fog/Mist",
+      "timestamp": "2026-12-20T18:35:00+00:00",
+      "textDescription": "",
       "temperatureF": 29,
       "windMph": 0,
       "windGustMph": null,
@@ -379,7 +379,19 @@
       "humidity": 100,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.010.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 20 at 11:56AM MST until December 22 at 8:00AM MST by NWS Missoula MT",
+        "description": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING\nSTRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...\n\n.As the Atmospheric River moves out of the region, a strong cold\nfront will bring strong gusty winds, moderate to blowing and drifting\nsnow. Moderately strong snow bands will develop behind the front\nproducing further snow accumulations and gusty winds through Tuesday\nmorning.\n\n* WHAT...Snow expected. Total snow accumulations up to 3 inches.\nWinds gusting as high as 55 mph just ahead and along a cold front\nlate this evening. Reduced visibility due to blowing and drifting\nsnow is possible.\n\n* WHERE...Camas Prairie, White Bird Grade, Greer Grade, Highway 95\nSlate Creek to Riggins, and Grangeville and vicinity.\n\n* WHEN...From 10 PM this evening to 7 AM PST Tuesday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning and evening commutes.\nGusty winds could bring down tree branches.",
+        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
+        "onset": "2026-12-20T23:00:00-07:00",
+        "ends": "2026-12-22T08:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.010.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
       "next24In": 0.2,
