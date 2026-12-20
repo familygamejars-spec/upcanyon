@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-19T22:00:00-08:00",
+        "startTime": "2026-12-19T21:00:00-08:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 37,
         "windSpeed": "2 mph",
-        "windDirection": "W",
+        "windDirection": "SW",
         "shortForecast": "Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 4am. Cloudy, with a low around 30. West wind around 2 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of snow after 4am. Cloudy, with a low around 30. Southwest wind around 2 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/ovc/snow,40?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-20T05:35:00+00:00",
-      "textDescription": "Fog/Mist",
+      "timestamp": "2026-12-20T05:55:00+00:00",
+      "textDescription": "",
       "temperatureF": 30,
-      "windMph": 0,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 280,
       "humidity": 100,
       "representative": true
     },
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 4.2,
+      "next24In": 4.5,
       "next48In": 9.8,
       "next72In": 9.8,
       "gridUpdated": "2026-12-20T04:56:05+00:00"
