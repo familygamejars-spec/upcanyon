@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-20T16:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 32,
+      "windMph": 4,
+      "windGustMph": 7,
+      "windDirection": 54,
+      "humidity": 99,
+      "representative": true
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.001.1",
@@ -381,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 4.7,
-      "next48In": 6.1,
-      "next72In": 6.1,
+      "next24In": 4.8,
+      "next48In": 6,
+      "next72In": 6,
       "gridUpdated": "2026-12-20T10:06:11+00:00"
     }
   }

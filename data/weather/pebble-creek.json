@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-20T07:00:00-07:00",
+        "startTime": "2026-12-20T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "14 to 17 mph",
+        "windSpeed": "16 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. South wind 14 to 17 mph, with gusts as high as 26 mph.",
+        "detailedForecast": "Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. South wind around 16 mph, with gusts as high as 26 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 37.8,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-20T15:30:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 50,
-      "windMph": 16,
-      "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 37,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 26.2,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-20T16:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 48,
+      "windMph": 14,
+      "windGustMph": 25,
+      "windDirection": 120,
+      "humidity": 41,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 1.5,
+      "next24In": 1.6,
       "next48In": 1.9,
       "next72In": 2.3,
       "gridUpdated": "2026-12-20T11:31:01+00:00"
