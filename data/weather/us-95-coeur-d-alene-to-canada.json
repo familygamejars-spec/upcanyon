@@ -381,6 +381,17 @@
     },
     "alerts": [
       {
+        "id": "urn:oid:2.49.0.1.840.0.c46b99747642bf133af0e2e8b9eab6ee3cce049f.001.1",
+        "event": "Avalanche Watch",
+        "severity": "Unknown",
+        "headline": "Avalanche Watch issued December 20 at 6:43AM PST by NWS Spokane WA",
+        "description": "AVAOTX\n\nThe following message is transmitted at the request of the Idaho\nPanhandle Avalanche Center.\n\nThe Idaho Panhandle Avalanche Center in Sandpoint has issued a\nBACKCOUNTRY AVALANCHE WATCH for the following areas:\n\nNWS Missoula MT - MTZ001 (MTZ001) NWS Spokane WA - ID 017 (Bonner\nCounty)...ID 021 (Boundary County)...ID 055 (Kootenai\nCounty)...ID 079 (Shoshone County)\n\n* WHAT...An Avalanche Watch is in effect from Sunday 6 AM PST to\nSunday 6 PM PST.Very dangerous avalanche conditions could\ndevelop late on Sunday and last through Monday morning and raise\nthe danger to High (Level 4 of 5).\n\n* WHERE...The Selkirk, West and East Cabinet Mountains, and\nBitterroot Mountains - Silver Valley.\n\n* WHEN...In effect from Sun 06:00 PST to Sun 18:00 PST.\n\n* IMPACTS...Forecast snowfall amounts are sufficient to cause a widespread\ncycle of avalanches large enough to bury, injure, or kill a\nperson. Some of these avalanches could release naturally, and it\nwill be very easy for backcountry travelers to trigger them.\n\n* PRECAUTIONARY / PREPAREDNESS ACTIONS...Travel in or below\navalanche terrain is not recommended during this period.\n\nConsult http://www.idahopanhandleavalanche.org/ or www.avalanche.org\nfor more detailed information.\n\nSimilar avalanche danger may exist at locations outside the coverage\narea of this or any avalanche center.",
+        "instruction": null,
+        "onset": "2026-12-20T06:43:00-08:00",
+        "ends": "2026-12-20T18:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c46b99747642bf133af0e2e8b9eab6ee3cce049f.001.1"
+      },
+      {
         "id": "urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
@@ -394,7 +405,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 8.6,
+      "next24In": 8.8,
       "next48In": 9.8,
       "next72In": 9.8,
       "gridUpdated": "2026-12-20T10:06:11+00:00"
