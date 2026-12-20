@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T07:10:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T00:00:00-07:00",
+      "startTime": "2026-12-20T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 41,
+      "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 7,
       "windSpeed": "22 mph",
-      "windDirection": "SSW",
+      "windDirection": "SW",
       "shortForecast": "Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "22 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-20T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "13 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-20T00:00:00-07:00",
+        "startTime": "2026-12-20T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "18 to 22 mph",
         "windDirection": "SSW",
         "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. Low around 35, with temperatures rising to around 37 overnight. South southwest wind 18 to 22 mph, with gusts as high as 46 mph.",
+        "detailedForecast": "Cloudy. Low around 35, with temperatures rising to around 37 overnight. South southwest wind 18 to 22 mph, with gusts as high as 45 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=medium"
       },
       {
@@ -370,11 +370,11 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-20T07:00:00+00:00",
+      "timestamp": "2026-12-20T07:15:00+00:00",
       "textDescription": "Windy",
       "temperatureF": 45,
-      "windMph": 22,
-      "windGustMph": 33,
+      "windMph": 23,
+      "windGustMph": null,
       "windDirection": 209,
       "humidity": 58,
       "representative": true
