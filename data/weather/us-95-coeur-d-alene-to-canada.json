@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T22:46:53+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T18:00:00-08:00",
+      "startTime": "2026-12-20T19:00:00-08:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 95,
       "windSpeed": "16 mph",
-      "windDirection": "N",
+      "windDirection": "NE",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow_fzra,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T18:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "16 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow_fzra,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T19:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 92,
+        "windSpeed": "17 mph",
+        "windDirection": "SW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-20T18:00:00-08:00",
+        "startTime": "2026-12-20T19:00:00-08:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 100,
         "windSpeed": "7 to 16 mph",
-        "windDirection": "SE",
+        "windDirection": "S",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow and a slight chance of freezing rain. Cloudy. Low around 29, with temperatures rising to around 31 overnight. Southeast wind 7 to 16 mph. Chance of precipitation is 100%. New snow accumulation of 7 to 11 inches possible. Little or no ice accumulation expected.",
+        "detailedForecast": "Snow and a slight chance of freezing rain. Cloudy. Low around 29, with temperatures rising to around 31 overnight. South wind 7 to 16 mph. Chance of precipitation is 100%. New snow accumulation of 7 to 11 inches possible. Little or no ice accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow_fzra,100?size=medium"
       },
       {
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,40?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSZT",
-      "stationName": "Sandpoint, Sandpoint Airport",
-      "distanceKm": 3.4,
-      "elevationM": 648.0048,
-      "timestamp": "2026-12-21T01:35:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 30,
-      "windMph": null,
-      "windGustMph": 34,
-      "windDirection": null,
-      "humidity": 86,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 8.4,
-      "next48In": 8.4,
-      "next72In": 8.4,
+      "next24In": 8.2,
+      "next48In": 8.2,
+      "next72In": 8.2,
       "gridUpdated": "2026-12-20T22:46:53+00:00"
     }
   }
