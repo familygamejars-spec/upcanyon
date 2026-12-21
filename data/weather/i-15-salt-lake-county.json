@@ -9,12 +9,12 @@
     "gridX": 99,
     "gridY": 171,
     "elevationM": 1292.0472,
-    "forecastUpdated": "2026-12-20T19:41:40+00:00",
+    "forecastUpdated": "2026-12-21T04:41:11+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T21:00:00-07:00",
+      "startTime": "2026-12-20T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 48,
+      "temperature": 47,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "20 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 48,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "20 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T22:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 96,
+        "windSpeed": "9 mph",
+        "windDirection": "NW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-20T18:00:00-07:00",
+        "startTime": "2026-12-20T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -381,15 +381,26 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.80647be9b925c605949445d0746b13d8556abf61.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.0eb0d9283c4d0df562279bce12db22d6acf3a4f3.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 20 at 12:37PM MST until December 21 at 2:00PM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow expected. Total snow accumulations of one to two inches\nfor valley floors and up to four inches on the benches through\nMonday afternoon.\n\n* WHERE...Northern Wasatch Front, Salt Lake Valley, Tooele and Rush\nValleys, and Utah Valley.\n\n* WHEN...From 5 AM to 2 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves into the Wasatch Front and\nTooele Valley, most likely during the Monday morning commute. Given\nmild temperatures ahead of the front, snow may not immediately\nstick to valley roadways but the combination of snow and wind will\nsignificantly reduce visibility, causing travel impacts. After a\nlull in precipitation Monday evening and overnight, additional snow\nwill develop, with the potential for significant accumulations\nsouth and southeast of the Great Salt Lake.",
+        "headline": "Winter Weather Advisory issued December 20 at 10:02PM MST until December 21 at 2:00PM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow expected. Total snow accumulations of one to two inches\nfor valley floors and up to five inches on the benches through\nMonday afternoon.\n\n* WHERE...Northern Wasatch Front, Salt Lake Valley, Tooele and Rush\nValleys, and Utah Valley.\n\n* WHEN...From 5 AM to 2 PM MST Monday.\n\n* IMPACTS...Moderate to heavy snow and blowing snow may reduce\nvisibilities to or below 1/4 miles, resulting in travel\ndifficulties for the Monday morning commute.\n\n* ADDITIONAL DETAILS...A band of moderate to heavy snow with a strong\ncold front will strengthen as it moves into the Wasatch Front and\nTooele Valley during the Monday morning commute. Given mild\ntemperatures ahead of the front, snow may not immediately stick to\nvalley roadways but the combination of snow and wind will\nsignificantly reduce visibility, causing travel impacts. After a\nlull in precipitation Monday evening and overnight, additional snow\nwill develop, with the potential for significant accumulations\nsouth and southeast of the Great Salt Lake.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
         "onset": "2026-12-21T05:00:00-07:00",
         "ends": "2026-12-21T14:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80647be9b925c605949445d0746b13d8556abf61.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0eb0d9283c4d0df562279bce12db22d6acf3a4f3.001.1"
+      },
+      {
+        "id": "urn:oid:2.49.0.1.840.0.f28cff85f6c7047183efce976bcd7eff0db78c73.001.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "headline": "Wind Advisory issued December 20 at 9:35PM MST until December 21 at 11:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...South winds 15 to 25 mph with gusts up to 45 mph.\n\n* WHERE...Salt Lake Valley.\n\n* WHEN...Until 11 AM MST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects and a few\npower outages may result. Strong crosswinds will result in\ndifficult travel along east to west oriented routes such as I-80.\n\n* ADDITIONAL DETAILS...Winds will likely peak prior to 5 AM MST\nMonday.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles and vehicles with trailers. Use extra caution.",
+        "onset": "2026-12-20T21:35:00-07:00",
+        "ends": "2026-12-21T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f28cff85f6c7047183efce976bcd7eff0db78c73.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
@@ -397,7 +408,7 @@
       "next24In": 0.7,
       "next48In": 1.7,
       "next72In": 2.4,
-      "gridUpdated": "2026-12-20T19:41:40+00:00"
+      "gridUpdated": "2026-12-21T04:41:11+00:00"
     }
   }
 }
