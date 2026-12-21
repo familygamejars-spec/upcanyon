@@ -370,33 +370,33 @@
       "stationName": "PRIEST LAKE",
       "distanceKm": 33.9,
       "elevationM": 792.48,
-      "timestamp": "2026-12-21T11:08:00+00:00",
+      "timestamp": "2026-12-21T12:08:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
       "windMph": 0,
       "windGustMph": 0,
-      "windDirection": 329,
+      "windDirection": 133,
       "humidity": 100,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.94b72ba16ef942e48c522e931efd2d46447f7e1d.005.1",
+        "id": "urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 21 at 1:32AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 7\ninches.\n\n* WHERE...Fourth Of July Pass, Sandpoint, Wallace, Lookout Pass,\nMullan, Pinehurst, Schweitzer Mountain Road, Eastport, Dobson Pass,\nAthol, Fernwood, Bonners Ferry, St. Maries, Kellogg, Osburn, Clark\nFork, and Priest River.\n\n* WHEN...Until 10 AM PST this morning.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpect difficult travel during the Monday morning commute.",
+        "headline": "Winter Storm Warning issued December 21 at 4:54AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 4\ninches. Winds gusting as high as 35 mph.\n\n* WHERE...Fourth Of July Pass, Sandpoint, Wallace, Lookout Pass,\nMullan, Pinehurst, Schweitzer Mountain Road, Eastport, Dobson Pass,\nAthol, Fernwood, Bonners Ferry, St. Maries, Kellogg, Osburn, Clark\nFork, and Priest River.\n\n* WHEN...Until 10 AM PST this morning.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpect difficult travel during the Monday morning commute.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
-        "onset": "2026-12-21T01:32:00-08:00",
+        "onset": "2026-12-21T04:54:00-08:00",
         "ends": "2026-12-21T10:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94b72ba16ef942e48c522e931efd2d46447f7e1d.005.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 4.2,
-      "next48In": 4.2,
-      "next72In": 4.3,
+      "next24In": 3.9,
+      "next48In": 3.9,
+      "next72In": 4,
       "gridUpdated": "2026-12-21T10:06:00+00:00"
     }
   }
