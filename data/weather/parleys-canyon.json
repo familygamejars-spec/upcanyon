@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-20T14:00:00-07:00",
+        "startTime": "2026-12-20T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 46,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "12 to 15 mph",
+        "windSpeed": "8 to 15 mph",
         "windDirection": "SSW",
         "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy. High near 46, with temperatures falling to around 41 in the afternoon. South southwest wind 12 to 15 mph.",
+        "detailedForecast": "Cloudy. High near 46, with temperatures falling to around 41 in the afternoon. South southwest wind 8 to 15 mph.",
         "icon": "https://api.weather.gov/icons/land/day/ovc?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 12.6,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-20T23:20:00+00:00",
-      "textDescription": "",
-      "temperatureF": 51,
-      "windMph": 14,
-      "windGustMph": 28,
-      "windDirection": 252.4,
-      "humidity": 29,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 28.8,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-20T23:54:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 59,
+      "windMph": 18,
+      "windGustMph": 25,
+      "windDirection": 170,
+      "humidity": 25,
       "representative": false
     },
     "alerts": [
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
       "next24In": 5.2,
-      "next48In": 7.5,
+      "next48In": 7.6,
       "next72In": 8.2,
       "gridUpdated": "2026-12-20T19:41:40+00:00"
     }

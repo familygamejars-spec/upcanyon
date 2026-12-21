@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 41.9,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-20T23:05:00+00:00",
-      "textDescription": "Mostly Clear and Windy",
-      "temperatureF": 52,
-      "windMph": 21,
-      "windGustMph": 28,
-      "windDirection": 180,
-      "humidity": 28,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 34,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-21T00:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 50,
+      "windMph": 18,
+      "windGustMph": null,
+      "windDirection": 125,
+      "humidity": 31,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.0a6233cd61540589325c011a0df20075d59c2192.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.b32c93f619907ddc69da9ab4285646ebd6c572d9.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 19 at 11:35PM MST until December 21 at 2:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 55 mph\nexpected. Localized gusts in excess of 60 mph are possible. The\nstrongest winds will occur overnight and Monday morning.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Marsh and Arbon Highlands, Raft\nRiver Region, Southern Hills/Albion Mountains, and Upper Snake\nRiver Plain.\n\n* WHEN...From 8 PM Sunday to 2 PM MST Monday.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around. In\nareas that will see a dusting of snow, blowing snow is possible.",
+        "headline": "Wind Advisory issued December 20 at 5:34PM MST until December 21 at 2:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Southwest winds 25 to 35 mph with gusts up to 55 mph\nexpected. Localized gusts in excess of 60 mph are possible. The\nstrongest winds will occur overnight and Monday morning.\n\n* WHERE...Eastern Magic Valley, Shoshone/Lava Beds, Arco/Mud Lake\nDesert, Lower Snake River Plain, Marsh and Arbon Highlands, Raft\nRiver Region, Southern Hills/Albion Mountains, and Upper Snake\nRiver Plain.\n\n* WHEN...Until 2 PM MST Monday.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around. In\nareas that will see a dusting of snow, blowing snow is possible.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "onset": "2026-12-20T20:00:00-07:00",
         "ends": "2026-12-21T14:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a6233cd61540589325c011a0df20075d59c2192.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b32c93f619907ddc69da9ab4285646ebd6c572d9.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-20T14:00:00-07:00",
+        "startTime": "2026-12-20T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "13 to 18 mph",
+        "windSpeed": "10 to 18 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 34 in the afternoon. South southwest wind 13 to 18 mph, with gusts as high as 39 mph.",
+        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 34 in the afternoon. South southwest wind 10 to 18 mph, with gusts as high as 39 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 9.5,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-20T23:20:00+00:00",
-      "textDescription": "",
-      "temperatureF": 51,
-      "windMph": 14,
-      "windGustMph": 28,
-      "windDirection": 252.4,
-      "humidity": 29,
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 34.1,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-20T23:55:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 55,
+      "windMph": 15,
+      "windGustMph": 22,
+      "windDirection": 160,
+      "humidity": 30,
       "representative": false
     },
     "alerts": [
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
       "next24In": 6.2,
-      "next48In": 8.6,
+      "next48In": 8.7,
       "next72In": 10.1,
       "gridUpdated": "2026-12-20T19:41:40+00:00"
     }
