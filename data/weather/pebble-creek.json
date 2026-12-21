@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-21T07:00:00-07:00",
+        "startTime": "2026-12-21T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 43,
-        "windSpeed": "15 to 31 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow then Partly Sunny",
-        "detailedForecast": "A chance of snow before 9am. Partly sunny. High near 28, with temperatures falling to around 16 in the afternoon. West wind 15 to 31 mph, with gusts as high as 47 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40/wind_bkn?size=medium"
+        "precipChance": 13,
+        "windSpeed": "15 to 30 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 28, with temperatures falling to around 16 in the afternoon. West southwest wind 15 to 30 mph, with gusts as high as 41 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 37.8,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-21T15:35:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 32,
-      "windMph": 17,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 26.2,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-21T15:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 30,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 250,
-      "humidity": 74,
+      "windDirection": 213,
+      "humidity": 83,
       "representative": false
     },
     "alerts": [
