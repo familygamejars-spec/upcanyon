@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-21T14:00:00-08:00",
+        "startTime": "2026-12-21T15:00:00-08:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 20,
-        "windSpeed": "3 to 9 mph",
+        "windSpeed": "3 to 7 mph",
         "windDirection": "SW",
         "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow before 4pm. Partly sunny. High near 33, with temperatures falling to around 27 in the afternoon. Southwest wind 3 to 9 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A slight chance of snow before 4pm. Partly sunny. High near 33, with temperatures falling to around 27 in the afternoon. Southwest wind 3 to 7 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-21T21:55:00+00:00",
+      "timestamp": "2026-12-21T22:35:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 34,
-      "windMph": 5,
+      "temperatureF": 32,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 240,
+      "windDirection": 220,
       "humidity": 69,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 3.5,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 3.6,
       "gridUpdated": "2026-12-21T22:21:32+00:00"
     }
   }

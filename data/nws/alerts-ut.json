@@ -3,6 +3,56 @@
   "staleAfterMinutes": 90,
   "data": [
     {
+      "id": "urn:oid:2.49.0.1.840.0.beb8a73c270100d1872c4157159e8a20cffcd064.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "headline": "Special Weather Statement issued December 21 at 3:04PM PST by NWS Spokane WA",
+      "onset": "2026-12-21T15:04:00-08:00",
+      "ends": "2026-12-21T16:00:00-08:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.beb8a73c270100d1872c4157159e8a20cffcd064.001.1",
+      "zones": [
+        "IDZ003",
+        "IDZ004",
+        "WAZ033"
+      ],
+      "rings": [
+        [
+          [
+            -117.35,
+            46.59
+          ],
+          [
+            -117.64,
+            47.23
+          ],
+          [
+            -116.66,
+            47.23
+          ],
+          [
+            -116.65,
+            46.61
+          ],
+          [
+            -116.66,
+            46.61
+          ],
+          [
+            -116.68,
+            46.6
+          ],
+          [
+            -116.68,
+            46.59
+          ],
+          [
+            -117.35,
+            46.59
+          ]
+        ]
+      ]
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.a6a3ce4f1eb7e61bd832a314a5e480df361fec98.003.1",
       "event": "Winter Weather Advisory",
       "severity": "Moderate",
