@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 20,
-      "elevationM": 1530.7056,
-      "timestamp": "2026-12-21T00:15:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 50,
-      "windMph": 13,
-      "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 34,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.80647be9b925c605949445d0746b13d8556abf61.002.1",
@@ -394,7 +381,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
-      "next24In": 6.2,
+      "next24In": 6.3,
       "next48In": 6.7,
       "next72In": 6.9,
       "gridUpdated": "2026-12-20T19:41:40+00:00"
