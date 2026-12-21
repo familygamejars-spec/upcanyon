@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T04:00:00-07:00",
+      "startTime": "2026-12-21T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 51,
+      "precipChance": 23,
       "windSpeed": "28 mph",
       "windDirection": "W",
-      "shortForecast": "Scattered Snow Showers",
+      "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "28 mph",
-        "windDirection": "W",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Isolated Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "16 mph",
+        "windDirection": "W",
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-21T04:00:00-07:00",
+        "startTime": "2026-12-21T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 51,
+        "precipChance": 23,
         "windSpeed": "28 mph",
         "windDirection": "W",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "Scattered snow showers. Mostly cloudy, with a low around 23. West wind around 28 mph, with gusts as high as 46 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "Isolated snow showers. Mostly cloudy, with a low around 23. West wind around 28 mph, with gusts as high as 45 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
         "name": "Monday",
@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "FAFI",
-      "stationName": "FAIRFIELD",
-      "distanceKm": 10.4,
-      "elevationM": 1535.8872,
-      "timestamp": "2026-12-21T09:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 17,
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 78.2,
+      "elevationM": 1225.9056,
+      "timestamp": "2026-12-21T11:05:00+00:00",
+      "textDescription": "Cloudy and Windy",
+      "temperatureF": 39,
+      "windMph": 21,
       "windGustMph": null,
-      "windDirection": 267.6,
-      "humidity": 87,
+      "windDirection": 230,
+      "humidity": 52,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.26143511234bf66ca85e770917d2d6da8c18fb95.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.edc5c2f3db53f6681f0abf50d4e090c594371d21.003.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 20 at 7:16PM PST until December 21 at 10:00AM PST by NWS Boise ID",
-        "description": "* WHAT...Southwest to west winds 25 to 35 mph, with gusts 45 to 55\nmph expected.\n\n* WHERE...In Oregon, the Lower Treasure Valley. In Idaho, the\nTreasure and Magic Valleys, Southern Twin Falls County, Upper\nWeiser River Basin, and the Camas Prairie.\n\n* WHEN...Until 11 AM MST /10 AM PST/ Monday.\n\n* IMPACTS...Travel may become difficult, especially for high profile\nvehicles. Hazardous crosswinds are possible across I-84. Gusty\nwinds will blow around unsecured objects.",
+        "headline": "Wind Advisory issued December 21 at 4:49AM MST until December 21 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Southwest to west winds 25 to 35 mph, with gusts 45 to 55\nmph expected.\n\n* WHERE...Southern Twin Falls County, Western Magic Valley, and Camas\nPrairie.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "onset": "2026-12-20T19:16:00-08:00",
-        "ends": "2026-12-21T10:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.26143511234bf66ca85e770917d2d6da8c18fb95.003.1"
+        "onset": "2026-12-21T04:49:00-07:00",
+        "ends": "2026-12-21T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.edc5c2f3db53f6681f0abf50d4e090c594371d21.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",

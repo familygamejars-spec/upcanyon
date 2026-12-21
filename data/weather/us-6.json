@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T08:56:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T04:00:00-07:00",
+      "startTime": "2026-12-21T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "9 mph",
+      "precipChance": 14,
+      "windSpeed": "6 mph",
       "windDirection": "E",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "9 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 84,
+        "windSpeed": "12 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-21T04:00:00-07:00",
+        "startTime": "2026-12-21T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 14,
-        "windSpeed": "6 to 9 mph",
+        "windSpeed": "6 mph",
         "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. East wind 6 to 9 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy. Low around 30, with temperatures rising to around 32 overnight. East wind around 6 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Monday",
@@ -366,16 +366,16 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 41.9,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-21T11:05:00+00:00",
-      "textDescription": "Clear",
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 52,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-21T09:35:00+00:00",
+      "textDescription": "",
       "temperatureF": 45,
-      "windMph": 7,
+      "windMph": 17,
       "windGustMph": null,
-      "windDirection": 270,
+      "windDirection": 150,
       "humidity": 45,
       "representative": false
     },
