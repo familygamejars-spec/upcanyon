@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-21T01:00:00-07:00",
+        "startTime": "2026-12-21T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "26 mph",
         "windDirection": "WSW",
         "shortForecast": "Chance Light Snow And Patchy Blowing Snow",
-        "detailedForecast": "A chance of snow between 3am and 5am, then a chance of snow and patchy blowing snow. Mostly cloudy. Low around 25, with temperatures rising to around 30 overnight. West southwest wind around 26 mph, with gusts as high as 47 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow before 5am, then a chance of snow and patchy blowing snow. Mostly cloudy. Low around 25, with temperatures rising to around 30 overnight. West southwest wind around 26 mph, with gusts as high as 47 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/blizzard,50?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITDC3",
-      "stationName": "Gem Valley",
-      "distanceKm": 39.2,
-      "elevationM": 1683.4104,
-      "timestamp": "2026-12-21T09:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 45,
-      "windMph": null,
-      "windGustMph": 39,
-      "windDirection": null,
-      "humidity": 45,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 34,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-21T09:45:00+00:00",
+      "textDescription": "Windy",
+      "temperatureF": 47,
+      "windMph": 22,
+      "windGustMph": null,
+      "windDirection": 147,
+      "humidity": 40,
       "representative": false
     },
     "alerts": [

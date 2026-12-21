@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-20T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-21T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 15,
-        "windSpeed": "9 to 24 mph",
+        "windSpeed": "23 mph",
         "windDirection": "W",
         "shortForecast": "Isolated Rain Showers",
-        "detailedForecast": "Isolated rain showers before 5am. Mostly cloudy, with a low around 36. West wind 9 to 24 mph, with gusts as high as 39 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "Isolated rain showers before 5am. Mostly cloudy, with a low around 36. West wind around 23 mph, with gusts as high as 37 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Mountain Home Air Force Base",
       "distanceKm": 46.4,
       "elevationM": 912.876,
-      "timestamp": "2026-12-21T08:55:00+00:00",
-      "textDescription": "Windy",
-      "temperatureF": 46,
-      "windMph": 20,
+      "timestamp": "2026-12-21T09:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 44,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 220,
-      "humidity": 33,
+      "windDirection": null,
+      "humidity": 36,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
-      "next24In": 0.2,
+      "next24In": 0.3,
       "next48In": 0.4,
       "next72In": 0.4,
       "gridUpdated": "2026-12-21T06:29:33+00:00"

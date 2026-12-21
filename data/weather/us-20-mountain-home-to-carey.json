@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-20T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-21T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 51,
-        "windSpeed": "10 to 28 mph",
-        "windDirection": "SW",
-        "shortForecast": "Scattered Rain Showers then Scattered Snow Showers",
-        "detailedForecast": "Scattered rain showers before 2am, then scattered snow showers. Mostly cloudy, with a low around 23. Southwest wind 10 to 28 mph, with gusts as high as 46 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,50/snow,50?size=medium"
+        "windSpeed": "28 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Scattered Snow Showers",
+        "detailedForecast": "Scattered snow showers. Mostly cloudy, with a low around 23. West southwest wind around 28 mph, with gusts as high as 46 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
         "name": "Monday",
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 0.8,
-      "next48In": 1,
-      "next72In": 1,
+      "next24In": 0.9,
+      "next48In": 0.9,
+      "next72In": 0.9,
       "gridUpdated": "2026-12-21T06:29:33+00:00"
     }
   }

@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-20T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-21T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 82,
-        "windSpeed": "23 to 26 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Widespread Rain And Snow Showers",
-        "detailedForecast": "Widespread rain and snow showers. Cloudy. Low around 19, with temperatures rising to around 23 overnight. South southwest wind 23 to 26 mph, with gusts as high as 46 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "windSpeed": "25 mph",
+        "windDirection": "SW",
+        "shortForecast": "Widespread Snow Showers",
+        "detailedForecast": "Widespread snow showers. Cloudy. Low around 19, with temperatures rising to around 23 overnight. Southwest wind around 25 mph, with gusts as high as 40 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-21T09:40:00+00:00",
-      "textDescription": "Haze",
-      "temperatureF": 32,
+      "timestamp": "2026-12-21T10:15:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 30,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 30,
       "windDirection": null,
-      "humidity": 64,
+      "humidity": 69,
       "representative": true
     },
     "alerts": [
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
       "next24In": 2.4,
-      "next48In": 3.1,
-      "next72In": 3.1,
+      "next48In": 3,
+      "next72In": 3,
       "gridUpdated": "2026-12-21T06:29:33+00:00"
     }
   }

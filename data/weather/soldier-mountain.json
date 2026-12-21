@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-20T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-21T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 66,
-        "windSpeed": "18 to 29 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Rain And Snow Showers",
-        "detailedForecast": "A chance of rain and snow showers. Mostly cloudy, with a low around 24. Southwest wind 18 to 29 mph, with gusts as high as 49 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
+        "windSpeed": "29 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 24. West southwest wind around 29 mph, with gusts as high as 49 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
       },
       {
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
       "next24In": 1.8,
-      "next48In": 2.2,
-      "next72In": 2.2,
+      "next48In": 2.1,
+      "next72In": 2.1,
       "gridUpdated": "2026-12-21T06:29:33+00:00"
     }
   }
