@@ -9,34 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-21T17:30:51+00:00",
+    "forecastUpdated": "2026-12-21T17:51:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T10:00:00-07:00",
+      "startTime": "2026-12-21T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 27,
+      "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 10,
-      "windSpeed": "22 mph",
-      "windDirection": "SSW",
+      "precipChance": 14,
+      "windSpeed": "20 mph",
+      "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "22 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T11:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 9,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "2 mph",
+        "windDirection": "SW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-21T10:00:00-07:00",
+        "startTime": "2026-12-21T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 14,
-        "windSpeed": "12 to 22 mph",
+        "windSpeed": "12 to 20 mph",
         "windDirection": "SW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 29, with temperatures falling to around 19 in the afternoon. Southwest wind 12 to 22 mph, with gusts as high as 39 mph. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 29, with temperatures falling to around 19 in the afternoon. Southwest wind 12 to 20 mph, with gusts as high as 37 mph. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -381,15 +381,15 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.27acea2e2c2073effb1a487f0bbbad48aa85aa5b.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.e188409d9c4647d6f860fae8478ce2d727a9ce8f.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 20 at 11:45PM MST until December 21 at 8:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Snow expected. Total snow accumulations of 2 to 4 inches\nexpected with 4 to 8 inches across the highest terrain. Winds\ngusting as high as 55 mph will create blowing and drifting snow\nconcerns across the advised area, even after the snow has stopped\nfalling.\n\n* WHERE...Big Hole Mountains, Centennial Mountains - Island Park,\nTeton Valley, Bear Lake Valley, Bear River Range, Blackfoot\nMountains, and Caribou Range.\n\n* WHEN...From 3 AM to 8 PM MST Monday.\n\n* IMPACTS...Travel will become difficult due to combination of wind\nand new and existing snow. Strong winds could cause extensive\ndamage to trees and power lines. The hazardous conditions will\nimpact the Monday morning commute.",
+        "headline": "Winter Weather Advisory issued December 21 at 10:47AM MST until December 21 at 8:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow. Additional snow accumulations up to one inch. Winds\ngusting as high as 45 mph which could cause blowing snow issues on\narea roadways.\n\n* WHERE...Big Hole Mountains, Centennial Mountains - Island Park,\nTeton Valley, Bear Lake Valley, Bear River Range, Blackfoot\nMountains, and Caribou Range.\n\n* WHEN...Until 8 PM MST this evening.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday evening commute. Gusty winds\ncould bring down tree branches.",
         "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
-        "onset": "2026-12-21T03:00:00-07:00",
+        "onset": "2026-12-21T10:47:00-07:00",
         "ends": "2026-12-21T20:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.27acea2e2c2073effb1a487f0bbbad48aa85aa5b.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e188409d9c4647d6f860fae8478ce2d727a9ce8f.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
@@ -397,7 +397,7 @@
       "next24In": 0.3,
       "next48In": 0.3,
       "next72In": 0.3,
-      "gridUpdated": "2026-12-21T17:30:51+00:00"
+      "gridUpdated": "2026-12-21T17:51:19+00:00"
     }
   }
 }

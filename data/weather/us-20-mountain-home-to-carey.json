@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T10:00:00-07:00",
+      "startTime": "2026-12-21T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 24,
+      "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 23,
-      "windSpeed": "23 mph",
+      "precipChance": 16,
+      "windSpeed": "20 mph",
       "windDirection": "WNW",
       "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "23 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T11:00:00-07:00",
@@ -176,6 +163,19 @@
         "precipChance": 27,
         "windSpeed": "9 mph",
         "windDirection": "W",
+        "shortForecast": "Scattered Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 27,
+        "windSpeed": "9 mph",
+        "windDirection": "WSW",
         "shortForecast": "Scattered Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
@@ -379,19 +379,7 @@
       "humidity": 70,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.edc5c2f3db53f6681f0abf50d4e090c594371d21.003.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 21 at 4:49AM MST until December 21 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Southwest to west winds 25 to 35 mph, with gusts 45 to 55\nmph expected.\n\n* WHERE...Southern Twin Falls County, Western Magic Valley, and Camas\nPrairie.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "onset": "2026-12-21T04:49:00-07:00",
-        "ends": "2026-12-21T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.edc5c2f3db53f6681f0abf50d4e090c594371d21.003.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0.8,
