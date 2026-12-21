@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T03:00:00-07:00",
+      "startTime": "2026-12-21T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 25,
       "temperatureUnit": "F",
       "precipChance": 16,
       "windSpeed": "35 mph",
-      "windDirection": "W",
+      "windDirection": "WSW",
       "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "35 mph",
-        "windDirection": "W",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T04:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "15 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-21T03:00:00-07:00",
+        "startTime": "2026-12-21T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-21T10:15:00+00:00",
-      "textDescription": "Cloudy and Breezy",
+      "timestamp": "2026-12-21T10:40:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 37,
-      "windMph": 29,
-      "windGustMph": 39,
-      "windDirection": 240,
-      "humidity": 52,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": 56,
       "representative": false
     },
     "alerts": [
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 1.6,
-      "next48In": 4.3,
-      "next72In": 4.3,
+      "next24In": 1.7,
+      "next48In": 4.2,
+      "next72In": 4.2,
       "gridUpdated": "2026-12-21T06:29:33+00:00"
     }
   }

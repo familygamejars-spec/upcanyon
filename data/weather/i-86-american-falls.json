@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T08:07:41+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T03:00:00-07:00",
+      "startTime": "2026-12-21T04:00:00-07:00",
       "isDaytime": false,
-      "temperature": 38,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 32,
-      "windSpeed": "28 mph",
-      "windDirection": "SSW",
-      "shortForecast": "Chance Rain And Snow",
+      "precipChance": 20,
+      "windSpeed": "29 mph",
+      "windDirection": "WSW",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T03:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 32,
-        "windSpeed": "28 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T04:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T15:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "32 mph",
+        "windDirection": "W",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/wind_few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-21T03:00:00-07:00",
+        "startTime": "2026-12-21T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 32,
+        "precipChance": 20,
         "windSpeed": "30 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow before 5am. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. Southwest wind around 30 mph, with gusts as high as 43 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+        "windDirection": "WSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow before 5am. Cloudy. Low around 32, with temperatures rising to around 34 overnight. West southwest wind around 30 mph, with gusts as high as 43 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
         "name": "Monday",
@@ -380,6 +380,17 @@
       "representative": false
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.f5d15ec70462a8c5230a382ecc0cc12176a32590.001.1",
+        "event": "Snow Squall Warning",
+        "severity": "Severe",
+        "headline": "Snow Squall Warning issued December 21 at 3:43AM MST until December 21 at 4:30AM MST by NWS Pocatello ID",
+        "description": "The National Weather Service in Pocatello has issued a\n\n* Snow Squall Warning for...\nSoutheastern Blaine County in central Idaho...\nNorthwestern Bannock County in southeastern Idaho...\nBingham County in southeastern Idaho...\nWest Central Bonneville County in southeastern Idaho...\nSouth Central Butte County in southeastern Idaho...\nNorthwestern Caribou County in southeastern Idaho...\nNortheastern Cassia County in southeastern Idaho...\nNorth Central Oneida County in southeastern Idaho...\nPower County in southeastern Idaho...\n\n* Until 430 AM MST.\n\n* At 343 AM MST, a dangerous snow squall was located along a line\nfrom 9 miles south of Atomic City to over Cold Water Rest Area, or\nalong a line from 27 miles north of American Falls Reservoir to 15\nmiles southwest of Neeley, moving east at 45 mph.\n\nHAZARD...Intense bursts of heavy snow and gusty winds leading to\nblowing snow and rapidly falling visibility. Wind gusts\ngreater than 50 mph could knock down tree limbs and blow\naround unsecured objects.\n\nSOURCE...Radar indicated.\n\nIMPACT...Travel will become difficult and potentially dangerous\nwithin minutes.\n\n* Locations impacted include...\nPocatello, Blackfoot, American Falls, American Falls Reservoir,\nNeeley, Goshen, Lake Walcott, Chubbuck, Shelley, Aberdeen, Inkom,\nFirth, Rockland, Pocatello Airport, Springfield, Fort Hall Bannock\nCreek Lodge, Pingree, Fort Hall Buffalo Lodge, Fort Hall Townsite\nand Rockford.",
+        "instruction": "Slow Down! Rapid changes in visibility and road conditions are\nexpected with this dangerous snow squall. Be alert for sudden\nwhiteout conditions.",
+        "onset": "2026-12-21T03:43:00-07:00",
+        "ends": "2026-12-21T04:30:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5d15ec70462a8c5230a382ecc0cc12176a32590.001.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.b32c93f619907ddc69da9ab4285646ebd6c572d9.001.1",
         "event": "Wind Advisory",
