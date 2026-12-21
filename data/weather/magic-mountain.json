@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-21T05:00:00-07:00",
+        "startTime": "2026-12-21T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 15,
+        "precipChance": 16,
         "windSpeed": "35 mph",
-        "windDirection": "WSW",
+        "windDirection": "SW",
         "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "Isolated snow showers. Mostly cloudy. Low around 20, with temperatures rising to around 24 overnight. West southwest wind around 35 mph, with gusts as high as 52 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+        "detailedForecast": "Isolated snow showers. Mostly cloudy. Low around 20, with temperatures rising to around 24 overnight. Southwest wind around 35 mph, with gusts as high as 55 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 1.9,
+      "next24In": 2,
       "next48In": 4.2,
       "next72In": 4.2,
       "gridUpdated": "2026-12-21T06:29:33+00:00"

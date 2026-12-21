@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-21T05:00:00-07:00",
+        "startTime": "2026-12-21T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 14,
-        "windSpeed": "6 mph",
+        "windSpeed": "6 to 9 mph",
         "windDirection": "E",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 30, with temperatures rising to around 32 overnight. East wind around 6 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 30, with temperatures rising to around 32 overnight. East wind 6 to 9 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Monday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 52,
-      "elevationM": 1530.7056,
-      "timestamp": "2026-12-21T09:35:00+00:00",
-      "textDescription": "",
-      "temperatureF": 45,
-      "windMph": 17,
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-21T11:50:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 48,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 150,
-      "humidity": 45,
+      "windDirection": null,
+      "humidity": 40,
       "representative": false
     },
     "alerts": [
