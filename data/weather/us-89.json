@@ -370,16 +370,27 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-21T18:23:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-21T18:41:00+00:00",
+      "textDescription": "Snow and Fog",
       "temperatureF": 31,
-      "windMph": 6,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 170,
+      "windDirection": 310,
       "humidity": 96,
       "representative": false
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.1fcf8a297c837efd4a4d90548cec17974d3bbd3d.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 21 at 12:27PM MST by NWS Salt Lake City UT",
+        "description": "At 1227 PM MST, Doppler Radar, surface observations, and Department\nof Transportation sensors reported an area of heavy snow with\nvisibility down to one quarter of a mile along a line from over Weber\nState University to 5 miles south of Delle, moving southeast at 30\nmph. Expect winter driving conditions and a rapid reduction in\nvisibility within this band of heavy snow.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Ogden, Layton, Bountiful, Tooele,\nFarmington, Grantsville, Morgan, Hill Air Force Base, Roy,\nClearfield, Kaysville, Syracuse, South Salt Lake, Clinton, North\nOgden and South Ogden.\n\nThis includes the following highways...\nInterstate 84 between mile markers 82 and 116. Interstate 80 in Utah\nbetween mile markers 68 and 119...and near mile marker 123.\nInterstate 15 between mile markers 304 and 346.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nConditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+        "onset": "2026-12-21T12:27:00-07:00",
+        "ends": "2026-12-21T13:30:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fcf8a297c837efd4a4d90548cec17974d3bbd3d.001.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.8ff35eb819ef22d42abe15ad462cb8caa3edce83.002.1",
         "event": "Winter Weather Advisory",
@@ -394,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.1&lon=-111.93",
     "snow": {
-      "next24In": 0.4,
-      "next48In": 1,
-      "next72In": 1,
+      "next24In": 0.5,
+      "next48In": 0.9,
+      "next72In": 0.9,
       "gridUpdated": "2026-12-21T18:31:08+00:00"
     }
   }
