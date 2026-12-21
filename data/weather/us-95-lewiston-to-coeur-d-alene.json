@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T13:06:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T05:00:00-08:00",
-      "isDaytime": false,
-      "temperature": 30,
+      "startTime": "2026-12-21T06:00:00-08:00",
+      "isDaytime": true,
+      "temperature": 29,
       "temperatureUnit": "F",
       "precipChance": 98,
-      "windSpeed": "18 mph",
+      "windSpeed": "17 mph",
       "windDirection": "SW",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 98,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T06:00:00-08:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T17:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 73,
+        "windSpeed": "7 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-21T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 98,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 30 overnight. Southwest wind around 18 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
-      },
-      {
-        "name": "Monday",
+        "name": "Today",
         "startTime": "2026-12-21T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 31,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,70?size=medium"
       },
       {
-        "name": "Monday Night",
+        "name": "Tonight",
         "startTime": "2026-12-21T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 22,
@@ -231,7 +218,7 @@
         "windSpeed": "3 mph",
         "windDirection": "W",
         "shortForecast": "Chance Light Snow then Partly Sunny",
-        "detailedForecast": "A chance of snow before 10am. Partly sunny, with a high near 25. West wind around 3 mph. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of snow before 10am. Partly sunny. High near 25, with temperatures falling to around 19 in the afternoon. West wind around 3 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "3 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 26.",
+        "detailedForecast": "Partly sunny, with a high near 26. Southeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "A chance of rain and snow before 4pm. Mostly cloudy, with a high near 37. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,20?size=medium"
+      },
+      {
+        "name": "Sunday Night",
+        "startTime": "2026-12-27T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 27.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       }
     ],
     "observation": {
@@ -370,16 +370,27 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-21T12:11:00+00:00",
+      "timestamp": "2026-12-21T13:11:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
-      "windMph": 9,
-      "windGustMph": 27,
-      "windDirection": 214,
-      "humidity": 95,
+      "windMph": 14,
+      "windGustMph": null,
+      "windDirection": 220,
+      "humidity": 98,
       "representative": true
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.4bf4a9daf81d1935766b59d8857d72c590a22794.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 21 at 5:54AM PST by NWS Spokane WA",
+        "description": "At 554 AM PST, Doppler radar was tracking a snow squall along a line\nfrom 16 miles northwest of Spokane to 23 miles west of St. Maries,\nmoving northeast at 25 mph.\n\nLocations impacted include...\nSpokane, Spokane Valley, Coeur d'Alene, Post Falls, Moscow, Hayden,\nCheney, Rathdrum, Dalton Gardens, Liberty Lake, Airway Heights,\nMedical Lake, Nine Mile Falls, Millwood, Plummer, Troy, Potlatch,\nJuliaetta, Hayden Lake and Kendrick.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nA rapid drop in temperatures will lead to the rapid formation of\nblack ice on area roadways. Black ice is nearly impossible to see and\nroadways may appear wet. Please use extreme caution, especially on\nbridges, overpasses and around curves. Allow plenty of stopping\ndistance and avoid braking suddenly.",
+        "onset": "2026-12-21T05:54:00-08:00",
+        "ends": "2026-12-21T07:45:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4bf4a9daf81d1935766b59d8857d72c590a22794.001.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.004.1",
         "event": "Winter Weather Advisory",
@@ -405,9 +416,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
-      "next24In": 2.6,
-      "next48In": 2.6,
-      "next72In": 2.6,
+      "next24In": 2.5,
+      "next48In": 2.5,
+      "next72In": 2.5,
       "gridUpdated": "2026-12-21T13:06:27+00:00"
     }
   }

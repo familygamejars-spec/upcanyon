@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-21T11:30:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T06:00:00-07:00",
+      "startTime": "2026-12-21T07:00:00-07:00",
       "isDaytime": true,
-      "temperature": 21,
+      "temperature": 19,
       "temperatureUnit": "F",
       "precipChance": 41,
       "windSpeed": "20 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 41,
-        "windSpeed": "20 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "9 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-21T06:00:00-07:00",
+        "startTime": "2026-12-21T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 27,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KLLJ",
-      "stationName": "Challis - Challis Airport",
-      "distanceKm": 94.5,
-      "elevationM": 1531.9248,
-      "timestamp": "2026-12-21T13:05:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 32,
-      "windMph": 13,
+      "stationId": "KSNT",
+      "stationName": "Stanley, Stanley Ranger Station",
+      "distanceKm": 74.4,
+      "elevationM": 1979.9808,
+      "timestamp": "2026-12-21T12:51:00+00:00",
+      "textDescription": "",
+      "temperatureF": 24,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 43,
+      "windDirection": 210,
+      "humidity": 60,
       "representative": false
     },
     "alerts": [

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T13:06:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T05:00:00-08:00",
-      "isDaytime": false,
-      "temperature": 29,
+      "startTime": "2026-12-21T06:00:00-08:00",
+      "isDaytime": true,
+      "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 100,
-      "windSpeed": "18 mph",
+      "windSpeed": "20 mph",
       "windDirection": "SW",
       "shortForecast": "Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T06:00:00-08:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T17:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 76,
+        "windSpeed": "7 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-21T05:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 26, with temperatures rising to around 29 overnight. Southwest wind around 18 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
-      },
-      {
-        "name": "Monday",
+        "name": "Today",
         "startTime": "2026-12-21T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 30,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,80?size=medium"
       },
       {
-        "name": "Monday Night",
+        "name": "Tonight",
         "startTime": "2026-12-21T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 18,
@@ -231,7 +218,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SW",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 21. Southwest wind around 5 mph.",
+        "detailedForecast": "Partly sunny. High near 21, with temperatures falling to around 16 in the afternoon. Southwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -244,7 +231,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 6. Southeast wind around 5 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 6. Wind chill values as low as -2. Southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 22.",
+        "detailedForecast": "Partly sunny, with a high near 22. East wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Cloudy, with a high near 33. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,40?size=medium"
+      },
+      {
+        "name": "Sunday Night",
+        "startTime": "2026-12-27T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 22,
+        "windSpeed": "6 mph",
+        "windDirection": "SE",
+        "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
+        "detailedForecast": "A slight chance of snow before 10pm. Mostly cloudy, with a low around 25. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
       }
     ],
     "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-21T12:45:00+00:00",
+      "stationId": "ITD19",
+      "stationName": "Fourth Of July Pass",
+      "distanceKm": 9.6,
+      "elevationM": 951.2808,
+      "timestamp": "2026-12-21T13:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 10,
-      "windGustMph": null,
-      "windDirection": 187,
-      "humidity": 92,
+      "temperatureF": 27,
+      "windMph": 4,
+      "windGustMph": 17,
+      "windDirection": 269,
+      "humidity": 99,
       "representative": true
     },
     "alerts": [
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 3.8,
-      "next48In": 3.8,
-      "next72In": 3.8,
+      "next24In": 3.5,
+      "next48In": 3.5,
+      "next72In": 3.5,
       "gridUpdated": "2026-12-21T13:06:27+00:00"
     }
   }
