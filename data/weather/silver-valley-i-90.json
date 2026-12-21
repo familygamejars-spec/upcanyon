@@ -366,20 +366,31 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-21T13:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-21T14:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 14,
-      "windGustMph": null,
-      "windDirection": 280,
-      "humidity": 96,
+      "temperatureF": 30,
+      "windMph": 4,
+      "windGustMph": 9,
+      "windDirection": 252,
+      "humidity": 90,
       "representative": true
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.b3a19c86a637527c4ac69d6fca41efcadd4b20f4.001.1",
+        "event": "Avalanche Warning",
+        "severity": "Unknown",
+        "headline": "Avalanche Warning issued December 21 at 6:29AM PST by NWS Spokane WA",
+        "description": "AVWOTX\n\nThe Idaho Panhandle Avalanche Center in Sandpoint has issued a\nBACKCOUNTRY AVALANCHE WARNING for the following areas:\nNWS Missoula MT - MTZ001 (MTZ001) NWS Spokane WA - ID 017 (Bonner\nCounty)...ID 021 (Boundary County)... ID 079 (Shoshone County)\n\n* WHAT...An Avalanche Warning is in effect until Monday 7 PM.\nVery dangerous avalanche conditions will develop from heavy\nsnowfall and steady winds and will last through Monday evening.\nYou can very easily trigger avalanches large enough to bury or\nkill you, and some will release spontaneously. Avoid travel in\navalanche terrain during this period.\n\n* WHERE...The Selkirk Mountains, Purcell Mountains, Bitterroot\nMountains - Silver Valley, and the West and East Cabinet\nMountains above 4,000 feet.\n\n* WHEN...In effect from Mon 06:00 PST to Mon 19:00 PST.\n\n* IMPACTS...Heavy snowfall is expected to overload pre-existing weak\nsnow layers. It will be very likely for backcountry travelers\nto trigger avalanches and natural avalanches are likely.\nAvalanches can break wide across terrain features and run long\ndistances to lower elevations.\n\n* PRECAUTIONARY / PREPAREDNESS ACTIONS...Travel in avalanche\nterrain is not recommended during this period.\n\nConsult http://www.idahopanhandleavalanche.org/ or\nwww.avalanche.org for more detailed information.\n\nSimilar avalanche danger may exist at locations outside the\ncoverage area of this or any avalanche center.",
+        "instruction": null,
+        "onset": "2026-12-21T06:29:00-08:00",
+        "ends": "2026-12-21T19:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3a19c86a637527c4ac69d6fca41efcadd4b20f4.001.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.001.1",
         "event": "Winter Storm Warning",
@@ -394,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 3.8,
-      "next48In": 3.8,
-      "next72In": 3.8,
+      "next24In": 3.5,
+      "next48In": 3.5,
+      "next72In": 3.5,
       "gridUpdated": "2026-12-21T13:06:27+00:00"
     }
   }

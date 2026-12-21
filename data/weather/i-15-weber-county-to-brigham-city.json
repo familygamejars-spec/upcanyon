@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KOGD",
+      "stationName": "Ogden-Hinckley Airport",
+      "distanceKm": 11.8,
+      "elevationM": 1353.312,
+      "timestamp": "2026-12-21T14:05:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 39,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 320,
+      "humidity": 48,
+      "representative": false
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.37216118b7a792f01347769ff9f8147a84203a0b.003.1",
