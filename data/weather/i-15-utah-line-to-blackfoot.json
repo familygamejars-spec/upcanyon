@@ -9,34 +9,21 @@
     "gridX": 110,
     "gridY": 35,
     "elevationM": 2011.0704,
-    "forecastUpdated": "2026-12-20T20:01:04+00:00",
+    "forecastUpdated": "2026-12-20T23:30:56+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T16:00:00-07:00",
+      "startTime": "2026-12-20T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 2,
       "windSpeed": "12 mph",
-      "windDirection": "SSW",
+      "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "12 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 35,
+        "windSpeed": "25 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-20T16:00:00-07:00",
+        "startTime": "2026-12-20T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "12 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 37, with temperatures falling to around 35 in the afternoon. South wind around 12 mph, with gusts as high as 23 mph.",
+        "detailedForecast": "Mostly cloudy. High near 37, with temperatures falling to around 35 in the afternoon. South wind around 12 mph, with gusts as high as 22 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-20T23:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 50,
-      "windMph": 15,
-      "windGustMph": null,
-      "windDirection": 119,
-      "humidity": 34,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-20T23:05:00+00:00",
+      "textDescription": "Mostly Clear and Windy",
+      "temperatureF": 52,
+      "windMph": 21,
+      "windGustMph": 28,
+      "windDirection": 180,
+      "humidity": 28,
       "representative": false
     },
     "alerts": [
@@ -397,7 +397,7 @@
       "next24In": 0.1,
       "next48In": 0.4,
       "next72In": 0.4,
-      "gridUpdated": "2026-12-20T20:01:04+00:00"
+      "gridUpdated": "2026-12-20T23:30:56+00:00"
     }
   }
 }

@@ -9,16 +9,16 @@
     "gridX": 159,
     "gridY": 53,
     "elevationM": 829.056,
-    "forecastUpdated": "2026-12-20T18:29:31+00:00",
+    "forecastUpdated": "2026-12-20T23:13:42+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T16:00:00-07:00",
+      "startTime": "2026-12-20T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 58,
+      "temperature": 56,
       "temperatureUnit": "F",
       "precipChance": 2,
-      "windSpeed": "14 mph",
-      "windDirection": "E",
+      "windSpeed": "12 mph",
+      "windDirection": "ENE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
@@ -26,26 +26,13 @@
     "hourly": [
       {
         "name": "",
-        "startTime": "2026-12-20T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 58,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "14 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
         "startTime": "2026-12-20T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 56,
         "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "13 mph",
-        "windDirection": "E",
+        "precipChance": 2,
+        "windSpeed": "12 mph",
+        "windDirection": "ENE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
@@ -56,9 +43,9 @@
         "isDaytime": false,
         "temperature": 53,
         "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "14 mph",
-        "windDirection": "E",
+        "precipChance": 2,
+        "windSpeed": "12 mph",
+        "windDirection": "ENE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
@@ -70,7 +57,7 @@
         "temperature": 51,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "15 mph",
+        "windSpeed": "13 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
@@ -82,8 +69,8 @@
         "isDaytime": false,
         "temperature": 49,
         "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "15 mph",
+        "precipChance": 2,
+        "windSpeed": "14 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
@@ -95,9 +82,9 @@
         "isDaytime": false,
         "temperature": 48,
         "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "15 mph",
-        "windDirection": "E",
+        "precipChance": 2,
+        "windSpeed": "13 mph",
+        "windDirection": "ENE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
@@ -108,9 +95,9 @@
         "isDaytime": false,
         "temperature": 46,
         "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "13 mph",
-        "windDirection": "E",
+        "precipChance": 2,
+        "windSpeed": "12 mph",
+        "windDirection": "ENE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
@@ -121,12 +108,12 @@
         "isDaytime": false,
         "temperature": 45,
         "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "14 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
+        "precipChance": 15,
+        "windSpeed": "6 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Isolated Rain Showers",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       },
       {
         "name": "",
@@ -134,12 +121,12 @@
         "isDaytime": false,
         "temperature": 46,
         "temperatureUnit": "F",
-        "precipChance": 20,
-        "windSpeed": "18 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Slight Chance Light Rain",
+        "precipChance": 15,
+        "windSpeed": "12 mph",
+        "windDirection": "W",
+        "shortForecast": "Isolated Rain Showers",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       },
       {
         "name": "",
@@ -147,12 +134,12 @@
         "isDaytime": false,
         "temperature": 45,
         "temperatureUnit": "F",
-        "precipChance": 21,
+        "precipChance": 15,
         "windSpeed": "22 mph",
         "windDirection": "W",
-        "shortForecast": "Slight Chance Light Rain",
+        "shortForecast": "Isolated Rain Showers",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       },
       {
         "name": "",
@@ -160,12 +147,12 @@
         "isDaytime": false,
         "temperature": 44,
         "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "23 mph",
+        "precipChance": 15,
+        "windSpeed": "18 mph",
         "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
+        "shortForecast": "Isolated Rain Showers",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       },
       {
         "name": "",
@@ -173,26 +160,39 @@
         "isDaytime": false,
         "temperature": 42,
         "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "21 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
+        "precipChance": 15,
+        "windSpeed": "18 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Isolated Rain Showers",
         "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 41,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "18 mph",
+        "windDirection": "W",
+        "shortForecast": "Isolated Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-20T16:00:00-07:00",
+        "startTime": "2026-12-20T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 60,
         "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "14 mph",
-        "windDirection": "E",
+        "precipChance": 2,
+        "windSpeed": "12 mph",
+        "windDirection": "ENE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 60, with temperatures falling to around 56 in the afternoon. East wind around 14 mph.",
+        "detailedForecast": "Mostly cloudy. High near 60, with temperatures falling to around 56 in the afternoon. East northeast wind around 12 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -201,12 +201,12 @@
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 21,
-        "windSpeed": "13 to 23 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain between midnight and 2am. Mostly cloudy, with a low around 36. West northwest wind 13 to 23 mph, with gusts as high as 36 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn/rain,20?size=medium"
+        "precipChance": 15,
+        "windSpeed": "6 to 22 mph",
+        "windDirection": "NW",
+        "shortForecast": "Isolated Rain Showers",
+        "detailedForecast": "Isolated rain showers between 11pm and 5am. Mostly cloudy, with a low around 36. Northwest wind 6 to 22 mph, with gusts as high as 35 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=medium"
       },
       {
         "name": "Monday",
@@ -214,12 +214,12 @@
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "9 to 21 mph",
+        "precipChance": 17,
+        "windSpeed": "9 to 18 mph",
         "windDirection": "WNW",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 43, with temperatures falling to around 39 in the afternoon. West northwest wind 9 to 21 mph, with gusts as high as 31 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=medium"
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "Isolated snow showers after 11am. Mostly sunny. High near 43, with temperatures falling to around 39 in the afternoon. West northwest wind 9 to 18 mph, with gusts as high as 31 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Monday Night",
@@ -227,12 +227,12 @@
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "6 to 9 mph",
+        "precipChance": 27,
+        "windSpeed": "5 to 12 mph",
         "windDirection": "WNW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 27. West northwest wind 6 to 9 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Scattered Snow Showers",
+        "detailedForecast": "Scattered snow showers. Mostly cloudy, with a low around 27. West northwest wind 5 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
         "name": "Tuesday",
@@ -240,12 +240,12 @@
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "9 to 24 mph",
+        "precipChance": 21,
+        "windSpeed": "12 to 22 mph",
         "windDirection": "WNW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 37. West northwest wind 9 to 24 mph, with gusts as high as 35 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/wind_few?size=medium"
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "Isolated snow showers before 5pm. Mostly sunny, with a high near 37. West northwest wind 12 to 22 mph, with gusts as high as 32 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tuesday Night",
@@ -254,7 +254,7 @@
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "7 to 17 mph",
+        "windSpeed": "7 to 16 mph",
         "windDirection": "WNW",
         "shortForecast": "Mostly Clear",
         "detailedForecast": "Mostly clear, with a low around 20.",
@@ -381,23 +381,23 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.68b067ec97685e37c0bc52b8fc7584dffd1fd604.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.fbcbc661218d98072cb6085647a6644dcfdf601b.002.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 20 at 12:27PM MST until December 21 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Southwest to west winds 25 to 35 mph, with gusts 45 to 55\nmph expected.\n\n* WHERE...In Oregon, Baker County and the Lower Treasure Valley. In\nIdaho, the Treasure and Magic Valleys, Southern Twin Falls County,\nUpper Weiser River Basin, and the Camas Prairie.\n\n* WHEN...From 8 PM MST /7 PM PST/ this evening to 11 AM MST /10 AM\nPST/ Monday.\n\n* IMPACTS...Travel may become difficult, especially for high profile\nvehicles. Hazardous crosswinds are possible across I-84. Gusty\nwinds will blow around unsecured objects.",
-        "instruction": "People are urged to secure loose objects that could be blown around\nor damaged by the wind.",
+        "headline": "Wind Advisory issued December 20 at 5:14PM MST until December 21 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Southwest to west winds 25 to 35 mph, with gusts 45 to 55\nmph expected.\n\n* WHERE...In Oregon, Baker County and the Lower Treasure Valley. In\nIdaho, the Treasure and Magic Valleys, Southern Twin Falls County,\nUpper Weiser River Basin, and the Camas Prairie.\n\n* WHEN...Until 11 AM MST /10 AM PST/ Monday.\n\n* IMPACTS...Travel may become difficult, especially for high profile\nvehicles. Hazardous crosswinds are possible across I-84. Gusty\nwinds will blow around unsecured objects.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
         "onset": "2026-12-20T20:00:00-07:00",
         "ends": "2026-12-21T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.68b067ec97685e37c0bc52b8fc7584dffd1fd604.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbcbc661218d98072cb6085647a6644dcfdf601b.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
-      "next72In": 0,
-      "gridUpdated": "2026-12-20T18:29:31+00:00"
+      "next48In": 0.4,
+      "next72In": 0.4,
+      "gridUpdated": "2026-12-20T23:13:42+00:00"
     }
   }
 }
