@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T13:06:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T06:00:00-08:00",
+      "startTime": "2026-12-21T07:00:00-08:00",
       "isDaytime": true,
-      "temperature": 30,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 100,
       "windSpeed": "17 mph",
-      "windDirection": "SW",
+      "windDirection": "E",
       "shortForecast": "Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T06:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "17 mph",
-        "windDirection": "SW",
-        "shortForecast": "Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T07:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 92,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-21T06:00:00-08:00",
+        "startTime": "2026-12-21T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 100,
         "windSpeed": "5 to 17 mph",
-        "windDirection": "S",
+        "windDirection": "SE",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy. High near 32, with temperatures falling to around 26 in the afternoon. South wind 5 to 17 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 6 inches possible.",
+        "detailedForecast": "Snow. Cloudy. High near 32, with temperatures falling to around 26 in the afternoon. Southeast wind 5 to 17 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 6 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,90?size=medium"
       },
       {
@@ -366,20 +366,31 @@
       }
     ],
     "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2026-12-21T14:00:00+00:00",
+      "stationId": "NUCI1",
+      "stationName": "NUCKOLS",
+      "distanceKm": 3.4,
+      "elevationM": 1219.2,
+      "timestamp": "2026-12-21T14:08:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 4,
-      "windGustMph": 9,
-      "windDirection": 252,
-      "humidity": 90,
+      "temperatureF": 25,
+      "windMph": 10,
+      "windGustMph": null,
+      "windDirection": 283,
+      "humidity": 94,
       "representative": true
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.70f49f141153070c7553d162771f2f2d6e911066.002.1",
+        "event": "Winter Storm Warning",
+        "severity": "Severe",
+        "headline": "Winter Storm Warning issued December 21 at 6:54AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Heavy snow. Additional snow accumulations up to two inches.\nWinds gusting as high as 45 mph.\n\n* WHERE...Kellogg, Sandpoint, Clark Fork, Pinehurst, Bonners Ferry,\nSchweitzer Mountain Road, Fourth Of July Pass, Lookout Pass, Athol,\nEastport, Fernwood, Osburn, St. Maries, Dobson Pass, Mullan,\nWallace, and Priest River.\n\n* WHEN...Until 10 AM PST this morning.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpect difficult travel during the Monday morning commute.\n\n* ADDITIONAL DETAILS...Periods of heavy snow is expected between\nthrough 8AM Monday morning, especially between Sandpoint and\nBonners Ferry.",
+        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
+        "onset": "2026-12-21T06:54:00-08:00",
+        "ends": "2026-12-21T10:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70f49f141153070c7553d162771f2f2d6e911066.002.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.b3a19c86a637527c4ac69d6fca41efcadd4b20f4.001.1",
         "event": "Avalanche Warning",
@@ -390,24 +401,13 @@
         "onset": "2026-12-21T06:29:00-08:00",
         "ends": "2026-12-21T19:00:00-08:00",
         "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b3a19c86a637527c4ac69d6fca41efcadd4b20f4.001.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.001.1",
-        "event": "Winter Storm Warning",
-        "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 21 at 4:54AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow. Additional snow accumulations between 2 and 4\ninches. Winds gusting as high as 35 mph.\n\n* WHERE...Fourth Of July Pass, Sandpoint, Wallace, Lookout Pass,\nMullan, Pinehurst, Schweitzer Mountain Road, Eastport, Dobson Pass,\nAthol, Fernwood, Bonners Ferry, St. Maries, Kellogg, Osburn, Clark\nFork, and Priest River.\n\n* WHEN...Until 10 AM PST this morning.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpect difficult travel during the Monday morning commute.",
-        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
-        "onset": "2026-12-21T04:54:00-08:00",
-        "ends": "2026-12-21T10:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 3.5,
-      "next48In": 3.5,
-      "next72In": 3.5,
+      "next24In": 3.2,
+      "next48In": 3.2,
+      "next72In": 3.2,
       "gridUpdated": "2026-12-21T13:06:27+00:00"
     }
   }

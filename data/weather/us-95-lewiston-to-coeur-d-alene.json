@@ -9,12 +9,12 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-21T13:06:27+00:00",
+    "forecastUpdated": "2026-12-21T15:01:45+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T06:00:00-08:00",
+      "startTime": "2026-12-21T07:00:00-08:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 98,
       "windSpeed": "17 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T06:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 98,
-        "windSpeed": "17 mph",
-        "windDirection": "SW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T07:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 73,
+        "windSpeed": "6 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-21T06:00:00-08:00",
+        "startTime": "2026-12-21T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -374,12 +374,23 @@
       "textDescription": "",
       "temperatureF": 29,
       "windMph": 14,
-      "windGustMph": 23,
+      "windGustMph": null,
       "windDirection": 209,
       "humidity": 90,
       "representative": true
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.70f49f141153070c7553d162771f2f2d6e911066.004.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 21 at 6:54AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow. Additional snow accumulations up to one inch. Winds\ngusting as high as 50 mph.\n\n* WHERE...Plummer, Rosalia, Uniontown, La Crosse, Tekoa, Oakesdale,\nPotlatch, Moscow, Colfax, Genesee, and Pullman.\n\n* WHEN...Until 10 AM PST this morning.\n\n* IMPACTS...Untreated roads may experience a flash freeze this\nmorning. Plan on slippery road conditions.\n\n* ADDITIONAL DETAILS...Temperatures have dropped below freezing,\nraising concern for a flash freeze for the Monday morning commute.",
+        "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
+        "onset": "2026-12-21T06:54:00-08:00",
+        "ends": "2026-12-21T10:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70f49f141153070c7553d162771f2f2d6e911066.004.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.4bf4a9daf81d1935766b59d8857d72c590a22794.001.1",
         "event": "Special Weather Statement",
@@ -390,17 +401,6 @@
         "onset": "2026-12-21T05:54:00-08:00",
         "ends": "2026-12-21T07:45:00-08:00",
         "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4bf4a9daf81d1935766b59d8857d72c590a22794.001.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.004.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 21 at 4:54AM PST until December 21 at 10:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Blowing snow. Additional snow accumulations up to one inch.\nWinds gusting as high as 50 mph.\n\n* WHERE...Moscow, Rosalia, Tekoa, Plummer, La Crosse, Pullman,\nUniontown, Colfax, Potlatch, Oakesdale, and Genesee.\n\n* WHEN...Until 10 AM PST this morning.\n\n* IMPACTS...Untreated roads may experience a flash freeze this\nmorning. Plan on slippery road conditions.\n\n* ADDITIONAL DETAILS...Temperatures have dropped below freezing,\nraising concern for a flash freeze for the Monday morning commute.",
-        "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
-        "onset": "2026-12-21T04:54:00-08:00",
-        "ends": "2026-12-21T10:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c20eecd971b345f4d2ae8ac1fadf95e130a0a769.004.1"
       },
       {
         "id": "urn:oid:2.49.0.1.840.0.43bff1e166d9ad50ea320096f5b9ced2444f00ec.003.1",
@@ -416,10 +416,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
-      "next24In": 2.3,
-      "next48In": 2.3,
-      "next72In": 2.3,
-      "gridUpdated": "2026-12-21T13:06:27+00:00"
+      "next24In": 2.2,
+      "next48In": 2.2,
+      "next72In": 2.2,
+      "gridUpdated": "2026-12-21T15:01:45+00:00"
     }
   }
 }

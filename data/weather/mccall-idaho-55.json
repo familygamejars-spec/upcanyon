@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T07:00:00-07:00",
+      "startTime": "2026-12-21T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 20,
       "temperatureUnit": "F",
       "precipChance": 76,
-      "windSpeed": "20 mph",
+      "windSpeed": "14 mph",
       "windDirection": "WSW",
       "shortForecast": "Widespread Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 76,
-        "windSpeed": "20 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T08:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 62,
+        "windSpeed": "9 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-21T07:00:00-07:00",
+        "startTime": "2026-12-21T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 76,
-        "windSpeed": "8 to 20 mph",
+        "windSpeed": "8 to 14 mph",
         "windDirection": "SW",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Widespread snow showers. Mostly cloudy, with a high near 23. Southwest wind 8 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Widespread snow showers. Mostly cloudy, with a high near 23. Southwest wind 8 to 14 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,60?size=medium"
       },
       {
@@ -371,20 +371,20 @@
       "distanceKm": 1.8,
       "elevationM": 1530.096,
       "timestamp": "2026-12-21T13:51:00+00:00",
-      "textDescription": "Cloudy",
+      "textDescription": "",
       "temperatureF": 26,
-      "windMph": null,
-      "windGustMph": 24,
-      "windDirection": null,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 260,
       "humidity": 65,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 2.1,
-      "next48In": 2.5,
-      "next72In": 2.5,
+      "next24In": 2,
+      "next48In": 2.4,
+      "next72In": 2.4,
       "gridUpdated": "2026-12-21T06:29:33+00:00"
     }
   }
