@@ -1301,7 +1301,7 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, NB I-15 at MP 318 (500 W, Bountiful). 4 Left Lanes (of 5 Lanes) Blocked, Left Shoulder Blocked.",
+      "description": "Crash, NB I-15 at MP 318 (500 W, Bountiful). Left Lane (of 5 Lanes) Blocked, Left Shoulder Blocked.",
       "location": "",
       "county": "Davis",
       "lanesAffected": "Blocked",
@@ -1309,8 +1309,8 @@
       "severity": "Intermediate",
       "lat": 40.89969,
       "lon": -111.89294,
-      "reported": "2026-12-21T17:05:27.000Z",
-      "start": "2026-12-21T17:05:27.000Z",
+      "reported": "2026-12-21T17:09:37.000Z",
+      "start": "2026-12-21T17:09:37.000Z",
       "plannedEnd": null
     },
     {
@@ -1444,6 +1444,25 @@
       "lon": -111.87403,
       "reported": "2026-12-21T17:02:14.000Z",
       "start": "2026-12-21T17:02:14.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41279,
+      "roadway": "SR 158",
+      "direction": "Unknown",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, NB SR-158 at MP 5.7 (4100 N, North Ogden). Closed.",
+      "location": "",
+      "county": "Weber",
+      "lanesAffected": "Closed",
+      "fullClosure": true,
+      "severity": "Major",
+      "lat": 41.32307,
+      "lon": -111.82988,
+      "reported": "2026-12-21T17:09:13.000Z",
+      "start": "2026-12-21T17:09:13.000Z",
       "plannedEnd": null
     }
   ]
