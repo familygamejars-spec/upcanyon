@@ -3,6 +3,56 @@
   "staleAfterMinutes": 90,
   "data": [
     {
+      "id": "urn:oid:2.49.0.1.840.0.f17d64a325ca9adda89540fcce782fc138963276.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "headline": "Special Weather Statement issued December 21 at 12:58PM MST by NWS Salt Lake City UT",
+      "onset": "2026-12-21T12:58:00-07:00",
+      "ends": "2026-12-21T14:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f17d64a325ca9adda89540fcce782fc138963276.001.1",
+      "zones": [
+        "UTZ115",
+        "UTZ116",
+        "UTZ117",
+        "UTZ118",
+        "UTZ119",
+        "UTZ122",
+        "UTZ125"
+      ],
+      "rings": [
+        [
+          [
+            -113.84,
+            38
+          ],
+          [
+            -113.43,
+            38.3
+          ],
+          [
+            -112.13,
+            39.42
+          ],
+          [
+            -111.8,
+            39.08
+          ],
+          [
+            -113.09,
+            37.97
+          ],
+          [
+            -113.5,
+            37.68
+          ],
+          [
+            -113.84,
+            38
+          ]
+        ]
+      ]
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.1fcf8a297c837efd4a4d90548cec17974d3bbd3d.001.1",
       "event": "Special Weather Statement",
       "severity": "Moderate",
