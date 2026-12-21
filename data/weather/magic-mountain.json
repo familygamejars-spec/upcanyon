@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-20T22:00:00-07:00",
+        "startTime": "2026-12-20T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 16,
-        "windSpeed": "29 to 32 mph",
-        "windDirection": "SW",
+        "windSpeed": "21 to 32 mph",
+        "windDirection": "SSW",
         "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "Isolated snow showers after 11pm. Mostly cloudy. Low around 20, with temperatures rising to around 24 overnight. Southwest wind 29 to 32 mph, with gusts as high as 48 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Isolated snow showers after 11pm. Mostly cloudy. Low around 20, with temperatures rising to around 24 overnight. South southwest wind 21 to 32 mph, with gusts as high as 48 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-21T03:30:00+00:00",
+      "timestamp": "2026-12-21T05:05:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 45,
-      "windMph": 13,
-      "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 49,
+      "temperatureF": 46,
+      "windMph": 18,
+      "windGustMph": 28,
+      "windDirection": 180,
+      "humidity": 46,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 0.7,
+      "next24In": 0.8,
       "next48In": 5.5,
       "next72In": 5.5,
       "gridUpdated": "2026-12-20T23:13:42+00:00"
