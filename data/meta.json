@@ -26,8 +26,8 @@
   "idaho/events.json": {
     "source": "Idaho 511 (511.idaho.gov)",
     "updatedAt": "2026-12-21T15:21:56.494Z",
-    "lastAttemptAt": "2026-12-21T15:21:56.494Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-21T15:26:11.248Z",
+    "lastError": "HTTP 403 for https://511.idaho.gov/api/v2/get/event?key=REDACTED&format=json: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR",
     "changedAt": "2026-12-21T15:21:56.494Z",
     "staleAfterMinutes": 30
   },
@@ -42,8 +42,8 @@
   "idaho/roads.json": {
     "source": "Idaho 511 (511.idaho.gov)",
     "updatedAt": "2026-12-21T15:21:49.974Z",
-    "lastAttemptAt": "2026-12-21T15:21:49.974Z",
-    "lastError": null,
+    "lastAttemptAt": "2026-12-21T15:26:04.465Z",
+    "lastError": "HTTP 403 for https://511.idaho.gov/api/v3/get/winterroads?key=REDACTED&format=json: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR",
     "changedAt": "2026-12-21T15:11:48.276Z",
     "staleAfterMinutes": 30
   },
@@ -65,8 +65,8 @@
   },
   "udot/alerts.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:35.015Z",
-    "lastAttemptAt": "2026-12-21T15:21:35.015Z",
+    "updatedAt": "2026-12-21T15:25:50.336Z",
+    "lastAttemptAt": "2026-12-21T15:25:50.336Z",
     "lastError": null,
     "changedAt": "2026-12-21T14:51:40.381Z",
     "staleAfterMinutes": 30
@@ -81,56 +81,56 @@
   },
   "udot/events.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:28.008Z",
-    "lastAttemptAt": "2026-12-21T15:21:28.008Z",
+    "updatedAt": "2026-12-21T15:25:43.226Z",
+    "lastAttemptAt": "2026-12-21T15:25:43.226Z",
     "lastError": null,
     "changedAt": "2026-12-21T15:01:30.038Z",
     "staleAfterMinutes": 30
   },
   "udot/passes.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:21.115Z",
-    "lastAttemptAt": "2026-12-21T15:21:21.115Z",
+    "updatedAt": "2026-12-21T15:25:36.430Z",
+    "lastAttemptAt": "2026-12-21T15:25:36.430Z",
     "lastError": null,
-    "changedAt": "2026-12-21T15:21:21.115Z",
+    "changedAt": "2026-12-21T15:25:36.430Z",
     "staleAfterMinutes": 30
   },
   "udot/plow-history.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:42.063Z",
-    "lastAttemptAt": "2026-12-21T15:21:42.063Z",
+    "updatedAt": "2026-12-21T15:25:57.377Z",
+    "lastAttemptAt": "2026-12-21T15:25:57.377Z",
     "lastError": null,
-    "changedAt": "2026-12-21T15:21:42.063Z",
+    "changedAt": "2026-12-21T15:25:57.377Z",
     "staleAfterMinutes": 30
   },
   "udot/plows.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:42.062Z",
-    "lastAttemptAt": "2026-12-21T15:21:42.062Z",
+    "updatedAt": "2026-12-21T15:25:57.375Z",
+    "lastAttemptAt": "2026-12-21T15:25:57.375Z",
     "lastError": null,
-    "changedAt": "2026-12-21T15:21:42.062Z",
+    "changedAt": "2026-12-21T15:25:57.375Z",
     "staleAfterMinutes": 30
   },
   "udot/road-geometry.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:14.396Z",
-    "lastAttemptAt": "2026-12-21T15:21:14.396Z",
+    "updatedAt": "2026-12-21T15:25:29.307Z",
+    "lastAttemptAt": "2026-12-21T15:25:29.307Z",
     "lastError": null,
     "changedAt": "2026-11-29T10:18:50.896Z",
     "staleAfterMinutes": 3600
   },
   "udot/roads.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:14.394Z",
-    "lastAttemptAt": "2026-12-21T15:21:14.394Z",
+    "updatedAt": "2026-12-21T15:25:29.306Z",
+    "lastAttemptAt": "2026-12-21T15:25:29.306Z",
     "lastError": null,
     "changedAt": "2026-12-21T15:21:14.394Z",
     "staleAfterMinutes": 30
   },
   "udot/signs.json": {
     "source": "UDOT Traffic (udottraffic.utah.gov)",
-    "updatedAt": "2026-12-21T15:21:49.382Z",
-    "lastAttemptAt": "2026-12-21T15:21:49.382Z",
+    "updatedAt": "2026-12-21T15:26:04.226Z",
+    "lastAttemptAt": "2026-12-21T15:26:04.226Z",
     "lastError": null,
     "changedAt": "2026-12-21T14:38:46.376Z",
     "staleAfterMinutes": 30
