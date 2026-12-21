@@ -9,34 +9,21 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-21T07:26:42+00:00",
+    "forecastUpdated": "2026-12-21T07:51:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T23:00:00-08:00",
+      "startTime": "2026-12-21T00:00:00-08:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 100,
-      "windSpeed": "10 mph",
+      "windSpeed": "7 mph",
       "windDirection": "NE",
       "shortForecast": "Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "10 mph",
-        "windDirection": "NE",
-        "shortForecast": "Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T00:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 36,
+        "windSpeed": "16 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-20T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-21T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 100,
         "windSpeed": "5 to 17 mph",
-        "windDirection": "S",
+        "windDirection": "SW",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow before 4am, then rain and snow. Cloudy. Low around 29, with temperatures rising to around 32 overnight. South wind 5 to 17 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+        "detailedForecast": "Snow before 4am, then rain and snow. Cloudy. Low around 29, with temperatures rising to around 32 overnight. Southwest wind 5 to 17 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -370,34 +370,34 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-21T06:55:00+00:00",
-      "textDescription": "Snow",
+      "timestamp": "2026-12-21T07:35:00+00:00",
+      "textDescription": "Light Snow",
       "temperatureF": 28,
-      "windMph": null,
-      "windGustMph": 25,
-      "windDirection": null,
+      "windMph": 13,
+      "windGustMph": 22,
+      "windDirection": 30,
       "humidity": 100,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.4edca7e0bdd9ea51a40514e6764815aba5ddd202.003.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 20 at 1:09PM PST until December 21 at 10:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow. Additional snow accumulations between 6 and 12\ninches in the valleys.  12 to 18 inches in the mountains. Winds\ngusting as high as 40 mph Monday morning.\n\n* WHERE...Sandpoint, Clark Fork, Bonners Ferry, St. Maries, Kellogg,\nFernwood, Wallace, Priest River, Dobson Pass, Mullan, Schweitzer\nMountain Road, Lookout Pass, Athol, Pinehurst, Eastport, Fourth Of\nJuly Pass, and Osburn.\n\n* WHEN...Until 10 AM PST Monday.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpected difficult travel in the valleys Sunday and Sunday Night\nand during the MOnday morning commute. Gusty winds could create\nblowing and drifting snow.\n\n* ADDITIONAL DETAILS...Snow levels will rise briefly toward 4500 feet\nSunday evening in Shoshone County before lowering to valley floors\nearly Monday morning. Periods of heavy snow is expected between\nmidnight and 8AM Monday morning, especially between Sandpoint and\nBonners Ferry.",
+        "headline": "Winter Storm Warning issued December 20 at 11:48PM PST until December 21 at 10:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Heavy snow. Additional snow accumulations between 3 and 8\ninches.\n\n* WHERE...Fourth Of July Pass, Sandpoint, Wallace, Lookout Pass,\nMullan, Pinehurst, Schweitzer Mountain Road, Eastport, Dobson Pass,\nAthol, Fernwood, Bonners Ferry, St. Maries, Kellogg, Osburn, Clark\nFork, and Priest River.\n\n* WHEN...Until 10 AM PST Monday.\n\n* IMPACTS...Expected hazardous driving conditions in the mountains.\nExpect difficult travel during the Monday morning commute.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
-        "onset": "2026-12-20T13:09:00-08:00",
+        "onset": "2026-12-20T23:48:00-08:00",
         "ends": "2026-12-21T10:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4edca7e0bdd9ea51a40514e6764815aba5ddd202.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 6.2,
-      "next48In": 6.2,
-      "next72In": 6.2,
-      "gridUpdated": "2026-12-21T07:26:42+00:00"
+      "next24In": 5.8,
+      "next48In": 5.8,
+      "next72In": 5.8,
+      "gridUpdated": "2026-12-21T07:51:31+00:00"
     }
   }
 }

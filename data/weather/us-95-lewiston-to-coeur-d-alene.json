@@ -9,34 +9,21 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-21T07:26:42+00:00",
+    "forecastUpdated": "2026-12-21T07:51:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T23:00:00-08:00",
+      "startTime": "2026-12-21T00:00:00-08:00",
       "isDaytime": false,
-      "temperature": 39,
+      "temperature": 38,
       "temperatureUnit": "F",
       "precipChance": 97,
-      "windSpeed": "5 mph",
+      "windSpeed": "6 mph",
       "windDirection": "S",
       "shortForecast": "Light Rain",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 97,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T00:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 70,
+        "windSpeed": "12 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-20T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-21T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 98,
-        "windSpeed": "5 to 18 mph",
+        "windSpeed": "6 to 18 mph",
         "windDirection": "SW",
-        "shortForecast": "Light Rain then Rain And Snow",
-        "detailedForecast": "Rain before 1am, then rain and snow. Cloudy. Low around 28, with temperatures rising to around 30 overnight. Southwest wind 5 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,100/snow,100?size=medium"
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain before 1am, then rain and snow. Cloudy. Low around 28, with temperatures rising to around 30 overnight. Southwest wind 6 to 18 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
         "name": "Monday",
@@ -370,16 +370,27 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-21T05:11:00+00:00",
+      "timestamp": "2026-12-21T07:11:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
-      "windMph": 7,
-      "windGustMph": 29,
-      "windDirection": 211,
-      "humidity": 92,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 124,
+      "humidity": 99,
       "representative": true
     },
     "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.4edca7e0bdd9ea51a40514e6764815aba5ddd202.008.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 20 at 11:48PM PST until December 21 at 10:00AM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow. Additional snow accumulations around 1 to 3 inches.\nWinds gusting as high as 50 mph.\n\n* WHERE...Moscow, Rosalia, Tekoa, Plummer, La Crosse, Pullman,\nUniontown, Colfax, Potlatch, Oakesdale, and Genesee.\n\n* WHEN...Until 10 AM PST Monday.\n\n* IMPACTS...Plan on slippery road conditions. Winter travel\nconditions will be possible Monday morning.\n\n* ADDITIONAL DETAILS...Snow will return to the Palouse into Monday\nmorning with gusty winds.",
+        "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
+        "onset": "2026-12-20T23:48:00-08:00",
+        "ends": "2026-12-21T10:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4edca7e0bdd9ea51a40514e6764815aba5ddd202.008.1"
+      },
       {
         "id": "urn:oid:2.49.0.1.840.0.43bff1e166d9ad50ea320096f5b9ced2444f00ec.003.1",
         "event": "Wind Advisory",
@@ -390,17 +401,6 @@
         "onset": "2026-12-20T21:25:00-08:00",
         "ends": "2026-12-21T11:00:00-08:00",
         "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43bff1e166d9ad50ea320096f5b9ced2444f00ec.003.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.005.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 20 at 1:09PM PST until December 21 at 10:00AM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow. Additional snow accumulations up to two inches. Winds\ngusting as high as 50 mph Sunday night into Monday morning.\n\n* WHERE...Genesee, Pullman, Uniontown, Colfax, Potlatch, Oakesdale,\nTekoa, Rosalia, Plummer, La Crosse, and Moscow.\n\n* WHEN...Until 10 AM PST Monday.\n\n* IMPACTS...Plan on slippery road conditions. Winter travel\nconditions will be possible Sunday and again Monday morning.\n\n* ADDITIONAL DETAILS...Snow has tapered off.  Snow will return to the\nPalouse Sunday night into Monday morning with gusty winds.",
-        "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
-        "onset": "2026-12-20T13:09:00-08:00",
-        "ends": "2026-12-21T10:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.005.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
@@ -408,7 +408,7 @@
       "next24In": 3.2,
       "next48In": 3.4,
       "next72In": 3.4,
-      "gridUpdated": "2026-12-21T07:26:42+00:00"
+      "gridUpdated": "2026-12-21T07:51:31+00:00"
     }
   }
 }
