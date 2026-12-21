@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T23:13:42+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T17:00:00-07:00",
-      "isDaytime": true,
+      "startTime": "2026-12-20T18:00:00-07:00",
+      "isDaytime": false,
       "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 15,
-      "windSpeed": "18 mph",
+      "windSpeed": "20 mph",
       "windDirection": "S",
       "shortForecast": "Isolated Rain And Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "18 mph",
-        "windDirection": "S",
-        "shortForecast": "Isolated Rain And Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Isolated Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 16,
+        "windSpeed": "28 mph",
+        "windDirection": "W",
+        "shortForecast": "Isolated Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-20T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "18 mph",
-        "windDirection": "S",
-        "shortForecast": "Isolated Rain And Snow Showers",
-        "detailedForecast": "Isolated rain and snow showers. Mostly cloudy, with a high near 42. South wind around 18 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-20T18:00:00-07:00",
@@ -257,7 +244,7 @@
         "windSpeed": "6 to 13 mph",
         "windDirection": "NNW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 9.",
+        "detailedForecast": "Mostly clear, with a low around 9. North northwest wind 6 to 13 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "13 to 25 mph",
         "windDirection": "SE",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 24. New snow accumulation of around one inch possible.",
+        "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 24. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
+      },
+      {
+        "name": "Sunday",
+        "startTime": "2026-12-27T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 37,
+        "windSpeed": "2 to 21 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "A chance of snow showers before 5pm. Mostly cloudy, with a high near 29. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,20?size=medium"
       }
     ],
     "observation": {
@@ -370,31 +370,31 @@
       "stationName": "TOWN CREEK",
       "distanceKm": 24.4,
       "elevationM": 1415.796,
-      "timestamp": "2026-12-20T23:19:00+00:00",
+      "timestamp": "2026-12-21T00:19:00+00:00",
       "textDescription": "",
-      "temperatureF": 41,
-      "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 65,
-      "humidity": 79,
+      "temperatureF": 40,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 114,
+      "humidity": 75,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.8282bece34cc843125d20337bf452561092011f7.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.24d887d21067005be7d8df21644a37db6ddfffcc.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 20 at 12:30PM MST until December 21 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow accumulations of 2 to 4 inches in valleys, with 6 to 8\ninches above 7000 feet, through Monday morning. Gusty winds of 30\nto 40 mph early Monday morning.\n\n* WHERE...Boise Mountains and West Central Mountains. Lower amounts\nexpected west of the Long Valley and southwest of Idaho City.\n\n* WHEN...From 11 PM this evening to 11 AM MST Monday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Monday morning commute. Gusty winds could create\ndifficult travel conditions especially for high profile vehicles.\nRoads and overpasses, will likely become slick and hazardous with\nreduced visibility due to blowing snow.",
+        "headline": "Winter Weather Advisory issued December 20 at 5:49PM MST until December 21 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Strong wind gusts of 40 to 55 mph tonight along the front.\nSnow accumulations of 1 to 3 inches in valleys, with 6 inches above\n7000 feet, through Monday morning.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...From 11 PM this evening to 11 AM MST Monday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Monday morning commute. Gusty winds will bring down\ntree branches, cause a few power disruptions and could create\ndifficult travel conditions especially for high profile vehicles.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2026-12-20T23:00:00-07:00",
         "ends": "2026-12-21T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8282bece34cc843125d20337bf452561092011f7.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24d887d21067005be7d8df21644a37db6ddfffcc.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 0.4,
+      "next24In": 0.5,
       "next48In": 2.1,
       "next72In": 2.1,
       "gridUpdated": "2026-12-20T23:13:42+00:00"
