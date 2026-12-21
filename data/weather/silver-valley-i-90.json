@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-21T12:00:00-08:00",
+        "name": "Today",
+        "startTime": "2026-12-21T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 85,
-        "windSpeed": "5 to 12 mph",
+        "windSpeed": "5 to 14 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. High near 32, with temperatures falling to around 26 in the afternoon. Southwest wind 5 to 12 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Snow. Cloudy. High near 32, with temperatures falling to around 26 in the afternoon. Southwest wind 5 to 14 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-21T18:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-21T19:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 24,
+      "temperatureF": 31,
       "windMph": 6,
       "windGustMph": null,
-      "windDirection": 287,
-      "humidity": 94,
+      "windDirection": 220,
+      "humidity": 80,
       "representative": true
     },
     "alerts": [
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 1.3,
       "next48In": 1.3,
-      "next72In": 3.3,
+      "next72In": 3.4,
       "gridUpdated": "2026-12-21T18:31:52+00:00"
     }
   }
