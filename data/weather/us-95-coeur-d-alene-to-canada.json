@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-20T22:46:53+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T17:00:00-08:00",
-      "isDaytime": true,
+      "startTime": "2026-12-20T18:00:00-08:00",
+      "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 95,
-      "windSpeed": "14 mph",
+      "windSpeed": "16 mph",
       "windDirection": "N",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow_fzra,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow_fzra,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T17:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "14 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow_fzra,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T18:00:00-08:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T05:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 92,
+        "windSpeed": "12 mph",
+        "windDirection": "SW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-20T17:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "14 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow and a slight chance of freezing rain. Cloudy, with a high near 33. North wind around 14 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible. Little or no ice accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow_fzra,100?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-20T18:00:00-08:00",
@@ -257,7 +244,7 @@
         "windSpeed": "3 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 12.",
+        "detailedForecast": "Mostly cloudy, with a low around 12. West wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -363,21 +350,34 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely. Mostly cloudy, with a low around 30. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
+      },
+      {
+        "name": "Sunday",
+        "startTime": "2026-12-27T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 54,
+        "windSpeed": "2 to 6 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow before 5pm. Mostly cloudy, with a high near 37. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,40?size=medium"
       }
     ],
     "observation": {
-      "stationId": "ITDB4",
-      "stationName": "Granite Hill",
-      "distanceKm": 32.4,
-      "elevationM": 657.4536,
-      "timestamp": "2026-12-21T01:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 47,
+      "stationId": "KSZT",
+      "stationName": "Sandpoint, Sandpoint Airport",
+      "distanceKm": 3.4,
+      "elevationM": 648.0048,
+      "timestamp": "2026-12-21T01:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 30,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 34,
       "windDirection": null,
-      "humidity": 35,
-      "representative": false
+      "humidity": 86,
+      "representative": true
     },
     "alerts": [
       {
@@ -390,24 +390,13 @@
         "onset": "2026-12-20T13:09:00-08:00",
         "ends": "2026-12-21T10:00:00-08:00",
         "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.c46b99747642bf133af0e2e8b9eab6ee3cce049f.001.1",
-        "event": "Avalanche Watch",
-        "severity": "Unknown",
-        "headline": "Avalanche Watch issued December 20 at 6:43AM PST by NWS Spokane WA",
-        "description": "AVAOTX\n\nThe following message is transmitted at the request of the Idaho\nPanhandle Avalanche Center.\n\nThe Idaho Panhandle Avalanche Center in Sandpoint has issued a\nBACKCOUNTRY AVALANCHE WATCH for the following areas:\n\nNWS Missoula MT - MTZ001 (MTZ001) NWS Spokane WA - ID 017 (Bonner\nCounty)...ID 021 (Boundary County)...ID 055 (Kootenai\nCounty)...ID 079 (Shoshone County)\n\n* WHAT...An Avalanche Watch is in effect from Sunday 6 AM PST to\nSunday 6 PM PST.Very dangerous avalanche conditions could\ndevelop late on Sunday and last through Monday morning and raise\nthe danger to High (Level 4 of 5).\n\n* WHERE...The Selkirk, West and East Cabinet Mountains, and\nBitterroot Mountains - Silver Valley.\n\n* WHEN...In effect from Sun 06:00 PST to Sun 18:00 PST.\n\n* IMPACTS...Forecast snowfall amounts are sufficient to cause a widespread\ncycle of avalanches large enough to bury, injure, or kill a\nperson. Some of these avalanches could release naturally, and it\nwill be very easy for backcountry travelers to trigger them.\n\n* PRECAUTIONARY / PREPAREDNESS ACTIONS...Travel in or below\navalanche terrain is not recommended during this period.\n\nConsult http://www.idahopanhandleavalanche.org/ or www.avalanche.org\nfor more detailed information.\n\nSimilar avalanche danger may exist at locations outside the coverage\narea of this or any avalanche center.",
-        "instruction": null,
-        "onset": "2026-12-20T06:43:00-08:00",
-        "ends": "2026-12-20T18:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c46b99747642bf133af0e2e8b9eab6ee3cce049f.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 8.5,
-      "next48In": 8.5,
-      "next72In": 8.5,
+      "next24In": 8.4,
+      "next48In": 8.4,
+      "next72In": 8.4,
       "gridUpdated": "2026-12-20T22:46:53+00:00"
     }
   }
