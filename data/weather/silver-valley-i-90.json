@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-20T22:46:53+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T19:00:00-08:00",
+      "startTime": "2026-12-20T20:00:00-08:00",
       "isDaytime": false,
       "temperature": 36,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/rain,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T19:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 29,
-        "windSpeed": "8 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T20:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T07:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "15 mph",
+        "windDirection": "SW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-20T19:00:00-08:00",
+        "startTime": "2026-12-20T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,50?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2026-12-21T02:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 4,
-      "windGustMph": 6,
-      "windDirection": 204,
-      "humidity": 98,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1",
@@ -394,7 +381,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 5.5,
+      "next24In": 5.6,
       "next48In": 6.1,
       "next72In": 6.1,
       "gridUpdated": "2026-12-20T22:46:53+00:00"

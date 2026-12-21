@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T03:01:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T20:00:00-07:00",
+      "startTime": "2026-12-20T21:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 2,
-      "windSpeed": "26 mph",
-      "windDirection": "S",
+      "windSpeed": "31 mph",
+      "windDirection": "SSW",
       "shortForecast": "Patchy Blowing Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "26 mph",
-        "windDirection": "S",
-        "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/blizzard?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T21:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Snow And Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/blizzard,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 65,
+        "windSpeed": "26 mph",
+        "windDirection": "SW",
+        "shortForecast": "Snow Likely And Areas Of Blowing Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/blizzard,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-20T20:00:00-07:00",
+        "startTime": "2026-12-20T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 95,
-        "windSpeed": "26 to 37 mph",
-        "windDirection": "SSW",
+        "windSpeed": "29 to 37 mph",
+        "windDirection": "SW",
         "shortForecast": "Patchy Blowing Snow",
-        "detailedForecast": "Patchy blowing snow before 1am, then patchy blowing snow and a slight chance of snow between 1am and 4am, then snow and blowing snow. Cloudy. Low around 15, with temperatures rising to around 25 overnight. Wind chill values as low as 0. South southwest wind 26 to 37 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Patchy blowing snow before 1am, then patchy blowing snow and a slight chance of snow between 1am and 4am, then snow and blowing snow. Cloudy. Low around 15, with temperatures rising to around 25 overnight. Wind chill values as low as 0. Southwest wind 29 to 37 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/blizzard/blizzard,100?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Alpine",
       "distanceKm": 67.2,
       "elevationM": 1717.2432,
-      "timestamp": "2026-12-21T02:55:00+00:00",
+      "timestamp": "2026-12-21T03:35:00+00:00",
       "textDescription": "Mostly Cloudy",
-      "temperatureF": 41,
-      "windMph": 0,
+      "temperatureF": 39,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 56,
+      "windDirection": 120,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 3.6,
-      "next48In": 4.7,
-      "next72In": 4.7,
-      "gridUpdated": "2026-12-21T02:47:42+00:00"
+      "next24In": 3.5,
+      "next48In": 4.6,
+      "next72In": 4.6,
+      "gridUpdated": "2026-12-21T03:01:30+00:00"
     }
   }
 }
