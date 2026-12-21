@@ -9,34 +9,21 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-21T05:36:35+00:00",
+    "forecastUpdated": "2026-12-21T06:31:46+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-20T22:00:00-08:00",
+      "startTime": "2026-12-20T23:00:00-08:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 100,
-      "windSpeed": "12 mph",
+      "windSpeed": "10 mph",
       "windDirection": "NE",
       "shortForecast": "Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-20T22:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "12 mph",
-        "windDirection": "NE",
-        "shortForecast": "Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-20T23:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-21T10:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 36,
+        "windSpeed": "18 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-20T22:00:00-08:00",
+        "startTime": "2026-12-20T23:00:00-08:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 100,
         "windSpeed": "5 to 14 mph",
-        "windDirection": "SE",
+        "windDirection": "S",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow before 4am, then rain and snow. Cloudy. Low around 29, with temperatures rising to around 32 overnight. Southeast wind 5 to 14 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+        "detailedForecast": "Snow before 4am, then rain and snow. Cloudy. Low around 29, with temperatures rising to around 32 overnight. South wind 5 to 14 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -293,11 +293,11 @@
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 94,
-        "windSpeed": "2 to 6 mph",
-        "windDirection": "S",
+        "windSpeed": "1 to 6 mph",
+        "windDirection": "SW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 31. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,70?size=medium"
+        "detailedForecast": "Snow. Cloudy, with a low around 31. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,60?size=medium"
       },
       {
         "name": "Christmas Day",
@@ -305,11 +305,11 @@
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 63,
+        "precipChance": 61,
         "windSpeed": "3 to 7 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Cloudy, with a high near 36. Chance of precipitation is 60%.",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a high near 36. Chance of precipitation is 60%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
@@ -320,10 +320,10 @@
         "temperatureUnit": "F",
         "precipChance": 26,
         "windSpeed": "3 mph",
-        "windDirection": "SE",
-        "shortForecast": "Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A chance of snow before 10pm. Mostly cloudy, with a low around 29. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30/bkn?size=medium"
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow before 4am. Mostly cloudy, with a low around 29. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium"
       },
       {
         "name": "Saturday",
@@ -331,12 +331,12 @@
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 51,
+        "precipChance": 44,
         "windSpeed": "2 to 6 mph",
         "windDirection": "NE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 10am. Mostly cloudy, with a high near 36. Chance of precipitation is 50%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,50?size=medium"
+        "detailedForecast": "A chance of snow after 10am. Mostly cloudy, with a high near 36. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,40?size=medium"
       },
       {
         "name": "Saturday Night",
@@ -357,40 +357,16 @@
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 62,
-        "windSpeed": "6 mph",
+        "precipChance": 61,
+        "windSpeed": "2 to 6 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely before 10am, then a chance of rain and snow. Cloudy, with a high near 37. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,40?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSZT",
-      "stationName": "Sandpoint, Sandpoint Airport",
-      "distanceKm": 3.4,
-      "elevationM": 648.0048,
-      "timestamp": "2026-12-21T05:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 16,
-      "windGustMph": null,
-      "windDirection": 40,
-      "humidity": 93,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.679950b30154ba172e31126f96c2dcd13002b061.001.1",
-        "event": "Avalanche Warning",
-        "severity": "Unknown",
-        "headline": "Avalanche Warning issued December 20 at 7:48PM PST by NWS Spokane WA",
-        "description": "AVWOTX\n\nThe Idaho Panhandle Avalanche Center in Sandpoint has issued a\nBACKCOUNTRY AVALANCHE WARNING for the following areas:\nNWS Missoula MT - MTZ001 (MTZ001) NWS Spokane WA - ID 017 (Bonner\nCounty)...ID 021 (Boundary County)\n\n* WHAT...An Avalanche Warning is in effect from Sunday 7 PM to\nMonday 7 PM. Very dangerous avalanche conditions will develop\nfrom heavy snowfall and steady winds and will last through\nMonday evening. You can very easily trigger avalanches large\nenough to bury or kill you, and some will release spontaneously.\nAvoid travel in avalanche terrain during this period.\n\n* WHERE...The Selkirk Mountains, Purcell Mountains, and the West\nand East Cabinet Mountains above 4,000 feet.\n\n* WHEN...In effect from Sun 19:00 PST to Mon 19:00 PST.\n\n* IMPACTS...Heavy snowfall is expected to overload pre-existing weak\nsnow layers. It will be very likely for backcountry travelers\nto trigger avalanches and natural avalanches are likely.\nAvalanches can break wide across terrain features and run long\ndistances to lower elevations.\n\n* PRECAUTIONARY / PREPAREDNESS ACTIONS...Travel in avalanche\nterrain is not recommended during this period.\n\nConsult http://www.idahopanhandleavalanche.org/ or\nwww.avalanche.org for more detailed information.\n\nSimilar avalanche danger may exist at locations outside the\ncoverage area of this or any avalanche center.",
-        "instruction": null,
-        "onset": "2026-12-20T19:48:00-08:00",
-        "ends": "2026-12-20T23:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.679950b30154ba172e31126f96c2dcd13002b061.001.1"
-      },
       {
         "id": "urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.001.1",
         "event": "Winter Storm Warning",
@@ -405,10 +381,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
-      "next24In": 6.9,
-      "next48In": 6.9,
-      "next72In": 6.9,
-      "gridUpdated": "2026-12-21T05:36:35+00:00"
+      "next24In": 6.5,
+      "next48In": 6.5,
+      "next72In": 6.5,
+      "gridUpdated": "2026-12-21T06:31:46+00:00"
     }
   }
 }
