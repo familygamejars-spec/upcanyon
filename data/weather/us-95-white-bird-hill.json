@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "KGIC",
-      "stationName": "Grangeville - Idaho County Airport",
-      "distanceKm": 15.8,
-      "elevationM": 1001.8776,
-      "timestamp": "2026-12-21T02:35:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 51,
-      "windMph": null,
-      "windGustMph": 28,
-      "windDirection": null,
-      "humidity": 41,
+      "stationId": "PLFI1",
+      "stationName": "PITTSBURG LANDING",
+      "distanceKm": 27,
+      "elevationM": 413.6136,
+      "timestamp": "2026-12-21T01:11:00+00:00",
+      "textDescription": "",
+      "temperatureF": 39,
+      "windMph": 2,
+      "windGustMph": 6,
+      "windDirection": 325,
+      "humidity": 94,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.010.1",
+        "id": "urn:oid:2.49.0.1.840.0.22661a5e9373e12964a745164b2d090d72fa8d70.009.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 20 at 11:56AM MST until December 22 at 8:00AM MST by NWS Missoula MT",
-        "description": "...A STRONG COLD FRONT ON THIS HILLS OF THE ATMOSPHERIC WITH BRING\nSTRONG GUSTY WINDS, MODERATE TO BLOWING AND DRIFTING SNOW...\n\n.As the Atmospheric River moves out of the region, a strong cold\nfront will bring strong gusty winds, moderate to blowing and drifting\nsnow. Moderately strong snow bands will develop behind the front\nproducing further snow accumulations and gusty winds through Tuesday\nmorning.\n\n* WHAT...Snow expected. Total snow accumulations up to 3 inches.\nWinds gusting as high as 55 mph just ahead and along a cold front\nlate this evening. Reduced visibility due to blowing and drifting\nsnow is possible.\n\n* WHERE...Camas Prairie, White Bird Grade, Greer Grade, Highway 95\nSlate Creek to Riggins, and Grangeville and vicinity.\n\n* WHEN...From 10 PM this evening to 7 AM PST Tuesday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning and evening commutes.\nGusty winds could bring down tree branches.",
+        "headline": "Winter Weather Advisory issued December 20 at 8:16PM MST until December 22 at 8:00AM MST by NWS Missoula MT",
+        "description": "* WHAT...Snow expected. Total snow accumulations up to 3 inches.\nWinds gusting as high as 55 mph just ahead and along a cold front\nlate this evening. Reduced visibility due to blowing and drifting\nsnow is possible.\n\n* WHERE...White Bird Grade, Grangeville and vicinity, Camas Prairie,\nGreer Grade, and Highway 95 Slate Creek to Riggins.\n\n* WHEN...From 10 PM this evening to 7 AM PST Tuesday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Monday morning and evening commutes.\nGusty winds could bring down tree branches.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2026-12-20T23:00:00-07:00",
         "ends": "2026-12-22T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bf710738ecfb16b347bc113f79bf274cf466c9cc.010.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.22661a5e9373e12964a745164b2d090d72fa8d70.009.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
