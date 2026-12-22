@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-22T01:00:00-08:00",
+        "startTime": "2026-12-22T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 8,
         "temperatureUnit": "F",
         "precipChance": 7,
         "windSpeed": "5 mph",
-        "windDirection": "N",
+        "windDirection": "NW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 8. Wind chill values as low as -1. North wind around 5 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 8. Wind chill values as low as -1. Northwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0.1,
-      "next72In": 10.8,
+      "next72In": 10.9,
       "gridUpdated": "2026-12-22T06:31:50+00:00"
     }
   }

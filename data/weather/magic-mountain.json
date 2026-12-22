@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-22T02:00:00-07:00",
+        "startTime": "2026-12-22T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 49,
-        "windSpeed": "18 mph",
+        "windSpeed": "15 to 18 mph",
         "windDirection": "W",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Mostly cloudy. Low around 11, with temperatures rising to around 15 overnight. Wind chill values as low as -2. West wind around 18 mph, with gusts as high as 32 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "A chance of snow showers. Mostly cloudy. Low around 11, with temperatures rising to around 15 overnight. Wind chill values as low as -2. West wind 15 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-22T08:35:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 25,
-      "windMph": 11,
+      "timestamp": "2026-12-22T08:53:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 24,
+      "windMph": 15,
       "windGustMph": null,
       "windDirection": 230,
-      "humidity": 80,
+      "humidity": 77,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 2.1,
-      "next48In": 2.1,
+      "next24In": 2,
+      "next48In": 2,
       "next72In": 2.5,
       "gridUpdated": "2026-12-22T06:29:31+00:00"
     }
