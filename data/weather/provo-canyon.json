@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-22T15:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-22T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 71,
         "windSpeed": "10 mph",
-        "windDirection": "WNW",
+        "windDirection": "W",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. High near 23, with temperatures falling to around 21 in the afternoon. West northwest wind around 10 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
+        "detailedForecast": "Snow likely. Mostly cloudy. High near 23, with temperatures falling to around 21 in the afternoon. Wind chill values as low as 7. West wind around 10 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,70?size=medium"
       },
       {
         "name": "Tonight",

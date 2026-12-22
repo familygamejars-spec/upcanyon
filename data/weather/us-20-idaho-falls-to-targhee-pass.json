@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-22T15:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-22T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 19,
         "temperatureUnit": "F",
-        "precipChance": 2,
+        "precipChance": 3,
         "windSpeed": "6 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 19, with temperatures falling to around 14 in the afternoon. North wind around 6 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "windDirection": "NNW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 19, with temperatures falling to around 14 in the afternoon. North northwest wind around 6 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD55",
-      "stationName": "Henry's Lake",
-      "distanceKm": 42,
-      "elevationM": 2016.8616,
-      "timestamp": "2026-12-22T21:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 13,
-      "windMph": null,
-      "windGustMph": 28,
-      "windDirection": null,
-      "humidity": 76,
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 54.5,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-22T22:10:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 25,
+      "windMph": 9,
+      "windGustMph": null,
+      "windDirection": 350,
+      "humidity": 36,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 3.3,
+      "next72In": 3.4,
       "gridUpdated": "2026-12-22T18:31:09+00:00"
     }
   }
