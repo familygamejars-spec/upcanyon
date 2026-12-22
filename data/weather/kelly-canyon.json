@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-22T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-22T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 17,
         "temperatureUnit": "F",
         "precipChance": 12,
-        "windSpeed": "7 to 10 mph",
-        "windDirection": "NW",
+        "windSpeed": "9 mph",
+        "windDirection": "NNW",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 17, with temperatures falling to around 13 in the afternoon. Northwest wind 7 to 10 mph, with gusts as high as 20 mph.",
+        "detailedForecast": "Partly sunny. High near 17, with temperatures falling to around 13 in the afternoon. North northwest wind around 9 mph, with gusts as high as 20 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-22T18:00:00+00:00",
+      "timestamp": "2026-12-22T18:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 15,
-      "windGustMph": 21,
-      "windDirection": 223,
-      "humidity": 81,
+      "temperatureF": 23,
+      "windMph": 14,
+      "windGustMph": 17,
+      "windDirection": 235,
+      "humidity": 76,
       "representative": true
     },
     "alerts": [],
@@ -384,8 +384,8 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 1.1,
-      "gridUpdated": "2026-12-22T17:30:50+00:00"
+      "next72In": 1.6,
+      "gridUpdated": "2026-12-22T18:31:09+00:00"
     }
   }
 }
