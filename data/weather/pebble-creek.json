@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-22T11:31:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T07:00:00-07:00",
+      "startTime": "2026-12-22T08:00:00-07:00",
       "isDaytime": true,
       "temperature": 14,
       "temperatureUnit": "F",
-      "precipChance": 16,
+      "precipChance": 27,
       "windSpeed": "12 mph",
-      "windDirection": "WSW",
-      "shortForecast": "Slight Chance Light Snow",
+      "windDirection": "W",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "precipChance": 16,
-        "windSpeed": "12 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T08:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-22T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 9,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "5 mph",
+        "windDirection": "N",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-22T07:00:00-07:00",
+        "startTime": "2026-12-22T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 16,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 26.2,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-22T13:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 8,
-      "windGustMph": 21,
-      "windDirection": 211,
-      "humidity": 79,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 37.8,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-22T14:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 23,
+      "windMph": 18,
+      "windGustMph": null,
+      "windDirection": 240,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
