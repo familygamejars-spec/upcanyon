@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-22T18:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T11:00:00-07:00",
+      "startTime": "2026-12-22T12:00:00-07:00",
       "isDaytime": true,
       "temperature": 16,
       "temperatureUnit": "F",
-      "precipChance": 7,
+      "precipChance": 4,
       "windSpeed": "15 mph",
-      "windDirection": "WNW",
+      "windDirection": "NW",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "15 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T12:00:00-07:00",
@@ -176,6 +163,19 @@
         "precipChance": 0,
         "windSpeed": "7 mph",
         "windDirection": "NNW",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-22T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 11,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "NW",
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
@@ -379,7 +379,19 @@
       "humidity": null,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.9182314ab70d9c68652bb4a2413b00e9d4020b03.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 22 at 12:43PM MST until December 25 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations 5 to 10 inches.\nWinds gusting as high as 40 mph.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...From 11 AM Thursday to 11 AM MST Christmas Day.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact the Thursday evening travel. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.\n\n* ADDITIONAL DETAILS...Travel could be especially difficult on Idaho\nHighway 55.",
+        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
+        "onset": "2026-12-24T11:00:00-07:00",
+        "ends": "2026-12-25T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9182314ab70d9c68652bb4a2413b00e9d4020b03.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
       "next24In": 0,

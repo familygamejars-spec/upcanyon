@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-22T18:31:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T11:00:00-07:00",
+      "startTime": "2026-12-22T12:00:00-07:00",
       "isDaytime": true,
       "temperature": 10,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 10,
-        "temperatureUnit": "F",
-        "precipChance": 80,
-        "windSpeed": "10 mph",
-        "windDirection": "NW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T12:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-22T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 4,
+        "temperatureUnit": "F",
+        "precipChance": 6,
+        "windSpeed": "6 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-22T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-22T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 10,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "NW",
         "shortForecast": "Light Snow",
         "detailedForecast": "Snow. Mostly cloudy. High near 10, with temperatures falling to around 7 in the afternoon. Wind chill values as low as -7. Northwest wind around 10 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,90?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-22T18:20:00+00:00",
+      "timestamp": "2026-12-22T18:40:00+00:00",
       "textDescription": "",
       "temperatureF": 18,
-      "windMph": 3,
-      "windGustMph": 6,
-      "windDirection": 320.5,
-      "humidity": 84,
+      "windMph": 9,
+      "windGustMph": 20,
+      "windDirection": 313.8,
+      "humidity": 78,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 2.1,
-      "next48In": 2.1,
-      "next72In": 2.2,
+      "next24In": 1.9,
+      "next48In": 1.9,
+      "next72In": 2.1,
       "gridUpdated": "2026-12-22T18:31:29+00:00"
     }
   }
