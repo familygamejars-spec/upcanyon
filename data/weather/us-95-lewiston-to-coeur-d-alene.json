@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
-      "elevationM": 774.8016,
-      "timestamp": "2026-12-22T22:11:00+00:00",
-      "textDescription": "",
-      "temperatureF": 24,
-      "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 247,
-      "humidity": 67,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.003.1",
@@ -395,7 +382,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0,
-      "next48In": 1.6,
+      "next48In": 1.7,
       "next72In": 1.7,
       "gridUpdated": "2026-12-22T23:11:27+00:00"
     }
