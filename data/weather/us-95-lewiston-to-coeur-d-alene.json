@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-21T22:21:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T15:00:00-08:00",
+      "startTime": "2026-12-21T16:00:00-08:00",
       "isDaytime": true,
-      "temperature": 29,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 78,
-      "windSpeed": "8 mph",
-      "windDirection": "W",
-      "shortForecast": "Light Snow",
+      "precipChance": 51,
+      "windSpeed": "7 mph",
+      "windDirection": "SW",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T15:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "8 mph",
-        "windDirection": "W",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T16:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-22T03:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 28,
+        "windSpeed": "2 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-21T15:00:00-08:00",
+        "startTime": "2026-12-21T16:00:00-08:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "8 mph",
+        "precipChance": 51,
+        "windSpeed": "7 mph",
         "windDirection": "SW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 31, with temperatures falling to around 28 in the afternoon. Southwest wind around 8 mph, with gusts as high as 20 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 31, with temperatures falling to around 28 in the afternoon. Southwest wind around 7 mph, with gusts as high as 18 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -379,19 +379,7 @@
       "humidity": 88,
       "representative": true
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.beb8a73c270100d1872c4157159e8a20cffcd064.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 21 at 3:04PM PST by NWS Spokane WA",
-        "description": "At 304 PM PST, Doppler radar was tracking snow showers over Colfax,\nor 13 miles northwest of Pullman, moving east at 25 mph.\n\nLocations impacted include...\nPullman, Moscow, Colfax, Troy, Potlatch, Kendrick, Palouse, Tekoa,\nGarfield, Albion, Oakesdale, Malden, Onaway, Farmington, Tensed,\nPrinceton, Viola and Belmont.\n\nThis includes the following highways...\nU.S. Highway 195 in Washington between mile markers 11 and 39...and\nbetween mile markers 40 and 45...and between mile markers 46 and\n63...and near mile marker 64. U.S. Highway 95 in Idaho between mile\nmarkers 334 and 387.",
-        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nUse extra caution if you must travel into or through this snow\nshowers. Rapid changes in visibility and potentially slick roads are\nlikely to lead to accidents. Consider delaying travel until the snow\nshower passes your location.\n\nA rapid drop in temperatures will lead to the rapid formation of\nblack ice on area roadways. Black ice is nearly impossible to see and\nroadways may appear wet. Please use extreme caution, especially on\nbridges, overpasses and around curves. Allow plenty of stopping\ndistance and avoid braking suddenly.",
-        "onset": "2026-12-21T15:04:00-08:00",
-        "ends": "2026-12-21T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.beb8a73c270100d1872c4157159e8a20cffcd064.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0.8,
