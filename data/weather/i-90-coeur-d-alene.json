@@ -9,7 +9,7 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-22T18:25:57+00:00",
+    "forecastUpdated": "2026-12-22T20:31:57+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-22T12:00:00-08:00",
@@ -205,7 +205,7 @@
         "windSpeed": "5 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 6. Wind chill values as low as -2. East wind around 5 mph.",
+        "detailedForecast": "Mostly clear, with a low around 6. Wind chill values as low as -3. East wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -309,7 +309,7 @@
         "windSpeed": "7 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy, with a low around 28. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 28. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       },
       {
@@ -370,22 +370,34 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-22T19:30:00+00:00",
+      "timestamp": "2026-12-22T20:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 26,
-      "windMph": 3,
-      "windGustMph": 7,
-      "windDirection": 237,
-      "humidity": 66,
+      "temperatureF": 27,
+      "windMph": 2,
+      "windGustMph": 8,
+      "windDirection": 262,
+      "humidity": 62,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.004.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 22 at 12:28PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 4 inches in the\nvalleys.  6 to 10 inches in the mountains.\n\n* WHERE...St. Maries, Wallace, Dobson Pass, Kellogg, Fernwood,\nMullan, Osburn, Fourth Of July Pass, Lookout Pass, and Pinehurst.\n\n* WHEN...From 4 AM Thursday to 4 PM PST Friday.\n\n* IMPACTS...Be prepared for winter travel conditions.  Travel could\nbe challenging at times across Lookout Pass.",
+        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
+        "onset": "2026-12-24T04:00:00-08:00",
+        "ends": "2026-12-25T16:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.004.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0,
-      "next48In": 2.1,
+      "next48In": 2.3,
       "next72In": 5.1,
-      "gridUpdated": "2026-12-22T18:25:57+00:00"
+      "gridUpdated": "2026-12-22T20:31:57+00:00"
     }
   }
 }

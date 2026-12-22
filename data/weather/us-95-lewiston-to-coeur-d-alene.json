@@ -9,7 +9,7 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-22T18:25:57+00:00",
+    "forecastUpdated": "2026-12-22T20:31:57+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-22T12:00:00-08:00",
@@ -370,22 +370,34 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-22T18:11:00+00:00",
+      "timestamp": "2026-12-22T20:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
-      "windMph": 3,
-      "windGustMph": 9,
-      "windDirection": 232,
-      "humidity": 71,
+      "temperatureF": 28,
+      "windMph": 4,
+      "windGustMph": 10,
+      "windDirection": 217,
+      "humidity": 61,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.003.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 22 at 12:28PM PST until December 24 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 3 inches.\n\n* WHERE...Plummer, Coeur d'Alene, Fairfield, Colfax, La Crosse,\nPotlatch, Davenport, Rosalia, Hayden, Rockford, Oakesdale, Moscow,\nUniontown, Spokane Valley, Pullman, Post Falls, Cheney, Genesee,\nAirway Heights, Worley, Downtown Spokane, and Tekoa.\n\n* WHEN...From 4 AM to 4 PM PST Thursday.\n\n* IMPACTS...Travel could be difficult. Roads, and especially bridges\nand overpasses, will likely become snow covered leading to winter\ntravel conditions.\n\n* ADDITIONAL DETAILS...Warmer air will move into the area Thursday\nafternoon into Thursday evening with temperatures warming above\nfreezing.",
+        "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
+        "onset": "2026-12-24T04:00:00-08:00",
+        "ends": "2026-12-24T16:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.003.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0,
-      "next48In": 1,
+      "next48In": 1.1,
       "next72In": 1.7,
-      "gridUpdated": "2026-12-22T18:25:57+00:00"
+      "gridUpdated": "2026-12-22T20:31:57+00:00"
     }
   }
 }
