@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-22T18:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T13:00:00-07:00",
+      "startTime": "2026-12-22T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 35,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "14 mph",
-        "windDirection": "NW",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-22T13:00:00-07:00",
+        "startTime": "2026-12-22T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KMAN",
-      "stationName": "Nampa Municipal Airport",
-      "distanceKm": 7.3,
-      "elevationM": 772.9728,
-      "timestamp": "2026-12-22T19:55:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 34,
-      "windMph": 16,
-      "windGustMph": 22,
-      "windDirection": 330,
-      "humidity": 40,
-      "representative": true
+      "stationId": "KEUL",
+      "stationName": "Caldwell - Caldwell Industrial Airport",
+      "distanceKm": 14.7,
+      "elevationM": 737.9208,
+      "timestamp": "2026-12-22T20:30:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 37,
+      "windMph": 17,
+      "windGustMph": null,
+      "windDirection": 280,
+      "humidity": 35,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
