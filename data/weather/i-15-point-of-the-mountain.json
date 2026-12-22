@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-22T02:56:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T22:00:00-07:00",
+      "startTime": "2026-12-21T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 26,
+      "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "5 mph",
+      "precipChance": 1,
+      "windSpeed": "3 mph",
       "windDirection": "NNW",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "5 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-21T23:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-22T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 53,
+        "windSpeed": "6 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-21T22:00:00-07:00",
+        "startTime": "2026-12-21T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 15,
         "windSpeed": "5 mph",
         "windDirection": "NNE",
-        "shortForecast": "Partly Cloudy then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5am. Partly cloudy. Low around 20, with temperatures rising to around 22 overnight. North northeast wind around 5 mph. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/sct/snow,20?size=medium"
+        "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy. Low around 20, with temperatures rising to around 22 overnight. North northeast wind around 5 mph. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       },
       {
         "name": "Tuesday",
@@ -370,13 +370,13 @@
       "stationName": "South Valley Regional Airport",
       "distanceKm": 17.8,
       "elevationM": 1400.8608,
-      "timestamp": "2026-12-22T04:55:00+00:00",
+      "timestamp": "2026-12-22T05:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
+      "temperatureF": 23,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 280,
-      "humidity": 80,
+      "windDirection": 290,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [],
