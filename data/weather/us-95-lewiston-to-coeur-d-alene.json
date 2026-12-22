@@ -370,32 +370,20 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-22T01:11:00+00:00",
+      "timestamp": "2026-12-22T02:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 8,
-      "windGustMph": 14,
-      "windDirection": 218,
-      "humidity": 99,
+      "temperatureF": 28,
+      "windMph": 2,
+      "windGustMph": 16,
+      "windDirection": 207,
+      "humidity": 94,
       "representative": true
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.da65f9318839c747ab43348dd221b61e0361c9f5.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 21 at 5:49PM PST by NWS Spokane WA",
-        "description": "At 549 PM PST, Doppler radar was tracking snow showers along a line\nfrom 16 miles southwest of Plummer to 20 miles south of Lookout Pass,\nor along a line from 28 miles southwest of St. Maries to 22 miles\nsouth of Wallace, moving east at 35 mph.\n\nLocations impacted include...\nMoscow, St. Maries, Plummer, Troy, Potlatch, Deary, Bovill,\nParkline, Onaway, Tensed, Clarkia, Fernwood, Calder, Santa,\nHuckleberry Campground, St. Joe, Emida, Helmer, Avery and Harvard.",
-        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nIcy roads are possible as the snow melts on the roads then quickly\nrefreezes.\n\nConditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
-        "onset": "2026-12-21T17:49:00-08:00",
-        "ends": "2026-12-21T18:30:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.da65f9318839c747ab43348dd221b61e0361c9f5.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 0.5,
+      "next24In": 0.4,
+      "next48In": 0.4,
       "next72In": 2.6,
       "gridUpdated": "2026-12-21T22:21:32+00:00"
     }
