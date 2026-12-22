@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-22T05:00:00-07:00",
+        "startTime": "2026-12-22T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "0 mph",
         "windDirection": "",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 12. Wind around 0 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow after 5am. Partly cloudy, with a low around 12. Wind around 0 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-22T11:40:00+00:00",
+      "timestamp": "2026-12-22T12:15:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 21,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 150,
+      "windDirection": 180,
       "humidity": 79,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.98&lon=-111.35",
     "snow": {
-      "next24In": 1.6,
-      "next48In": 1.6,
-      "next72In": 1.6,
+      "next24In": 1.5,
+      "next48In": 1.5,
+      "next72In": 1.5,
       "gridUpdated": "2026-12-22T06:31:26+00:00"
     }
   }

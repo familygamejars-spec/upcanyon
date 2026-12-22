@@ -370,16 +370,28 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-22T11:40:00+00:00",
+      "timestamp": "2026-12-22T12:15:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 21,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 150,
+      "windDirection": 180,
       "humidity": 79,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.9865746eba5dab33ac1b808eb5d643f710be2fbb.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 22 at 5:35AM MST by NWS Salt Lake City UT",
+        "description": "At 535 AM MST, Winter driving conditions can be expected through 7 AM\nas an area of snow crosses the central and southern Wasatch Front\nalong with the Tooele Valley. With cold surface temperatures this\nsnow will stick to all untreated surfaces and result in slick road\nconditions, particularly on overpasses and secondary roads. Mountain\nroutes will also be impacted including Parleys Canyon as well as Big\nand Little Cottonwood Canyons.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Provo, Sandy, Murray, Tooele,\nPayson, Grantsville, Park City, West Jordan, Orem, Taylorsville,\nSouth Jordan, Lehi, Draper, Riverton, Spanish Fork, Pleasant Grove,\nCottonwood Heights and Springville.\n\nThis includes the following highways...\nInterstate 80 in Utah between mile markers 77 and 119...and between\nmile markers 123 and 128. US Route 6 between mile markers 142 and\n160...and between mile markers 174 and 183. Interstate 15 between\nmile markers 242 and 312.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nConditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+        "onset": "2026-12-22T05:35:00-07:00",
+        "ends": "2026-12-22T07:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9865746eba5dab33ac1b808eb5d643f710be2fbb.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.27&lon=-111.71",
     "snow": {
       "next24In": 1.6,
