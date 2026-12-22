@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-22T06:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T23:00:00-07:00",
+      "startTime": "2026-12-22T00:00:00-07:00",
       "isDaytime": false,
       "temperature": 12,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 12,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "3 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T00:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-22T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "13 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-21T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-22T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 11,
         "temperatureUnit": "F",
@@ -366,32 +366,20 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-22T06:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 24,
-      "windMph": 2,
-      "windGustMph": 6,
-      "windDirection": 212,
-      "humidity": 55,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-22T06:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 25,
+      "windMph": 15,
+      "windGustMph": null,
+      "windDirection": 220,
+      "humidity": 74,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.a0f8d2b5c295d1e13e9320c55982768c05d5fadc.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 21 at 11:37PM MST by NWS Pocatello ID",
-        "description": "At 1137 PM MST, Doppler radar was tracking an area of moderate snow\nnear Cold Water Rest Area, or 13 miles southwest of Neeley, moving\neast at 25 mph. Visibility has been dropping to a half mile at times\nwith some snow accumulation on the roadway.\n\nLocations impacted include...\nPocatello, American Falls, Malad, McCammon, Malta, Neeley, American\nFalls Reservoir, Lake Walcott, Chubbuck, Inkom, Arimo, Rockland,\nFort Hall Bannock Peak, Holbrook Summit, Fort Hall Bannock Creek\nLodge, Juniper, Cold Water Rest Area, Pocatello Airport,\nPleasantview and Portneuf Gap. Portions of I-84, I-86, and I-15 are\nalso being impacted.",
-        "instruction": "Conditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
-        "onset": "2026-12-21T23:37:00-07:00",
-        "ends": "2026-12-22T00:15:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a0f8d2b5c295d1e13e9320c55982768c05d5fadc.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
       "next24In": 0.8,

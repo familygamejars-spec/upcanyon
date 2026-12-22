@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-22T06:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-21T23:00:00-07:00",
+      "startTime": "2026-12-22T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 29,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 19,
-      "windSpeed": "6 mph",
+      "windSpeed": "5 mph",
       "windDirection": "WSW",
       "shortForecast": "Slight Chance Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-21T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 19,
-        "windSpeed": "6 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T00:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-22T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "7 mph",
+        "windDirection": "NW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-21T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-22T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 19,
-        "windSpeed": "6 mph",
+        "windSpeed": "5 mph",
         "windDirection": "WSW",
         "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "A slight chance of snow showers before 2am. Partly cloudy, with a low around 22. West southwest wind around 6 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+        "detailedForecast": "A slight chance of snow showers before 2am. Partly cloudy, with a low around 22. West southwest wind around 5 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 55.6,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-22T06:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 2,
-      "windGustMph": 11,
-      "windDirection": 204,
-      "humidity": 68,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 58.3,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-22T06:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 21,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 160,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0.1,
       "next48In": 0.1,
-      "next72In": 1.4,
+      "next72In": 1.5,
       "gridUpdated": "2026-12-22T06:29:31+00:00"
     }
   }
