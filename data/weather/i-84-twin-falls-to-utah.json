@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-22T09:00:00-07:00",
+        "startTime": "2026-12-22T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 14,
+        "precipChance": 15,
         "windSpeed": "20 to 31 mph",
         "windDirection": "W",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 28, with temperatures falling to around 26 in the afternoon. West wind 20 to 31 mph, with gusts as high as 41 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
+        "shortForecast": "Slight Chance Light Snow then Partly Sunny",
+        "detailedForecast": "A slight chance of snow before 8am. Partly sunny. High near 28, with temperatures falling to around 26 in the afternoon. West wind 20 to 31 mph, with gusts as high as 41 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20/wind_bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-22T15:50:00+00:00",
+      "timestamp": "2026-12-22T16:05:00+00:00",
       "textDescription": "Clear and Windy",
       "temperatureF": 25,
-      "windMph": 21,
-      "windGustMph": 31,
+      "windMph": 20,
+      "windGustMph": 26,
       "windDirection": 270,
-      "humidity": 86,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.2,
+      "next72In": 0.3,
       "gridUpdated": "2026-12-22T11:31:06+00:00"
     }
   }

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-22T09:00:00-07:00",
+        "startTime": "2026-12-22T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 19,
         "temperatureUnit": "F",
-        "precipChance": 10,
+        "precipChance": 23,
         "windSpeed": "1 to 6 mph",
         "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 19, with temperatures falling to around 13 in the afternoon. Northwest wind 1 to 6 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "shortForecast": "Slight Chance Light Snow then Mostly Cloudy",
+        "detailedForecast": "A slight chance of snow before 8am. Mostly cloudy. High near 19, with temperatures falling to around 13 in the afternoon. Northwest wind 1 to 6 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-22T14:54:00+00:00",
+      "timestamp": "2026-12-22T15:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 11,
-      "windMph": 2,
+      "temperatureF": 12,
+      "windMph": 1,
       "windGustMph": 5,
-      "windDirection": 351,
+      "windDirection": 327,
       "humidity": 87,
       "representative": false
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 2.7,
+      "next72In": 2.9,
       "gridUpdated": "2026-12-22T11:31:06+00:00"
     }
   }

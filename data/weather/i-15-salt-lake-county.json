@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-22T09:00:00-07:00",
+        "startTime": "2026-12-22T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 82,
-        "windSpeed": "2 to 9 mph",
+        "windSpeed": "1 to 9 mph",
         "windDirection": "NW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 31, with temperatures falling to around 28 in the afternoon. Northwest wind 2 to 9 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow. Mostly cloudy. High near 31, with temperatures falling to around 28 in the afternoon. Northwest wind 1 to 9 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "South Valley Regional Airport",
       "distanceKm": 8.8,
       "elevationM": 1400.8608,
-      "timestamp": "2026-12-22T15:15:00+00:00",
-      "textDescription": "Unknown Precipitation",
-      "temperatureF": 23,
+      "timestamp": "2026-12-22T15:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 25,
       "windMph": 6,
       "windGustMph": null,
-      "windDirection": 210,
+      "windDirection": 160,
       "humidity": 93,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",
     "snow": {
-      "next24In": 2.7,
-      "next48In": 2.7,
-      "next72In": 2.7,
+      "next24In": 2.6,
+      "next48In": 2.6,
+      "next72In": 2.6,
       "gridUpdated": "2026-12-22T06:31:26+00:00"
     }
   }
