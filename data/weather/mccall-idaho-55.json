@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-22T11:00:00-07:00",
+        "startTime": "2026-12-22T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 19,
         "temperatureUnit": "F",
         "precipChance": 30,
-        "windSpeed": "3 to 8 mph",
-        "windDirection": "NW",
+        "windSpeed": "2 to 8 mph",
+        "windDirection": "WNW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 5pm. Partly sunny, with a high near 19. Northwest wind 3 to 8 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow showers before 5pm. Partly sunny, with a high near 19. West northwest wind 2 to 8 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -370,22 +370,22 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-22T17:40:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 18,
-      "windMph": 7,
+      "timestamp": "2026-12-22T18:30:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 19,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 280,
-      "humidity": 79,
+      "windDirection": 260,
+      "humidity": 68,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 0.2,
+      "next24In": 0,
       "next48In": 0.2,
-      "next72In": 3.8,
-      "gridUpdated": "2026-12-22T06:29:31+00:00"
+      "next72In": 6.2,
+      "gridUpdated": "2026-12-22T18:29:30+00:00"
     }
   }
 }
