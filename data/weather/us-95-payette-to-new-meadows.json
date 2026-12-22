@@ -183,20 +183,7 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-22T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "3 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 22. West southwest wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
-      },
-      {
-        "name": "Tuesday",
+        "name": "Today",
         "startTime": "2026-12-22T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-22T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
@@ -257,7 +244,7 @@
         "windSpeed": "2 mph",
         "windDirection": "SSE",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers. Mostly cloudy, with a high near 35. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow showers. Mostly cloudy, with a high near 35. South southeast wind around 2 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,90?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Patchy Fog then Partly Sunny",
         "detailedForecast": "Patchy fog before 8am. Partly sunny, with a high near 34.",
         "icon": "https://api.weather.gov/icons/land/day/fog/bkn?size=medium"
+      },
+      {
+        "name": "Monday Night",
+        "startTime": "2026-12-28T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Mostly Cloudy then Slight Chance Snow Showers",
+        "detailedForecast": "A slight chance of snow showers after 5am. Mostly cloudy, with a low around 22.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       }
     ],
     "observation": {
@@ -370,13 +370,13 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-22T13:00:00+00:00",
+      "timestamp": "2026-12-22T13:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 17,
-      "windMph": 3,
-      "windGustMph": 7,
-      "windDirection": 285,
-      "humidity": 80,
+      "temperatureF": 16,
+      "windMph": 2,
+      "windGustMph": null,
+      "windDirection": 261,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [],

@@ -183,20 +183,7 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-22T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 2,
-        "temperatureUnit": "F",
-        "precipChance": 55,
-        "windSpeed": "7 mph",
-        "windDirection": "W",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. Low around 2, with temperatures rising to around 5 overnight. Wind chill values as low as -7. West wind around 7 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
-      },
-      {
-        "name": "Tuesday",
+        "name": "Today",
         "startTime": "2026-12-22T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 10,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-22T18:00:00-07:00",
         "isDaytime": false,
         "temperature": -4,
@@ -231,7 +218,7 @@
         "windSpeed": "7 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 7. Wind chill values as low as -13. West wind around 7 mph.",
+        "detailedForecast": "Mostly sunny. High near 7, with temperatures falling to around 3 in the afternoon. Wind chill values as low as -13. West wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=medium"
       },
       {
@@ -244,7 +231,7 @@
         "windSpeed": "6 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around -2. Southwest wind around 6 mph.",
+        "detailedForecast": "Mostly clear, with a low around -2. Wind chill values as low as -10. Southwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "7 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 23.",
+        "detailedForecast": "Mostly sunny, with a high near 23. South southwest wind around 7 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -270,7 +257,7 @@
         "windSpeed": "6 to 12 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy, with a low around 15.",
+        "detailedForecast": "A slight chance of snow after 5am. Mostly cloudy, with a low around 15. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,20?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "Mostly sunny, with a high near 26.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+      },
+      {
+        "name": "Monday Night",
+        "startTime": "2026-12-28T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 13,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "5 to 9 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 13.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       }
     ],
     "observation": {
@@ -370,33 +370,33 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-22T13:00:00+00:00",
+      "timestamp": "2026-12-22T13:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 8,
-      "windMph": 0,
-      "windGustMph": 2,
-      "windDirection": 0,
-      "humidity": 87,
+      "temperatureF": 10,
+      "windMph": 4,
+      "windGustMph": 5,
+      "windDirection": 112.4,
+      "humidity": 88,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.9865746eba5dab33ac1b808eb5d643f710be2fbb.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.132243280254b9a6a47d234d6ae8152ae7835462.001.1",
         "event": "Special Weather Statement",
         "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 22 at 5:35AM MST by NWS Salt Lake City UT",
-        "description": "At 535 AM MST, Winter driving conditions can be expected through 7 AM\nas an area of snow crosses the central and southern Wasatch Front\nalong with the Tooele Valley. With cold surface temperatures this\nsnow will stick to all untreated surfaces and result in slick road\nconditions, particularly on overpasses and secondary roads. Mountain\nroutes will also be impacted including Parleys Canyon as well as Big\nand Little Cottonwood Canyons.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Provo, Sandy, Murray, Tooele,\nPayson, Grantsville, Park City, West Jordan, Orem, Taylorsville,\nSouth Jordan, Lehi, Draper, Riverton, Spanish Fork, Pleasant Grove,\nCottonwood Heights and Springville.\n\nThis includes the following highways...\nInterstate 80 in Utah between mile markers 77 and 119...and between\nmile markers 123 and 128. US Route 6 between mile markers 142 and\n160...and between mile markers 174 and 183. Interstate 15 between\nmile markers 242 and 312.",
-        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.\n\nConditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
-        "onset": "2026-12-22T05:35:00-07:00",
-        "ends": "2026-12-22T07:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9865746eba5dab33ac1b808eb5d643f710be2fbb.001.1"
+        "headline": "Special Weather Statement issued December 22 at 6:46AM MST by NWS Salt Lake City UT",
+        "description": "At 646 AM MST, Winter driving conditions can be expected through 8 AM\nacross the central and southern Wasatch Front along with the Tooele\nValley, as the next round of snow brings an additional 1 to 2 inches\nof accumulation. With cold surface temperatures this snow will stick\nto all untreated surfaces and result in slick road conditions,\nparticularly on overpasses and secondary roads. Mountain routes will\nalso be impacted including Parleys Canyon as well as Big and Little\nCottonwood Canyons.\n\nLocations impacted include...\nSalt Lake City, West Valley City, Provo, Sandy, Murray, Tooele,\nPayson, Grantsville, Park City, West Jordan, Orem, Taylorsville,\nSouth Jordan, Lehi, Draper, Riverton, Spanish Fork, Pleasant Grove,\nCottonwood Heights and Springville.\n\nThis includes the following highways...\nInterstate 80 in Utah between mile markers 77 and 119...and between\nmile markers 123 and 128. US Route 6 between mile markers 142 and\n160...and between mile markers 174 and 183. Interstate 15 between\nmile markers 242 and 312.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.",
+        "onset": "2026-12-22T06:46:00-07:00",
+        "ends": "2026-12-22T08:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.132243280254b9a6a47d234d6ae8152ae7835462.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 4.9,
-      "next48In": 4.9,
-      "next72In": 4.9,
+      "next24In": 4.8,
+      "next48In": 4.8,
+      "next72In": 4.8,
       "gridUpdated": "2026-12-22T06:31:26+00:00"
     }
   }
