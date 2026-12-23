@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-23T17:31:23+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-23T10:00:00-07:00",
+      "startTime": "2026-12-23T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 1,
+      "temperature": 6,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-23T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 1,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "S",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-23T11:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 0,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-23T10:00:00-07:00",
+        "startTime": "2026-12-23T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 12,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 54.5,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-23T17:15:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 14,
-      "windMph": 11,
-      "windGustMph": null,
-      "windDirection": 220,
-      "humidity": 73,
+      "stationId": "IPFI1",
+      "stationName": "ISLAND PARK",
+      "distanceKm": 20.1,
+      "elevationM": 1931.5176,
+      "timestamp": "2026-12-23T16:54:00+00:00",
+      "textDescription": "",
+      "temperatureF": -4,
+      "windMph": 0,
+      "windGustMph": 3,
+      "windDirection": 67,
+      "humidity": 72,
       "representative": false
     },
     "alerts": [],
