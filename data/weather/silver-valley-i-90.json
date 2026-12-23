@@ -9,34 +9,21 @@
     "gridX": 186,
     "gridY": 73,
     "elevationM": 914.0952,
-    "forecastUpdated": "2026-12-23T04:21:05+00:00",
+    "forecastUpdated": "2026-12-23T04:56:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T20:00:00-08:00",
+      "startTime": "2026-12-22T21:00:00-08:00",
       "isDaytime": false,
-      "temperature": 14,
+      "temperature": 11,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
-      "windDirection": "S",
+      "windDirection": "SE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T20:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T21:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T08:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 10,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-22T20:00:00-08:00",
+        "startTime": "2026-12-22T21:00:00-08:00",
         "isDaytime": false,
         "temperature": 7,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-23T03:45:00+00:00",
+      "timestamp": "2026-12-23T04:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 20,
+      "temperatureF": 19,
       "windMph": 1,
       "windGustMph": 3,
-      "windDirection": 252,
+      "windDirection": 329,
       "humidity": 89,
       "representative": true
     },
@@ -397,7 +397,7 @@
       "next24In": 0,
       "next48In": 2.4,
       "next72In": 2.6,
-      "gridUpdated": "2026-12-23T04:21:05+00:00"
+      "gridUpdated": "2026-12-23T04:56:27+00:00"
     }
   }
 }
