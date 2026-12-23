@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-23T12:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-23T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "5 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 24, with temperatures falling to around 20 in the afternoon. West wind around 5 mph.",
+        "detailedForecast": "Sunny. High near 24, with temperatures falling to around 20 in the afternoon. Wind chill values as low as 9. West wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 16.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-23T18:40:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 19,
+      "timestamp": "2026-12-23T18:53:00+00:00",
+      "textDescription": "",
+      "temperatureF": 20,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 62,
+      "humidity": 59,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.14&lon=-111.83",
     "snow": {
       "next24In": 0,
-      "next48In": 0.2,
+      "next48In": 0.3,
       "next72In": 1.3,
       "gridUpdated": "2026-12-23T18:31:23+00:00"
     }

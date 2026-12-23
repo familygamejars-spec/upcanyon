@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-23T12:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-23T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "1 to 5 mph",
-        "windDirection": "W",
+        "windDirection": "WNW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 15, with temperatures falling to around 12 in the afternoon. West wind 1 to 5 mph.",
+        "detailedForecast": "Sunny. High near 15, with temperatures falling to around 12 in the afternoon. West northwest wind 1 to 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-23T18:30:00+00:00",
+      "timestamp": "2026-12-23T19:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 19,
+      "temperatureF": 20,
       "windMph": 5,
-      "windGustMph": 13,
-      "windDirection": 212,
-      "humidity": 59,
+      "windGustMph": null,
+      "windDirection": 202,
+      "humidity": 56,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
       "next24In": 0,
-      "next48In": 0.7,
+      "next48In": 0.8,
       "next72In": 1.5,
       "gridUpdated": "2026-12-23T18:31:09+00:00"
     }
