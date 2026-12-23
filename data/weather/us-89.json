@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-22T14:00:00-07:00",
+        "startTime": "2026-12-22T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 48,
-        "windSpeed": "6 mph",
+        "precipChance": 21,
+        "windSpeed": "5 mph",
         "windDirection": "NW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. High near 30, with temperatures falling to around 25 in the afternoon. Northwest wind around 6 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow. Partly sunny. High near 30, with temperatures falling to around 25 in the afternoon. Northwest wind around 5 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-22T23:35:00+00:00",
+      "timestamp": "2026-12-23T00:10:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 23,
-      "windMph": 0,
+      "temperatureF": 25,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 74,
+      "windDirection": 330,
+      "humidity": 58,
       "representative": false
     },
     "alerts": [],

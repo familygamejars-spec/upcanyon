@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-22T16:00:00-07:00",
+        "startTime": "2026-12-22T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 21,
-        "windSpeed": "14 to 17 mph",
+        "precipChance": 0,
+        "windSpeed": "14 mph",
         "windDirection": "WNW",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "Isolated snow showers before 5pm. Mostly sunny, with a high near 23. West northwest wind 14 to 17 mph, with gusts as high as 28 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 23. West northwest wind around 14 mph, with gusts as high as 24 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Jerome County Airport",
       "distanceKm": 78.2,
       "elevationM": 1225.9056,
-      "timestamp": "2026-12-22T23:20:00+00:00",
-      "textDescription": "Clear and Windy",
-      "temperatureF": 27,
-      "windMph": 22,
+      "timestamp": "2026-12-23T00:10:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 25,
+      "windMph": 18,
       "windGustMph": null,
-      "windDirection": 280,
-      "humidity": 54,
+      "windDirection": 290,
+      "humidity": 63,
       "representative": false
     },
     "alerts": [
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
+      "next48In": 0.1,
       "next72In": 5.2,
       "gridUpdated": "2026-12-22T22:36:48+00:00"
     }

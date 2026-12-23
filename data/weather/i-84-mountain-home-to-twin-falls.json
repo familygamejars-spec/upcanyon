@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-22T16:00:00-07:00",
+        "startTime": "2026-12-22T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "17 to 21 mph",
-        "windDirection": "NW",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "Isolated snow showers before 5pm. Sunny, with a high near 35. Northwest wind 17 to 21 mph, with gusts as high as 31 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "precipChance": 2,
+        "windSpeed": "17 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 35. West northwest wind around 17 mph, with gusts as high as 28 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KMUO",
-      "stationName": "Mountain Home Air Force Base",
-      "distanceKm": 46.4,
-      "elevationM": 912.876,
-      "timestamp": "2026-12-22T22:55:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 33,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 38,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
