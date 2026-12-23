@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-23T12:06:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-23T07:00:00-08:00",
+      "startTime": "2026-12-23T08:00:00-08:00",
       "isDaytime": true,
-      "temperature": 7,
+      "temperature": 9,
       "temperatureUnit": "F",
       "precipChance": 2,
       "windSpeed": "5 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-23T07:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 7,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-23T08:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T19:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-23T07:00:00-08:00",
+        "startTime": "2026-12-23T08:00:00-08:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "5 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 22. Wind chill values as low as -2. East wind around 5 mph.",
+        "detailedForecast": "Partly sunny, with a high near 22. East wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-23T14:45:00+00:00",
+      "timestamp": "2026-12-23T15:45:00+00:00",
       "textDescription": "",
       "temperatureF": 12,
       "windMph": 2,
-      "windGustMph": 5,
-      "windDirection": 333,
+      "windGustMph": 3,
+      "windDirection": 358,
       "humidity": 89,
       "representative": true
     },
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0.6,
+      "next24In": 0.7,
       "next48In": 4.2,
       "next72In": 4.5,
       "gridUpdated": "2026-12-23T12:06:49+00:00"
