@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-23T05:00:00-07:00",
+        "startTime": "2026-12-23T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
-        "precipChance": 6,
+        "precipChance": 10,
         "windSpeed": "1 mph",
-        "windDirection": "N",
+        "windDirection": "NNW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 14. North wind around 1 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 14. North northwest wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 13.5,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-23T11:05:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-23T11:55:00+00:00",
+      "textDescription": "Partly Cloudy",
       "temperatureF": 19,
       "windMph": 3,
       "windGustMph": null,
-      "windDirection": 170,
+      "windDirection": 180,
       "humidity": 73,
       "representative": false
     },

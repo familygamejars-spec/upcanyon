@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-23T05:00:00-07:00",
+        "startTime": "2026-12-23T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 0,
         "temperatureUnit": "F",
         "precipChance": 4,
-        "windSpeed": "3 mph",
-        "windDirection": "W",
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 0, with temperatures rising to around 2 overnight. Wind chill values as low as -6. West wind around 3 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 0, with temperatures rising to around 2 overnight. Wind chill values as low as -6. West northwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 15.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-23T11:00:00+00:00",
+      "timestamp": "2026-12-23T12:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 4,
+      "temperatureF": 3,
       "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 0,
+      "windGustMph": null,
+      "windDirection": 330.5,
       "humidity": 87,
       "representative": false
     },
