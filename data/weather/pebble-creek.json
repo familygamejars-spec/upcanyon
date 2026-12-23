@@ -9,7 +9,7 @@
     "gridX": 116,
     "gridY": 42,
     "elevationM": 2272.8936,
-    "forecastUpdated": "2026-12-23T06:31:07+00:00",
+    "forecastUpdated": "2026-12-23T11:31:05+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-23T04:00:00-07:00",
@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-23T01:00:00-07:00",
+        "startTime": "2026-12-23T04:00:00-07:00",
         "isDaytime": false,
         "temperature": -3,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "NW",
+        "windSpeed": "2 mph",
+        "windDirection": "WNW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around -3, with temperatures rising to around 0 overnight. Wind chill values as low as -4. Northwest wind around 3 mph.",
+        "detailedForecast": "Partly cloudy. Low around -3, with temperatures rising to around 0 overnight. Wind chill values as low as 0. West northwest wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 26.2,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-23T10:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 11,
-      "windMph": 6,
-      "windGustMph": 9,
-      "windDirection": 74,
-      "humidity": 76,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 37.8,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-23T11:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 12,
+      "windMph": 9,
+      "windGustMph": null,
+      "windDirection": 210,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [],
