@@ -9,7 +9,7 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-23T04:56:27+00:00",
+    "forecastUpdated": "2026-12-23T06:31:06+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-22T22:00:00-08:00",
@@ -218,7 +218,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Cloudy then Light Snow",
-        "detailedForecast": "Snow after 4am. Mostly cloudy. Low around 24, with temperatures rising to around 28 overnight. Southeast wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow after 4am. Mostly cloudy. Low around 24, with temperatures rising to around 28 overnight. Southeast wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,80?size=medium"
       },
       {
@@ -244,7 +244,7 @@
         "windSpeed": "2 to 6 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Mostly cloudy, with a low around 32. South wind 2 to 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "Rain and snow. Mostly cloudy, with a low around 32. South wind 2 to 6 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,50?size=medium"
       },
       {
@@ -279,11 +279,11 @@
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "7 mph",
+        "precipChance": 79,
+        "windSpeed": "5 to 9 mph",
         "windDirection": "SE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between 10am and 4pm, then rain and snow. Mostly cloudy, with a high near 37. Chance of precipitation is 80%.",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow after 10am. Mostly cloudy, with a high near 37. Chance of precipitation is 80%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium"
       },
       {
@@ -292,11 +292,11 @@
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 78,
-        "windSpeed": "2 to 6 mph",
+        "precipChance": 79,
+        "windSpeed": "3 to 9 mph",
         "windDirection": "S",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Mostly cloudy, with a low around 32. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow. Mostly cloudy, with a low around 32. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,70?size=medium"
       },
       {
@@ -305,8 +305,8 @@
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "2 mph",
+        "precipChance": 22,
+        "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Slight Chance Light Snow then Partly Sunny",
         "detailedForecast": "A slight chance of snow before 10am. Partly sunny, with a high near 37. Chance of precipitation is 20%. Little or no snow accumulation expected.",
@@ -319,7 +319,7 @@
         "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 to 8 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "Mostly cloudy, with a low around 27.",
@@ -332,7 +332,7 @@
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "5 mph",
+        "windSpeed": "9 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "Mostly cloudy, with a high near 37.",
@@ -342,13 +342,13 @@
         "name": "Monday Night",
         "startTime": "2026-12-28T18:00:00-08:00",
         "isDaytime": false,
-        "temperature": 28,
+        "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 8,
-        "windSpeed": "5 mph",
+        "windSpeed": "7 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 28.",
+        "detailedForecast": "Mostly cloudy, with a low around 29.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -357,8 +357,8 @@
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "3 mph",
+        "precipChance": 13,
+        "windSpeed": "6 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "Mostly cloudy, with a high near 38.",
@@ -370,34 +370,34 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-23T05:11:00+00:00",
+      "timestamp": "2026-12-23T06:11:00+00:00",
       "textDescription": "",
       "temperatureF": 10,
       "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 196,
-      "humidity": 86,
+      "windGustMph": null,
+      "windDirection": 41,
+      "humidity": 84,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.005.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 22 at 12:28PM PST until December 24 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 3 inches.\n\n* WHERE...Plummer, Coeur d'Alene, Fairfield, Colfax, La Crosse,\nPotlatch, Davenport, Rosalia, Hayden, Rockford, Oakesdale, Moscow,\nUniontown, Spokane Valley, Pullman, Post Falls, Cheney, Genesee,\nAirway Heights, Worley, Downtown Spokane, and Tekoa.\n\n* WHEN...From 4 AM to 4 PM PST Thursday.\n\n* IMPACTS...Travel could be difficult. Roads, and especially bridges\nand overpasses, will likely become snow covered leading to winter\ntravel conditions.\n\n* ADDITIONAL DETAILS...Warmer air will move into the area Thursday\nafternoon into Thursday evening with temperatures warming above\nfreezing.",
+        "headline": "Winter Weather Advisory issued December 22 at 10:19PM PST until December 24 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 3 inches.\n\n* WHERE...Coeur d'Alene, Airway Heights, Rockford, Rosalia, Post\nFalls, Fairfield, Hayden, Potlatch, Plummer, Worley, Spokane\nValley, Cheney, La Crosse, Uniontown, Davenport, Moscow, Downtown\nSpokane, Tekoa, Pullman, Oakesdale, Colfax, and Genesee.\n\n* WHEN...From 4 AM to 4 PM PST Thursday.\n\n* IMPACTS...Travel could be difficult. Roads, and especially bridges\nand overpasses, will likely become snow covered leading to winter\ntravel conditions.\n\n* ADDITIONAL DETAILS...Warmer air will move into the area Thursday\nafternoon into Thursday evening with temperatures warming above\nfreezing.",
         "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
         "onset": "2026-12-24T04:00:00-08:00",
         "ends": "2026-12-24T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.005.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0,
-      "next48In": 1,
-      "next72In": 1,
-      "gridUpdated": "2026-12-23T04:56:27+00:00"
+      "next48In": 1.1,
+      "next72In": 1.1,
+      "gridUpdated": "2026-12-23T06:31:06+00:00"
     }
   }
 }

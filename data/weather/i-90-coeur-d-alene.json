@@ -9,7 +9,7 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-23T04:56:27+00:00",
+    "forecastUpdated": "2026-12-23T06:31:06+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-22T22:00:00-08:00",
@@ -218,7 +218,7 @@
         "windSpeed": "6 mph",
         "windDirection": "NE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 10pm. Mostly cloudy. Low around 21, with temperatures rising to around 25 overnight. Northeast wind around 6 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow after 10pm. Mostly cloudy. Low around 21, with temperatures rising to around 25 overnight. Northeast wind around 6 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,80?size=medium"
       },
       {
@@ -244,7 +244,7 @@
         "windSpeed": "3 to 8 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 31. South wind 3 to 8 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 31. South wind 3 to 8 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,60?size=medium"
       },
       {
@@ -279,12 +279,12 @@
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 72,
+        "precipChance": 75,
         "windSpeed": "7 mph",
         "windDirection": "E",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely after 10am. Mostly cloudy, with a high near 35. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,70?size=medium"
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow after 10am. Mostly cloudy, with a high near 35. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium"
       },
       {
         "name": "Saturday Night",
@@ -292,11 +292,11 @@
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
-        "precipChance": 84,
+        "precipChance": 83,
         "windSpeed": "7 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 29. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 29. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       },
       {
@@ -305,7 +305,7 @@
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
-        "precipChance": 53,
+        "precipChance": 52,
         "windSpeed": "3 to 7 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
@@ -316,26 +316,26 @@
         "name": "Sunday Night",
         "startTime": "2026-12-27T18:00:00-08:00",
         "isDaytime": false,
-        "temperature": 21,
+        "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "3 to 7 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 21.",
+        "detailedForecast": "Mostly cloudy, with a low around 20.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Monday",
         "startTime": "2026-12-28T06:00:00-08:00",
         "isDaytime": true,
-        "temperature": 33,
+        "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "7 mph",
         "windDirection": "NE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 33.",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny, with a high near 32.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,34 +370,34 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-23T05:30:00+00:00",
+      "timestamp": "2026-12-23T06:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 17,
-      "windMph": 3,
-      "windGustMph": 5,
-      "windDirection": 147,
-      "humidity": 83,
+      "temperatureF": 16,
+      "windMph": 2,
+      "windGustMph": null,
+      "windDirection": 161,
+      "humidity": 85,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.004.1",
+        "id": "urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.006.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 22 at 12:28PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 4 inches in the\nvalleys.  6 to 10 inches in the mountains.\n\n* WHERE...St. Maries, Wallace, Dobson Pass, Kellogg, Fernwood,\nMullan, Osburn, Fourth Of July Pass, Lookout Pass, and Pinehurst.\n\n* WHEN...From 4 AM Thursday to 4 PM PST Friday.\n\n* IMPACTS...Be prepared for winter travel conditions.  Travel could\nbe challenging at times across Lookout Pass.",
+        "headline": "Winter Weather Advisory issued December 22 at 10:19PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 4 inches in the\nvalleys.  6 to 10 inches in the mountains.\n\n* WHERE...Wallace, Fernwood, Fourth Of July Pass, Mullan, Lookout\nPass, Pinehurst, Dobson Pass, Osburn, Kellogg, and St. Maries.\n\n* WHEN...From 4 AM Thursday to 4 PM PST Friday.\n\n* IMPACTS...Be prepared for winter travel conditions.  Travel could\nbe challenging at times across Lookout Pass.",
         "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
         "onset": "2026-12-24T04:00:00-08:00",
         "ends": "2026-12-25T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ad2375cd7a48ee0d2d61567dea6c84067fd1d11.004.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5532e148c8e4f4667d13fcbc96657d09c026193.006.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0,
-      "next48In": 3.6,
-      "next72In": 4,
-      "gridUpdated": "2026-12-23T04:56:27+00:00"
+      "next48In": 4,
+      "next72In": 4.5,
+      "gridUpdated": "2026-12-23T06:31:06+00:00"
     }
   }
 }
