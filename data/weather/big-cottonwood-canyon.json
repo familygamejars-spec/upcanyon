@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-23T06:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-23T04:00:00-07:00",
+      "startTime": "2026-12-23T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 1,
+      "temperature": -2,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "6 mph",
-      "windDirection": "NW",
-      "shortForecast": "Partly Cloudy",
+      "precipChance": 3,
+      "windSpeed": "7 mph",
+      "windDirection": "WNW",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-23T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 1,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "6 mph",
-        "windDirection": "NW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-23T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 5,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "8 mph",
+        "windDirection": "NW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-23T01:00:00-07:00",
+        "startTime": "2026-12-23T00:00:00-07:00",
         "isDaytime": false,
         "temperature": -3,
         "temperatureUnit": "F",
