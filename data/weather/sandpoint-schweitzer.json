@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-23T08:00:00-08:00",
+        "startTime": "2026-12-23T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 15,
-        "windSpeed": "3 mph",
+        "windSpeed": "5 mph",
         "windDirection": "W",
         "shortForecast": "Partly Sunny then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 4pm. Partly sunny. High near 15, with temperatures falling to around 13 in the afternoon. Wind chill values as low as -3. West wind around 3 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow after 4pm. Partly sunny. High near 15, with temperatures falling to around 13 in the afternoon. Wind chill values as low as -6. West wind around 5 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
       },
       {
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 1.6,
+      "next24In": 1.7,
       "next48In": 10.2,
       "next72In": 10.6,
       "gridUpdated": "2026-12-23T12:06:49+00:00"

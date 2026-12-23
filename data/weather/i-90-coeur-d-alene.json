@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-23T08:00:00-08:00",
+        "startTime": "2026-12-23T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 22,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "5 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 22. East wind around 5 mph.",
+        "detailedForecast": "Partly sunny, with a high near 22. Wind chill values as low as -2. East wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 12,
       "windMph": 2,
-      "windGustMph": 3,
+      "windGustMph": null,
       "windDirection": 358,
       "humidity": 89,
       "representative": true
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0.7,
+      "next24In": 0.8,
       "next48In": 4.2,
       "next72In": 4.5,
       "gridUpdated": "2026-12-23T12:06:49+00:00"
