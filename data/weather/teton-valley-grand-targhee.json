@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-22T22:00:00-07:00",
+        "startTime": "2026-12-22T21:00:00-07:00",
         "isDaytime": false,
         "temperature": -5,
         "temperatureUnit": "F",
-        "precipChance": 2,
+        "precipChance": 3,
         "windSpeed": "6 mph",
-        "windDirection": "NW",
+        "windDirection": "NNW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around -5, with temperatures rising to around 0 overnight. Wind chill values as low as -12. Northwest wind around 6 mph.",
+        "detailedForecast": "Partly cloudy. Low around -5, with temperatures rising to around 0 overnight. Wind chill values as low as -12. North northwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0.2,
-      "next72In": 9.4,
+      "next72In": 9.5,
       "gridUpdated": "2026-12-23T04:01:23+00:00"
     }
   }
