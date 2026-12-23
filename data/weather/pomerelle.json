@@ -12,44 +12,18 @@
     "forecastUpdated": "2026-12-23T11:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-23T05:00:00-07:00",
-      "isDaytime": false,
-      "temperature": 3,
+      "startTime": "2026-12-23T07:00:00-07:00",
+      "isDaytime": true,
+      "temperature": 2,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "17 mph",
-      "windDirection": "WNW",
-      "shortForecast": "Partly Cloudy",
+      "windSpeed": "16 mph",
+      "windDirection": "W",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-23T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 3,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "17 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-23T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 2,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "16 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-23T07:00:00-07:00",
@@ -179,25 +153,38 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 10,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "9 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 9,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "10 mph",
+        "windDirection": "W",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-23T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 0,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "17 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 0, with temperatures rising to around 3 overnight. Wind chill values as low as -17. West northwest wind around 17 mph, with gusts as high as 24 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
-      },
-      {
-        "name": "Wednesday",
-        "startTime": "2026-12-23T06:00:00-07:00",
+        "name": "Today",
+        "startTime": "2026-12-23T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 13,
         "temperatureUnit": "F",
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
-        "name": "Wednesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-23T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 7,
@@ -231,7 +218,7 @@
         "windSpeed": "9 to 17 mph",
         "windDirection": "SSW",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 25. Wind chill values as low as -3. South southwest wind 9 to 17 mph, with gusts as high as 26 mph.",
+        "detailedForecast": "Partly sunny. High near 25, with temperatures falling to around 22 in the afternoon. Wind chill values as low as -3. South southwest wind 9 to 17 mph, with gusts as high as 26 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "13 to 16 mph",
         "windDirection": "WSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy, with a high near 24. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Mostly cloudy, with a high near 24. West southwest wind 13 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -363,27 +350,40 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "Partly sunny, with a high near 27.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+      },
+      {
+        "name": "Tuesday Night",
+        "startTime": "2026-12-29T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 19,
+        "temperatureUnit": "F",
+        "precipChance": 40,
+        "windSpeed": "9 to 20 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow after 11pm. Mostly cloudy, with a low around 19. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,40?size=medium"
       }
     ],
     "observation": {
-      "stationId": "RCKI1",
-      "stationName": "CITY OF ROCKS",
-      "distanceKm": 24.8,
-      "elevationM": 1623.06,
-      "timestamp": "2026-12-23T12:58:00+00:00",
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-23T13:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 14,
-      "windMph": 5,
+      "temperatureF": 11,
+      "windMph": 14,
       "windGustMph": 22,
-      "windDirection": 101,
-      "humidity": null,
+      "windDirection": 304,
+      "humidity": 68,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
       "next24In": 0,
-      "next48In": 0.6,
+      "next48In": 0.7,
       "next72In": 2.3,
       "gridUpdated": "2026-12-23T11:31:05+00:00"
     }
