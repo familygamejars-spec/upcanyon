@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-23T06:31:27+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T23:00:00-07:00",
+      "startTime": "2026-12-23T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 11,
+      "temperature": 10,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "0 mph",
       "windDirection": "",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 11,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-23T00:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 12,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "W",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-22T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-23T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 3,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "0 mph",
         "windDirection": "",
-        "shortForecast": "Mostly Clear then Patchy Fog",
+        "shortForecast": "Patchy Fog",
         "detailedForecast": "Patchy fog after 2am. Mostly clear, with a low around 3. Wind chill values as low as 4. Wind around 0 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/cold/fog?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
         "name": "Wednesday",
@@ -370,9 +370,9 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-23T06:15:00+00:00",
+      "timestamp": "2026-12-23T06:55:00+00:00",
       "textDescription": "Mostly Cloudy",
-      "temperatureF": 19,
+      "temperatureF": 18,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,

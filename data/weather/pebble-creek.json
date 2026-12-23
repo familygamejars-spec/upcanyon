@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-23T06:31:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T23:00:00-07:00",
+      "startTime": "2026-12-23T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 5,
+      "temperature": 4,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
-      "windDirection": "N",
+      "windDirection": "NNE",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 5,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "N",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-23T00:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 7,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "SW",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-22T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-23T00:00:00-07:00",
         "isDaytime": false,
         "temperature": -3,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-23T06:00:00+00:00",
+      "timestamp": "2026-12-23T06:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 14,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 62,
-      "humidity": 79,
+      "temperatureF": 13,
+      "windMph": 7,
+      "windGustMph": 8,
+      "windDirection": 74,
+      "humidity": 77,
       "representative": false
     },
     "alerts": [],
