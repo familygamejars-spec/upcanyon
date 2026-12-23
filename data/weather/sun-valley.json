@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-23T11:31:05+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-23T07:00:00-07:00",
+      "startTime": "2026-12-23T08:00:00-07:00",
       "isDaytime": true,
       "temperature": -2,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "10 mph",
+      "windSpeed": "9 mph",
       "windDirection": "NNE",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-23T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": -2,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "10 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-23T08:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-23T07:00:00-07:00",
+        "startTime": "2026-12-23T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "2 to 10 mph",
-        "windDirection": "SSE",
+        "windSpeed": "2 to 9 mph",
+        "windDirection": "S",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 26, with temperatures falling to around 22 in the afternoon. Wind chill values as low as -19. South southeast wind 2 to 10 mph.",
+        "detailedForecast": "Sunny. High near 26, with temperatures falling to around 22 in the afternoon. Wind chill values as low as -18. South wind 2 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -366,16 +366,16 @@
       }
     ],
     "observation": {
-      "stationId": "KLLJ",
-      "stationName": "Challis - Challis Airport",
-      "distanceKm": 94.5,
-      "elevationM": 1531.9248,
-      "timestamp": "2026-12-23T13:55:00+00:00",
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-23T13:47:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 7,
-      "windMph": 0,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 290,
       "humidity": 66,
       "representative": false
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
       "next24In": 0,
-      "next48In": 2,
+      "next48In": 2.1,
       "next72In": 2.4,
       "gridUpdated": "2026-12-23T11:31:05+00:00"
     }
