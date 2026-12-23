@@ -1339,16 +1339,16 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, EB I-80 at MP 119 (W of I-15, SLC). No Lanes Blocked.",
+      "description": "Crash, EB I-80 at MP 119 (W of I-15, SLC). Left Shoulder Blocked, Right Shoulder Blocked.",
       "location": "",
       "county": "Salt Lake",
-      "lanesAffected": "No Data",
+      "lanesAffected": "Blocked",
       "fullClosure": false,
       "severity": "Minor",
       "lat": 40.76445,
       "lon": -111.92081,
-      "reported": "2026-12-23T15:42:47.000Z",
-      "start": "2026-12-23T15:42:47.000Z",
+      "reported": "2026-12-23T15:55:01.000Z",
+      "start": "2026-12-23T15:55:01.000Z",
       "plannedEnd": null
     },
     {
@@ -1368,6 +1368,25 @@
       "lon": -111.98433,
       "reported": "2026-12-23T15:47:56.000Z",
       "start": "2026-12-23T15:47:56.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41496,
+      "roadway": "US 89",
+      "direction": "EB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, EB US-89 at MP 385.2 (Eagleridge Dr, North Salt Lake). Right Shoulder Blocked.",
+      "location": "",
+      "county": "Davis",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 40.83859,
+      "lon": -111.91202,
+      "reported": "2026-12-23T15:58:03.000Z",
+      "start": "2026-12-23T15:58:03.000Z",
       "plannedEnd": null
     }
   ]
