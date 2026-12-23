@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-23T05:30:55+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T22:00:00-07:00",
+      "startTime": "2026-12-22T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 0,
+      "temperature": -2,
       "temperatureUnit": "F",
-      "precipChance": 0,
-      "windSpeed": "3 mph",
+      "precipChance": 1,
+      "windSpeed": "2 mph",
       "windDirection": "N",
       "shortForecast": "Mostly Clear",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 0,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T23:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 1,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "1 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-22T22:00:00-07:00",
+        "startTime": "2026-12-22T23:00:00-07:00",
         "isDaytime": false,
         "temperature": -11,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "3 mph",
+        "windSpeed": "2 mph",
         "windDirection": "N",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around -11, with temperatures rising to around -8 overnight. Wind chill values as low as -8. North wind around 3 mph.",
+        "detailedForecast": "Partly cloudy. Low around -11, with temperatures rising to around -8 overnight. Wind chill values as low as -8. North wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Henry's Lake",
       "distanceKm": 42,
       "elevationM": 2016.8616,
-      "timestamp": "2026-12-23T05:00:00+00:00",
+      "timestamp": "2026-12-23T05:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 3,
-      "windMph": 6,
-      "windGustMph": 8,
-      "windDirection": 334,
-      "humidity": 82,
+      "temperatureF": 5,
+      "windMph": 7,
+      "windGustMph": 12,
+      "windDirection": 354,
+      "humidity": null,
       "representative": false
     },
     "alerts": [],
