@@ -1358,16 +1358,16 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, EB US-6 at MP 215 (Colton). No Lanes Blocked.",
+      "description": "Crash, EB US-6 at MP 215 (Colton). Right Lane (of 2 Lanes) Blocked, Right Shoulder Blocked.",
       "location": "",
       "county": "Utah",
-      "lanesAffected": "No Data",
+      "lanesAffected": "Blocked",
       "fullClosure": false,
       "severity": "Minor",
       "lat": 39.87671,
       "lon": -111.03796,
-      "reported": "2026-12-23T02:20:20.000Z",
-      "start": "2026-12-23T02:20:20.000Z",
+      "reported": "2026-12-23T03:08:01.000Z",
+      "start": "2026-12-23T03:08:01.000Z",
       "plannedEnd": null
     },
     {
@@ -1409,25 +1409,6 @@
       "plannedEnd": null
     },
     {
-      "id": 41449,
-      "roadway": "I-15",
-      "direction": "SB",
-      "type": "incident",
-      "subType": "traffic incident",
-      "category": "Crash",
-      "description": "Crash, SB I-15 at MP 304 (3000 S, SSL). Right Lane (of 5 Lanes) Blocked, Right Shoulder Blocked.",
-      "location": "",
-      "county": "Salt Lake",
-      "lanesAffected": "Blocked",
-      "fullClosure": false,
-      "severity": "Minor",
-      "lat": 40.70595,
-      "lon": -111.90386,
-      "reported": "2026-12-23T02:49:45.000Z",
-      "start": "2026-12-23T02:49:45.000Z",
-      "plannedEnd": null
-    },
-    {
       "id": 41451,
       "roadway": "US 40",
       "direction": "WB",
@@ -1463,6 +1444,25 @@
       "lon": -112.1089,
       "reported": "2026-12-23T02:47:43.000Z",
       "start": "2026-12-23T02:47:43.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41454,
+      "roadway": "I-15",
+      "direction": "SB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, SB I-15 at 2100 S Onramp, SLC. Shoulder Blocked.",
+      "location": "",
+      "county": "Salt Lake",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 40.72755,
+      "lon": -111.90428,
+      "reported": "2026-12-23T03:07:00.000Z",
+      "start": "2026-12-23T03:07:00.000Z",
       "plannedEnd": null
     }
   ]

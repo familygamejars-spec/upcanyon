@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-23T02:31:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T19:00:00-07:00",
+      "startTime": "2026-12-22T20:00:00-07:00",
       "isDaytime": false,
-      "temperature": 3,
+      "temperature": 2,
       "temperatureUnit": "F",
-      "precipChance": 3,
-      "windSpeed": "5 mph",
+      "precipChance": 4,
+      "windSpeed": "6 mph",
       "windDirection": "NE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 3,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "5 mph",
-        "windDirection": "NE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T20:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": -3,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "3 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-22T19:00:00-07:00",
+        "startTime": "2026-12-22T20:00:00-07:00",
         "isDaytime": false,
         "temperature": -5,
         "temperatureUnit": "F",
         "precipChance": 4,
         "windSpeed": "2 to 6 mph",
         "windDirection": "NNE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around -5, with temperatures rising to around 0 overnight. Wind chill values as low as -12. North northeast wind 2 to 6 mph.",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy. Low around -5, with temperatures rising to around 0 overnight. Wind chill values as low as -12. North northeast wind 2 to 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0.1,
-      "next72In": 8.7,
+      "next72In": 8.8,
       "gridUpdated": "2026-12-23T02:31:25+00:00"
     }
   }

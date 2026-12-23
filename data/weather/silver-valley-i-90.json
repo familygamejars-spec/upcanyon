@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-23T02:06:18+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-22T18:00:00-08:00",
+      "startTime": "2026-12-22T19:00:00-08:00",
       "isDaytime": false,
-      "temperature": 16,
+      "temperature": 14,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "1 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-22T18:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-22T19:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-23T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 9,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "2 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/cold?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-22T18:00:00-08:00",
+        "startTime": "2026-12-22T19:00:00-08:00",
         "isDaytime": false,
         "temperature": 7,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-23T01:45:00+00:00",
+      "timestamp": "2026-12-23T02:30:00+00:00",
       "textDescription": "",
       "temperatureF": 23,
       "windMph": 1,
-      "windGustMph": 4,
-      "windDirection": 16,
-      "humidity": 89,
+      "windGustMph": 3,
+      "windDirection": 32,
+      "humidity": 90,
       "representative": true
     },
     "alerts": [
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
       "next24In": 0,
-      "next48In": 3.1,
+      "next48In": 3.2,
       "next72In": 3.7,
       "gridUpdated": "2026-12-23T02:06:18+00:00"
     }
