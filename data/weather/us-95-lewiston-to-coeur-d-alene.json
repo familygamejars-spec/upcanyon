@@ -370,34 +370,34 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-24T04:11:00+00:00",
+      "timestamp": "2026-12-24T05:11:00+00:00",
       "textDescription": "",
       "temperatureF": 27,
-      "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 82,
-      "humidity": 70,
+      "windMph": 8,
+      "windGustMph": 18,
+      "windDirection": 91,
+      "humidity": 71,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.007.1",
+        "id": "urn:oid:2.49.0.1.840.0.fc24ad045290a0322d6fc7df323ff519b128a56a.006.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 23 at 3:04PM PST until December 24 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 3 inches.\n\n* WHERE...Cheney, Worley, Post Falls, Tekoa, Davenport, Pullman, La\nCrosse, Uniontown, Airway Heights, Rosalia, Oakesdale, Plummer,\nCoeur d'Alene, Colfax, Hayden, Moscow, Downtown Spokane, Fairfield,\nRockford, Spokane Valley, Potlatch, and Genesee.\n\n* WHEN...From 4 AM to 4 PM PST Thursday.\n\n* IMPACTS...Travel could be difficult. Roads, and especially bridges\nand overpasses, will likely become snow covered leading to winter\ntravel conditions.\n\n* ADDITIONAL DETAILS...Warmer air will move into the area Thursday\nafternoon into Thursday evening with temperatures warming above\nfreezing in the valleys before cooling back to freezing Thursday\nNight.",
+        "headline": "Winter Weather Advisory issued December 23 at 10:00PM PST until December 24 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations 1 to 4 inches.\n\n* WHERE...Plummer, Rockford, Oakesdale, Tekoa, Hayden, Moscow, Airway\nHeights, Cheney, Rosalia, Post Falls, Spokane Valley, Genesee,\nPotlatch, Downtown Spokane, Colfax, Pullman, Fairfield, Worley,\nUniontown, La Crosse, Davenport, and Coeur d'Alene.\n\n* WHEN...From 4 AM to 4 PM PST Thursday.\n\n* IMPACTS...Travel could be difficult. Roads, and especially bridges\nand overpasses, will likely become snow covered leading to winter\ntravel conditions.\n\n* ADDITIONAL DETAILS...Warmer air will move into the area Thursday\nafternoon into Thursday evening with temperatures warming above\nfreezing in the valleys before cooling back to freezing Thursday\nNight.",
         "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
         "onset": "2026-12-24T04:00:00-08:00",
         "ends": "2026-12-24T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.007.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc24ad045290a0322d6fc7df323ff519b128a56a.006.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 1.2,
-      "next48In": 1.2,
-      "next72In": 1.2,
-      "gridUpdated": "2026-12-24T04:51:23+00:00"
+      "next48In": 1.3,
+      "next72In": 1.4,
+      "gridUpdated": "2026-12-24T06:06:50+00:00"
     }
   }
 }
