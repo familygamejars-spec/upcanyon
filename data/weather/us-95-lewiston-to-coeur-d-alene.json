@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-24T03:00:00-08:00",
+        "startTime": "2026-12-24T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 84,
         "windSpeed": "5 mph",
-        "windDirection": "SE",
+        "windDirection": "E",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 4am. Cloudy. Low around 24, with temperatures rising to around 27 overnight. Southeast wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow after 4am. Mostly cloudy. Low around 24, with temperatures rising to around 27 overnight. East wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-24T11:11:00+00:00",
+      "timestamp": "2026-12-24T12:11:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
-      "windMph": 7,
-      "windGustMph": 20,
-      "windDirection": 82,
-      "humidity": 68,
+      "windMph": 10,
+      "windGustMph": 21,
+      "windDirection": 92,
+      "humidity": 67,
       "representative": true
     },
     "alerts": [
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 1.2,
-      "next48In": 1.3,
-      "next72In": 1.4,
+      "next48In": 1.2,
+      "next72In": 1.3,
       "gridUpdated": "2026-12-24T06:31:43+00:00"
     }
   }
