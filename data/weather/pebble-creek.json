@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-24T19:11:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T13:00:00-07:00",
+      "startTime": "2026-12-24T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 16,
+      "temperature": 17,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "14 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 16,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "14 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "14 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-24T13:00:00-07:00",
+        "startTime": "2026-12-24T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 19,
         "temperatureUnit": "F",
@@ -370,19 +370,19 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-24T20:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 26,
-      "windMph": 17,
-      "windGustMph": null,
-      "windDirection": 125,
-      "humidity": 49,
+      "timestamp": "2026-12-24T20:30:00+00:00",
+      "textDescription": "Windy",
+      "temperatureF": 27,
+      "windMph": 20,
+      "windGustMph": 34,
+      "windDirection": 119,
+      "humidity": 48,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 1.3,
+      "next24In": 1.5,
       "next48In": 2.8,
       "next72In": 5.8,
       "gridUpdated": "2026-12-24T19:11:07+00:00"

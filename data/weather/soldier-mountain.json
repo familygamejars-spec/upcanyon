@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-24T18:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T13:00:00-07:00",
+      "startTime": "2026-12-24T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 9,
-      "windSpeed": "1 mph",
-      "windDirection": "E",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 6,
+      "windSpeed": "5 mph",
+      "windDirection": "SE",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "1 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 72,
+        "windSpeed": "2 mph",
+        "windDirection": "E",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-24T13:00:00-07:00",
+        "startTime": "2026-12-24T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 10,
-        "windSpeed": "1 to 5 mph",
-        "windDirection": "ESE",
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 32, with temperatures falling to around 27 in the afternoon. East southeast wind 1 to 5 mph.",
+        "detailedForecast": "Mostly cloudy. High near 32, with temperatures falling to around 27 in the afternoon. Southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-24T19:00:00+00:00",
+      "timestamp": "2026-12-24T20:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
+      "temperatureF": 30,
       "windMph": 5,
-      "windGustMph": 7,
-      "windDirection": 135.9,
-      "humidity": 72,
+      "windGustMph": 9,
+      "windDirection": 59.54,
+      "humidity": 63,
       "representative": false
     },
     "alerts": [
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 2.4,
-      "next48In": 3.3,
+      "next24In": 2.5,
+      "next48In": 3.4,
       "next72In": 7.9,
       "gridUpdated": "2026-12-24T18:29:31+00:00"
     }
