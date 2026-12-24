@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-24T06:31:43+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T00:00:00-08:00",
+      "startTime": "2026-12-24T01:00:00-08:00",
       "isDaytime": false,
-      "temperature": 22,
+      "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 6,
       "windSpeed": "5 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 6,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T01:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-24T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "7 mph",
+        "windDirection": "SE",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-23T22:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-24T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 83,
         "windSpeed": "5 mph",
         "windDirection": "E",
-        "shortForecast": "Mostly Cloudy then Light Snow",
-        "detailedForecast": "Snow after 4am. Mostly cloudy. Low around 22, with temperatures rising to around 25 overnight. East wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,80?size=medium"
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow after 4am. Cloudy. Low around 22, with temperatures rising to around 25 overnight. East wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
       },
       {
         "name": "Thursday",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-24T07:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 26,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 251,
-      "humidity": 83,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.fc24ad045290a0322d6fc7df323ff519b128a56a.003.1",
@@ -405,9 +392,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 5,
-      "next48In": 6.2,
-      "next72In": 7.4,
+      "next24In": 5.1,
+      "next48In": 6.1,
+      "next72In": 7.5,
       "gridUpdated": "2026-12-24T06:31:43+00:00"
     }
   }
