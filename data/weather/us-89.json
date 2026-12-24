@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-24T01:00:00-07:00",
+        "startTime": "2026-12-24T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "7 mph",
         "windDirection": "SE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 14. Wind chill values as low as 4. Southeast wind around 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 14. Wind chill values as low as 5. Southeast wind around 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Thursday",
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 1.6,
-      "next72In": 2,
+      "next72In": 2.1,
       "gridUpdated": "2026-12-24T06:31:27+00:00"
     }
   }

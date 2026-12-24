@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-24T01:00:00-07:00",
+        "startTime": "2026-12-24T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 5,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 5, with temperatures rising to around 8 overnight. Wind chill values as low as -1. South southwest wind around 3 mph.",
+        "detailedForecast": "Mostly clear. Low around 5, with temperatures rising to around 8 overnight. Wind chill values as low as 1. South southwest wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 16.1,
-      "elevationM": 1705.9656,
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 22.1,
+      "elevationM": 1370.076,
       "timestamp": "2026-12-24T10:35:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 0,
+      "temperatureF": 12,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 87,
+      "humidity": 79,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 1.1,
-      "next72In": 1.8,
+      "next72In": 1.9,
       "gridUpdated": "2026-12-24T06:31:27+00:00"
     }
   }
