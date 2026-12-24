@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-24T06:00:00-08:00",
+        "startTime": "2026-12-24T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-24T17:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-24T18:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 5,
-      "windGustMph": 12,
-      "windDirection": 84,
-      "humidity": 95,
+      "temperatureF": 29,
+      "windMph": 2,
+      "windGustMph": null,
+      "windDirection": 3,
+      "humidity": 96,
       "representative": true
     },
     "alerts": [
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 5.5,
-      "next48In": 5.5,
-      "next72In": 6.6,
+      "next24In": 5.2,
+      "next48In": 5.2,
+      "next72In": 6.3,
       "gridUpdated": "2026-12-24T06:31:43+00:00"
     }
   }
