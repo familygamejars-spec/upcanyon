@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-23T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-24T05:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 71,
         "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy then Light Snow Likely",
-        "detailedForecast": "Snow likely after 4am. Mostly cloudy. Low around 24, with temperatures rising to around 28 overnight. Southeast wind around 5 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,70?size=medium"
+        "windDirection": "E",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely. Cloudy. Low around 24, with temperatures rising to around 28 overnight. East wind around 5 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
       },
       {
         "name": "Thursday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2026-12-24T12:30:00+00:00",
+      "stationId": "NUCI1",
+      "stationName": "NUCKOLS",
+      "distanceKm": 3.4,
+      "elevationM": 1219.2,
+      "timestamp": "2026-12-24T12:08:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 42,
-      "humidity": 92,
+      "temperatureF": 24,
+      "windMph": 4,
+      "windGustMph": 9,
+      "windDirection": 88,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [
