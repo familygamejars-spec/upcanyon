@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-24T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-23T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 10,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "6 mph",
-        "windDirection": "N",
+        "windDirection": "NNW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 10, with temperatures rising to around 15 overnight. North wind around 6 mph.",
+        "detailedForecast": "Partly cloudy. Low around 10, with temperatures rising to around 15 overnight. North northwest wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -382,7 +382,7 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 0.5,
+      "next24In": 0.6,
       "next48In": 1.7,
       "next72In": 5.4,
       "gridUpdated": "2026-12-24T06:31:06+00:00"

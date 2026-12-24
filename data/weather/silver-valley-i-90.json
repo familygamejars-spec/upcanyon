@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-24T00:00:00-08:00",
+        "name": "Tonight",
+        "startTime": "2026-12-23T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 71,
         "windSpeed": "5 mph",
         "windDirection": "SE",
-        "shortForecast": "Light Snow Likely",
+        "shortForecast": "Mostly Cloudy then Light Snow Likely",
         "detailedForecast": "Snow likely after 4am. Mostly cloudy. Low around 24, with temperatures rising to around 28 overnight. Southeast wind around 5 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,70?size=medium"
       },
       {
         "name": "Thursday",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 26,
       "windMph": 3,
-      "windGustMph": 4,
+      "windGustMph": null,
       "windDirection": 44,
       "humidity": 93,
       "representative": true
@@ -407,7 +407,7 @@
     "snow": {
       "next24In": 6,
       "next48In": 6.1,
-      "next72In": 6.7,
+      "next72In": 6.8,
       "gridUpdated": "2026-12-24T06:31:43+00:00"
     }
   }

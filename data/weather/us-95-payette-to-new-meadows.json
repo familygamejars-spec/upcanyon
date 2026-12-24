@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-24T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-23T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 19,
       "windMph": 1,
-      "windGustMph": 1,
+      "windGustMph": null,
       "windDirection": 315,
       "humidity": 81,
       "representative": false
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.57&lon=-116.68",
     "snow": {
-      "next24In": 0.6,
+      "next24In": 0.7,
       "next48In": 1.4,
       "next72In": 1.7,
       "gridUpdated": "2026-12-24T06:31:34+00:00"

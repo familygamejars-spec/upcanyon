@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-24T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-23T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 7,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "9 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 7, with temperatures rising to around 12 overnight. Wind chill values as low as -3. South southeast wind around 9 mph, with gusts as high as 20 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 7, with temperatures rising to around 12 overnight. Wind chill values as low as -4. South southeast wind around 9 mph, with gusts as high as 20 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0.2,
       "next48In": 2.8,
-      "next72In": 3.8,
+      "next72In": 3.9,
       "gridUpdated": "2026-12-24T06:31:06+00:00"
     }
   }

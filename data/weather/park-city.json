@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-24T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-23T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 3,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 3, with temperatures rising to around 7 overnight. Wind chill values as low as 0. Southwest wind around 3 mph.",
+        "detailedForecast": "Mostly clear. Low around 3, with temperatures rising to around 7 overnight. Wind chill values as low as -1. Southwest wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0.5,
-      "next72In": 0.9,
+      "next72In": 1,
       "gridUpdated": "2026-12-24T06:31:27+00:00"
     }
   }
