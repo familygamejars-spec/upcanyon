@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-23T15:00:00-07:00",
+        "startTime": "2026-12-23T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 10,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "8 mph",
-        "windDirection": "WNW",
+        "windSpeed": "6 mph",
+        "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 10, with temperatures falling to around 7 in the afternoon. Wind chill values as low as -4. West northwest wind around 8 mph.",
+        "detailedForecast": "Sunny. High near 10, with temperatures falling to around 7 in the afternoon. Wind chill values as low as -3. West wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/cold?size=medium"
       },
       {
@@ -366,24 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-23T23:40:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 23,
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-23T23:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 14,
       "windMph": 6,
       "windGustMph": null,
-      "windDirection": 280,
-      "humidity": 58,
+      "windDirection": 200,
+      "humidity": 73,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 0,
-      "next48In": 0.6,
+      "next48In": 0.7,
       "next72In": 1.1,
       "gridUpdated": "2026-12-23T18:31:23+00:00"
     }
