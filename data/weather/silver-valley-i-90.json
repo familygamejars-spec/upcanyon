@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-24T09:00:00-08:00",
+        "startTime": "2026-12-24T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 99,
-        "windSpeed": "8 mph",
+        "windSpeed": "5 to 8 mph",
         "windDirection": "SE",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy, with a high near 34. Southeast wind around 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a high near 34. Southeast wind 5 to 8 mph, with gusts as high as 23 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-24T16:30:00+00:00",
+      "timestamp": "2026-12-24T17:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 2,
-      "windGustMph": 3,
-      "windDirection": 47,
-      "humidity": 94,
+      "temperatureF": 29,
+      "windMph": 3,
+      "windGustMph": 6,
+      "windDirection": 42,
+      "humidity": 95,
       "representative": true
     },
     "alerts": [
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
-      "next24In": 5.7,
-      "next48In": 5.7,
-      "next72In": 6.8,
+      "next24In": 5.6,
+      "next48In": 5.6,
+      "next72In": 6.7,
       "gridUpdated": "2026-12-24T06:31:43+00:00"
     }
   }

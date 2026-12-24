@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-24T10:00:00-07:00",
+        "startTime": "2026-12-24T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "2 to 6 mph",
-        "windDirection": "ESE",
+        "windDirection": "E",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 33, with temperatures falling to around 26 in the afternoon. East southeast wind 2 to 6 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Partly sunny. High near 33, with temperatures falling to around 26 in the afternoon. East wind 2 to 6 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 2.5,
+      "next24In": 2.6,
       "next48In": 2.7,
       "next72In": 5.9,
       "gridUpdated": "2026-12-24T06:31:34+00:00"
