@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-24T10:00:00-08:00",
+        "startTime": "2026-12-24T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "8 mph",
         "windDirection": "SW",
         "shortForecast": "Heavy Snow",
-        "detailedForecast": "Snow. Cloudy. High near 25, with temperatures falling to around 23 in the afternoon. Southwest wind around 8 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible.",
+        "detailedForecast": "Snow. Cloudy. High near 25, with temperatures falling to around 23 in the afternoon. Southwest wind around 8 mph. Chance of precipitation is 100%. New snow accumulation of 8 to 12 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -370,9 +370,9 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 8.8,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-24T18:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 28,
+      "timestamp": "2026-12-24T19:35:00+00:00",
+      "textDescription": "Light Snow",
+      "temperatureF": 30,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 7.8,
-      "next48In": 10.1,
-      "next72In": 15.9,
+      "next24In": 7.5,
+      "next48In": 10,
+      "next72In": 15.5,
       "gridUpdated": "2026-12-24T06:31:43+00:00"
     }
   }
