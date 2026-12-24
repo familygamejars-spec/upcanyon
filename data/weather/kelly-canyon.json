@@ -9,34 +9,21 @@
     "gridX": 139,
     "gridY": 80,
     "elevationM": 1859.8896,
-    "forecastUpdated": "2026-12-24T18:31:06+00:00",
+    "forecastUpdated": "2026-12-24T19:11:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T11:00:00-07:00",
+      "startTime": "2026-12-24T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 17,
+      "temperature": 20,
       "temperatureUnit": "F",
       "precipChance": 2,
       "windSpeed": "10 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Sunny",
+      "windDirection": "S",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T12:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-24T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "12 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-24T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-24T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "10 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 23, with temperatures falling to around 21 in the afternoon. South southeast wind around 10 mph, with gusts as high as 22 mph.",
+        "detailedForecast": "Mostly sunny. High near 23, with temperatures falling to around 21 in the afternoon. South wind around 10 mph, with gusts as high as 22 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "12 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 21, with temperatures rising to around 24 overnight. South southeast wind around 12 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 21, with temperatures rising to around 24 overnight. South southeast wind around 12 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,30?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "5 to 12 mph",
         "windDirection": "SSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 27, with temperatures falling to around 24 in the afternoon. South southwest wind 5 to 12 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Mostly cloudy. High near 27, with temperatures falling to around 24 in the afternoon. South southwest wind 5 to 12 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,90?size=medium"
       },
       {
@@ -366,26 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-24T18:55:00+00:00",
-      "textDescription": "Cloudy",
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-24T19:00:00+00:00",
+      "textDescription": "",
       "temperatureF": 25,
-      "windMph": 10,
-      "windGustMph": 16,
-      "windDirection": 200,
-      "humidity": 50,
-      "representative": false
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": 53,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 1.9,
-      "next72In": 3.8,
-      "gridUpdated": "2026-12-24T18:31:06+00:00"
+      "next24In": 1.6,
+      "next48In": 3.7,
+      "next72In": 5.6,
+      "gridUpdated": "2026-12-24T19:11:07+00:00"
     }
   }
 }
