@@ -1352,25 +1352,6 @@
       "plannedEnd": "2027-01-01T12:00:00.000Z"
     },
     {
-      "id": 63622,
-      "roadway": "US-95",
-      "direction": "North",
-      "type": "other",
-      "subType": "AnimalOnRoadway",
-      "category": "generalInfo",
-      "description": "Minor Animal on Roadway on US-95 Northbound from W Palouse River Dr (MP 340.0) to W Palouse River Dr (MP 334).",
-      "location": "",
-      "county": "",
-      "lanesAffected": "No Data",
-      "fullClosure": false,
-      "severity": "Minor",
-      "lat": 46.68688,
-      "lon": -116.99213,
-      "reported": "2026-12-16T13:56:00.000Z",
-      "start": "2026-12-16T13:56:00.000Z",
-      "plannedEnd": "2026-12-31T08:00:00.000Z"
-    },
-    {
       "id": 63637,
       "roadway": "US-95",
       "direction": "South",
@@ -1559,6 +1540,44 @@
       "reported": "2026-12-28T14:00:00.000Z",
       "start": "2026-12-28T14:00:00.000Z",
       "plannedEnd": "2027-01-06T00:00:00.000Z"
+    },
+    {
+      "id": 64229,
+      "roadway": "I-84",
+      "direction": "West",
+      "type": "incident",
+      "subType": "crash",
+      "category": "accidentsAndIncidents",
+      "description": "Crash on I-84 Westbound Near Ten Mile Road (MP 43). 1 Left lane blocked.",
+      "location": "",
+      "county": "",
+      "lanesAffected": "1 Left lane blocked",
+      "fullClosure": false,
+      "severity": "None",
+      "lat": 43.5936,
+      "lon": -116.41388,
+      "reported": "2026-12-24T01:14:00.000Z",
+      "start": "2026-12-24T01:14:00.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 64230,
+      "roadway": "I-90",
+      "direction": "East",
+      "type": "incident",
+      "subType": "crash",
+      "category": "accidentsAndIncidents",
+      "description": "Crash on I-90 Eastbound Near South Fork Coeur D'Alene River (MP 61). All lanes blocked. Activities: Expect Delays.",
+      "location": "",
+      "county": "",
+      "lanesAffected": "All lanes blocked",
+      "fullClosure": false,
+      "severity": "None",
+      "lat": 47.47789,
+      "lon": -115.93221,
+      "reported": "2026-12-24T01:16:00.000Z",
+      "start": "2026-12-24T01:16:00.000Z",
+      "plannedEnd": null
     }
   ]
 }
