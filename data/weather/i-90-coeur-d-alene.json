@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T00:41:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T17:00:00-08:00",
-      "isDaytime": true,
+      "startTime": "2026-12-24T18:00:00-08:00",
+      "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 94,
-      "windSpeed": "8 mph",
+      "windSpeed": "9 mph",
       "windDirection": "S",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T17:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 94,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T18:00:00-08:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T05:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 43,
+        "windSpeed": "6 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-24T17:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 94,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a high near 33. South wind around 8 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-24T18:00:00-08:00",
@@ -257,7 +244,7 @@
         "windSpeed": "5 to 9 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy, with a low around 31. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow. Mostly cloudy, with a low around 31. South wind 5 to 9 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,60?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "Rain and snow likely. Mostly cloudy, with a low around 32. Chance of precipitation is 70%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
+      },
+      {
+        "name": "Thursday",
+        "startTime": "2026-12-31T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 56,
+        "windSpeed": "6 mph",
+        "windDirection": "E",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "Rain and snow likely before 5pm. Mostly cloudy, with a high near 37. Chance of precipitation is 60%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,50?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2026-12-25T01:00:00+00:00",
+      "timestamp": "2026-12-25T01:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 4,
-      "windGustMph": null,
-      "windDirection": 99,
+      "temperatureF": 33,
+      "windMph": 3,
+      "windGustMph": 6,
+      "windDirection": 358,
       "humidity": 99,
       "representative": true
     },
