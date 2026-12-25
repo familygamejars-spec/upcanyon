@@ -9,7 +9,7 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-25T19:07:02+00:00",
+    "forecastUpdated": "2026-12-25T19:36:13+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-25T11:00:00-08:00",
@@ -67,7 +67,7 @@
         "name": "",
         "startTime": "2026-12-25T14:00:00-08:00",
         "isDaytime": true,
-        "temperature": 36,
+        "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 11,
         "windSpeed": "5 mph",
@@ -93,7 +93,7 @@
         "name": "",
         "startTime": "2026-12-25T16:00:00-08:00",
         "isDaytime": true,
-        "temperature": 35,
+        "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "2 mph",
@@ -106,7 +106,7 @@
         "name": "",
         "startTime": "2026-12-25T17:00:00-08:00",
         "isDaytime": true,
-        "temperature": 34,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "2 mph",
@@ -119,7 +119,7 @@
         "name": "",
         "startTime": "2026-12-25T18:00:00-08:00",
         "isDaytime": false,
-        "temperature": 32,
+        "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "2 mph",
@@ -132,7 +132,7 @@
         "name": "",
         "startTime": "2026-12-25T19:00:00-08:00",
         "isDaytime": false,
-        "temperature": 31,
+        "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "2 mph",
@@ -145,7 +145,7 @@
         "name": "",
         "startTime": "2026-12-25T20:00:00-08:00",
         "isDaytime": false,
-        "temperature": 30,
+        "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 10,
         "windSpeed": "2 mph",
@@ -186,13 +186,13 @@
         "name": "Christmas Day",
         "startTime": "2026-12-25T11:00:00-08:00",
         "isDaytime": true,
-        "temperature": 37,
+        "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 11,
         "windSpeed": "5 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 37, with temperatures falling to around 34 in the afternoon. Southwest wind around 5 mph.",
+        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. Southwest wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -365,27 +365,14 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
-      "elevationM": 774.8016,
-      "timestamp": "2026-12-25T18:11:00+00:00",
-      "textDescription": "",
-      "temperatureF": 37,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 206,
-      "humidity": 83,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
       "next24In": 0.1,
       "next48In": 0.2,
       "next72In": 0.2,
-      "gridUpdated": "2026-12-25T19:07:02+00:00"
+      "gridUpdated": "2026-12-25T19:36:13+00:00"
     }
   }
 }
