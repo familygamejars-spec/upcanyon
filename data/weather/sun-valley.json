@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-24T20:00:00-07:00",
+        "startTime": "2026-12-24T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 70,
-        "windSpeed": "3 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely after 11pm. Mostly cloudy, with a low around 22. Southeast wind around 3 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow likely after 11pm. Mostly cloudy, with a low around 22. Southeast wind around 5 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,70?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-25T01:55:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 27,
-      "windMph": 0,
+      "timestamp": "2026-12-25T02:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 25,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 68,
+      "windDirection": 150,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
       "next24In": 1.9,
-      "next48In": 5,
+      "next48In": 5.2,
       "next72In": 6.9,
       "gridUpdated": "2026-12-24T23:31:00+00:00"
     }
