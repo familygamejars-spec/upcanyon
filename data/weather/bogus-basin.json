@@ -366,37 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "BOGI1",
-      "stationName": "BOGUS BASIN",
-      "distanceKm": 0.3,
-      "elevationM": 1932.432,
-      "timestamp": "2026-12-25T15:00:00+00:00",
+      "stationId": "TCFI1",
+      "stationName": "TOWN CREEK",
+      "distanceKm": 24.4,
+      "elevationM": 1415.796,
+      "timestamp": "2026-12-25T17:19:00+00:00",
       "textDescription": "",
-      "temperatureF": 24,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": null,
-      "representative": true
+      "temperatureF": 32,
+      "windMph": 0,
+      "windGustMph": 0,
+      "windDirection": 193,
+      "humidity": 100,
+      "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.001.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 6:16AM MST until December 25 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow. Additional snow accumulations up to two inches.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
-        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.",
-        "onset": "2026-12-25T06:16:00-07:00",
-        "ends": "2026-12-25T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 0.6,
-      "next48In": 3.6,
-      "next72In": 3.6,
+      "next24In": 0.5,
+      "next48In": 3.5,
+      "next72In": 3.5,
       "gridUpdated": "2026-12-25T06:53:38+00:00"
     }
   }

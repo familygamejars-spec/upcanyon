@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T10:00:00-07:00",
+        "startTime": "2026-12-25T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 97,
-        "windSpeed": "2 to 14 mph",
-        "windDirection": "W",
+        "windSpeed": "1 to 14 mph",
+        "windDirection": "NW",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Widespread snow showers and areas of fog before 5pm. Partly sunny. High near 33, with temperatures falling to around 29 in the afternoon. West wind 2 to 14 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Widespread snow showers and areas of fog before 5pm. Partly sunny. High near 33, with temperatures falling to around 29 in the afternoon. Northwest wind 1 to 14 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,20?size=medium"
       },
       {
@@ -370,33 +370,21 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-25T16:00:00+00:00",
+      "timestamp": "2026-12-25T17:00:00+00:00",
       "textDescription": "",
       "temperatureF": 25,
       "windMph": 0,
       "windGustMph": 0,
       "windDirection": 0,
-      "humidity": 95,
+      "humidity": 93,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.002.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 6:16AM MST until December 25 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow. Additional snow accumulations up to one inch.\n\n* WHERE...Camas Prairie.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
-        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-25T06:16:00-07:00",
-        "ends": "2026-12-25T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.002.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 0.3,
-      "next48In": 3.4,
-      "next72In": 3.4,
+      "next24In": 0.2,
+      "next48In": 3.3,
+      "next72In": 3.3,
       "gridUpdated": "2026-12-25T06:53:38+00:00"
     }
   }

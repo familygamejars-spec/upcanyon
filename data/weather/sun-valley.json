@@ -9,7 +9,7 @@
     "gridX": 48,
     "gridY": 94,
     "elevationM": 1829.1048,
-    "forecastUpdated": "2026-12-25T17:31:02+00:00",
+    "forecastUpdated": "2026-12-25T11:30:53+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-25T10:00:00-07:00",
@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T10:00:00-07:00",
+        "startTime": "2026-12-25T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 56,
+        "precipChance": 76,
         "windSpeed": "2 to 6 mph",
         "windDirection": "S",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 5pm. Partly sunny. High near 35, with temperatures falling to around 30 in the afternoon. South wind 2 to 6 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,30?size=medium"
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow before 5pm. Partly sunny. High near 35, with temperatures falling to around 30 in the afternoon. South wind 2 to 6 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-25T15:51:00+00:00",
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-25T16:55:00+00:00",
       "textDescription": "",
-      "temperatureF": 26,
-      "windMph": 9,
+      "temperatureF": 28,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 150,
-      "humidity": 84,
+      "windDirection": 120,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],

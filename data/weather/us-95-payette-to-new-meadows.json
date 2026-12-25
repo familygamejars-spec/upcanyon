@@ -366,32 +366,20 @@
       }
     ],
     "observation": {
-      "stationId": "KMYL",
-      "stationName": "McCall Airport",
-      "distanceKm": 58.3,
-      "elevationM": 1530.096,
+      "stationId": "ITD36",
+      "stationName": "Smiths Ferry",
+      "distanceKm": 55.6,
+      "elevationM": 1402.9944,
       "timestamp": "2026-12-25T17:30:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 28,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 93,
+      "textDescription": "",
+      "temperatureF": 31,
+      "windMph": 4,
+      "windGustMph": 6,
+      "windDirection": 117,
+      "humidity": 92,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.003.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 6:16AM MST until December 25 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow. Additional snow accumulations up to one inch.\n\n* WHERE...Upper Weiser River.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
-        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-25T06:16:00-07:00",
-        "ends": "2026-12-25T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.003.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.57&lon=-116.68",
     "snow": {
       "next24In": 0.3,

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T10:00:00-07:00",
+        "startTime": "2026-12-25T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
         "precipChance": 94,
         "windSpeed": "2 to 13 mph",
-        "windDirection": "WSW",
+        "windDirection": "SW",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Widespread snow showers before 5pm. Partly sunny. High near 32, with temperatures falling to around 28 in the afternoon. West southwest wind 2 to 13 mph, with gusts as high as 24 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Widespread snow showers before 5pm. Partly sunny. High near 32, with temperatures falling to around 28 in the afternoon. Southwest wind 2 to 13 mph, with gusts as high as 24 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,30?size=medium"
       },
       {
@@ -370,33 +370,21 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-25T16:00:00+00:00",
+      "timestamp": "2026-12-25T17:00:00+00:00",
       "textDescription": "",
       "temperatureF": 25,
       "windMph": 0,
       "windGustMph": 0,
       "windDirection": 0,
-      "humidity": 95,
+      "humidity": 93,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.001.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 6:16AM MST until December 25 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow. Additional snow accumulations up to two inches.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
-        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.",
-        "onset": "2026-12-25T06:16:00-07:00",
-        "ends": "2026-12-25T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 0.3,
-      "next48In": 5,
-      "next72In": 5,
+      "next24In": 0.2,
+      "next48In": 4.9,
+      "next72In": 4.9,
       "gridUpdated": "2026-12-25T06:53:38+00:00"
     }
   }
