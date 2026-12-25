@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-24T23:31:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T21:00:00-07:00",
+      "startTime": "2026-12-24T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 26,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "12 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T22:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 45,
+        "windSpeed": "7 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-24T21:00:00-07:00",
+        "startTime": "2026-12-24T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 7,
-        "windSpeed": "7 to 12 mph",
+        "windSpeed": "7 to 13 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. South southeast wind 7 to 12 mph, with gusts as high as 20 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 27 overnight. South southeast wind 7 to 13 mph, with gusts as high as 21 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",
     "snow": {
       "next24In": 0.6,
-      "next48In": 0.9,
+      "next48In": 1,
       "next72In": 1.3,
       "gridUpdated": "2026-12-24T23:31:00+00:00"
     }
