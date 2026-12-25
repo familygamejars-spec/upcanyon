@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-24T23:31:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 19,
+      "startTime": "2026-12-24T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 18,
       "temperatureUnit": "F",
       "precipChance": 2,
-      "windSpeed": "2 mph",
-      "windDirection": "SE",
-      "shortForecast": "Partly Sunny",
+      "windSpeed": "1 mph",
+      "windDirection": "ESE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 19,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "2 mph",
-        "windDirection": "SE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 16,
+        "temperatureUnit": "F",
+        "precipChance": 31,
+        "windSpeed": "1 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-24T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "2 mph",
-        "windDirection": "SE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 21, with temperatures falling to around 19 in the afternoon. Southeast wind around 2 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-24T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "2 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 15. South wind around 2 mph. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Mostly cloudy. Low around 15, with temperatures rising to around 19 overnight. South wind around 2 mph. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "3 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 20. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 20. South wind around 3 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
       },
       {
@@ -363,20 +350,33 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "Snow. Cloudy, with a low around 27. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,80?size=medium"
+      },
+      {
+        "name": "Thursday",
+        "startTime": "2026-12-31T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 76,
+        "windSpeed": "3 to 7 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow. Mostly cloudy, with a high near 36. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,70?size=medium"
       }
     ],
     "observation": {
-      "stationId": "IPFI1",
-      "stationName": "ISLAND PARK",
-      "distanceKm": 20.1,
-      "elevationM": 1931.5176,
-      "timestamp": "2026-12-24T23:54:00+00:00",
-      "textDescription": "",
-      "temperatureF": 16,
-      "windMph": 2,
-      "windGustMph": 8,
-      "windDirection": 260,
-      "humidity": 77,
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 54.5,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-25T00:40:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 27,
+      "windMph": 8,
+      "windGustMph": null,
+      "windDirection": 200,
+      "humidity": 46,
       "representative": false
     },
     "alerts": [],
