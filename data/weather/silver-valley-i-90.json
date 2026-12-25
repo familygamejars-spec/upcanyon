@@ -370,26 +370,26 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-25T10:15:00+00:00",
+      "timestamp": "2026-12-25T10:30:00+00:00",
       "textDescription": "",
       "temperatureF": 33,
       "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 19,
+      "windGustMph": 5,
+      "windDirection": 22,
       "humidity": 99,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.c1dee902a60906c0e6b94476a468f5427b938d68.002.1",
-        "event": "Winter Storm Warning",
-        "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 24 at 9:51PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Heavy snow. Additional snow accumulations two to four inches\nin the mountains.  One to two inches valleys. Winds gusting as high\nas 35 mph.\n\n* WHERE...Kellogg, St. Maries, Mullan, Dobson Pass, Wallace, Osburn,\nFourth Of July Pass, Pinehurst, Lookout Pass, and Fernwood.\n\n* WHEN...Until 4 PM PST Friday.\n\n* IMPACTS...Be prepared for winter travel conditions.  Travel could\nbe challenging at times across Lookout Pass.\n\n* ADDITIONAL DETAILS...Temperatures in the valleys will cool back\nnear freezing overnight with rain transitioning back to snow.",
-        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
-        "onset": "2026-12-24T21:51:00-08:00",
+        "id": "urn:oid:2.49.0.1.840.0.79629b25735b8b1298a4093d45e7e711cf53f39c.001.2",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 25 at 3:41AM PST until December 25 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow. Additional snow accumulations up to 2 inches.\n\n* WHERE...Fernwood, St. Maries, Osburn, Kellogg, Dobson Pass, Mullan,\nPinehurst, Fourth Of July Pass, Lookout Pass, and Wallace.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Be prepared for winter travel conditions.\n\n* ADDITIONAL DETAILS...Greatest accumulations expected at Lookout\nPass.",
+        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
+        "onset": "2026-12-25T03:41:00-08:00",
         "ends": "2026-12-25T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1dee902a60906c0e6b94476a468f5427b938d68.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.79629b25735b8b1298a4093d45e7e711cf53f39c.001.2"
       },
       {
         "id": "urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.001.1",
