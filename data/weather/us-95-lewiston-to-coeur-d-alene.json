@@ -9,14 +9,14 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-25T19:36:13+00:00",
+    "forecastUpdated": "2026-12-25T22:06:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T13:00:00-08:00",
+      "startTime": "2026-12-25T14:00:00-08:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 11,
+      "precipChance": 12,
       "windSpeed": "5 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
@@ -26,24 +26,11 @@
     "hourly": [
       {
         "name": "",
-        "startTime": "2026-12-25T13:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
         "startTime": "2026-12-25T14:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 11,
+        "precipChance": 12,
         "windSpeed": "5 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
@@ -56,7 +43,7 @@
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 11,
+        "precipChance": 12,
         "windSpeed": "3 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
@@ -179,16 +166,29 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T01:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T12:00:00-08:00",
+        "startTime": "2026-12-25T14:00:00-08:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 11,
+        "precipChance": 12,
         "windSpeed": "5 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-25T20:11:00+00:00",
+      "timestamp": "2026-12-25T21:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 42,
-      "windMph": 5,
-      "windGustMph": 8,
-      "windDirection": 205,
-      "humidity": 70,
+      "temperatureF": 40,
+      "windMph": 4,
+      "windGustMph": null,
+      "windDirection": 210,
+      "humidity": 74,
       "representative": true
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0.2,
       "next48In": 0.2,
       "next72In": 0.2,
-      "gridUpdated": "2026-12-25T19:36:13+00:00"
+      "gridUpdated": "2026-12-25T22:06:02+00:00"
     }
   }
 }
