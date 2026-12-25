@@ -379,7 +379,19 @@
       "humidity": 94,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.51df1a09d1fcf8c8ea82b520d08f278df679cec7.002.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 25 at 12:19PM PST until December 27 at 4:00AM PST by NWS Boise ID",
+        "description": "* WHAT...Snow accumulations between 3 to 5 inches in the valleys with\nup to 8 inches above 6000 feet. Breezy winds between 15 to 20 mph\nwith gusts up to 40 mph, with the strongest winds Saturday\nafternoon during the cold front passage.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...From 11 AM Saturday to 5 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult with gusty winds and areas\nof blowing snow. Roads, and especially bridges and overpasses, will\nlikely become slick and hazardous.",
+        "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
+        "onset": "2026-12-26T10:00:00-08:00",
+        "ends": "2026-12-27T04:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.51df1a09d1fcf8c8ea82b520d08f278df679cec7.002.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
       "next24In": 0.6,
