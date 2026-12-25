@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T11:30:53+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T06:00:00-07:00",
+      "startTime": "2026-12-25T07:00:00-07:00",
       "isDaytime": true,
       "temperature": 18,
       "temperatureUnit": "F",
-      "precipChance": 5,
-      "windSpeed": "10 mph",
-      "windDirection": "SSE",
+      "precipChance": 3,
+      "windSpeed": "9 mph",
+      "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T07:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Heavy Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 41,
+        "windSpeed": "8 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Chance Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T06:00:00-07:00",
+        "startTime": "2026-12-25T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 77,
-        "windSpeed": "6 to 10 mph",
-        "windDirection": "SSW",
+        "windSpeed": "6 to 9 mph",
+        "windDirection": "SW",
         "shortForecast": "Heavy Snow",
-        "detailedForecast": "Snow after 11am. Mostly cloudy. High near 24, with temperatures falling to around 22 in the afternoon. South southwest wind 6 to 10 mph. Chance of precipitation is 80%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow after 11am. Mostly cloudy. High near 24, with temperatures falling to around 22 in the afternoon. Southwest wind 6 to 9 mph. Chance of precipitation is 80%. New snow accumulation of 3 to 7 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,80?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-25T12:45:00+00:00",
+      "timestamp": "2026-12-25T13:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 13,
-      "windGustMph": 19,
-      "windDirection": 136,
+      "temperatureF": 32,
+      "windMph": 6,
+      "windGustMph": 13,
+      "windDirection": 154,
       "humidity": 38,
       "representative": false
     },
