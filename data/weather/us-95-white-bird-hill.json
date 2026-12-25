@@ -370,28 +370,16 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-25T04:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 41,
+      "timestamp": "2026-12-25T05:35:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 40,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 39,
       "windDirection": null,
-      "humidity": 49,
+      "humidity": 51,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.2c18771ef9612dd28f35c3a96991d013d33f8e57.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 24 at 3:04PM MST until December 24 at 11:00PM MST by NWS Missoula MT",
-        "description": "* WHAT...South winds 20 to 30 mph with gusts up to 55 mph.\n\n* WHERE...Lower Hells Canyon/Salmon River Region.\n\n* WHEN...Until 10 PM PST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "onset": "2026-12-24T15:04:00-07:00",
-        "ends": "2026-12-24T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c18771ef9612dd28f35c3a96991d013d33f8e57.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
       "next24In": 0.4,
