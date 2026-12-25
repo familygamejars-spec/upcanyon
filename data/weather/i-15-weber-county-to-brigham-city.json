@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-25T00:00:00-07:00",
+        "startTime": "2026-12-25T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 21, with temperatures rising to around 24 overnight. East wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "windDirection": "ENE",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "Cloudy. Low around 21, with temperatures rising to around 24 overnight. East northeast wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium"
       },
       {
         "name": "Christmas Day",
@@ -370,20 +370,20 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 11.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-25T08:53:00+00:00",
-      "textDescription": "Clear",
+      "timestamp": "2026-12-25T10:10:00+00:00",
+      "textDescription": "Mostly Clear",
       "temperatureF": 25,
-      "windMph": 6,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 200,
-      "humidity": 57,
+      "windDirection": 130,
+      "humidity": 58,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3&lon=-112.03",
     "snow": {
       "next24In": 0.1,
-      "next48In": 0.2,
+      "next48In": 0.3,
       "next72In": 0.4,
       "gridUpdated": "2026-12-25T06:31:29+00:00"
     }
