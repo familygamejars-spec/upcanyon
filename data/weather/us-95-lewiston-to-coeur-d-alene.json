@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T22:06:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T14:00:00-08:00",
+      "startTime": "2026-12-25T15:00:00-08:00",
       "isDaytime": true,
-      "temperature": 37,
+      "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 12,
-      "windSpeed": "5 mph",
+      "windSpeed": "3 mph",
       "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T14:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "5 mph",
-        "windDirection": "SW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T15:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T02:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T14:00:00-08:00",
+        "startTime": "2026-12-25T15:00:00-08:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 12,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. Southwest wind around 5 mph.",
+        "detailedForecast": "Mostly cloudy. High near 38, with temperatures falling to around 35 in the afternoon. Southwest wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITDD1",
-      "stationName": "Mt. Margaret",
-      "distanceKm": 16.8,
-      "elevationM": 798.8808,
-      "timestamp": "2026-12-25T22:00:00+00:00",
+      "stationId": "POTI1",
+      "stationName": "POTLATCH",
+      "distanceKm": 0.8,
+      "elevationM": 774.8016,
+      "timestamp": "2026-12-25T22:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 3,
-      "windGustMph": 9,
-      "windDirection": 12,
-      "humidity": 84,
-      "representative": false
+      "temperatureF": 39,
+      "windMph": 2,
+      "windGustMph": 8,
+      "windDirection": 193,
+      "humidity": 79,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
