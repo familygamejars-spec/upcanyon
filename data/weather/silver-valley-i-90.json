@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-25T20:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-25T20:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 269,
-      "humidity": 96,
+      "temperatureF": 34,
+      "windMph": 1,
+      "windGustMph": 3,
+      "windDirection": 76,
+      "humidity": 99,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.0c3d9903680e32f13a6e9d8806a17e62ad00d9a6.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.78f7cdd617a17e5cbd5b2381e6c6bb1646a6710d.005.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 11:27AM PST until December 25 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow. Additional snow accumulations up to 1 inch.\n\n* WHERE...Fourth Of July Pass, Lookout Pass, Mullan, Osburn, Wallace,\nPinehurst, St. Maries, Kellogg, Dobson Pass, and Fernwood.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Slippery travel into the afternoon.\n\n* ADDITIONAL DETAILS...Greatest accumulations expected at Lookout\nPass.",
+        "headline": "Winter Weather Advisory issued December 25 at 1:40PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow. Additional snow accumulations up to 1 inch.\n\n* WHERE...Fourth Of July Pass, Lookout Pass, Mullan, Osburn, Wallace,\nPinehurst, St. Maries, Kellogg, Dobson Pass, and Fernwood.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Slippery travel Christmas afternoon.\n\n* ADDITIONAL DETAILS...Greatest accumulations expected at Lookout\nPass.",
         "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
-        "onset": "2026-12-25T11:27:00-08:00",
+        "onset": "2026-12-25T13:40:00-08:00",
         "ends": "2026-12-25T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c3d9903680e32f13a6e9d8806a17e62ad00d9a6.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.78f7cdd617a17e5cbd5b2381e6c6bb1646a6710d.005.1"
       },
       {
         "id": "urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.001.1",
