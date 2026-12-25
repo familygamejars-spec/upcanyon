@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T06:31:03+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T00:00:00-07:00",
+      "startTime": "2026-12-25T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 23,
+      "temperature": 24,
       "temperatureUnit": "F",
-      "precipChance": 7,
+      "precipChance": 13,
       "windSpeed": "3 mph",
-      "windDirection": "S",
+      "windDirection": "SSE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T01:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 8,
+        "windSpeed": "3 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-25T00:00:00-07:00",
+        "startTime": "2026-12-25T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-25T05:51:00+00:00",
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-25T07:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 6,
+      "temperatureF": 27,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 75,
+      "windDirection": 0,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
