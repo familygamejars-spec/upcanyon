@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 46,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
+        "windSpeed": "3 mph",
+        "windDirection": "SSE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Cloudy. High near 40, with temperatures falling to around 35 in the afternoon. South wind around 5 mph. Chance of precipitation is 50%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,50?size=medium"
+        "detailedForecast": "A chance of snow. Cloudy. High near 40, with temperatures falling to around 35 in the afternoon. South southeast wind around 3 mph. Chance of precipitation is 50%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-25T21:50:00+00:00",
+      "timestamp": "2026-12-25T22:10:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 34,
-      "windMph": 5,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 270,
-      "humidity": 51,
+      "windDirection": 0,
+      "humidity": 55,
       "representative": false
     },
     "alerts": [],

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
-        "precipChance": 68,
-        "windSpeed": "2 to 6 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely before 1pm, then areas of fog. Partly sunny. High near 26, with temperatures falling to around 22 in the afternoon. West northwest wind 2 to 6 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,50?size=medium"
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "Areas of fog after 4pm. Mostly sunny. High near 26, with temperatures falling to around 22 in the afternoon. Northwest wind around 5 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
         "name": "Tonight",

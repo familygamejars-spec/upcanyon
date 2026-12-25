@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 26,
         "temperatureUnit": "F",
-        "precipChance": 84,
-        "windSpeed": "12 to 20 mph",
-        "windDirection": "W",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 5pm. Mostly cloudy, with a high near 26. West wind 12 to 20 mph, with gusts as high as 36 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,80?size=medium"
+        "precipChance": 63,
+        "windSpeed": "20 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely before 5pm. Mostly cloudy, with a high near 26. West northwest wind around 20 mph, with gusts as high as 36 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-25T21:50:00+00:00",
+      "timestamp": "2026-12-25T22:30:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
-      "windMph": 18,
+      "windMph": 17,
       "windGustMph": null,
-      "windDirection": 280,
+      "windDirection": 270,
       "humidity": 86,
       "representative": false
     },
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 0.6,
-      "next48In": 1.8,
-      "next72In": 1.8,
+      "next24In": 0.4,
+      "next48In": 1.6,
+      "next72In": 1.6,
       "gridUpdated": "2026-12-25T18:29:29+00:00"
     }
   }

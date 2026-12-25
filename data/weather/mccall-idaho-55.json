@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
-        "precipChance": 35,
+        "precipChance": 1,
         "windSpeed": "2 mph",
         "windDirection": "W",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog and a chance of snow. Partly sunny, with a high near 30. West wind around 2 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow?size=medium"
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "Patchy fog after 5pm. Mostly sunny, with a high near 30. West wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-25T21:50:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "timestamp": "2026-12-25T22:30:00+00:00",
+      "textDescription": "Mostly Clear",
       "temperatureF": 30,
-      "windMph": 7,
+      "windMph": 6,
       "windGustMph": null,
-      "windDirection": 260,
-      "humidity": 86,
+      "windDirection": 300,
+      "humidity": 80,
       "representative": true
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 0.8,
+      "next24In": 0.9,
       "next48In": 3.5,
       "next72In": 3.5,
       "gridUpdated": "2026-12-25T18:29:29+00:00"

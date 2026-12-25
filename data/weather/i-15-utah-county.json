@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 27,
         "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 2pm. Mostly cloudy. High near 41, with temperatures falling to around 36 in the afternoon. South wind around 3 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,30?size=medium"
+        "windDirection": "SSW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 41, with temperatures falling to around 36 in the afternoon. South southwest wind around 3 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-25T21:50:00+00:00",
+      "timestamp": "2026-12-25T22:10:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 39,
-      "windMph": 0,
+      "temperatureF": 37,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 48,
+      "windDirection": 250,
+      "humidity": 60,
       "representative": true
     },
     "alerts": [],

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
         "precipChance": 31,
-        "windSpeed": "5 to 12 mph",
+        "windSpeed": "5 to 8 mph",
         "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 2pm. Mostly cloudy. High near 42, with temperatures falling to around 37 in the afternoon. Southeast wind 5 to 12 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,30?size=medium"
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 42, with temperatures falling to around 37 in the afternoon. Southeast wind 5 to 8 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 17.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-25T21:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 0,
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 31.6,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-25T22:10:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 37,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 64,
+      "windDirection": 250,
+      "humidity": 60,
       "representative": false
     },
     "alerts": [],

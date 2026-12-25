@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
-        "precipChance": 36,
+        "precipChance": 1,
         "windSpeed": "5 mph",
-        "windDirection": "NW",
-        "shortForecast": "Chance Light Rain then Mostly Sunny",
-        "detailedForecast": "A chance of rain before noon. Mostly sunny, with a high near 42. Northwest wind around 5 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,40/sct?size=medium"
+        "windDirection": "N",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 42. North wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
