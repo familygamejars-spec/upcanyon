@@ -3,6 +3,70 @@
   "staleAfterMinutes": 90,
   "data": [
     {
+      "id": "urn:oid:2.49.0.1.840.0.622c365ae290a3c16faa3416749abc470d0222f0.001.1",
+      "event": "Wind Advisory",
+      "severity": "Moderate",
+      "headline": "Wind Advisory issued December 25 at 1:01PM MST until December 26 at 11:00PM MST by NWS Boise ID",
+      "onset": "2026-12-26T05:00:00-07:00",
+      "ends": "2026-12-26T23:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.622c365ae290a3c16faa3416749abc470d0222f0.001.1",
+      "zones": [
+        "IDZ030"
+      ],
+      "rings": [
+        [
+          [
+            -114.71,
+            42.453
+          ],
+          [
+            -114.451,
+            42.403
+          ],
+          [
+            -114.285,
+            42.406
+          ],
+          [
+            -114.287,
+            42.332
+          ],
+          [
+            -114.281,
+            42.331
+          ],
+          [
+            -114.281,
+            41.995
+          ],
+          [
+            -114.598,
+            41.995
+          ],
+          [
+            -114.831,
+            42.002
+          ],
+          [
+            -115.038,
+            41.996
+          ],
+          [
+            -115.038,
+            42.526
+          ],
+          [
+            -114.988,
+            42.519
+          ],
+          [
+            -114.71,
+            42.453
+          ]
+        ]
+      ]
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.bb8404fc20b4c91fd33365afed96fd1131ce4379.001.1",
       "event": "Special Weather Statement",
       "severity": "Moderate",

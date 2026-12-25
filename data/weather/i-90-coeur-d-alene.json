@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-25T19:36:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T11:00:00-08:00",
+      "startTime": "2026-12-25T12:00:00-08:00",
       "isDaytime": true,
       "temperature": 31,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T11:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 29,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T12:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T23:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-08:00",
+        "startTime": "2026-12-25T12:00:00-08:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITD20",
-      "stationName": "Vets Memorial Brdg",
-      "distanceKm": 24.3,
-      "elevationM": 747.6744,
-      "timestamp": "2026-12-25T19:00:00+00:00",
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-25T19:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 35,
-      "windMph": 2,
-      "windGustMph": 5,
-      "windDirection": 155,
-      "humidity": 96,
-      "representative": false
+      "temperatureF": 34,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 185,
+      "humidity": 100,
+      "representative": true
     },
     "alerts": [
       {
