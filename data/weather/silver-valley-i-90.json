@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-25T05:00:00-08:00",
+        "startTime": "2026-12-25T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 47,
-        "windSpeed": "3 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow and patchy fog. Mostly cloudy, with a low around 33. Southeast wind around 3 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "A chance of snow and patchy fog. Mostly cloudy, with a low around 33. Southeast wind around 5 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-25T12:30:00+00:00",
+      "timestamp": "2026-12-25T12:45:00+00:00",
       "textDescription": "",
       "temperatureF": 33,
-      "windMph": 3,
-      "windGustMph": 5,
-      "windDirection": 228,
+      "windMph": 1,
+      "windGustMph": 4,
+      "windDirection": 152,
       "humidity": 99,
       "representative": true
     },
@@ -406,7 +406,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
       "next24In": 0,
-      "next48In": 0.3,
+      "next48In": 0.4,
       "next72In": 0.5,
       "gridUpdated": "2026-12-25T11:46:52+00:00"
     }

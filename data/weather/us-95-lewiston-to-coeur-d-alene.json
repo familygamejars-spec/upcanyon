@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-25T05:00:00-08:00",
+        "startTime": "2026-12-25T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 13,
-        "windSpeed": "1 mph",
-        "windDirection": "E",
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog. Mostly cloudy, with a low around 33. East wind around 1 mph.",
+        "detailedForecast": "Patchy fog. Mostly cloudy, with a low around 33. Southeast wind around 2 mph.",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
-      "elevationM": 774.8016,
-      "timestamp": "2026-12-25T12:11:00+00:00",
+      "stationId": "ITDD1",
+      "stationName": "Mt. Margaret",
+      "distanceKm": 16.8,
+      "elevationM": 798.8808,
+      "timestamp": "2026-12-25T12:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 0,
-      "windGustMph": 5,
-      "windDirection": 166,
-      "humidity": 93,
-      "representative": true
+      "temperatureF": 39,
+      "windMph": 4,
+      "windGustMph": 7,
+      "windDirection": 260,
+      "humidity": 80,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",

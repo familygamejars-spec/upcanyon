@@ -370,33 +370,33 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-25T12:34:00+00:00",
+      "timestamp": "2026-12-25T13:05:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 29,
-      "windMph": 7,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 160,
+      "windDirection": 180,
       "humidity": 92,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.f8511f71c2f04005461037343321fe8a7a50685b.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 24 at 1:39PM MST until December 25 at 11:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow expected. Total snow accumulations 3 to 7 inches. Winds\ngusting as high as 35 mph.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 11 AM MST Friday.\n\n* IMPACTS...Travel could be very difficult. The hazardous conditions\nwill impact travel through Friday morning. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.\nBlowing snow may reduce visibility.",
+        "headline": "Winter Weather Advisory issued December 25 at 6:16AM MST until December 25 at 11:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Snow. Additional snow accumulations up to two inches.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Friday morning commute. Roads, and\nespecially bridges and overpasses, will likely become slick and\nhazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.\n\nBe prepared for slippery roads. Slow down and use caution while\ndriving. If you are going outside, watch your first few steps taken\non stairs, sidewalks, and driveways. These surfaces could be icy and\nslippery, increasing your risk of a fall and injury.",
-        "onset": "2026-12-24T13:39:00-07:00",
+        "onset": "2026-12-25T06:16:00-07:00",
         "ends": "2026-12-25T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8511f71c2f04005461037343321fe8a7a50685b.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c077fea634207f672597ebf01354914ea728434.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 1.4,
-      "next48In": 5.2,
-      "next72In": 5.3,
+      "next24In": 1.3,
+      "next48In": 5.1,
+      "next72In": 5.2,
       "gridUpdated": "2026-12-25T06:53:38+00:00"
     }
   }
