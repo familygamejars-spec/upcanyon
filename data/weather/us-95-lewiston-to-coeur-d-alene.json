@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T00:41:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T18:00:00-08:00",
+      "startTime": "2026-12-24T19:00:00-08:00",
       "isDaytime": false,
       "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 92,
-      "windSpeed": "7 mph",
+      "windSpeed": "6 mph",
       "windDirection": "S",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T18:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 92,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T19:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T06:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-24T18:00:00-08:00",
+        "startTime": "2026-12-24T19:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 92,
-        "windSpeed": "2 to 7 mph",
+        "windSpeed": "2 to 6 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 10pm, then a chance of rain and snow between 10pm and 4am. Mostly cloudy, with a low around 33. South wind 2 to 7 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
+        "detailedForecast": "Snow before 10pm, then a chance of rain and snow between 10pm and 4am. Mostly cloudy, with a low around 33. South wind 2 to 6 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,40?size=medium"
       },
       {

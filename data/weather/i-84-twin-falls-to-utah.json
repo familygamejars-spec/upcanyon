@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-24T23:31:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T19:00:00-07:00",
+      "startTime": "2026-12-24T20:00:00-07:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "12 mph",
+      "windSpeed": "13 mph",
       "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "12 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T20:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 39,
+        "windSpeed": "2 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-24T19:00:00-07:00",
+        "startTime": "2026-12-24T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-25T01:53:00+00:00",
+      "timestamp": "2026-12-25T02:50:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 36,
-      "windMph": 13,
-      "windGustMph": 23,
-      "windDirection": 220,
-      "humidity": 40,
+      "temperatureF": 37,
+      "windMph": 11,
+      "windGustMph": null,
+      "windDirection": 200,
+      "humidity": 41,
       "representative": false
     },
     "alerts": [],
