@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T11:00:00-07:00",
+      "startTime": "2026-12-25T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 37,
+      "temperature": 39,
       "temperatureUnit": "F",
-      "precipChance": 36,
+      "precipChance": 11,
       "windSpeed": "3 mph",
-      "windDirection": "SW",
-      "shortForecast": "Chance Light Rain",
+      "windDirection": "WNW",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 36,
-        "windSpeed": "3 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T12:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "SE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T11:00:00-07:00",
+        "startTime": "2026-12-25T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
-        "precipChance": 36,
+        "precipChance": 11,
         "windSpeed": "5 mph",
-        "windDirection": "NW",
-        "shortForecast": "Chance Light Rain then Mostly Sunny",
-        "detailedForecast": "A chance of rain before noon. Mostly sunny, with a high near 42. Northwest wind around 5 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,40/sct?size=medium"
+        "windDirection": "NNW",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny, with a high near 42. North northwest wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KEUL",
-      "stationName": "Caldwell - Caldwell Industrial Airport",
-      "distanceKm": 14.7,
-      "elevationM": 737.9208,
-      "timestamp": "2026-12-25T18:30:00+00:00",
-      "textDescription": "Light Rain",
+      "stationId": "KMAN",
+      "stationName": "Nampa Municipal Airport",
+      "distanceKm": 7.3,
+      "elevationM": 772.9728,
+      "timestamp": "2026-12-25T18:35:00+00:00",
+      "textDescription": "",
       "temperatureF": 37,
-      "windMph": null,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": null,
+      "windDirection": 190,
       "humidity": 100,
-      "representative": false
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
