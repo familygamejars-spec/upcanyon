@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-25T00:41:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-24T19:00:00-08:00",
+      "startTime": "2026-12-24T20:00:00-08:00",
       "isDaytime": false,
       "temperature": 36,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-24T19:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 92,
-        "windSpeed": "6 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-24T20:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-25T07:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-24T19:00:00-08:00",
+        "startTime": "2026-12-24T20:00:00-08:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
-      "elevationM": 774.8016,
-      "timestamp": "2026-12-25T03:11:00+00:00",
-      "textDescription": "",
-      "temperatureF": 35,
-      "windMph": 5,
-      "windGustMph": null,
-      "windDirection": 78,
-      "humidity": 84,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
