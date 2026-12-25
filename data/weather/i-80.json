@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T07:00:00-07:00",
+        "startTime": "2026-12-25T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 46,
         "windSpeed": "5 mph",
-        "windDirection": "S",
+        "windDirection": "SSW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 11am. Cloudy. High near 41, with temperatures falling to around 37 in the afternoon. South wind around 5 mph. Chance of precipitation is 50%.",
+        "detailedForecast": "A chance of snow after 11am. Cloudy. High near 41, with temperatures falling to around 37 in the afternoon. South southwest wind around 5 mph. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,50?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 1.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-25T13:50:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "timestamp": "2026-12-25T14:40:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 27,
-      "windMph": 0,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 230,
       "humidity": 74,
       "representative": true
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.76&lon=-111.95",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
+      "next48In": 0.1,
       "next72In": 0.1,
       "gridUpdated": "2026-12-25T06:31:29+00:00"
     }
