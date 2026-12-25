@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T18:31:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T13:00:00-07:00",
+      "startTime": "2026-12-25T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 20,
-      "windSpeed": "10 mph",
-      "windDirection": "SW",
-      "shortForecast": "Slight Chance Light Snow",
+      "precipChance": 38,
+      "windSpeed": "7 mph",
+      "windDirection": "WSW",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 20,
-        "windSpeed": "10 mph",
-        "windDirection": "SW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T14:00:00-07:00",
@@ -172,6 +159,19 @@
         "startTime": "2026-12-26T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 16,
         "temperatureUnit": "F",
         "precipChance": 5,
         "windSpeed": "5 mph",
@@ -370,21 +370,21 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 15.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-25T20:00:00+00:00",
+      "timestamp": "2026-12-25T20:20:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 38,
+      "temperatureF": 34,
+      "windMph": 5,
+      "windGustMph": 9,
+      "windDirection": 12.76,
+      "humidity": 39,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.5812&lon=-111.656",
     "snow": {
-      "next24In": 2.4,
-      "next48In": 4.5,
-      "next72In": 4.5,
+      "next24In": 2.3,
+      "next48In": 4.4,
+      "next72In": 4.4,
       "gridUpdated": "2026-12-25T18:31:25+00:00"
     }
   }

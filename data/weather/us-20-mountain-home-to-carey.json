@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T13:00:00-07:00",
+      "startTime": "2026-12-25T14:00:00-07:00",
       "isDaytime": true,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 40,
-      "windSpeed": "10 mph",
+      "precipChance": 8,
+      "windSpeed": "14 mph",
       "windDirection": "W",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 40,
-        "windSpeed": "10 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T14:00:00-07:00",
@@ -176,6 +163,19 @@
         "precipChance": 0,
         "windSpeed": "5 mph",
         "windDirection": "WSW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 18,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "WNW",
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
@@ -370,21 +370,21 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-25T19:00:00+00:00",
+      "timestamp": "2026-12-25T20:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 296.9,
-      "humidity": 94,
+      "temperatureF": 29,
+      "windMph": 6,
+      "windGustMph": 8,
+      "windDirection": 254.1,
+      "humidity": 95,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0.5,
-      "next48In": 2.7,
-      "next72In": 2.7,
+      "next48In": 2.6,
+      "next72In": 2.6,
       "gridUpdated": "2026-12-25T18:29:29+00:00"
     }
   }
