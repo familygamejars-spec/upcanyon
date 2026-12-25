@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-25T00:00:00-07:00",
+        "startTime": "2026-12-25T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 94,
         "windSpeed": "3 mph",
-        "windDirection": "SW",
+        "windDirection": "SSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 5am, then widespread snow showers. Cloudy. Low around 23, with temperatures rising to around 27 overnight. Southwest wind around 3 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow before 5am, then widespread snow showers. Cloudy. Low around 23, with temperatures rising to around 27 overnight. South southwest wind around 3 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "FAFI",
-      "stationName": "FAIRFIELD",
-      "distanceKm": 20.2,
-      "elevationM": 1535.8872,
-      "timestamp": "2026-12-25T08:00:00+00:00",
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 90.4,
+      "elevationM": 1225.9056,
+      "timestamp": "2026-12-25T08:53:00+00:00",
       "textDescription": "",
-      "temperatureF": 22,
-      "windMph": 4,
+      "temperatureF": 26,
+      "windMph": 15,
       "windGustMph": null,
-      "windDirection": 128.2,
-      "humidity": 88,
+      "windDirection": 50,
+      "humidity": 68,
       "representative": false
     },
     "alerts": [
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 2.1,
+      "next24In": 2,
       "next48In": 6.4,
-      "next72In": 6.8,
+      "next72In": 6.7,
       "gridUpdated": "2026-12-25T06:53:38+00:00"
     }
   }
