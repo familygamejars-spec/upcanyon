@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-26T03:00:00-07:00",
+        "startTime": "2026-12-26T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 9,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "2 to 6 mph",
-        "windDirection": "E",
+        "windDirection": "WNW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 9. Wind chill values as low as 0. East wind 2 to 6 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 9. Wind chill values as low as 0. West northwest wind 2 to 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -382,7 +382,7 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 2.2,
+      "next24In": 2.3,
       "next48In": 2.5,
       "next72In": 2.5,
       "gridUpdated": "2026-12-26T06:29:30+00:00"

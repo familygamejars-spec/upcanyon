@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-26T03:00:00-07:00",
+        "startTime": "2026-12-26T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 4,
-        "windSpeed": "14 to 18 mph",
-        "windDirection": "ESE",
+        "windSpeed": "7 to 18 mph",
+        "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 15, with temperatures rising to around 19 overnight. East southeast wind 14 to 18 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 15, with temperatures rising to around 19 overnight. Southeast wind 7 to 18 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 2.1,
+      "next24In": 2.2,
       "next48In": 2.4,
       "next72In": 2.4,
       "gridUpdated": "2026-12-26T06:29:30+00:00"
