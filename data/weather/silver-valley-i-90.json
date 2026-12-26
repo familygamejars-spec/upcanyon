@@ -9,34 +9,21 @@
     "gridX": 186,
     "gridY": 73,
     "elevationM": 914.0952,
-    "forecastUpdated": "2026-12-25T22:06:02+00:00",
+    "forecastUpdated": "2026-12-26T00:01:49+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T15:00:00-08:00",
+      "startTime": "2026-12-25T16:00:00-08:00",
       "isDaytime": true,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 34,
-      "windSpeed": "5 mph",
+      "precipChance": 29,
+      "windSpeed": "3 mph",
       "windDirection": "S",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T15:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 34,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T16:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T03:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T15:00:00-08:00",
+        "startTime": "2026-12-25T16:00:00-08:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 34,
-        "windSpeed": "5 mph",
+        "precipChance": 29,
+        "windSpeed": "3 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. South wind around 5 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. South wind around 3 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -366,49 +366,26 @@
       }
     ],
     "observation": {
-      "stationId": "NUCI1",
-      "stationName": "NUCKOLS",
-      "distanceKm": 3.4,
-      "elevationM": 1219.2,
-      "timestamp": "2026-12-25T23:08:00+00:00",
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-25T23:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 1,
-      "windGustMph": 4,
-      "windDirection": 258,
-      "humidity": 97,
+      "temperatureF": 33,
+      "windMph": 2,
+      "windGustMph": null,
+      "windDirection": 242,
+      "humidity": 99,
       "representative": true
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.78f7cdd617a17e5cbd5b2381e6c6bb1646a6710d.005.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 1:40PM PST until December 25 at 4:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...Snow. Additional snow accumulations up to 1 inch.\n\n* WHERE...Fourth Of July Pass, Lookout Pass, Mullan, Osburn, Wallace,\nPinehurst, St. Maries, Kellogg, Dobson Pass, and Fernwood.\n\n* WHEN...Until 4 PM PST this afternoon.\n\n* IMPACTS...Slippery travel Christmas afternoon.\n\n* ADDITIONAL DETAILS...Greatest accumulations expected at Lookout\nPass.",
-        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
-        "onset": "2026-12-25T13:40:00-08:00",
-        "ends": "2026-12-25T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.78f7cdd617a17e5cbd5b2381e6c6bb1646a6710d.005.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.001.1",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "The Winter Weather Advisory has been replaced. Please see the latest information from NWS Spokane WA on this developing situation.",
-        "description": "The Winter Weather Advisory has been replaced. Please see the latest information from NWS Spokane WA on this developing situation.",
-        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest road information in\nIdaho, call 5 1 1.",
-        "onset": "2026-12-24T04:00:00-08:00",
-        "ends": "2026-12-25T16:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97318ff8b5f89e699250fad3ee2d4a41a50bc955.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
       "next24In": 0.2,
       "next48In": 0.7,
       "next72In": 0.7,
-      "gridUpdated": "2026-12-25T22:06:02+00:00"
+      "gridUpdated": "2026-12-26T00:01:49+00:00"
     }
   }
 }

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T18:31:25+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T16:00:00-07:00",
+      "startTime": "2026-12-25T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 22,
-      "windSpeed": "5 mph",
-      "windDirection": "SSW",
-      "shortForecast": "Slight Chance Light Snow",
+      "precipChance": 29,
+      "windSpeed": "3 mph",
+      "windDirection": "SE",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 22,
-        "windSpeed": "5 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T17:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T13:00:00-07:00",
+        "startTime": "2026-12-25T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 29,
-        "windSpeed": "6 mph",
-        "windDirection": "SSW",
+        "windSpeed": "5 mph",
+        "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy. High near 41, with temperatures falling to around 37 in the afternoon. South southwest wind around 6 mph. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of snow. Mostly cloudy. High near 41, with temperatures falling to around 37 in the afternoon. South wind around 5 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 7.9,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-25T23:00:00+00:00",
+      "timestamp": "2026-12-25T23:55:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 32,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 330,
+      "windDirection": 240,
       "humidity": 64,
       "representative": true
     },
