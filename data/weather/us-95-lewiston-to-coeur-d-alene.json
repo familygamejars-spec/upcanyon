@@ -365,13 +365,26 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDD1",
+      "stationName": "Mt. Margaret",
+      "distanceKm": 16.8,
+      "elevationM": 798.8808,
+      "timestamp": "2026-12-26T14:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 13,
+      "windGustMph": 20,
+      "windDirection": 141,
+      "humidity": 70,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.1,
-      "next72In": 0.1,
+      "next24In": 0,
+      "next48In": 0,
+      "next72In": 0,
       "gridUpdated": "2026-12-26T13:42:08+00:00"
     }
   }
