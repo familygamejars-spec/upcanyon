@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T23:30:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T21:00:00-07:00",
+      "startTime": "2026-12-25T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 22,
+      "temperature": 21,
       "temperatureUnit": "F",
-      "precipChance": 29,
+      "precipChance": 19,
       "windSpeed": "7 mph",
       "windDirection": "WSW",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 29,
-        "windSpeed": "7 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T22:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 14,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "12 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T20:00:00-07:00",
+        "startTime": "2026-12-25T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
-        "precipChance": 55,
+        "precipChance": 77,
         "windSpeed": "5 to 8 mph",
         "windDirection": "SW",
-        "shortForecast": "Light Snow Likely then Mostly Cloudy",
-        "detailedForecast": "Snow likely before 11pm. Mostly cloudy. Low around 14, with temperatures rising to around 16 overnight. Southwest wind 5 to 8 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60/bkn?size=medium"
+        "shortForecast": "Snow then Mostly Cloudy",
+        "detailedForecast": "Snow before 11pm. Mostly cloudy. Low around 14, with temperatures rising to around 16 overnight. Southwest wind 5 to 8 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80/bkn?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,33 +370,21 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2026-12-26T04:00:00+00:00",
+      "timestamp": "2026-12-26T04:30:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
       "windMph": 4,
       "windGustMph": null,
-      "windDirection": 255,
-      "humidity": 94,
+      "windDirection": 232,
+      "humidity": 92,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.bb06ad8b9a2b15c2b95ec95fe927488b7299e470.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 25 at 7:38PM MST by NWS Pocatello ID",
-        "description": "At 738 PM MST, Doppler radar was tracking an area of moderate to\nheavy snow from around Pocatello to Malad Summit and east to the\nWyoming State Line. Additional accumulation of 1/2 to 2 inches are\nlikely through 10 pm. Slick and snow packed roads are likely.\n\nLocations impacted include...\nPocatello, Soda Springs, Montpelier, McCammon, Lava Hot Springs,\nsouthern Blackfoot Reservoir, Chesterfield Reservoir, Grace, Inkom,\nDowney, Georgetown, Arimo, Thatcher, Oneida Narrows Reservoir,\nChesterfield, Henry, Virginia, Portneuf Gap, Niter and Bancroft.",
-        "instruction": "Conditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
-        "onset": "2026-12-25T19:38:00-07:00",
-        "ends": "2026-12-25T22:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb06ad8b9a2b15c2b95ec95fe927488b7299e470.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 1.3,
-      "next48In": 3.2,
-      "next72In": 3.2,
+      "next24In": 1.2,
+      "next48In": 3.1,
+      "next72In": 3.1,
       "gridUpdated": "2026-12-25T23:30:36+00:00"
     }
   }
