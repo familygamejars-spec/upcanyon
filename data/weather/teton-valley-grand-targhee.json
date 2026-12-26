@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,50?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "K46U",
+      "stationName": "Alpine",
+      "distanceKm": 67.2,
+      "elevationM": 1717.2432,
+      "timestamp": "2026-12-26T08:35:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 25,
+      "windMph": 5,
+      "windGustMph": null,
+      "windDirection": 280,
+      "humidity": 100,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
