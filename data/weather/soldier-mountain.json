@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-26T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-26T11:00:00-07:00",
+      "startTime": "2026-12-26T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 46,
       "windSpeed": "14 mph",
-      "windDirection": "ESE",
+      "windDirection": "SE",
       "shortForecast": "Chance Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-26T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 46,
-        "windSpeed": "14 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-26T12:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 81,
+        "windSpeed": "6 mph",
+        "windDirection": "S",
+        "shortForecast": "Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-26T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-26T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 99,
         "windSpeed": "10 to 14 mph",
-        "windDirection": "ESE",
+        "windDirection": "SE",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers. Mostly cloudy, with a high near 30. East southeast wind 10 to 14 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,100?size=medium"
+        "detailedForecast": "Snow showers. Mostly cloudy, with a high near 30. Southeast wind 10 to 14 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,34 +370,34 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-26T17:00:00+00:00",
+      "timestamp": "2026-12-26T18:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 23,
-      "windMph": 12,
+      "temperatureF": 26,
+      "windMph": 14,
       "windGustMph": null,
-      "windDirection": 103.9,
-      "humidity": 84,
+      "windDirection": 93.5,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.51df1a09d1fcf8c8ea82b520d08f278df679cec7.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.a66b24e138b532d85c98703bbd7ce2704e973b99.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 12:19PM PST until December 27 at 4:00AM PST by NWS Boise ID",
-        "description": "* WHAT...Snow accumulations between 3 to 5 inches in the valleys with\nup to 8 inches above 6000 feet. Breezy winds between 15 to 20 mph\nwith gusts up to 40 mph, with the strongest winds Saturday\nafternoon during the cold front passage.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...From 11 AM Saturday to 5 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult with gusty winds and areas\nof blowing snow. Roads, and especially bridges and overpasses, will\nlikely become slick and hazardous.",
+        "headline": "Winter Weather Advisory issued December 26 at 12:02PM MST until December 27 at 5:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Snow accumulations between 3 to 5 inches in the valleys with\nup to 10 inches above 6000 feet. Breezy winds between 15 to 20 mph\nwith gusts up to 40 mph, with the strongest winds this evening\nduring the cold front passage.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult with gusty winds and areas\nof blowing snow. Roads, and especially bridges and overpasses, will\nlikely become slick and hazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-26T10:00:00-08:00",
-        "ends": "2026-12-27T04:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.51df1a09d1fcf8c8ea82b520d08f278df679cec7.002.1"
+        "onset": "2026-12-26T12:02:00-07:00",
+        "ends": "2026-12-27T05:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a66b24e138b532d85c98703bbd7ce2704e973b99.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 5.8,
-      "next48In": 5.8,
-      "next72In": 5.8,
-      "gridUpdated": "2026-12-26T18:29:29+00:00"
+      "next24In": 4.1,
+      "next48In": 4.1,
+      "next72In": 4.2,
+      "gridUpdated": "2026-12-26T06:29:30+00:00"
     }
   }
 }

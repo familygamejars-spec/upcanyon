@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-26T18:31:55+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-26T10:00:00-08:00",
+      "startTime": "2026-12-26T11:00:00-08:00",
       "isDaytime": true,
-      "temperature": 34,
+      "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 38,
-      "windSpeed": "7 mph",
-      "windDirection": "E",
+      "windSpeed": "8 mph",
+      "windDirection": "SE",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-26T10:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "7 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-26T11:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T22:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 17,
+        "windSpeed": "3 mph",
+        "windDirection": "SW",
+        "shortForecast": "Slight Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-26T10:00:00-08:00",
+        "startTime": "2026-12-26T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "8 mph",
         "windDirection": "SE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 1pm, then rain and snow. Cloudy. High near 39, with temperatures falling to around 37 in the afternoon. Southeast wind around 8 mph, with gusts as high as 18 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "A chance of snow before 1pm, then rain and snow. Mostly cloudy. High near 39, with temperatures falling to around 37 in the afternoon. Southeast wind around 8 mph, with gusts as high as 18 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,90?size=medium"
       },
       {
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 38,
       "windMph": 6,
-      "windGustMph": 16,
+      "windGustMph": null,
       "windDirection": 87,
       "humidity": 60,
       "representative": true
