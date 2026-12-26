@@ -366,35 +366,35 @@
       }
     ],
     "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-26T08:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 24,
-      "windMph": 11,
-      "windGustMph": 13,
-      "windDirection": 129,
-      "humidity": 73,
+      "stationId": "KBYI",
+      "stationName": "Burley Municipal Airport",
+      "distanceKm": 28.7,
+      "elevationM": 1260.9576,
+      "timestamp": "2026-12-26T09:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 25,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.bdc8907d3f797014165d7a490969f3f1068a5d1f.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.5cd73e0e8546cef0a17afa7878d6567ce359b2c7.001.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 25 at 3:59PM MST until December 26 at 10:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...South winds 20 to 30 mph with gusts up to 45 mph expected.\n\n* WHERE...Raft River Region and Southern Hills/Albion Mountains.\n\n* WHEN...From 5 AM to 10 PM MST Saturday.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
+        "headline": "Wind Advisory issued December 26 at 2:23AM MST until December 26 at 10:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...South winds 20 to 30 mph with gusts up to 45 mph expected.\n\n* WHERE...Raft River Region and Southern Hills/Albion Mountains.\n\n* WHEN...Until 10 PM MST this evening.\n\n* IMPACTS...Gusty winds could make driving difficult, especially for\nhigh profile vehicles. Unsecured objects may be blown around.",
         "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.",
         "onset": "2026-12-26T05:00:00-07:00",
         "ends": "2026-12-26T22:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bdc8907d3f797014165d7a490969f3f1068a5d1f.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5cd73e0e8546cef0a17afa7878d6567ce359b2c7.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 0.9,
+      "next24In": 1,
       "next48In": 1.4,
       "next72In": 1.4,
       "gridUpdated": "2026-12-26T06:31:05+00:00"

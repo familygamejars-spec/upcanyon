@@ -366,35 +366,35 @@
       }
     ],
     "observation": {
-      "stationId": "KSUN",
-      "stationName": "Hailey, Friedman Memorial Airport",
-      "distanceKm": 20.7,
-      "elevationM": 1620.9264,
-      "timestamp": "2026-12-26T08:35:00+00:00",
+      "stationId": "KLLJ",
+      "stationName": "Challis - Challis Airport",
+      "distanceKm": 94.5,
+      "elevationM": 1531.9248,
+      "timestamp": "2026-12-26T09:05:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 19,
-      "windMph": 13,
-      "windGustMph": 20,
-      "windDirection": 320,
+      "temperatureF": 14,
+      "windMph": 5,
+      "windGustMph": null,
+      "windDirection": 190,
       "humidity": 79,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.2563606c54c677dd98a0f3a2e24964cee1d61661.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.fdf81b275572dda894ce49c371bce784dec13613.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 25 at 12:41PM MST until December 27 at 8:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 3 to 6\ninches for Sun Valley and Stanley Regions. 5 to 9 inches for\nmountain passes with higher amounts along ridgelines. Winds gusting\nas high as 35 mph.\n\n* WHERE...Sawtooth/Stanley Basin and Sun Valley Region.\n\n* WHEN...From 5 AM Saturday to 8 AM MST Sunday.\n\n* IMPACTS...Plan on slippery road conditions.",
+        "headline": "Winter Weather Advisory issued December 26 at 2:36AM MST until December 27 at 8:00AM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 3 to 6\ninches for Sun Valley and Stanley Regions. 5 to 9 inches for\nmountain passes with higher amounts along ridgelines. Winds gusting\nas high as 35 mph.\n\n* WHERE...Sawtooth/Stanley Basin and Sun Valley Region.\n\n* WHEN...From 11 AM this morning to 8 AM MST Sunday.\n\n* IMPACTS...Plan on slippery road conditions.",
         "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
-        "onset": "2026-12-26T05:00:00-07:00",
+        "onset": "2026-12-26T11:00:00-07:00",
         "ends": "2026-12-27T08:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2563606c54c677dd98a0f3a2e24964cee1d61661.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fdf81b275572dda894ce49c371bce784dec13613.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 4.2,
+      "next24In": 4.3,
       "next48In": 4.9,
       "next72In": 4.9,
       "gridUpdated": "2026-12-26T06:31:05+00:00"
