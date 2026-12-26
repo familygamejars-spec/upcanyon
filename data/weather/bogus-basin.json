@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T22:00:00-07:00",
+      "startTime": "2026-12-25T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 20,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "8 mph",
-      "windDirection": "WNW",
+      "windSpeed": "10 mph",
+      "windDirection": "SE",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 20,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "8 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T23:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/wind_ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "26 mph",
+        "windDirection": "SE",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/wind_ovc?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T22:00:00-07:00",
+        "startTime": "2026-12-25T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "8 to 22 mph",
+        "windSpeed": "10 to 22 mph",
         "windDirection": "ESE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 18. East southeast wind 8 to 22 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 18. East southeast wind 10 to 22 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       },
       {
@@ -370,7 +370,7 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-26T04:00:00+00:00",
+      "timestamp": "2026-12-26T05:00:00+00:00",
       "textDescription": "",
       "temperatureF": 15,
       "windMph": null,
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 2,
+      "next24In": 2.1,
       "next48In": 2.4,
       "next72In": 2.4,
       "gridUpdated": "2026-12-25T18:29:29+00:00"
