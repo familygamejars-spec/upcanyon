@@ -9,34 +9,21 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-26T18:31:55+00:00",
+    "forecastUpdated": "2026-12-26T20:52:11+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-26T12:00:00-08:00",
+      "startTime": "2026-12-26T13:00:00-08:00",
       "isDaytime": true,
       "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 47,
-      "windSpeed": "6 mph",
+      "windSpeed": "5 mph",
       "windDirection": "E",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-26T12:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 47,
-        "windSpeed": "6 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-26T13:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-27T00:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 44,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-26T12:00:00-08:00",
+        "startTime": "2026-12-26T13:00:00-08:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 37,
       "windMph": 7,
-      "windGustMph": 12,
+      "windGustMph": null,
       "windDirection": 80,
       "humidity": 90,
       "representative": true
@@ -385,7 +385,7 @@
       "next24In": 0.4,
       "next48In": 0.4,
       "next72In": 0.4,
-      "gridUpdated": "2026-12-26T18:31:55+00:00"
+      "gridUpdated": "2026-12-26T20:52:11+00:00"
     }
   }
 }
