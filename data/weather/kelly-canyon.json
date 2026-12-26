@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-26T07:00:00-07:00",
+        "startTime": "2026-12-26T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -366,20 +366,32 @@
       }
     ],
     "observation": {
-      "stationId": "ITD18",
-      "stationName": "Ririe",
-      "distanceKm": 7.4,
-      "elevationM": 1556.3088,
-      "timestamp": "2026-12-26T13:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 8,
-      "windGustMph": 9,
-      "windDirection": 96,
-      "humidity": 84,
-      "representative": true
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 26,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-26T14:30:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 25,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 93,
+      "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.96955c1c5d86a1490ee0e6809c49710c55bc995f.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 26 at 7:38AM MST by NWS Pocatello ID",
+        "description": "A few pockets of freezing fog have developed this morning. Areas\nalong I-86 near Pocatello, I-15 between Pocatello and Idaho Falls,\nand US-20 and US-26 across the Arco Desert have seen reduced\nvisibilities to near or below 1/2 mile. The fog may deposit ice on\nthe roadway. Drivers are urged to be cautious for reductions in\nvisibility and slick spots. Slow down, use low beams to reduce\nreflections, and leave plenty of distance to the vehicle in front of\nyou.",
+        "instruction": null,
+        "onset": "2026-12-26T07:38:00-07:00",
+        "ends": "2026-12-26T10:30:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.96955c1c5d86a1490ee0e6809c49710c55bc995f.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
       "next24In": 1.6,

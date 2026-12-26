@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-26T07:00:00-07:00",
+        "startTime": "2026-12-26T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -370,7 +370,7 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-26T14:00:00+00:00",
+      "timestamp": "2026-12-26T14:30:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 25,
       "windMph": 0,
@@ -379,7 +379,19 @@
       "humidity": 93,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.96955c1c5d86a1490ee0e6809c49710c55bc995f.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 26 at 7:38AM MST by NWS Pocatello ID",
+        "description": "A few pockets of freezing fog have developed this morning. Areas\nalong I-86 near Pocatello, I-15 between Pocatello and Idaho Falls,\nand US-20 and US-26 across the Arco Desert have seen reduced\nvisibilities to near or below 1/2 mile. The fog may deposit ice on\nthe roadway. Drivers are urged to be cautious for reductions in\nvisibility and slick spots. Slow down, use low beams to reduce\nreflections, and leave plenty of distance to the vehicle in front of\nyou.",
+        "instruction": null,
+        "onset": "2026-12-26T07:38:00-07:00",
+        "ends": "2026-12-26T10:30:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.96955c1c5d86a1490ee0e6809c49710c55bc995f.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
     "snow": {
       "next24In": 0.8,

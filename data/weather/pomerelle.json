@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-26T07:00:00-07:00",
+        "startTime": "2026-12-26T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 15,
-        "windSpeed": "16 to 21 mph",
+        "windSpeed": "14 to 21 mph",
         "windDirection": "S",
         "shortForecast": "Partly Sunny then Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow after 5pm. Partly sunny. High near 24, with temperatures falling to around 22 in the afternoon. Wind chill values as low as -6. South wind 16 to 21 mph, with gusts as high as 35 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A slight chance of snow after 5pm. Partly sunny. High near 24, with temperatures falling to around 22 in the afternoon. Wind chill values as low as -6. South wind 14 to 21 mph, with gusts as high as 35 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn/snow,20?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-26T13:30:00+00:00",
+      "stationId": "RCKI1",
+      "stationName": "CITY OF ROCKS",
+      "distanceKm": 24.8,
+      "elevationM": 1623.06,
+      "timestamp": "2026-12-26T13:58:00+00:00",
       "textDescription": "",
-      "temperatureF": 24,
-      "windMph": null,
-      "windGustMph": 28,
-      "windDirection": null,
-      "humidity": 68,
+      "temperatureF": 23,
+      "windMph": 3,
+      "windGustMph": 9,
+      "windDirection": 24,
+      "humidity": null,
       "representative": false
     },
     "alerts": [
