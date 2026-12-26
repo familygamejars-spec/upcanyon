@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-26T11:30:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-26T08:00:00-07:00",
+      "startTime": "2026-12-26T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 12,
+      "temperature": 13,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "17 mph",
+      "windSpeed": "20 mph",
       "windDirection": "S",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-26T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 12,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "17 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-26T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 17,
+        "windSpeed": "20 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-26T08:00:00-07:00",
+        "startTime": "2026-12-26T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-26T15:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 25,
-      "windMph": 18,
-      "windGustMph": 26,
-      "windDirection": 94,
-      "humidity": 67,
+      "timestamp": "2026-12-26T16:00:00+00:00",
+      "textDescription": "Windy",
+      "temperatureF": 29,
+      "windMph": 21,
+      "windGustMph": 40,
+      "windDirection": 97,
+      "humidity": 59,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 1.3,
+      "next24In": 1.4,
       "next48In": 1.4,
       "next72In": 1.4,
       "gridUpdated": "2026-12-26T11:30:50+00:00"
