@@ -370,34 +370,22 @@
       "stationName": "Jackson, Jackson Hole Airport",
       "distanceKm": 26.8,
       "elevationM": 1965.96,
-      "timestamp": "2026-12-25T23:53:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-26T00:57:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 25,
-      "windMph": 11,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 190,
+      "windDirection": 0,
       "humidity": 86,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.1b32f33af6678da3f17a533c9f5579ffef470abf.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued December 25 at 4:46PM MST by NWS Riverton WY",
-        "description": "HAZARDS...A band of heavy snow which can rapidly reduce visibility to\nless than one mile, to include Teton Pass.\n\nLOCATION AND MOVEMENT...At 445 PM MST, a band of heavy snow was along\na line extending from 8 miles northeast of Drummond to 7 miles\nnorthwest of Freedom and moving northeast at 5 MPH.\n\nTHIS BAND OF HEAVY SNOW WILL BE NEAR...\nAlpine around 515 PM MST.\nAlta around 530 PM MST.\n\nSAFETY INFO...\nUse extra caution if you must travel into or through this band of\nheavy snow. Rapid changes in visibility and potentially slick roads\nmay lead to accidents, especially over Teton Pass.",
-        "instruction": null,
-        "onset": "2026-12-25T16:46:00-07:00",
-        "ends": "2026-12-25T18:45:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1b32f33af6678da3f17a533c9f5579ffef470abf.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 3.3,
-      "next48In": 9.7,
-      "next72In": 9.7,
-      "gridUpdated": "2026-12-26T00:00:59+00:00"
+      "next24In": 3,
+      "next48In": 9.4,
+      "next72In": 9.4,
+      "gridUpdated": "2026-12-26T00:46:48+00:00"
     }
   }
 }
