@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-26T14:00:00-07:00",
+        "startTime": "2026-12-26T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 36,
-        "windSpeed": "14 to 20 mph",
+        "windSpeed": "13 to 20 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow after 3pm. Mostly cloudy, with a high near 38. South wind 14 to 20 mph, with gusts as high as 39 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow after 3pm. Mostly cloudy, with a high near 38. South wind 13 to 20 mph, with gusts as high as 39 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
@@ -373,9 +373,9 @@
       "timestamp": "2026-12-26T20:35:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 45,
-      "windMph": 14,
+      "windMph": null,
       "windGustMph": 31,
-      "windDirection": 210,
+      "windDirection": null,
       "humidity": 39,
       "representative": false
     },

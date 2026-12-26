@@ -9,7 +9,7 @@
     "gridX": 151,
     "gridY": 53,
     "elevationM": 791.8704,
-    "forecastUpdated": "2026-12-26T20:52:11+00:00",
+    "forecastUpdated": "2026-12-26T21:16:31+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-26T13:00:00-08:00",
@@ -205,7 +205,7 @@
         "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow before 8pm, then rain and snow between 8pm and 4am. Mostly cloudy, with a low around 31. South wind around 5 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain and snow before 8pm, then rain and snow between 8pm and 4am, then patchy fog. Mostly cloudy, with a low around 31. South wind around 5 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,20?size=medium"
       },
       {
@@ -217,9 +217,9 @@
         "precipChance": 2,
         "windSpeed": "5 mph",
         "windDirection": "SE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 39, with temperatures falling to around 34 in the afternoon. Southeast wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "Patchy fog before 2pm. Partly sunny. High near 39, with temperatures falling to around 34 in the afternoon. Southeast wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
         "name": "Sunday Night",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 40,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 17,
       "windDirection": null,
       "humidity": 54,
       "representative": true
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-26T20:52:11+00:00"
+      "gridUpdated": "2026-12-26T21:16:31+00:00"
     }
   }
 }
