@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T14:00:00-07:00",
+        "startTime": "2026-12-25T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
-        "precipChance": 2,
+        "precipChance": 3,
         "windSpeed": "1 mph",
         "windDirection": "W",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog before 3pm. Mostly sunny, with a high near 39. West wind around 1 mph.",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "Areas of fog before 3pm. Mostly sunny, with a high near 39. West wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2026-12-25T23:15:00+00:00",
+      "timestamp": "2026-12-25T23:45:00+00:00",
       "textDescription": "",
       "temperatureF": 32,
       "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 329,
-      "humidity": 92,
+      "windGustMph": 4,
+      "windDirection": 308,
+      "humidity": 91,
       "representative": false
     },
     "alerts": [],

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Christmas Day",
-        "startTime": "2026-12-25T13:00:00-07:00",
+        "startTime": "2026-12-25T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 40,
-        "windSpeed": "10 to 15 mph",
+        "precipChance": 0,
+        "windSpeed": "14 mph",
         "windDirection": "W",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 2pm. Partly sunny, with a high near 32. West wind 10 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 32. West wind around 14 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
@@ -382,7 +382,7 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 0.4,
+      "next24In": 0.5,
       "next48In": 2.3,
       "next72In": 2.3,
       "gridUpdated": "2026-12-25T18:29:29+00:00"
