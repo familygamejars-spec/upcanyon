@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-26T06:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T23:00:00-07:00",
+      "startTime": "2026-12-26T00:00:00-07:00",
       "isDaytime": false,
       "temperature": 17,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "E",
-      "shortForecast": "Patchy Fog",
+      "windDirection": "ESE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 17,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-26T00:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 83,
+        "windSpeed": "10 mph",
+        "windDirection": "S",
+        "shortForecast": "Widespread Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-25T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-26T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 16,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "2 mph",
         "windDirection": "ESE",
-        "shortForecast": "Patchy Fog then Mostly Cloudy",
-        "detailedForecast": "Patchy fog before midnight. Mostly cloudy, with a low around 16. East southeast wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog/bkn?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 16. East southeast wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Saturday",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KMYL",
-      "stationName": "McCall Airport",
-      "distanceKm": 1.8,
-      "elevationM": 1530.096,
-      "timestamp": "2026-12-26T06:50:00+00:00",
-      "textDescription": "Fog/Mist",
-      "temperatureF": 18,
+      "stationId": "TCFI1",
+      "stationName": "TOWN CREEK",
+      "distanceKm": 108.9,
+      "elevationM": 1415.796,
+      "timestamp": "2026-12-26T06:19:00+00:00",
+      "textDescription": "",
+      "temperatureF": 23,
       "windMph": 0,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 93,
-      "representative": true
+      "windDirection": 153,
+      "humidity": 97,
+      "representative": false
     },
     "alerts": [
       {
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 2.8,
+      "next24In": 2.9,
       "next48In": 3.5,
       "next72In": 3.5,
       "gridUpdated": "2026-12-26T06:29:30+00:00"
