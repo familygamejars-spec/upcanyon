@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T18:00:00-07:00",
+        "startTime": "2026-12-25T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "2 to 22 mph",
+        "windSpeed": "5 to 22 mph",
         "windDirection": "ESE",
-        "shortForecast": "Patchy Fog then Partly Cloudy",
-        "detailedForecast": "Patchy fog before 7pm. Partly cloudy, with a low around 18. East southeast wind 2 to 22 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog/wind_sct?size=medium"
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 18. East southeast wind 5 to 22 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
       },
       {
         "name": "Saturday",
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 1.6,
+      "next24In": 1.7,
       "next48In": 2.4,
       "next72In": 2.4,
       "gridUpdated": "2026-12-25T18:29:29+00:00"

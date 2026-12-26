@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T18:00:00-07:00",
+        "startTime": "2026-12-25T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "10 to 25 mph",
+        "windSpeed": "10 to 22 mph",
         "windDirection": "WSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 11. Wind chill values as low as -2. West southwest wind 10 to 25 mph, with gusts as high as 38 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Partly cloudy, with a low around 11. Wind chill values as low as -2. West southwest wind 10 to 22 mph, with gusts as high as 33 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "RCKI1",
-      "stationName": "CITY OF ROCKS",
-      "distanceKm": 24.8,
-      "elevationM": 1623.06,
-      "timestamp": "2026-12-26T02:58:00+00:00",
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-26T04:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 6,
+      "temperatureF": 28,
+      "windMph": 19,
       "windGustMph": null,
-      "windDirection": 30,
-      "humidity": null,
+      "windDirection": 237,
+      "humidity": 71,
       "representative": false
     },
     "alerts": [
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 1.8,
-      "next48In": 3.9,
-      "next72In": 3.9,
+      "next24In": 2,
+      "next48In": 3.8,
+      "next72In": 3.8,
       "gridUpdated": "2026-12-25T23:30:36+00:00"
     }
   }

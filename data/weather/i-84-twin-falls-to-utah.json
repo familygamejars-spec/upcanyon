@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T18:00:00-07:00",
+        "startTime": "2026-12-25T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "6 to 23 mph",
+        "windSpeed": "6 to 20 mph",
         "windDirection": "SSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 24. South southwest wind 6 to 23 mph, with gusts as high as 35 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
+        "detailedForecast": "Partly cloudy, with a low around 24. South southwest wind 6 to 20 mph, with gusts as high as 30 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,19 +370,19 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-26T03:25:00+00:00",
+      "timestamp": "2026-12-26T04:20:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 28,
-      "windMph": 6,
+      "temperatureF": 30,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 93,
+      "windDirection": 220,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.5&lon=-113.6",
     "snow": {
-      "next24In": 0.1,
+      "next24In": 0.2,
       "next48In": 0.2,
       "next72In": 0.2,
       "gridUpdated": "2026-12-25T23:30:36+00:00"

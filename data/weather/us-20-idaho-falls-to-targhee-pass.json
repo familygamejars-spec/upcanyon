@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T18:00:00-07:00",
+        "startTime": "2026-12-25T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 12,
         "temperatureUnit": "F",
-        "precipChance": 32,
+        "precipChance": 12,
         "windSpeed": "1 mph",
         "windDirection": "NNE",
-        "shortForecast": "Chance Light Snow then Mostly Cloudy",
-        "detailedForecast": "A chance of snow before 7pm. Mostly cloudy. Low around 12, with temperatures rising to around 15 overnight. North northeast wind around 1 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30/bkn?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 12, with temperatures rising to around 15 overnight. North northeast wind around 1 mph. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "ISLAND PARK",
       "distanceKm": 20.1,
       "elevationM": 1931.5176,
-      "timestamp": "2026-12-26T02:54:00+00:00",
+      "timestamp": "2026-12-26T03:54:00+00:00",
       "textDescription": "",
-      "temperatureF": 16,
+      "temperatureF": 12,
       "windMph": 0,
       "windGustMph": null,
-      "windDirection": 57,
-      "humidity": 92,
+      "windDirection": 280,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [],

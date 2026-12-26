@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T18:00:00-07:00",
+        "startTime": "2026-12-25T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "1 to 5 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Areas Of Fog",
-        "detailedForecast": "Areas of fog before 5am. Mostly cloudy, with a low around 18. Southeast wind 1 to 5 mph. Little or no snow accumulation expected.",
+        "detailedForecast": "Areas of fog before 5am. Mostly cloudy, with a low around 18. Southeast wind around 5 mph. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-26T03:25:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 21,
+      "timestamp": "2026-12-26T04:20:00+00:00",
+      "textDescription": "Fog/Mist",
+      "temperatureF": 19,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 100,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 2.4,
+      "next24In": 2.6,
       "next48In": 3.5,
       "next72In": 3.5,
       "gridUpdated": "2026-12-25T18:29:29+00:00"

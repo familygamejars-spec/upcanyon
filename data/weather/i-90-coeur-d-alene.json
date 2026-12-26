@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T20:00:00-08:00",
+        "startTime": "2026-12-25T19:00:00-08:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
@@ -365,11 +365,24 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-26T04:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
+      "windMph": 4,
+      "windGustMph": null,
+      "windDirection": 359,
+      "humidity": 100,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
-      "next24In": 0.4,
+      "next24In": 0.5,
       "next48In": 0.9,
       "next72In": 0.9,
       "gridUpdated": "2026-12-26T01:21:33+00:00"
