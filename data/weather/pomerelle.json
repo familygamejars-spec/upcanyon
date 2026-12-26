@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-25T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-26T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 11,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "13 mph",
+        "windSpeed": "12 mph",
         "windDirection": "SW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 11. Wind chill values as low as -3. Southwest wind around 13 mph, with gusts as high as 18 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 11. Wind chill values as low as -3. Southwest wind around 12 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-26T07:30:00+00:00",
+      "timestamp": "2026-12-26T08:00:00+00:00",
       "textDescription": "",
       "temperatureF": 26,
-      "windMph": 6,
-      "windGustMph": 11,
-      "windDirection": 117,
-      "humidity": 72,
+      "windMph": 4,
+      "windGustMph": null,
+      "windDirection": 115,
+      "humidity": 71,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 0.8,
+      "next24In": 0.9,
       "next48In": 1.4,
       "next72In": 1.4,
       "gridUpdated": "2026-12-26T06:31:05+00:00"

@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-25T22:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-26T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSZT",
-      "stationName": "Sandpoint, Sandpoint Airport",
-      "distanceKm": 3.4,
-      "elevationM": 648.0048,
-      "timestamp": "2026-12-26T07:35:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 32,
-      "windMph": 0,
+      "stationId": "STZI1",
+      "stationName": "SCHWEITZER BASIN",
+      "distanceKm": 13.3,
+      "elevationM": 1856.232,
+      "timestamp": "2026-12-26T07:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 19,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
-      "representative": true
+      "windDirection": null,
+      "humidity": null,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",

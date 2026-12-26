@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-25T22:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-26T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 39,
-        "windSpeed": "2 to 8 mph",
+        "windSpeed": "3 to 8 mph",
         "windDirection": "E",
-        "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 4am. Mostly cloudy. Low around 29, with temperatures rising to around 31 overnight. East wind 2 to 8 mph, with gusts as high as 21 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,40?size=medium"
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow after 4am. Mostly cloudy. Low around 29, with temperatures rising to around 31 overnight. East wind 3 to 8 mph, with gusts as high as 21 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-26T07:11:00+00:00",
+      "timestamp": "2026-12-26T08:11:00+00:00",
       "textDescription": "",
       "temperatureF": 33,
-      "windMph": 2,
-      "windGustMph": 8,
-      "windDirection": 81,
-      "humidity": 88,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 57,
+      "humidity": 87,
       "representative": true
     },
     "alerts": [],

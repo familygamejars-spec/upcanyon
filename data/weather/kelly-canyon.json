@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-25T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-26T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 3,
-        "windSpeed": "5 to 8 mph",
+        "windSpeed": "8 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 20. South southwest wind 5 to 8 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 20. South southwest wind around 8 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,19 +370,19 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-26T07:30:00+00:00",
+      "timestamp": "2026-12-26T08:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
-      "windMph": 5,
-      "windGustMph": 8,
-      "windDirection": 235,
-      "humidity": 93,
+      "temperatureF": 27,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": 95,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.7,
+      "next24In": 0.8,
       "next48In": 2,
       "next72In": 2,
       "gridUpdated": "2026-12-26T06:31:05+00:00"

@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-25T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-26T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 9,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "5 to 9 mph",
         "windDirection": "N",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy. Low around 9, with temperatures rising to around 13 overnight. Wind chill values as low as -4. North wind 5 to 9 mph.",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 9, with temperatures rising to around 13 overnight. Wind chill values as low as -4. North wind 5 to 9 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-26T07:00:00+00:00",
+      "timestamp": "2026-12-26T08:00:00+00:00",
       "textDescription": "",
       "temperatureF": 11,
-      "windMph": 1,
-      "windGustMph": 5,
-      "windDirection": 97.6,
-      "humidity": 94,
+      "windMph": 4,
+      "windGustMph": null,
+      "windDirection": 0.56,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 3.2,
+      "next24In": 3.3,
       "next48In": 4.2,
       "next72In": 4.2,
       "gridUpdated": "2026-12-26T06:29:30+00:00"

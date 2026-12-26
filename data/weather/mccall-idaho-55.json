@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-25T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-26T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 16,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "2 mph",
         "windDirection": "ESE",
-        "shortForecast": "Patchy Fog then Mostly Cloudy",
-        "detailedForecast": "Patchy fog before midnight. Mostly cloudy, with a low around 16. East southeast wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/fog/bkn?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 16. East southeast wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-26T07:39:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 16,
-      "windMph": 5,
+      "timestamp": "2026-12-26T08:12:00+00:00",
+      "textDescription": "",
+      "temperatureF": 15,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 92,
+      "windDirection": 0,
+      "humidity": 91,
       "representative": true
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 2.9,
+      "next24In": 3,
       "next48In": 3.5,
       "next72In": 3.5,
       "gridUpdated": "2026-12-26T06:29:30+00:00"
