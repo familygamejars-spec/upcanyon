@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 40,
+      "startTime": "2026-12-25T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 36,
       "temperatureUnit": "F",
       "precipChance": 1,
       "windSpeed": "3 mph",
-      "windDirection": "NE",
-      "shortForecast": "Sunny",
+      "windDirection": "E",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "3 mph",
-        "windDirection": "NE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "14 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "Christmas Day",
-        "startTime": "2026-12-25T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "5 mph",
-        "windDirection": "N",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 42. North wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-25T18:00:00-07:00",
@@ -257,7 +244,7 @@
         "windSpeed": "6 to 15 mph",
         "windDirection": "SE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 29.",
+        "detailedForecast": "Partly cloudy, with a low around 29. Southeast wind 6 to 15 mph, with gusts as high as 28 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "10 mph",
         "windDirection": "SE",
         "shortForecast": "Chance Rain Showers then Slight Chance Rain And Snow Showers",
-        "detailedForecast": "A chance of rain showers before 5am, then a slight chance of rain and snow showers. Mostly cloudy, with a low around 36.",
+        "detailedForecast": "A chance of rain showers before 5am, then a slight chance of rain and snow showers. Mostly cloudy, with a low around 36. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,30/snow,30?size=medium"
+      },
+      {
+        "name": "New Year's Day",
+        "startTime": "2027-01-01T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 48,
+        "temperatureUnit": "F",
+        "precipChance": 37,
+        "windSpeed": "8 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Rain And Snow Showers",
+        "detailedForecast": "A chance of rain and snow showers. Partly sunny, with a high near 48.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,40?size=medium"
       }
     ],
     "observation": {

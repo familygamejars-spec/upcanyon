@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T23:30:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 23,
+      "startTime": "2026-12-25T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 22,
       "temperatureUnit": "F",
-      "precipChance": 66,
-      "windSpeed": "6 mph",
-      "windDirection": "SSW",
-      "shortForecast": "Snow Likely",
+      "precipChance": 59,
+      "windSpeed": "5 mph",
+      "windDirection": "SW",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 66,
-        "windSpeed": "6 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "Christmas Day",
-        "startTime": "2026-12-25T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 66,
-        "windSpeed": "6 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. High near 25, with temperatures falling to around 23 in the afternoon. South southwest wind around 6 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-25T18:00:00-07:00",
@@ -231,7 +218,7 @@
         "windSpeed": "6 to 12 mph",
         "windDirection": "S",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow between 8pm and 5am. Mostly cloudy, with a low around 23. South wind 6 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow between 8pm and 5am. Mostly cloudy. Low around 23, with temperatures rising to around 25 overnight. South wind 6 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,80?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SSE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 9.",
+        "detailedForecast": "Partly cloudy, with a low around 9. South southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/cold?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Rain And Snow",
         "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a low around 27. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
+      },
+      {
+        "name": "New Year's Day",
+        "startTime": "2027-01-01T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 48,
+        "windSpeed": "6 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Partly sunny, with a high near 33. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -379,12 +379,24 @@
       "humidity": 89,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.5ee966cd2fdd5f74fc7394f50649fe3e3a4ad260.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 25 at 5:53PM MST by NWS Pocatello ID",
+        "description": "At 553 PM MST, Doppler radar was tracking an area of heavy snow over\nPocatello expected to last through 730 pm. Snow packed and icy roads\nare likely.\n\nLocations impacted include...\nPocatello, McCammon, Lava Hot Springs, Chubbuck, Inkom, Portneuf\nGap, Pocatello Airport, Fort Hall Bannock Creek Lodge and Mink\nCreek Pass.",
+        "instruction": "Conditions can deteriorate rapidly in winter weather situations. Be\nprepared for snow or ice covered roads. Slow down and allow extra\ntime when traveling.",
+        "onset": "2026-12-25T17:53:00-07:00",
+        "ends": "2026-12-25T19:30:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ee966cd2fdd5f74fc7394f50649fe3e3a4ad260.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
       "next24In": 1.2,
-      "next48In": 3.4,
-      "next72In": 3.4,
+      "next48In": 3.3,
+      "next72In": 3.3,
       "gridUpdated": "2026-12-25T23:30:36+00:00"
     }
   }

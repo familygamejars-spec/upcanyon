@@ -3,6 +3,44 @@
   "staleAfterMinutes": 90,
   "data": [
     {
+      "id": "urn:oid:2.49.0.1.840.0.5ee966cd2fdd5f74fc7394f50649fe3e3a4ad260.001.1",
+      "event": "Special Weather Statement",
+      "severity": "Moderate",
+      "headline": "Special Weather Statement issued December 25 at 5:53PM MST by NWS Pocatello ID",
+      "onset": "2026-12-25T17:53:00-07:00",
+      "ends": "2026-12-25T19:30:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ee966cd2fdd5f74fc7394f50649fe3e3a4ad260.001.1",
+      "zones": [
+        "IDZ054",
+        "IDZ058",
+        "IDZ062"
+      ],
+      "rings": [
+        [
+          [
+            -112.51,
+            42.58
+          ],
+          [
+            -112.72,
+            42.95
+          ],
+          [
+            -112.33,
+            43.01
+          ],
+          [
+            -111.76,
+            42.62
+          ],
+          [
+            -112.51,
+            42.58
+          ]
+        ]
+      ]
+    },
+    {
       "id": "urn:oid:2.49.0.1.840.0.517139b6dcc7a11fcbd60916830bbb0d59f34490.001.1",
       "event": "Special Weather Statement",
       "severity": "Moderate",
