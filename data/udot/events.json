@@ -1181,25 +1181,6 @@
       "plannedEnd": "2027-01-16T06:59:00.000Z"
     },
     {
-      "id": 41590,
-      "roadway": "I-15",
-      "direction": "SB",
-      "type": "incident",
-      "subType": "traffic incident",
-      "category": "Crash",
-      "description": "Crash, SB I-15 at MP 292 (11400 S, Draper). Right Shoulder Blocked.",
-      "location": "",
-      "county": "Salt Lake",
-      "lanesAffected": "Blocked",
-      "fullClosure": false,
-      "severity": "Intermediate",
-      "lat": 40.54528,
-      "lon": -111.8951,
-      "reported": "2026-12-26T01:39:09.000Z",
-      "start": "2026-12-26T01:39:09.000Z",
-      "plannedEnd": null
-    },
-    {
       "id": 41591,
       "roadway": "I-80",
       "direction": "WB",
@@ -1254,6 +1235,25 @@
       "lon": -111.69124,
       "reported": "2026-12-26T02:00:23.000Z",
       "start": "2026-12-26T02:00:23.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41595,
+      "roadway": "I-15",
+      "direction": "Unknown",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Disabled Vehicle",
+      "description": "Disabled Vehicle, NB I-15 at MP 304 (3000 S, South Salt Lake). Left Shoulder Blocked.",
+      "location": "",
+      "county": "Salt Lake",
+      "lanesAffected": "Blocked",
+      "fullClosure": false,
+      "severity": "Minor",
+      "lat": 40.71017,
+      "lon": -111.90373,
+      "reported": "2026-12-26T02:22:38.000Z",
+      "start": "2026-12-26T02:22:38.000Z",
       "plannedEnd": null
     }
   ]
