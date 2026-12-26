@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-25T23:30:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-25T20:00:00-07:00",
+      "startTime": "2026-12-25T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "20 mph",
-      "windDirection": "WSW",
-      "shortForecast": "Partly Cloudy",
+      "precipChance": 1,
+      "windSpeed": "17 mph",
+      "windDirection": "SW",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-25T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "20 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-25T21:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-26T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "12 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-25T20:00:00-07:00",
+        "startTime": "2026-12-25T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "6 to 20 mph",
+        "windSpeed": "6 to 23 mph",
         "windDirection": "SSW",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 24. South southwest wind 6 to 20 mph, with gusts as high as 30 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "detailedForecast": "Partly cloudy, with a low around 24. South southwest wind 6 to 23 mph, with gusts as high as 35 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/wind_sct?size=medium"
       },
       {
         "name": "Saturday",
