@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-26T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-25T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 16,
         "temperatureUnit": "F",
         "precipChance": 3,
         "windSpeed": "2 mph",
         "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 16. East southeast wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Patchy Fog then Mostly Cloudy",
+        "detailedForecast": "Patchy fog before midnight. Mostly cloudy, with a low around 16. East southeast wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/fog/bkn?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-26T11:41:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 17,
-      "windMph": 0,
+      "timestamp": "2026-12-26T12:00:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 16,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 88,
+      "windDirection": 70,
+      "humidity": 85,
       "representative": true
     },
     "alerts": [

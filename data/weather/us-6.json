@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-26T01:00:00-07:00",
+        "startTime": "2026-12-26T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "3 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow before 2am. Partly cloudy. Low around 14, with temperatures rising to around 17 overnight. South southwest wind around 3 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "precipChance": 3,
+        "windSpeed": "2 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear. Low around 14, with temperatures rising to around 17 overnight. South southeast wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-26T11:35:00+00:00",
+      "timestamp": "2026-12-26T12:00:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 23,
+      "temperatureF": 25,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 93,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],

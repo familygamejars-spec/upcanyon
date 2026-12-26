@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-26T01:00:00-07:00",
+        "startTime": "2026-12-26T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 11,
         "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "3 to 7 mph",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
         "windDirection": "W",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 11. Wind chill values as low as 3. West wind 3 to 7 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 11. Wind chill values as low as 3. West wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -370,19 +370,19 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-26T11:30:00+00:00",
+      "timestamp": "2026-12-26T11:40:00+00:00",
       "textDescription": "",
-      "temperatureF": 17,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 114,
-      "humidity": 82,
+      "temperatureF": 16,
+      "windMph": 4,
+      "windGustMph": null,
+      "windDirection": 149.7,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 0.4,
+      "next24In": 0.6,
       "next48In": 1.7,
       "next72In": 1.7,
       "gridUpdated": "2026-12-26T06:31:28+00:00"

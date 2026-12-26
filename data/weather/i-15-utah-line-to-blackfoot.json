@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-26T05:00:00-07:00",
+        "startTime": "2026-12-26T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 15, with temperatures rising to around 17 overnight. South southeast wind around 3 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 15, with temperatures rising to around 17 overnight. South wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 34,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-26T11:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 9,
-      "windGustMph": 13,
-      "windDirection": 119,
-      "humidity": 73,
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-26T12:00:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 19,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 110,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],

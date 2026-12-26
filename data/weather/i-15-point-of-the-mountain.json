@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-26T01:00:00-07:00",
+        "startTime": "2026-12-26T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "2 to 8 mph",
-        "windDirection": "SE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 24. Southeast wind 2 to 8 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "precipChance": 0,
+        "windSpeed": "8 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 24. South southeast wind around 8 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
         "name": "Saturday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 17.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-26T11:15:00+00:00",
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 31.6,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-26T12:00:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 27,
-      "windMph": 10,
+      "temperatureF": 25,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 250,
-      "humidity": 74,
+      "windDirection": 0,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
