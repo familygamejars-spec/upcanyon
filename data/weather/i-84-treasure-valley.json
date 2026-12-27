@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-27T18:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T11:00:00-07:00",
+      "startTime": "2026-12-27T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 41,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "6 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T12:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-27T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "10 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-27T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-27T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "KEUL",
-      "stationName": "Caldwell - Caldwell Industrial Airport",
-      "distanceKm": 14.7,
-      "elevationM": 737.9208,
-      "timestamp": "2026-12-27T18:30:00+00:00",
-      "textDescription": "Clear",
+      "stationId": "KMAN",
+      "stationName": "Nampa Municipal Airport",
+      "distanceKm": 7.3,
+      "elevationM": 772.9728,
+      "timestamp": "2026-12-27T18:35:00+00:00",
+      "textDescription": "",
       "temperatureF": 39,
-      "windMph": 3,
+      "windMph": 5,
       "windGustMph": null,
-      "windDirection": 90,
-      "humidity": 81,
-      "representative": false
+      "windDirection": 150,
+      "humidity": 93,
+      "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.5d7df22351ade6473393d94180a8c6699fe7ba5c.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.70c1c2c8626660d006068720ff995e543bf68e52.001.1",
         "event": "Dense Fog Advisory",
         "severity": "Moderate",
-        "headline": "Dense Fog Advisory issued December 27 at 10:04AM MST until December 27 at 12:00PM MST by NWS Boise ID",
-        "description": "* WHAT...Visibility one quarter mile or less in dense freezing fog.\n\n* WHERE...A thin line of freezing fog is over the Interstate 84 and\nHighway 26 corridor between Glenns Ferry and Gooding.\n\n* WHEN...Until noon MST today.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\nLocalized freezing fog can create icy road conditions.",
+        "headline": "Dense Fog Advisory issued December 27 at 11:49AM MST until December 27 at 1:00PM MST by NWS Boise ID",
+        "description": "* WHAT...Visibility one quarter mile or less in dense freezing fog.\n\n* WHERE...A thin line of freezing fog is over the Interstate 84 and\nHighway 26 corridor between Glenns Ferry and Gooding.\n\n* WHEN...Until 1 PM MST this afternoon.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\nLocalized freezing fog can create icy road conditions.",
         "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-        "onset": "2026-12-27T10:04:00-07:00",
-        "ends": "2026-12-27T12:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d7df22351ade6473393d94180a8c6699fe7ba5c.002.1"
+        "onset": "2026-12-27T11:49:00-07:00",
+        "ends": "2026-12-27T13:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70c1c2c8626660d006068720ff995e543bf68e52.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
