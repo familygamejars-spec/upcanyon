@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-27T00:00:00-07:00",
+        "startTime": "2026-12-27T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "7 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 28. South southeast wind around 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 28. Southeast wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KMAN",
-      "stationName": "Nampa Municipal Airport",
-      "distanceKm": 7.3,
-      "elevationM": 772.9728,
-      "timestamp": "2026-12-27T09:35:00+00:00",
+      "stationId": "KEUL",
+      "stationName": "Caldwell - Caldwell Industrial Airport",
+      "distanceKm": 14.7,
+      "elevationM": 737.9208,
+      "timestamp": "2026-12-27T09:56:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
+      "temperatureF": 33,
       "windMph": 6,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 100,
-      "representative": true
+      "windDirection": 80,
+      "humidity": 96,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",

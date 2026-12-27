@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-27T00:00:00-07:00",
+        "startTime": "2026-12-27T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 84,
-        "windSpeed": "1 to 9 mph",
-        "windDirection": "NW",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers before 3am. Mostly cloudy, with a low around 20. Northwest wind 1 to 9 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
+        "precipChance": 11,
+        "windSpeed": "2 to 9 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "Partly cloudy, with a low around 20. North northwest wind 2 to 9 mph. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
         "name": "Sunday",
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 0.4,
-      "next48In": 0.4,
+      "next24In": 0.2,
+      "next48In": 0.2,
       "next72In": 1.8,
       "gridUpdated": "2026-12-27T06:29:32+00:00"
     }

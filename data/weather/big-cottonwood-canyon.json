@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-27T03:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-26T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
         "precipChance": 19,
-        "windSpeed": "7 to 10 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow. Cloudy, with a low around 21. West southwest wind 7 to 10 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "windSpeed": "7 to 12 mph",
+        "windDirection": "SW",
+        "shortForecast": "Cloudy then Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow after 2am. Cloudy, with a low around 21. Southwest wind 7 to 12 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/ovc/snow,20?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 9.5,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-27T09:20:00+00:00",
-      "textDescription": "",
-      "temperatureF": 26,
-      "windMph": 0,
-      "windGustMph": 3,
-      "windDirection": 292.1,
-      "humidity": 60,
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 34.1,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-27T09:15:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 39,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 220,
+      "humidity": 38,
       "representative": false
     },
     "alerts": [],

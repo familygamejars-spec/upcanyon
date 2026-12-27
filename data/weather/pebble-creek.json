@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-27T03:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-26T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
-        "precipChance": 36,
-        "windSpeed": "13 to 16 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5am. Cloudy. Low around 21, with temperatures rising to around 23 overnight. South southwest wind 13 to 16 mph, with gusts as high as 26 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
+        "precipChance": 58,
+        "windSpeed": "13 to 20 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely before 5am. Cloudy. Low around 21, with temperatures rising to around 23 overnight. South wind 13 to 20 mph, with gusts as high as 31 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 37.8,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-27T09:50:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 36,
-      "windMph": null,
+      "stationId": "ITD25",
+      "stationName": "Pocatello (Monte Vista)",
+      "distanceKm": 26.2,
+      "elevationM": 1403.604,
+      "timestamp": "2026-12-27T09:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 38,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 69,
+      "windDirection": 133,
+      "humidity": 56,
       "representative": false
     },
     "alerts": [],

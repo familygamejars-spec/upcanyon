@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-27T00:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-26T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 32,
         "windSpeed": "10 to 20 mph",
-        "windDirection": "SW",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5am. Mostly cloudy, with a low around 31. Southwest wind 10 to 20 mph, with gusts as high as 28 mph. Chance of precipitation is 30%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Cloudy then Chance Light Snow",
+        "detailedForecast": "A chance of snow between midnight and 5am. Mostly cloudy, with a low around 31. South southwest wind 10 to 20 mph, with gusts as high as 28 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn/snow,30?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-27T09:32:00+00:00",
+      "timestamp": "2026-12-27T10:09:00+00:00",
       "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 13,
+      "temperatureF": 36,
+      "windMph": 16,
       "windGustMph": null,
-      "windDirection": 260,
-      "humidity": 92,
+      "windDirection": 240,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [],

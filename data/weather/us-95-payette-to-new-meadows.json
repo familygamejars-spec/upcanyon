@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-27T00:00:00-07:00",
+        "startTime": "2026-12-27T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
-        "precipChance": 12,
+        "precipChance": 2,
         "windSpeed": "1 mph",
-        "windDirection": "SW",
+        "windDirection": "NW",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog. Partly cloudy, with a low around 27. Southwest wind around 1 mph.",
+        "detailedForecast": "Patchy fog. Partly cloudy, with a low around 27. Northwest wind around 1 mph.",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KMYL",
-      "stationName": "McCall Airport",
-      "distanceKm": 58.3,
-      "elevationM": 1530.096,
-      "timestamp": "2026-12-27T09:05:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 25,
-      "windMph": 0,
+      "stationId": "ITD36",
+      "stationName": "Smiths Ferry",
+      "distanceKm": 55.6,
+      "elevationM": 1402.9944,
+      "timestamp": "2026-12-27T09:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 28,
+      "windMph": 2,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 86,
+      "windDirection": 288,
+      "humidity": 94,
       "representative": false
     },
     "alerts": [],
