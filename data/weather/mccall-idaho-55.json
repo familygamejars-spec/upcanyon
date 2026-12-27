@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-26T18:00:00-07:00",
+        "startTime": "2026-12-26T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "0 to 14 mph",
+        "windSpeed": "0 to 12 mph",
         "windDirection": "S",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers before midnight, then snow showers likely and areas of fog. Mostly cloudy, with a low around 22. South wind 0 to 14 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+        "detailedForecast": "Snow showers before midnight, then snow showers likely and areas of fog. Mostly cloudy, with a low around 22. South wind 0 to 12 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,60?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-27T02:19:00+00:00",
-      "textDescription": "",
-      "temperatureF": 31,
+      "timestamp": "2026-12-27T03:03:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
+      "temperatureF": 30,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
-      "humidity": 82,
+      "humidity": 92,
       "representative": true
     },
     "alerts": [
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 2.2,
-      "next48In": 2.2,
-      "next72In": 2.2,
+      "next24In": 2,
+      "next48In": 2,
+      "next72In": 2,
       "gridUpdated": "2026-12-26T18:29:29+00:00"
     }
   }
