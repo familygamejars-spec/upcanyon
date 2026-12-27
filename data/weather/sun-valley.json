@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-27T06:31:04+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-26T23:00:00-07:00",
+      "startTime": "2026-12-27T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 26,
+      "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 80,
+      "precipChance": 73,
       "windSpeed": "3 mph",
       "windDirection": "SSE",
-      "shortForecast": "Light Snow",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-26T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 80,
-        "windSpeed": "3 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T00:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Patchy Freezing Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-27T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "N",
+        "shortForecast": "Patchy Freezing Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-26T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-27T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 14,
         "temperatureUnit": "F",
-        "precipChance": 80,
+        "precipChance": 73,
         "windSpeed": "2 to 6 mph",
         "windDirection": "N",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 3am, then patchy freezing fog. Mostly cloudy, with a low around 14. North wind 2 to 6 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,70?size=medium"
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely before 3am, then patchy freezing fog. Mostly cloudy, with a low around 14. North wind 2 to 6 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,12 +370,12 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-27T06:15:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-27T06:35:00+00:00",
+      "textDescription": "Snow",
       "temperatureF": 28,
-      "windMph": 0,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 330,
       "humidity": 100,
       "representative": false
     },
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 0.8,
-      "next48In": 0.8,
-      "next72In": 0.9,
-      "gridUpdated": "2026-12-27T05:30:36+00:00"
+      "next24In": 1,
+      "next48In": 1,
+      "next72In": 1.3,
+      "gridUpdated": "2026-12-27T06:31:04+00:00"
     }
   }
 }

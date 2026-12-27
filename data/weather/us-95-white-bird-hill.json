@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-27T06:21:53+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-26T23:00:00-07:00",
+      "startTime": "2026-12-27T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 30,
-      "windSpeed": "10 mph",
+      "precipChance": 25,
+      "windSpeed": "9 mph",
       "windDirection": "S",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-26T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 30,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T00:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-27T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "9 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-26T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2026-12-27T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 30,
-        "windSpeed": "10 mph",
+        "precipChance": 25,
+        "windSpeed": "9 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 1am. Mostly cloudy, with a low around 28. South wind around 10 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow before 1am. Mostly cloudy, with a low around 28. South wind around 9 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2026-12-27T06:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 14,
+      "timestamp": "2026-12-27T06:35:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 37,
+      "windMph": 9,
       "windGustMph": null,
       "windDirection": 220,
-      "humidity": 72,
+      "humidity": 71,
       "representative": false
     },
     "alerts": [],
