@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-27T06:31:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T10:00:00-07:00",
+      "startTime": "2026-12-27T11:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 2,
+      "precipChance": 0,
       "windSpeed": "2 mph",
-      "windDirection": "SE",
-      "shortForecast": "Partly Sunny",
+      "windDirection": "S",
+      "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "2 mph",
-        "windDirection": "SE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T11:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-27T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "5 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-27T10:00:00-07:00",
+        "startTime": "2026-12-27T11:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
-        "precipChance": 2,
+        "precipChance": 0,
         "windSpeed": "3 mph",
         "windDirection": "SSE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 42, with temperatures falling to around 37 in the afternoon. South southeast wind around 3 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny. High near 42, with temperatures falling to around 37 in the afternoon. South southeast wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
         "name": "Tonight",
