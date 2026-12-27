@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-26T18:00:00-07:00",
+        "startTime": "2026-12-26T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "0 to 14 mph",
-        "windDirection": "S",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers before midnight, then snow showers likely and areas of fog. Mostly cloudy, with a low around 22. South wind 0 to 14 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,60?size=medium"
+        "precipChance": 61,
+        "windSpeed": "0 to 7 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Snow Showers Likely",
+        "detailedForecast": "Snow showers likely before midnight, then snow showers likely and areas of fog. Mostly cloudy, with a low around 22. South southwest wind 0 to 7 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,33 +370,33 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-27T05:20:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
+      "timestamp": "2026-12-27T05:45:00+00:00",
+      "textDescription": "Snow and Freezing Fog",
       "temperatureF": 30,
-      "windMph": 11,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 180,
+      "windDirection": 190,
       "humidity": 93,
       "representative": true
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.a66b24e138b532d85c98703bbd7ce2704e973b99.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.711c9d9523d03cfc73968b67c566f2bcb1cb2cf8.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 26 at 12:02PM MST until December 27 at 5:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow accumulations between 3 to 5 inches in the valleys with\nup to 10 inches above 6000 feet. Breezy winds between 15 to 20 mph\nwith gusts up to 40 mph, with the strongest winds this evening\nduring the cold front passage.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult with gusty winds and areas\nof blowing snow. Roads, and especially bridges and overpasses, will\nlikely become slick and hazardous.",
+        "headline": "Winter Weather Advisory issued December 26 at 9:56PM PST until December 27 at 4:00AM PST by NWS Boise ID",
+        "description": "* WHAT...Additional snow accumulations of 1 to 3 inches in the\nmountain valleys, and 3 to 5 above 6000 feet.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Plan on slippery road conditions. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-26T12:02:00-07:00",
-        "ends": "2026-12-27T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a66b24e138b532d85c98703bbd7ce2704e973b99.001.1"
+        "onset": "2026-12-26T21:56:00-08:00",
+        "ends": "2026-12-27T04:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.711c9d9523d03cfc73968b67c566f2bcb1cb2cf8.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 1.2,
-      "next48In": 1.2,
-      "next72In": 1.2,
+      "next24In": 1.1,
+      "next48In": 1.1,
+      "next72In": 1.1,
       "gridUpdated": "2026-12-26T18:29:29+00:00"
     }
   }

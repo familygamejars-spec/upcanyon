@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-26T20:00:00-07:00",
+        "startTime": "2026-12-26T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 82,
-        "windSpeed": "6 to 21 mph",
-        "windDirection": "SSW",
+        "windSpeed": "6 to 18 mph",
+        "windDirection": "WSW",
         "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers before 5am. Mostly cloudy, with a low around 20. South southwest wind 6 to 21 mph, with gusts as high as 32 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow showers before 5am. Mostly cloudy, with a low around 20. West southwest wind 6 to 18 mph, with gusts as high as 29 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,60?size=medium"
       },
       {
@@ -370,9 +370,9 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-27T04:00:00+00:00",
+      "timestamp": "2026-12-27T05:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
+      "temperatureF": 28,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
@@ -381,22 +381,22 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.a66b24e138b532d85c98703bbd7ce2704e973b99.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.711c9d9523d03cfc73968b67c566f2bcb1cb2cf8.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 26 at 12:02PM MST until December 27 at 5:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Snow accumulations between 3 to 5 inches in the valleys with\nup to 10 inches above 6000 feet. Breezy winds between 15 to 20 mph\nwith gusts up to 40 mph, with the strongest winds this evening\nduring the cold front passage.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Travel could be very difficult with gusty winds and areas\nof blowing snow. Roads, and especially bridges and overpasses, will\nlikely become slick and hazardous.",
+        "headline": "Winter Weather Advisory issued December 26 at 9:56PM PST until December 27 at 4:00AM PST by NWS Boise ID",
+        "description": "* WHAT...Additional snow accumulations of 1 to 3 inches in the\nmountain valleys, and 3 to 5 above 6000 feet.\n\n* WHERE...Boise Mountains and West Central Mountains.\n\n* WHEN...Until 5 AM MST Sunday.\n\n* IMPACTS...Plan on slippery road conditions. Roads, and especially\nbridges and overpasses, will likely become slick and hazardous.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-26T12:02:00-07:00",
-        "ends": "2026-12-27T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a66b24e138b532d85c98703bbd7ce2704e973b99.001.1"
+        "onset": "2026-12-26T21:56:00-08:00",
+        "ends": "2026-12-27T04:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.711c9d9523d03cfc73968b67c566f2bcb1cb2cf8.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 1.5,
-      "next48In": 1.5,
-      "next72In": 1.5,
+      "next24In": 1.3,
+      "next48In": 1.3,
+      "next72In": 1.4,
       "gridUpdated": "2026-12-26T18:29:29+00:00"
     }
   }
