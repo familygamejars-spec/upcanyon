@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-27T05:00:00-07:00",
+        "startTime": "2026-12-27T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
-        "precipChance": 21,
+        "precipChance": 31,
         "windSpeed": "14 mph",
         "windDirection": "SSW",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog and a slight chance of snow. Cloudy, with a low around 24. South southwest wind around 14 mph, with gusts as high as 36 mph. Chance of precipitation is 20%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow before 5am, then patchy freezing fog and a slight chance of snow. Cloudy, with a low around 24. South southwest wind around 14 mph, with gusts as high as 36 mph. Chance of precipitation is 30%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
         "name": "Sunday",
@@ -370,21 +370,21 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-27T11:15:00+00:00",
+      "timestamp": "2026-12-27T12:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 9,
-      "windGustMph": 13,
-      "windDirection": 191,
-      "humidity": 94,
+      "temperatureF": 32,
+      "windMph": 10,
+      "windGustMph": null,
+      "windDirection": 177,
+      "humidity": 89,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.9,
-      "next48In": 0.9,
-      "next72In": 0.9,
+      "next24In": 0.8,
+      "next48In": 0.8,
+      "next72In": 0.8,
       "gridUpdated": "2026-12-27T11:30:58+00:00"
     }
   }
