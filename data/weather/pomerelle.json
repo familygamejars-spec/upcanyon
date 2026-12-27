@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-27T08:00:00-07:00",
+        "startTime": "2026-12-27T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "3 to 13 mph",
+        "windSpeed": "3 to 12 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 25, with temperatures falling to around 20 in the afternoon. West southwest wind 3 to 13 mph, with gusts as high as 20 mph.",
+        "detailedForecast": "Mostly sunny. High near 25, with temperatures falling to around 20 in the afternoon. West southwest wind 3 to 12 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-27T15:30:00+00:00",
+      "timestamp": "2026-12-27T15:45:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
-      "windMph": 15,
-      "windGustMph": 23,
-      "windDirection": 254,
-      "humidity": 78,
+      "windMph": 14,
+      "windGustMph": null,
+      "windDirection": 253,
+      "humidity": 81,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.7,
+      "next72In": 0.8,
       "gridUpdated": "2026-12-27T11:30:58+00:00"
     }
   }
