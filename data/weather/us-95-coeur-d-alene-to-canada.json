@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-26T15:00:00-08:00",
+        "startTime": "2026-12-26T16:00:00-08:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 92,
         "windSpeed": "3 mph",
-        "windDirection": "SE",
+        "windDirection": "S",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow before 4pm, then rain and snow between 4pm and 5pm, then rain and snow. Cloudy, with a high near 37. Southeast wind around 3 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Rain and snow before 5pm, then rain and snow. Cloudy, with a high near 37. South wind around 3 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -370,16 +370,28 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-26T22:35:00+00:00",
-      "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 7,
+      "timestamp": "2026-12-26T23:55:00+00:00",
+      "textDescription": "Light Rain",
+      "temperatureF": 32,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 30,
+      "windDirection": 0,
       "humidity": 100,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.16c254763c07308f913a2559f12400e7075f034a.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 26 at 4:25PM PST by NWS Spokane WA",
+        "description": "Through 7PM, bands of light to moderate snow will impact travel\nalong US 95 between Bonners Ferry and Porthill. At 4PM, cameras\nindicated roads becoming snow covered with moderate snow falling.\nMotorists traveling north from Bonners Ferry should be prepared\nfor winter travel conditions, especially over Five Mile Hill.",
+        "instruction": null,
+        "onset": "2026-12-26T16:25:00-08:00",
+        "ends": "2026-12-26T18:30:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16c254763c07308f913a2559f12400e7075f034a.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
       "next24In": 0.2,

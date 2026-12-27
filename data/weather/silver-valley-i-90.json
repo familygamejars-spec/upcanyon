@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-26T15:00:00-08:00",
+        "startTime": "2026-12-26T16:00:00-08:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "6 mph",
         "windDirection": "SE",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 38. Southeast wind around 6 mph. Chance of precipitation is 100%. Little or no snow accumulation expected.",
+        "detailedForecast": "Rain and snow. Cloudy, with a high near 38. Southeast wind around 6 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -370,16 +370,28 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-26T23:00:00+00:00",
+      "timestamp": "2026-12-26T23:45:00+00:00",
       "textDescription": "",
       "temperatureF": 34,
-      "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 11,
-      "humidity": 96,
+      "windMph": 1,
+      "windGustMph": 3,
+      "windDirection": 308,
+      "humidity": 97,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.16c254763c07308f913a2559f12400e7075f034a.002.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued December 26 at 4:25PM PST by NWS Spokane WA",
+        "description": "A band of moderate snow will move into the Central Panhandle\nMountains of Idaho impacting Lookout Pass between 5:45PM and 7PM.\nRoad conditions could change quickly from wet to snow covered and\nbecome very slick. Motorists traveling across Lookout Pass should\nbe prepared for increasing snow during this time and transition to\nwinter travel conditions.",
+        "instruction": null,
+        "onset": "2026-12-26T16:25:00-08:00",
+        "ends": "2026-12-26T18:30:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16c254763c07308f913a2559f12400e7075f034a.002.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
       "next24In": 0.5,
