@@ -12,18 +12,31 @@
     "forecastUpdated": "2026-12-26T18:29:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-26T18:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-26T17:00:00-07:00",
+      "isDaytime": true,
       "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 15,
-      "windSpeed": "28 mph",
+      "windSpeed": "25 mph",
       "windDirection": "S",
       "shortForecast": "Slight Chance Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-26T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "25 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-26T18:00:00-07:00",
@@ -166,22 +179,22 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-27T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "10 mph",
-        "windDirection": "W",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
+      {
+        "name": "This Afternoon",
+        "startTime": "2026-12-26T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "25 to 31 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "A slight chance of snow showers after 5pm. Mostly cloudy, with a high near 25. South wind 25 to 31 mph, with gusts as high as 47 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+      },
       {
         "name": "Tonight",
         "startTime": "2026-12-26T18:00:00-07:00",
@@ -244,7 +257,7 @@
         "windSpeed": "21 to 33 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 23. South southeast wind 21 to 33 mph, with gusts as high as 51 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 23.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       },
       {
@@ -350,19 +363,6 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "A chance of snow showers. Mostly cloudy, with a low around 23. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
-      },
-      {
-        "name": "Saturday",
-        "startTime": "2027-01-02T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 26,
-        "temperatureUnit": "F",
-        "precipChance": 54,
-        "windSpeed": "17 to 23 mph",
-        "windDirection": "W",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers. Partly sunny, with a high near 26. Chance of precipitation is 50%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       }
     ],
     "observation": {
@@ -370,26 +370,26 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-26T23:53:00+00:00",
+      "timestamp": "2026-12-27T01:15:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 42,
-      "windMph": 8,
+      "temperatureF": 39,
+      "windMph": 11,
       "windGustMph": null,
       "windDirection": 180,
-      "humidity": null,
+      "humidity": 41,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.7224f4cc9b4face778794a4a05bb1ab596b9481a.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.c8c41e2c67dd28738253f5ffdd284d06ab777546.002.1",
         "event": "Wind Advisory",
         "severity": "Moderate",
-        "headline": "Wind Advisory issued December 26 at 11:52AM MST until December 26 at 11:00PM MST by NWS Boise ID",
-        "description": "* WHAT...South to southeast winds 20 to 30 mph with gusts up to 55\nmph.\n\n* WHERE...Southern Twin Falls County.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles on Highway 93. Use extra caution.",
-        "onset": "2026-12-26T11:52:00-07:00",
+        "headline": "Wind Advisory issued December 26 at 6:42PM MST until December 26 at 11:00PM MST by NWS Boise ID",
+        "description": "* WHAT...South to southeast winds 20 to 30 mph with gusts up to 50\nmph.\n\n* WHERE...Southern Twin Falls County.\n\n* WHEN...Until 11 PM MST this evening.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+        "onset": "2026-12-26T18:42:00-07:00",
         "ends": "2026-12-26T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7224f4cc9b4face778794a4a05bb1ab596b9481a.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c8c41e2c67dd28738253f5ffdd284d06ab777546.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
