@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-27T03:00:00-07:00",
+        "startTime": "2026-12-27T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "7 to 12 mph",
-        "windDirection": "SSW",
+        "precipChance": 46,
+        "windSpeed": "7 to 15 mph",
+        "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5am. Mostly cloudy. Low around 21, with temperatures rising to around 23 overnight. South southwest wind 7 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
+        "detailedForecast": "A chance of snow before 5am. Cloudy. Low around 21, with temperatures rising to around 23 overnight. South wind 7 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
         "name": "Sunday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITDC3",
-      "stationName": "Gem Valley",
-      "distanceKm": 39.2,
-      "elevationM": 1683.4104,
-      "timestamp": "2026-12-27T10:30:00+00:00",
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 41.9,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-27T11:22:00+00:00",
       "textDescription": "",
       "temperatureF": 32,
-      "windMph": 15,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 198,
-      "humidity": 75,
+      "windDirection": 200,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [],
