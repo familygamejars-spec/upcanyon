@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-27T18:31:24+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T13:00:00-07:00",
+      "startTime": "2026-12-27T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 42,
+      "temperature": 43,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "3 mph",
-      "windDirection": "SSE",
+      "windSpeed": "2 mph",
+      "windDirection": "N",
       "shortForecast": "Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/skc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Clear",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/few?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-27T13:00:00-07:00",
+        "startTime": "2026-12-27T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "South Valley Regional Airport",
       "distanceKm": 17.8,
       "elevationM": 1400.8608,
-      "timestamp": "2026-12-27T19:35:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-27T20:15:00+00:00",
+      "textDescription": "Mostly Cloudy",
       "temperatureF": 41,
-      "windMph": 3,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 300,
+      "windDirection": 330,
       "humidity": 52,
       "representative": false
     },
