@@ -9,34 +9,21 @@
     "gridX": 66,
     "gridY": 36,
     "elevationM": 1317.9552,
-    "forecastUpdated": "2026-12-27T06:31:04+00:00",
+    "forecastUpdated": "2026-12-27T11:30:58+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T04:00:00-07:00",
+      "startTime": "2026-12-27T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 35,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 19,
-      "windSpeed": "18 mph",
-      "windDirection": "SW",
-      "shortForecast": "Slight Chance Light Snow",
+      "precipChance": 4,
+      "windSpeed": "17 mph",
+      "windDirection": "WSW",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 19,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-27T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "2 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-27T04:00:00-07:00",
+        "startTime": "2026-12-27T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 19,
-        "windSpeed": "18 mph",
-        "windDirection": "SW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow before 5am. Mostly cloudy, with a low around 31. Southwest wind around 18 mph, with gusts as high as 28 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "precipChance": 4,
+        "windSpeed": "17 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 31. West southwest wind around 17 mph, with gusts as high as 24 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Sunday",
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-27T06:31:04+00:00"
+      "gridUpdated": "2026-12-27T11:30:58+00:00"
     }
   }
 }
