@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-27T08:00:00-07:00",
+        "startTime": "2026-12-27T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 36,
-        "windSpeed": "7 to 14 mph",
+        "precipChance": 29,
+        "windSpeed": "7 to 12 mph",
         "windDirection": "WSW",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 2pm. Partly sunny. High near 20, with temperatures falling to around 16 in the afternoon. West southwest wind 7 to 14 mph, with gusts as high as 21 mph. Chance of precipitation is 40%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,20?size=medium"
+        "detailedForecast": "A chance of snow showers before 2pm. Partly sunny. High near 20, with temperatures falling to around 16 in the afternoon. West southwest wind 7 to 12 mph. Chance of precipitation is 30%. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Jackson, Jackson Hole Airport",
       "distanceKm": 26.8,
       "elevationM": 1965.96,
-      "timestamp": "2026-12-27T15:50:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 27,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 93,
+      "timestamp": "2026-12-27T16:53:00+00:00",
+      "textDescription": "",
+      "temperatureF": 28,
+      "windMph": 10,
+      "windGustMph": 21,
+      "windDirection": 220,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 0.6,
-      "next48In": 0.6,
-      "next72In": 0.6,
+      "next24In": 0.4,
+      "next48In": 0.4,
+      "next72In": 0.4,
       "gridUpdated": "2026-12-27T14:47:31+00:00"
     }
   }
