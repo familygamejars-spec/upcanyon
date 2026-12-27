@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-27T18:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T12:00:00-07:00",
+      "startTime": "2026-12-27T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 39,
+      "temperature": 41,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "5 mph",
       "windDirection": "E",
-      "shortForecast": "Sunny",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T13:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "16 mph",
+        "windDirection": "E",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-27T12:00:00-07:00",
+        "startTime": "2026-12-27T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
@@ -366,32 +366,20 @@
       }
     ],
     "observation": {
-      "stationId": "KGNG",
-      "stationName": "Gooding Municipal Airport",
-      "distanceKm": 44.5,
-      "elevationM": 1137.5136,
-      "timestamp": "2026-12-27T16:54:00+00:00",
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 51.6,
+      "elevationM": 1535.8872,
+      "timestamp": "2026-12-27T18:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 100,
+      "temperatureF": 21,
+      "windMph": 4,
+      "windGustMph": 7,
+      "windDirection": 4.59,
+      "humidity": 95,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.70c1c2c8626660d006068720ff995e543bf68e52.001.1",
-        "event": "Dense Fog Advisory",
-        "severity": "Moderate",
-        "headline": "Dense Fog Advisory issued December 27 at 11:49AM MST until December 27 at 1:00PM MST by NWS Boise ID",
-        "description": "* WHAT...Visibility one quarter mile or less in dense freezing fog.\n\n* WHERE...A thin line of freezing fog is over the Interstate 84 and\nHighway 26 corridor between Glenns Ferry and Gooding.\n\n* WHEN...Until 1 PM MST this afternoon.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.\nLocalized freezing fog can create icy road conditions.",
-        "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-        "onset": "2026-12-27T11:49:00-07:00",
-        "ends": "2026-12-27T13:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70c1c2c8626660d006068720ff995e543bf68e52.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
       "next24In": 0,

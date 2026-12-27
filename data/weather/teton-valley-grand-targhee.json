@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-27T18:31:53+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T12:00:00-07:00",
+      "startTime": "2026-12-27T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 18,
+      "temperature": 17,
       "temperatureUnit": "F",
-      "precipChance": 21,
+      "precipChance": 17,
       "windSpeed": "8 mph",
-      "windDirection": "SW",
+      "windDirection": "WSW",
       "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "precipChance": 21,
-        "windSpeed": "8 mph",
-        "windDirection": "SW",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T13:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 13,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "SE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-27T12:00:00-07:00",
+        "startTime": "2026-12-27T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 21,
+        "precipChance": 17,
         "windSpeed": "9 mph",
         "windDirection": "SW",
         "shortForecast": "Isolated Snow Showers",
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.5,
+      "next72In": 0.6,
       "gridUpdated": "2026-12-27T18:31:53+00:00"
     }
   }
