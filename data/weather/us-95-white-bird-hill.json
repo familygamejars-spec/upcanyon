@@ -379,19 +379,7 @@
       "humidity": 57,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.b1119f95b355094b92f63ce0901affce15996fb1.001.1",
-        "event": "Wind Advisory",
-        "severity": "Moderate",
-        "headline": "Wind Advisory issued December 26 at 12:02AM MST until December 26 at 5:00PM MST by NWS Missoula MT",
-        "description": "* WHAT...South winds 15 to 25 mph with gusts 40 to 50 mph, isolated\ngusts up to 65 mph are possible in higher terrain.\n\n* WHERE...Lower Hells Canyon/Salmon River Region.\n\n* WHEN...From 7 AM to 4 PM PST Saturday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
-        "onset": "2026-12-26T08:00:00-07:00",
-        "ends": "2026-12-26T17:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1119f95b355094b92f63ce0901affce15996fb1.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
       "next24In": 0.6,
