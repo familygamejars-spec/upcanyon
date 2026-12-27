@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-27T08:00:00-07:00",
+        "startTime": "2026-12-27T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 8,
-        "windSpeed": "7 to 16 mph",
+        "precipChance": 5,
+        "windSpeed": "7 to 15 mph",
         "windDirection": "SSW",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog before 1pm. Partly sunny. High near 28, with temperatures falling to around 23 in the afternoon. South southwest wind 7 to 16 mph, with gusts as high as 33 mph. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Patchy freezing fog before 1pm. Partly sunny. High near 28, with temperatures falling to around 23 in the afternoon. South southwest wind 7 to 15 mph, with gusts as high as 32 mph. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=medium"
       },
       {
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "KRXE",
-      "stationName": "Rexburg, Rexburg-Madison County Airport",
-      "distanceKm": 26,
-      "elevationM": 1481.0232,
-      "timestamp": "2026-12-27T15:20:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 28,
-      "windMph": 14,
-      "windGustMph": null,
-      "windDirection": 240,
-      "humidity": 93,
-      "representative": false
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-27T15:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
+      "windMph": 18,
+      "windGustMph": 23,
+      "windDirection": 230,
+      "humidity": 90,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
       "next24In": 0.3,
       "next48In": 0.3,
-      "next72In": 0.4,
+      "next72In": 0.3,
       "gridUpdated": "2026-12-27T11:30:58+00:00"
     }
   }

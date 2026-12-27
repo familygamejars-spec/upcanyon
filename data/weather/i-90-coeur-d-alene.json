@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-27T07:00:00-08:00",
+        "startTime": "2026-12-27T08:00:00-08:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 12,
         "windSpeed": "3 to 7 mph",
         "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 35, with temperatures falling to around 30 in the afternoon. Southeast wind 3 to 7 mph.",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 35, with temperatures falling to around 30 in the afternoon. Southeast wind 3 to 7 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-27T15:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
+      "windMph": 2,
+      "windGustMph": 5,
+      "windDirection": 58,
+      "humidity": 94,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
