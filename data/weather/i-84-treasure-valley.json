@@ -370,16 +370,28 @@
       "stationName": "Nampa Municipal Airport",
       "distanceKm": 7.3,
       "elevationM": 772.9728,
-      "timestamp": "2026-12-27T19:35:00+00:00",
-      "textDescription": "Clear",
+      "timestamp": "2026-12-27T19:55:00+00:00",
+      "textDescription": "",
       "temperatureF": 43,
-      "windMph": 8,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 140,
+      "windDirection": 130,
       "humidity": 81,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.681f2b43a108077d90665e964161162343e88f5b.001.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "headline": "Wind Advisory issued December 27 at 1:24PM MST until December 28 at 11:00PM MST by NWS Boise ID",
+        "description": "* WHAT...Southeast winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Lower Treasure Valley, northern portions of Owyhee\nMountains, and Upper Treasure Valley.\n\n* WHEN...From 8 AM to 11 PM MST Monday.\n\n* IMPACTS...Travel may become difficult, especially for high profile\nvehicles. Hazardous crosswinds are possible across I-84. Gusty\nwinds will blow around unsecured objects.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+        "onset": "2026-12-28T08:00:00-07:00",
+        "ends": "2026-12-28T23:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.681f2b43a108077d90665e964161162343e88f5b.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
     "snow": {
       "next24In": 0,
