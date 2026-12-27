@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-27T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-27T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "N",
+        "windDirection": "NNE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 30, with temperatures falling to around 26 in the afternoon. North wind around 3 mph.",
+        "detailedForecast": "Mostly sunny. High near 30, with temperatures falling to around 26 in the afternoon. North northeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 5.6,
+      "next72In": 5.7,
       "gridUpdated": "2026-12-27T18:29:31+00:00"
     }
   }
