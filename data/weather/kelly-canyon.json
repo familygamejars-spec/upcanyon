@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-26T21:00:00-07:00",
+        "startTime": "2026-12-26T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 83,
-        "windSpeed": "9 to 13 mph",
+        "windSpeed": "7 to 13 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 5am, then a chance of snow and patchy freezing fog. Cloudy, with a low around 24. South wind 9 to 13 mph, with gusts as high as 31 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow between 9pm and 5am, then a chance of snow and patchy freezing fog. Mostly cloudy, with a low around 24. South wind 7 to 13 mph, with gusts as high as 31 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,80?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-27T03:30:00+00:00",
+      "timestamp": "2026-12-27T03:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 8,
-      "windGustMph": 17,
-      "windDirection": 154,
-      "humidity": 53,
+      "temperatureF": 35,
+      "windMph": 11,
+      "windGustMph": null,
+      "windDirection": 171,
+      "humidity": 50,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 1.7,
-      "next48In": 1.7,
-      "next72In": 1.7,
+      "next24In": 1.6,
+      "next48In": 1.6,
+      "next72In": 1.6,
       "gridUpdated": "2026-12-26T23:30:59+00:00"
     }
   }
