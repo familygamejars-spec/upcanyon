@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-28T03:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-27T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 17,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "SSE",
+        "windDirection": "S",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear. Low around 17, with temperatures rising to around 20 overnight. South southeast wind around 3 mph.",
+        "detailedForecast": "Mostly clear. Low around 17, with temperatures rising to around 20 overnight. South wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 41.6,
-      "elevationM": 1400.8608,
-      "timestamp": "2026-12-28T09:35:00+00:00",
+      "stationId": "KHCR",
+      "stationName": "Heber Valley Airport",
+      "distanceKm": 19.5,
+      "elevationM": 1705.9656,
+      "timestamp": "2026-12-28T10:35:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 30,
-      "windMph": 8,
+      "temperatureF": 14,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 74,
+      "windDirection": 0,
+      "humidity": 92,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 2.1,
+      "next72In": 2.2,
       "gridUpdated": "2026-12-28T06:31:26+00:00"
     }
   }
