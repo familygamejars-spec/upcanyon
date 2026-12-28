@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-28T18:31:01+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-28T11:00:00-07:00",
+      "startTime": "2026-12-28T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 35,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-28T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-28T12:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-28T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-28T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "E",
+        "windDirection": "ESE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 40, with temperatures falling to around 35 in the afternoon. East wind around 3 mph.",
+        "detailedForecast": "Partly sunny. High near 40, with temperatures falling to around 35 in the afternoon. East southeast wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,24 +366,36 @@
       }
     ],
     "observation": {
-      "stationId": "KLLJ",
-      "stationName": "Challis - Challis Airport",
-      "distanceKm": 94.5,
-      "elevationM": 1531.9248,
-      "timestamp": "2026-12-28T18:20:00+00:00",
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-28T17:50:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 19,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 73,
+      "temperatureF": 25,
+      "windMph": 11,
+      "windGustMph": 17,
+      "windDirection": 300,
+      "humidity": 68,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.c73dfc6d2f0775477222d53c707f1027ee5cfad3.001.1",
+        "event": "Winter Storm Watch",
+        "severity": "Severe",
+        "headline": "Winter Storm Watch issued December 28 at 12:11PM MST until January 1 at 5:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Moderate to heavy snow possible at times. For the Wood River\nValley, 10 to 30 inches of snow is possible.  For the Stanley\nBasin, Frank Church Wilderness, Lost River, and Pahsimeroi Valleys,\n10 to 18 inches of snow is possible. For higher elevations, 1 to 3\nfeet is possible with some higher peaks approaching 4 feet.  Winds\ncould gust as high as 40 mph.\n\n* WHERE...Big Lost Highlands/Copper Basin, Frank Church Wilderness,\nLost River Range, Lost River Valley, Sawtooth/Stanley Basin, Sun\nValley Region, and Wood River Foothills. This includes Galena,\nBanner, and Willow Creek Summits.\n\n* WHEN...From Tuesday evening through Friday afternoon.\n\n* IMPACTS...Travel could be very difficult to impossible.",
+        "instruction": "Monitor the latest forecasts for updates on this situation.",
+        "onset": "2026-12-29T23:00:00-07:00",
+        "ends": "2027-01-01T17:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c73dfc6d2f0775477222d53c707f1027ee5cfad3.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
       "next24In": 0,
-      "next48In": 7.4,
+      "next48In": 7.7,
       "next72In": 16.5,
       "gridUpdated": "2026-12-28T18:31:01+00:00"
     }
