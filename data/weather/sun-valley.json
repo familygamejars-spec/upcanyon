@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-27T23:31:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T18:00:00-07:00",
+      "startTime": "2026-12-27T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 23,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "1 mph",
-      "windDirection": "NNE",
+      "windSpeed": "3 mph",
+      "windDirection": "NNW",
       "shortForecast": "Partly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "1 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T19:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 17,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-27T18:00:00-07:00",
+        "startTime": "2026-12-27T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "1 to 7 mph",
+        "windSpeed": "3 to 7 mph",
         "windDirection": "NNE",
         "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 15. North northeast wind 1 to 7 mph.",
+        "detailedForecast": "Partly cloudy, with a low around 15. North northeast wind 3 to 7 mph.",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-28T00:54:00+00:00",
+      "timestamp": "2026-12-28T01:51:00+00:00",
       "textDescription": "",
-      "temperatureF": 23,
+      "temperatureF": 21,
       "windMph": 8,
       "windGustMph": null,
       "windDirection": 300,
-      "humidity": 79,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 9.5,
+      "next72In": 9.6,
       "gridUpdated": "2026-12-27T23:31:00+00:00"
     }
   }
