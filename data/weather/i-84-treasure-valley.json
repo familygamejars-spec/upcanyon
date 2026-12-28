@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-28T18:29:28+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-28T13:00:00-07:00",
+      "startTime": "2026-12-28T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 46,
+      "temperature": 47,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "22 mph",
+      "windSpeed": "21 mph",
       "windDirection": "SSE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-28T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 46,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "22 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-28T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-29T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "16 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-28T13:00:00-07:00",
+        "startTime": "2026-12-28T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 48,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "17 to 22 mph",
+        "windSpeed": "17 to 21 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 48. South southeast wind 17 to 22 mph, with gusts as high as 33 mph.",
+        "detailedForecast": "Mostly cloudy, with a high near 48. South southeast wind 17 to 21 mph, with gusts as high as 32 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Nampa Municipal Airport",
       "distanceKm": 7.3,
       "elevationM": 772.9728,
-      "timestamp": "2026-12-28T20:35:00+00:00",
-      "textDescription": "Clear and Windy",
+      "timestamp": "2026-12-28T20:55:00+00:00",
+      "textDescription": "",
       "temperatureF": 43,
-      "windMph": 20,
-      "windGustMph": 24,
-      "windDirection": 170,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
       "humidity": 57,
       "representative": true
     },

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-28T18:29:28+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-28T13:00:00-07:00",
+      "startTime": "2026-12-28T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 38,
+      "temperature": 40,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "5 mph",
+      "windSpeed": "6 mph",
       "windDirection": "S",
-      "shortForecast": "Partly Sunny",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-28T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-28T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-29T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Partly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-28T13:00:00-07:00",
+        "startTime": "2026-12-28T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 40,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-28T20:55:00+00:00",
+      "timestamp": "2026-12-28T21:10:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 21,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 240,
+      "windDirection": 0,
       "humidity": 86,
       "representative": true
     },
