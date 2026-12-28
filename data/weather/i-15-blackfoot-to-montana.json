@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-27T23:31:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-27T20:00:00-07:00",
+      "startTime": "2026-12-27T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 23,
+      "temperature": 22,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-27T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "2 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-27T21:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 15,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "6 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-27T20:00:00-07:00",
+        "startTime": "2026-12-27T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "5 mph",
-        "windDirection": "NNE",
+        "windDirection": "N",
         "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog. Partly cloudy, with a low around 15. North northeast wind around 5 mph.",
+        "detailedForecast": "Patchy freezing fog. Partly cloudy, with a low around 15. North wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
