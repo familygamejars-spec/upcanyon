@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-28T06:46:44+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-28T00:00:00-08:00",
+      "startTime": "2026-12-28T01:00:00-08:00",
       "isDaytime": false,
       "temperature": 29,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-28T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-28T01:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/few?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "7 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-28T00:00:00-08:00",
+        "startTime": "2026-12-28T01:00:00-08:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-28T07:45:00+00:00",
+      "timestamp": "2026-12-28T08:30:00+00:00",
       "textDescription": "",
       "temperatureF": 28,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 211,
+      "windMph": 4,
+      "windGustMph": 6,
+      "windDirection": 233,
       "humidity": 97,
       "representative": true
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.2,
+      "next72In": 0.3,
       "gridUpdated": "2026-12-28T06:46:44+00:00"
     }
   }
