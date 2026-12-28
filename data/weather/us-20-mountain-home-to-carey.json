@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-28T10:00:00-07:00",
+        "startTime": "2026-12-28T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "17 to 23 mph",
+        "windSpeed": "14 to 23 mph",
         "windDirection": "ENE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 35. East northeast wind 17 to 23 mph, with gusts as high as 37 mph.",
+        "detailedForecast": "Partly sunny, with a high near 35. East northeast wind 14 to 23 mph, with gusts as high as 37 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Jerome County Airport",
       "distanceKm": 78.2,
       "elevationM": 1225.9056,
-      "timestamp": "2026-12-28T15:53:00+00:00",
-      "textDescription": "Clear and Breezy",
-      "temperatureF": 27,
-      "windMph": 28,
-      "windGustMph": 38,
-      "windDirection": 70,
-      "humidity": 78,
+      "timestamp": "2026-12-28T17:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 30,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": 69,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0,
-      "next48In": 3.4,
-      "next72In": 6.9,
+      "next48In": 3.6,
+      "next72In": 7.1,
       "gridUpdated": "2026-12-28T07:09:30+00:00"
     }
   }

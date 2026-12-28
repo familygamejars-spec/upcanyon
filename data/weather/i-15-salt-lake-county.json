@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-28T08:00:00-07:00",
+        "startTime": "2026-12-28T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 47,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "SE",
+        "windSpeed": "3 to 7 mph",
+        "windDirection": "SSE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 47, with temperatures falling to around 43 in the afternoon. Southeast wind around 7 mph.",
+        "detailedForecast": "Partly sunny. High near 47, with temperatures falling to around 43 in the afternoon. South southeast wind 3 to 7 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 13.5,
-      "elevationM": 1288.0848,
-      "timestamp": "2026-12-28T15:54:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 30,
-      "windMph": 9,
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 8.8,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-28T16:35:00+00:00",
+      "textDescription": "",
+      "temperatureF": 32,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 120,
-      "humidity": 66,
-      "representative": false
+      "windDirection": null,
+      "humidity": 64,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.66&lon=-111.9",

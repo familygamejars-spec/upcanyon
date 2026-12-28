@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-28T07:00:00-07:00",
+        "startTime": "2026-12-28T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -366,25 +366,25 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 9.5,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-28T16:30:00+00:00",
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 34.1,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-28T16:35:00+00:00",
       "textDescription": "",
-      "temperatureF": 20,
-      "windMph": 1,
+      "temperatureF": 32,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 216.4,
-      "humidity": 75,
+      "windDirection": null,
+      "humidity": 64,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
       "next24In": 0,
-      "next48In": 0.8,
-      "next72In": 8.2,
+      "next48In": 0.9,
+      "next72In": 8.3,
       "gridUpdated": "2026-12-28T06:31:26+00:00"
     }
   }

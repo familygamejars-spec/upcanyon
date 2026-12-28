@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-28T10:00:00-07:00",
+        "startTime": "2026-12-28T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 50,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "16 to 23 mph",
         "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 50. South southeast wind 16 to 23 mph, with gusts as high as 37 mph.",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny, with a high near 50. South southeast wind 16 to 23 mph, with gusts as high as 37 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KMAN",
-      "stationName": "Nampa Municipal Airport",
-      "distanceKm": 7.3,
-      "elevationM": 772.9728,
-      "timestamp": "2026-12-28T16:15:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 34,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 75,
-      "representative": true
+      "stationId": "KEUL",
+      "stationName": "Caldwell - Caldwell Industrial Airport",
+      "distanceKm": 14.7,
+      "elevationM": 737.9208,
+      "timestamp": "2026-12-28T17:05:00+00:00",
+      "textDescription": "Clear and Windy",
+      "temperatureF": 37,
+      "windMph": 24,
+      "windGustMph": 30,
+      "windDirection": 120,
+      "humidity": 60,
+      "representative": false
     },
     "alerts": [
       {
