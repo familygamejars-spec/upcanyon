@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-28T08:00:00-08:00",
+        "startTime": "2026-12-28T09:00:00-08:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "6 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 44, with temperatures falling to around 37 in the afternoon. Southeast wind around 6 mph.",
+        "detailedForecast": "Mostly sunny. High near 44, with temperatures falling to around 37 in the afternoon. Southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2026-12-28T17:15:00+00:00",
+      "stationId": "LKTI1",
+      "stationName": "LOOKOUT",
+      "distanceKm": 16.8,
+      "elevationM": 1566.672,
+      "timestamp": "2026-12-28T16:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 29,
-      "windMph": 4,
+      "temperatureF": 19,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 222,
-      "humidity": 94,
-      "representative": true
+      "windDirection": null,
+      "humidity": null,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",

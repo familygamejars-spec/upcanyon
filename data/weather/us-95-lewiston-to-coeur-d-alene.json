@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-28T08:00:00-08:00",
+        "startTime": "2026-12-28T10:00:00-08:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "7 mph",
+        "windSpeed": "6 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 43, with temperatures falling to around 40 in the afternoon. East wind around 7 mph.",
+        "detailedForecast": "Partly sunny. High near 43, with temperatures falling to around 40 in the afternoon. East wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
-      "elevationM": 774.8016,
-      "timestamp": "2026-12-28T17:11:00+00:00",
+      "stationId": "ITDD1",
+      "stationName": "Mt. Margaret",
+      "distanceKm": 16.8,
+      "elevationM": 798.8808,
+      "timestamp": "2026-12-28T18:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 41,
-      "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 79,
-      "humidity": 43,
-      "representative": true
+      "temperatureF": 40,
+      "windMph": 15,
+      "windGustMph": 31,
+      "windDirection": 123,
+      "humidity": 54,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",
