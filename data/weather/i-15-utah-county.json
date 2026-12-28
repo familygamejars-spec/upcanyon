@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-28T06:31:26+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-28T04:00:00-07:00",
+      "startTime": "2026-12-28T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 25,
+      "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 0,
       "windSpeed": "3 mph",
-      "windDirection": "ENE",
-      "shortForecast": "Clear",
+      "windDirection": "E",
+      "shortForecast": "Mostly Clear",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-28T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Clear",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/skc?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-28T05:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-28T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "3 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-28T04:00:00-07:00",
+        "startTime": "2026-12-28T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "3 mph",
-        "windDirection": "ENE",
+        "windDirection": "E",
         "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 23. East northeast wind around 3 mph.",
+        "detailedForecast": "Mostly clear, with a low around 23. East wind around 3 mph.",
         "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
       },
       {
@@ -370,9 +370,9 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-28T11:15:00+00:00",
+      "timestamp": "2026-12-28T11:50:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 27,
+      "temperatureF": 25,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
