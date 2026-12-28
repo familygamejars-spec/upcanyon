@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD20",
+      "stationName": "Vets Memorial Brdg",
+      "distanceKm": 24.3,
+      "elevationM": 747.6744,
+      "timestamp": "2026-12-28T00:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 37,
+      "windMph": 2,
+      "windGustMph": 6,
+      "windDirection": 33,
+      "humidity": 76,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
