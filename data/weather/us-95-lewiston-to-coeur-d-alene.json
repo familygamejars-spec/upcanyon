@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-28T15:00:00-08:00",
+        "startTime": "2026-12-28T13:00:00-08:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "6 mph",
-        "windDirection": "SE",
+        "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 43, with temperatures falling to around 40 in the afternoon. Southeast wind around 6 mph.",
+        "detailedForecast": "Mostly cloudy. High near 43, with temperatures falling to around 40 in the afternoon. East wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "POTI1",
-      "stationName": "POTLATCH",
-      "distanceKm": 0.8,
+      "stationId": "KPUW",
+      "stationName": "Pullman / Moscow Regional Airport",
+      "distanceKm": 25.5,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-28T22:11:00+00:00",
-      "textDescription": "",
-      "temperatureF": 46,
-      "windMph": 6,
+      "timestamp": "2026-12-28T23:20:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 39,
+      "windMph": 14,
       "windGustMph": null,
-      "windDirection": 87,
-      "humidity": 32,
-      "representative": true
+      "windDirection": 80,
+      "humidity": 48,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=46.93&lon=-116.92",

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-28T16:00:00-07:00",
+        "startTime": "2026-12-28T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "23 mph",
+        "windSpeed": "21 to 25 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 35. East wind around 23 mph, with gusts as high as 33 mph.",
+        "detailedForecast": "Partly sunny, with a high near 35. East wind 21 to 25 mph, with gusts as high as 36 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 0,
-      "next48In": 4.9,
-      "next72In": 8.5,
+      "next48In": 5,
+      "next72In": 8.6,
       "gridUpdated": "2026-12-28T18:29:28+00:00"
     }
   }
