@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-29T00:00:00-07:00",
+        "startTime": "2026-12-29T04:00:00-07:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "5 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "Cloudy, with a low around 27. East southeast wind around 5 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=medium"
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy, with a low around 27. East wind around 5 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "Tuesday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KBMC",
-      "stationName": "Brigham City Regional Airport",
-      "distanceKm": 27.5,
-      "elevationM": 1289.304,
-      "timestamp": "2026-12-29T10:35:00+00:00",
+      "stationId": "KOGD",
+      "stationName": "Ogden-Hinckley Airport",
+      "distanceKm": 11.8,
+      "elevationM": 1353.312,
+      "timestamp": "2026-12-29T10:53:00+00:00",
       "textDescription": "",
-      "temperatureF": 21,
-      "windMph": 5,
+      "temperatureF": 33,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 93,
+      "windDirection": 120,
+      "humidity": 51,
       "representative": false
     },
     "alerts": [],

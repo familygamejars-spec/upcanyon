@@ -370,21 +370,33 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-29T10:25:00+00:00",
+      "timestamp": "2026-12-29T11:15:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 37,
-      "windMph": null,
-      "windGustMph": 25,
-      "windDirection": null,
-      "humidity": 44,
+      "temperatureF": 34,
+      "windMph": 10,
+      "windGustMph": 16,
+      "windDirection": 110,
+      "humidity": 55,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.a56e6c2f164d7981cb63cc225d08afe04b4d6054.001.1",
+        "event": "Wind Advisory",
+        "severity": "Moderate",
+        "headline": "Wind Advisory issued December 29 at 4:27AM MST until December 30 at 5:00PM MST by NWS Boise ID",
+        "description": "* WHAT...South-southwest winds 20 to 30 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...Southern Harney and Malheur Counties in Oregon. Southwest\nHighlands, Owyhee Mountains and Southern Twin Falls County in\nIdaho.\n\n* WHEN...From 8 AM MST /7 AM PST/ to 5 PM MST /4 PM PST/ Wednesday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few utility disruptions may result.",
+        "instruction": "Winds this strong can make driving difficult, especially for high\nprofile vehicles. Use extra caution.",
+        "onset": "2026-12-30T08:00:00-07:00",
+        "ends": "2026-12-30T17:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a56e6c2f164d7981cb63cc225d08afe04b4d6054.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
       "next24In": 0.3,
-      "next48In": 4.3,
-      "next72In": 8.7,
+      "next48In": 4.4,
+      "next72In": 8.8,
       "gridUpdated": "2026-12-29T06:41:27+00:00"
     }
   }
