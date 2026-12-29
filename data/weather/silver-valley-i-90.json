@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-28T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2026-12-29T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2026-12-29T06:30:00+00:00",
+      "stationId": "LKTI1",
+      "stationName": "LOOKOUT",
+      "distanceKm": 16.8,
+      "elevationM": 1566.672,
+      "timestamp": "2026-12-29T06:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 4,
-      "windGustMph": 4,
-      "windDirection": 216,
-      "humidity": 95,
-      "representative": true
+      "temperatureF": 22,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": null,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
