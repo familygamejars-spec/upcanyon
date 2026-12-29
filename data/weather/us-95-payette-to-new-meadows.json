@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-29T18:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T11:00:00-07:00",
+      "startTime": "2026-12-29T12:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 2,
+      "precipChance": 1,
       "windSpeed": "1 mph",
       "windDirection": "E",
       "shortForecast": "Partly Sunny",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T11:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "1 mph",
-        "windDirection": "E",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T12:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-29T23:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 66,
+        "windSpeed": "6 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Rain And Snow Showers Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-29T11:00:00-07:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-29T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 55.6,
-      "elevationM": 1402.9944,
-      "timestamp": "2026-12-29T18:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 30,
-      "windMph": 1,
-      "windGustMph": 4,
-      "windDirection": 316,
-      "humidity": 88,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 58.3,
+      "elevationM": 1530.096,
+      "timestamp": "2026-12-29T18:50:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 23,
+      "windMph": 0,
+      "windGustMph": null,
+      "windDirection": 0,
+      "humidity": 86,
       "representative": false
     },
     "alerts": [],
