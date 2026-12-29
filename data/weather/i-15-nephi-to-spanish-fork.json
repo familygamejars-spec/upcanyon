@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T07:00:00-07:00",
+        "startTime": "2026-12-29T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "7 to 16 mph",
+        "windSpeed": "7 to 15 mph",
         "windDirection": "S",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 37, with temperatures falling to around 31 in the afternoon. Wind chill values as low as 7. South wind 7 to 16 mph.",
+        "detailedForecast": "Partly sunny. High near 37, with temperatures falling to around 31 in the afternoon. South wind 7 to 15 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -379,11 +379,23 @@
       "humidity": 41,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.f82363790001b9eb97cae7c3fde053912aec8394.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 29 at 11:31AM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Total snow accumulations 5 to 10 inches. Locally higher\namounts possible in areas favored in southwest flow including the\nBear River Range. Upper ridgeline winds gusting in excess of 50 mph\nat times.\n\n* WHERE...The Wasatch and Western Uinta Uinta Mountains.\n\n* WHEN...From 8 PM Wednesday to 5 AM MST Friday.\n\n* IMPACTS...Winter driving conditions are expected.\n\n* ADDITIONAL DETAILS...The period of heaviest snowfall is expected\nThursday afternoon through Thursday evening. Areas favored in\nsouthwest flow may see local totals in excess of 12 inches.",
+        "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
+        "onset": "2026-12-30T20:00:00-07:00",
+        "ends": "2027-01-01T05:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f82363790001b9eb97cae7c3fde053912aec8394.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 0,
-      "next48In": 0.3,
+      "next48In": 0.4,
       "next72In": 1.4,
       "gridUpdated": "2026-12-29T06:31:24+00:00"
     }
