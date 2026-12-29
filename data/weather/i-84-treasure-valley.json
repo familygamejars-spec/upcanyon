@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 51,
         "temperatureUnit": "F",
         "precipChance": 12,
         "windSpeed": "12 to 16 mph",
-        "windDirection": "SSE",
+        "windDirection": "SE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny, with a high near 51. South southeast wind 12 to 16 mph.",
+        "detailedForecast": "Partly sunny, with a high near 51. Southeast wind 12 to 16 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,20/snow,20?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KMAN",
-      "stationName": "Nampa Municipal Airport",
-      "distanceKm": 7.3,
-      "elevationM": 772.9728,
-      "timestamp": "2026-12-29T14:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 14,
-      "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 52,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
     "snow": {

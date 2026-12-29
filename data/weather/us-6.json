@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "7 to 12 mph",
         "windDirection": "ESE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 43, with temperatures falling to around 37 in the afternoon. East southeast wind 7 to 12 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 43, with temperatures falling to around 37 in the afternoon. East southeast wind 7 to 12 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 55.8,
-      "elevationM": 1705.9656,
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 52,
+      "elevationM": 1530.7056,
       "timestamp": "2026-12-29T14:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 29,
-      "windMph": 3,
+      "textDescription": "Clear and Windy",
+      "temperatureF": 34,
+      "windMph": 20,
       "windGustMph": null,
-      "windDirection": 60,
-      "humidity": 42,
+      "windDirection": 150,
+      "humidity": 47,
       "representative": false
     },
     "alerts": [],

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "3 to 7 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. East southeast wind 3 to 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "windDirection": "SE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 42, with temperatures falling to around 39 in the afternoon. Southeast wind 3 to 7 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KBMC",
+      "stationName": "Brigham City Regional Airport",
+      "distanceKm": 27.5,
+      "elevationM": 1289.304,
+      "timestamp": "2026-12-29T14:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 25,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 250,
+      "humidity": 86,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.3&lon=-112.03",
     "snow": {

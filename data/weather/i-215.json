@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 46,
         "temperatureUnit": "F",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,30?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 11.5,
+      "elevationM": 1400.8608,
+      "timestamp": "2026-12-29T14:15:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 37,
+      "windMph": 9,
+      "windGustMph": null,
+      "windDirection": 150,
+      "humidity": 41,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.68&lon=-111.88",
     "snow": {

@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-29T12:51:00+00:00",
-      "textDescription": "",
-      "temperatureF": 19,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 350,
-      "humidity": 67,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.c73dfc6d2f0775477222d53c707f1027ee5cfad3.001.1",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 6.3,
-      "next48In": 23.1,
-      "next72In": 25.6,
+      "next24In": 7,
+      "next48In": 23.3,
+      "next72In": 25.7,
       "gridUpdated": "2026-12-29T11:31:01+00:00"
     }
   }

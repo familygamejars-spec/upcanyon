@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 15,
         "windSpeed": "2 to 12 mph",
         "windDirection": "SSE",
-        "shortForecast": "Partly Sunny then Isolated Snow Showers",
-        "detailedForecast": "Isolated snow showers between 1pm and 2pm. Partly sunny, with a high near 36. South southeast wind 2 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
+        "shortForecast": "Mostly Sunny then Isolated Snow Showers",
+        "detailedForecast": "Isolated snow showers between 1pm and 2pm. Mostly sunny, with a high near 36. South southeast wind 2 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/sct/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "TCFI1",
-      "stationName": "TOWN CREEK",
-      "distanceKm": 108.9,
-      "elevationM": 1415.796,
-      "timestamp": "2026-12-29T14:19:00+00:00",
+      "stationId": "ITD36",
+      "stationName": "Smiths Ferry",
+      "distanceKm": 67.7,
+      "elevationM": 1402.9944,
+      "timestamp": "2026-12-29T14:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 25,
+      "temperatureF": 20,
       "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 133,
-      "humidity": 97,
+      "windGustMph": 2,
+      "windDirection": 86,
+      "humidity": 90,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 3,
+      "next24In": 3.2,
       "next48In": 5.5,
       "next72In": 7.1,
       "gridUpdated": "2026-12-29T11:35:32+00:00"

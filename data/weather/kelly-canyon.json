@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 0,
         "windSpeed": "7 to 15 mph",
         "windDirection": "SSE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 34, with temperatures falling to around 29 in the afternoon. South southeast wind 7 to 15 mph, with gusts as high as 31 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 34, with temperatures falling to around 29 in the afternoon. South southeast wind 7 to 15 mph, with gusts as high as 30 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,12 +365,25 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,40?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-29T14:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
+      "windMph": null,
+      "windGustMph": 32,
+      "windDirection": null,
+      "humidity": 55,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.4,
-      "next48In": 4.8,
+      "next24In": 0.5,
+      "next48In": 5,
       "next72In": 7.3,
       "gridUpdated": "2026-12-29T11:31:01+00:00"
     }

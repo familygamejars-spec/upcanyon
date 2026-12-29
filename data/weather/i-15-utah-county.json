@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "2 to 6 mph",
+        "windSpeed": "5 mph",
         "windDirection": "SSE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 45, with temperatures falling to around 41 in the afternoon. South southeast wind 2 to 6 mph.",
+        "detailedForecast": "Partly sunny. High near 45, with temperatures falling to around 41 in the afternoon. South southeast wind around 5 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KHCR",
-      "stationName": "Heber Valley Airport",
-      "distanceKm": 32.9,
-      "elevationM": 1705.9656,
+      "stationId": "KSVR",
+      "stationName": "South Valley Regional Airport",
+      "distanceKm": 45.5,
+      "elevationM": 1400.8608,
       "timestamp": "2026-12-29T14:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 29,
-      "windMph": 3,
+      "textDescription": "Clear",
+      "temperatureF": 37,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 60,
-      "humidity": 42,
+      "windDirection": 150,
+      "humidity": 41,
       "representative": false
     },
     "alerts": [],

@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T06:00:00-07:00",
+        "startTime": "2026-12-29T08:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -365,12 +365,25 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 45,
+      "elevationM": 1556.3088,
+      "timestamp": "2026-12-29T14:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 29,
+      "windMph": null,
+      "windGustMph": 32,
+      "windDirection": null,
+      "humidity": 55,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
     "snow": {
-      "next24In": 0.5,
-      "next48In": 1.6,
+      "next24In": 0.6,
+      "next48In": 1.7,
       "next72In": 2.1,
       "gridUpdated": "2026-12-29T11:31:01+00:00"
     }
