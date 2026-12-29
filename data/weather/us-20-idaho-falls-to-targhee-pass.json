@@ -9,34 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-29T18:31:05+00:00",
+    "forecastUpdated": "2026-12-29T19:40:57+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T12:00:00-07:00",
+      "startTime": "2026-12-29T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 34,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "3 mph",
+      "windSpeed": "5 mph",
       "windDirection": "S",
-      "shortForecast": "Partly Sunny",
+      "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T13:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "1 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-29T12:00:00-07:00",
+        "startTime": "2026-12-29T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -366,38 +366,49 @@
       }
     ],
     "observation": {
-      "stationId": "ITD55",
-      "stationName": "Henry's Lake",
-      "distanceKm": 42,
-      "elevationM": 2016.8616,
-      "timestamp": "2026-12-29T19:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 9,
-      "windGustMph": 13,
-      "windDirection": 125,
-      "humidity": 41,
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 54.5,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-29T19:30:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 28,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 40,
+      "humidity": 59,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.c73dfc6d2f0775477222d53c707f1027ee5cfad3.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1",
         "event": "Winter Storm Watch",
         "severity": "Severe",
-        "headline": "Winter Storm Watch issued December 28 at 12:11PM MST until January 1 at 5:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Moderate to Heavy snow possible at times. Total snow\naccumulations of 10 to 20 inches at or above 6000 feet is possible.\nLocalized amounts may exceed 2 feet along the Idaho sides of the\nMontana border and Yellowstone National Park. Winds could gust as\nhigh as 40 mph.\n\n* WHERE...Beaverhead - Lemhi Highlands, Big Hole Mountains, and\nCentennial Mountains - Island Park. This includes Monida, Raynolds,\nTarghee, and Pine Creek Passes.\n\n* WHEN...From late Tuesday night through late Thursday night.\n\n* IMPACTS...Travel could be very difficult to impossible.",
-        "instruction": "Monitor the latest forecasts for updates on this situation.",
+        "headline": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
+        "description": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
+        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
         "onset": "2026-12-30T05:00:00-07:00",
         "ends": "2027-01-01T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c73dfc6d2f0775477222d53c707f1027ee5cfad3.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1"
+      },
+      {
+        "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.2",
+        "event": "Winter Storm Warning",
+        "severity": "Severe",
+        "headline": "Winter Storm Warning issued December 29 at 12:35PM MST until December 31 at 11:00AM MST by NWS Pocatello ID",
+        "description": "* WHAT...Moderate to Heavy snow possible at times. Total snow\naccumulations of 10 to 20 inches at or above 6000 feet is possible.\nLocalized amounts may reach or exceed 2 feet along the Idaho sides\nof the Montana border and Yellowstone National Park. Winds could\ngust as high as 45 mph.\n\n* WHERE...Beaverhead - Lemhi Highlands and Centennial Mountains -\nIsland Park. This includes Monida, Raynolds, and Targhee Passes.\n\n* WHEN...From 11 PM this evening to 11 AM MST Thursday.\n\n* IMPACTS...Travel could be very difficult to impossible.",
+        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
+        "onset": "2026-12-29T23:00:00-07:00",
+        "ends": "2026-12-31T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.2"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
-      "next24In": 5.1,
+      "next24In": 5.4,
       "next48In": 13.2,
       "next72In": 14,
-      "gridUpdated": "2026-12-29T18:31:05+00:00"
+      "gridUpdated": "2026-12-29T19:40:57+00:00"
     }
   }
 }
