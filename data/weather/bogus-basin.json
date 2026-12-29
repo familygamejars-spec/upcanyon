@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-29T15:00:00-07:00",
+        "startTime": "2026-12-29T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "14 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 34. Southeast wind around 14 mph, with gusts as high as 24 mph. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Mostly sunny, with a high near 34. Southeast wind around 14 mph, with gusts as high as 25 mph. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "TCFI1",
-      "stationName": "TOWN CREEK",
-      "distanceKm": 24.4,
-      "elevationM": 1415.796,
-      "timestamp": "2026-12-29T21:19:00+00:00",
+      "stationId": "BOGI1",
+      "stationName": "BOGUS BASIN",
+      "distanceKm": 0.3,
+      "elevationM": 1932.432,
+      "timestamp": "2026-12-29T21:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 40,
-      "windMph": 2,
+      "temperatureF": 33,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 139,
-      "humidity": 58,
-      "representative": false
+      "windDirection": null,
+      "humidity": null,
+      "representative": true
     },
     "alerts": [
       {
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 3.2,
-      "next48In": 4.8,
+      "next24In": 3.3,
+      "next48In": 4.9,
       "next72In": 5.1,
       "gridUpdated": "2026-12-29T18:29:30+00:00"
     }

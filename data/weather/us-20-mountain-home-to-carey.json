@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-29T15:00:00-07:00",
+        "startTime": "2026-12-29T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 3,
-        "windSpeed": "12 mph",
+        "windSpeed": "8 to 12 mph",
         "windDirection": "E",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 34, with temperatures falling to around 30 in the afternoon. East wind around 12 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "Mostly sunny. High near 34, with temperatures falling to around 30 in the afternoon. East wind 8 to 12 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
       },
       {
         "name": "Tonight",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 33,
       "windMph": 8,
-      "windGustMph": null,
+      "windGustMph": 10,
       "windDirection": 99.3,
       "humidity": 66,
       "representative": false
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 4.3,
-      "next48In": 5.1,
+      "next48In": 5.2,
       "next72In": 5.9,
       "gridUpdated": "2026-12-29T18:29:30+00:00"
     }

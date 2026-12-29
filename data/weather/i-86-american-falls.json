@@ -9,7 +9,7 @@
     "gridX": 89,
     "gridY": 46,
     "elevationM": 1363.98,
-    "forecastUpdated": "2026-12-29T21:06:04+00:00",
+    "forecastUpdated": "2026-12-29T22:26:08+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-29T15:00:00-07:00",
@@ -231,7 +231,7 @@
         "windSpeed": "10 to 26 mph",
         "windDirection": "SSW",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "A slight chance of rain between 7pm and 8pm, then rain and snow between 8pm and 11pm, then rain and snow. Cloudy, with a low around 33. South southwest wind 10 to 26 mph, with gusts as high as 44 mph. Chance of precipitation is 90%.",
+        "detailedForecast": "A slight chance of rain between 7pm and 8pm, then rain and snow between 8pm and 11pm, then rain and snow. Cloudy, with a low around 33. South southwest wind 10 to 26 mph, with gusts as high as 44 mph. Chance of precipitation is 90%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,40?size=medium"
       },
       {
@@ -244,7 +244,7 @@
         "windSpeed": "7 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 11am, then a slight chance of rain and snow. Mostly cloudy, with a high near 40. South wind 7 to 10 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of snow before 11am, then a slight chance of rain and snow. Mostly cloudy, with a high near 40. South wind 7 to 10 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,20?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-29T20:53:00+00:00",
-      "textDescription": "Windy",
-      "temperatureF": 46,
-      "windMph": 23,
-      "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 30,
+      "timestamp": "2026-12-29T22:00:00+00:00",
+      "textDescription": "Mostly Cloudy and Windy",
+      "temperatureF": 45,
+      "windMph": 21,
+      "windGustMph": 30,
+      "windDirection": 180,
+      "humidity": 31,
       "representative": false
     },
     "alerts": [
@@ -395,9 +395,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
-      "next72In": 0.1,
-      "gridUpdated": "2026-12-29T21:06:04+00:00"
+      "next48In": 0.4,
+      "next72In": 0.5,
+      "gridUpdated": "2026-12-29T22:26:08+00:00"
     }
   }
 }
