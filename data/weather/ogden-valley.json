@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-29T07:00:00-07:00",
+        "startTime": "2026-12-29T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -369,9 +369,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {
-      "next24In": 0,
+      "next24In": 0.1,
       "next48In": 0.1,
-      "next72In": 0.1,
+      "next72In": 0.2,
       "gridUpdated": "2026-12-29T06:31:24+00:00"
     }
   }
