@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-28T18:29:28+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-28T18:00:00-07:00",
+      "startTime": "2026-12-28T19:00:00-07:00",
       "isDaytime": false,
       "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "31 mph",
+      "windSpeed": "32 mph",
       "windDirection": "SSE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-28T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "31 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-28T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-29T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "26 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-28T18:00:00-07:00",
+        "startTime": "2026-12-28T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
         "temperatureUnit": "F",
@@ -370,21 +370,21 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-29T01:50:00+00:00",
+      "timestamp": "2026-12-29T02:15:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 34,
-      "windMph": 11,
+      "temperatureF": 32,
+      "windMph": 16,
       "windGustMph": null,
-      "windDirection": 100,
-      "humidity": 69,
+      "windDirection": 70,
+      "humidity": 74,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
       "next24In": 0,
-      "next48In": 0.8,
-      "next72In": 3.8,
+      "next48In": 0.9,
+      "next72In": 3.9,
       "gridUpdated": "2026-12-28T18:29:28+00:00"
     }
   }
