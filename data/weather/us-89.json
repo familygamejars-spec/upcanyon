@@ -12,8 +12,8 @@
     "forecastUpdated": "2026-12-29T06:31:24+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-29T06:00:00-07:00",
+      "isDaytime": true,
       "temperature": 29,
       "temperatureUnit": "F",
       "precipChance": 0,
@@ -21,22 +21,9 @@
       "windDirection": "SE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 29,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Mostly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-29T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 40,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "8 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-29T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 28. Southeast wind around 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
-      },
-      {
-        "name": "Tuesday",
+        "name": "Today",
         "startTime": "2026-12-29T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
-        "name": "Tuesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-29T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 33,
@@ -231,7 +218,7 @@
         "windSpeed": "12 to 15 mph",
         "windDirection": "SSE",
         "shortForecast": "Slight Chance Light Snow then Chance Light Rain",
-        "detailedForecast": "A slight chance of snow before 8am, then a chance of rain. Mostly cloudy, with a high near 48. South southeast wind 12 to 15 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A slight chance of snow before 8am, then a chance of rain. Mostly cloudy. High near 48, with temperatures falling to around 46 in the afternoon. South southeast wind 12 to 15 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/rain,40?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "7 to 13 mph",
         "windDirection": "SSE",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 47. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
+        "detailedForecast": "Rain and snow. Cloudy, with a high near 47. South southeast wind 7 to 13 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -270,7 +257,7 @@
         "windSpeed": "8 mph",
         "windDirection": "SE",
         "shortForecast": "Rain And Snow then Rain And Snow Likely",
-        "detailedForecast": "Rain and snow before 11pm, then rain and snow likely between 11pm and 5am, then a chance of rain and snow. Mostly cloudy, with a low around 36. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain and snow before 11pm, then rain and snow likely between 11pm and 5am, then a chance of rain and snow. Mostly cloudy, with a low around 36. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,70?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 41. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
+      },
+      {
+        "name": "Monday Night",
+        "startTime": "2027-01-04T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 47,
+        "windSpeed": "5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 30. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,30?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-29T11:53:00+00:00",
+      "timestamp": "2026-12-29T12:35:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 35,
-      "windMph": null,
+      "temperatureF": 37,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": null,
+      "windDirection": 160,
       "humidity": null,
       "representative": false
     },
