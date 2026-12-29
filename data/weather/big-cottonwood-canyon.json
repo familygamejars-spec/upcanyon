@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-28T18:31:29+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-28T16:00:00-07:00",
+      "startTime": "2026-12-28T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 31,
+      "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 0,
-      "windSpeed": "7 mph",
+      "windSpeed": "10 mph",
       "windDirection": "SSE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-28T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "7 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-28T17:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-29T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 0,
+        "windSpeed": "13 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-28T14:00:00-07:00",
+        "startTime": "2026-12-28T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 0,
-        "windSpeed": "7 to 10 mph",
+        "windSpeed": "10 mph",
         "windDirection": "SSE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 33, with temperatures falling to around 28 in the afternoon. South southeast wind 7 to 10 mph.",
+        "detailedForecast": "Partly sunny. High near 33, with temperatures falling to around 28 in the afternoon. South southeast wind around 10 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-28T22:40:00+00:00",
+      "timestamp": "2026-12-28T23:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 42,
-      "windMph": 9,
-      "windGustMph": 11,
-      "windDirection": 137.9,
-      "humidity": 30,
+      "temperatureF": 38,
+      "windMph": 6,
+      "windGustMph": 9,
+      "windDirection": 134.4,
+      "humidity": 36,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
       "next24In": 0,
-      "next48In": 1.6,
-      "next72In": 6.3,
+      "next48In": 1.7,
+      "next72In": 6.5,
       "gridUpdated": "2026-12-28T18:31:29+00:00"
     }
   }
