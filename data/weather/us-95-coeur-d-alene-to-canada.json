@@ -370,7 +370,7 @@
       "stationName": "Sandpoint, Sandpoint Airport",
       "distanceKm": 3.4,
       "elevationM": 648.0048,
-      "timestamp": "2026-12-29T14:55:00+00:00",
+      "timestamp": "2026-12-29T16:15:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 23,
       "windMph": 0,
@@ -379,7 +379,19 @@
       "humidity": 100,
       "representative": true
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.e159b82e4dd2638e3acf3e15b926c4a8c4072ddd.004.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued December 29 at 9:00AM PST until December 30 at 11:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations up to 4 inches in\nthe valleys and between 4 and 10 inches for the mountains.\n\n* WHERE...Clark Fork, Northport, Fruitland, Chewelah, Priest River,\nAthol, Springdale-Hunters Road, Kettle Falls, Schweitzer Mountain\nRoad, Tiger, Orin-Rice Road, Ione, Bonners Ferry, Deer Park,\nMetaline Falls, Metaline, Newport, Sandpoint, Eastport, Colville,\nand Flowery Trail Road.\n\n* WHEN...From 10 PM this evening to 11 PM PST Wednesday.\n\n* IMPACTS...Travel could be difficult.\n\n* ADDITIONAL DETAILS...Greatest uncertainty lies with potential for\nsnow accumulations in the valleys. Totals will be dependent on\nsurface temperatures as precipitation begins Tuesday night.",
+        "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
+        "onset": "2026-12-29T22:00:00-08:00",
+        "ends": "2026-12-30T23:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e159b82e4dd2638e3acf3e15b926c4a8c4072ddd.004.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
     "snow": {
       "next24In": 0.4,
