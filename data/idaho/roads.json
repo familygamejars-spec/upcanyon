@@ -99,7 +99,7 @@
       "restriction": "",
       "notes": [],
       "level": "caution",
-      "lastUpdated": "2026-12-29T14:10:07.000Z"
+      "lastUpdated": "2026-12-29T21:11:28.000Z"
     },
     {
       "id": 401,
@@ -110,7 +110,7 @@
       "restriction": "",
       "notes": [],
       "level": "caution",
-      "lastUpdated": "2026-12-29T14:10:07.000Z"
+      "lastUpdated": "2026-12-29T21:11:28.000Z"
     },
     {
       "id": 402,
@@ -121,7 +121,7 @@
       "restriction": "",
       "notes": [],
       "level": "caution",
-      "lastUpdated": "2026-12-29T14:10:13.000Z"
+      "lastUpdated": "2026-12-29T21:11:18.000Z"
     },
     {
       "id": 403,
@@ -132,95 +132,95 @@
       "restriction": "",
       "notes": [],
       "level": "caution",
-      "lastUpdated": "2026-12-29T14:10:13.000Z"
+      "lastUpdated": "2026-12-29T21:11:18.000Z"
     },
     {
       "id": 405,
       "name": "Sun Up Bay Rd/Coeur d'Alene from MP 411 to MP 430",
       "roadway": "US-95",
-      "roadCondition": "Icy Patches",
-      "weatherCondition": "Cloudy",
+      "roadCondition": "",
+      "weatherCondition": "",
       "restriction": "",
       "notes": [],
-      "level": "caution",
-      "lastUpdated": "2026-12-29T14:10:25.000Z"
+      "level": "unknown",
+      "lastUpdated": "2026-12-29T21:10:45.000Z"
     },
     {
       "id": 406,
       "name": "Plummer/Sun Up Bay Rd from MP 396 to MP 411",
       "roadway": "US-95",
-      "roadCondition": "",
-      "weatherCondition": "",
+      "roadCondition": "Wet",
+      "weatherCondition": "Patchy Fog",
       "restriction": "",
       "notes": [],
-      "level": "unknown",
-      "lastUpdated": "2026-12-29T14:11:07.000Z"
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:10:36.000Z"
     },
     {
       "id": 407,
       "name": "Latah Co Line/Plummer from MP 372 to MP 396",
       "roadway": "US-95",
-      "roadCondition": "",
-      "weatherCondition": "",
+      "roadCondition": "Wet",
+      "weatherCondition": "Patchy Fog",
       "restriction": "",
       "notes": [],
-      "level": "unknown",
-      "lastUpdated": "2026-12-29T14:11:07.000Z"
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:10:36.000Z"
     },
     {
       "id": 408,
       "name": "Washington Line/US-95 from MP 0 to MP 12",
       "roadway": "I-90",
-      "roadCondition": "Icy Patches",
+      "roadCondition": "Wet",
       "weatherCondition": "Cloudy",
       "restriction": "",
       "notes": [],
-      "level": "caution",
-      "lastUpdated": "2026-12-29T14:11:20.000Z"
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:09:59.000Z"
     },
     {
       "id": 409,
       "name": "Coeur d'Alene/Chilco from MP 430 to MP 442",
       "roadway": "US-95",
-      "roadCondition": "Icy Patches",
+      "roadCondition": "Wet",
       "weatherCondition": "Cloudy",
       "restriction": "",
       "notes": [],
-      "level": "caution",
-      "lastUpdated": "2026-12-29T14:11:20.000Z"
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:09:59.000Z"
     },
     {
       "id": 410,
       "name": "Post Falls/Rathdrum from MP 0 to MP 8",
       "roadway": "SH-41",
-      "roadCondition": "Icy Patches",
+      "roadCondition": "Wet",
       "weatherCondition": "Cloudy",
       "restriction": "",
       "notes": [],
-      "level": "caution",
-      "lastUpdated": "2026-12-29T14:11:20.000Z"
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:09:59.000Z"
     },
     {
       "id": 411,
       "name": "Washington Line/Rathdrum from MP 0 to MP 9",
       "roadway": "SH-53",
-      "roadCondition": "Icy Patches",
+      "roadCondition": "Wet",
       "weatherCondition": "Cloudy",
       "restriction": "",
       "notes": [],
-      "level": "caution",
-      "lastUpdated": "2026-12-29T14:11:20.000Z"
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:09:59.000Z"
     },
     {
       "id": 412,
       "name": "Rathdrum/Jct US-95 from MP 9 to MP 14",
       "roadway": "SH-53",
-      "roadCondition": "Icy Patches",
+      "roadCondition": "Wet",
       "weatherCondition": "Cloudy",
       "restriction": "",
       "notes": [],
-      "level": "caution",
-      "lastUpdated": "2026-12-29T14:11:20.000Z"
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:09:59.000Z"
     },
     {
       "id": 413,
@@ -1836,23 +1836,28 @@
       "id": 640,
       "name": "Leadore/Montana Line (Bannock Pass)",
       "roadway": "SH-29",
-      "roadCondition": "",
-      "weatherCondition": "",
+      "roadCondition": "Packed Snow",
+      "weatherCondition": "Clear",
       "restriction": "",
-      "notes": [],
-      "level": "unknown",
-      "lastUpdated": "2026-12-29T20:23:32.000Z"
+      "notes": [
+        "Animals on Roadway",
+        "Rock Fall"
+      ],
+      "level": "caution",
+      "lastUpdated": "2026-12-29T21:02:07.000Z"
     },
     {
       "id": 641,
       "name": "Lone Pine/Leadore (Gilmore Summit)",
       "roadway": "SH-28",
-      "roadCondition": "",
-      "weatherCondition": "",
+      "roadCondition": "Icy Patches",
+      "weatherCondition": "Clear",
       "restriction": "",
-      "notes": [],
-      "level": "unknown",
-      "lastUpdated": "2026-12-29T20:23:32.000Z"
+      "notes": [
+        "Animals on Roadway"
+      ],
+      "level": "caution",
+      "lastUpdated": "2026-12-29T21:01:44.000Z"
     },
     {
       "id": 642,
@@ -2002,12 +2007,14 @@
       "id": 674,
       "name": "Mud Lake/Lone Pine MP 15 to MP 48",
       "roadway": "SH-28",
-      "roadCondition": "",
-      "weatherCondition": "",
+      "roadCondition": "Dry",
+      "weatherCondition": "Clear",
       "restriction": "",
-      "notes": [],
-      "level": "unknown",
-      "lastUpdated": "2026-12-29T20:23:32.000Z"
+      "notes": [
+        "Animals on Roadway"
+      ],
+      "level": "open",
+      "lastUpdated": "2026-12-29T21:01:32.000Z"
     },
     {
       "id": 675,
@@ -2062,7 +2069,7 @@
       "restriction": "",
       "notes": [],
       "level": "caution",
-      "lastUpdated": "2026-12-29T16:26:39.000Z"
+      "lastUpdated": "2026-12-29T21:09:33.000Z"
     },
     {
       "id": 681,
@@ -2073,7 +2080,7 @@
       "restriction": "",
       "notes": [],
       "level": "caution",
-      "lastUpdated": "2026-12-29T16:26:39.000Z"
+      "lastUpdated": "2026-12-29T21:09:33.000Z"
     },
     {
       "id": 682,
@@ -2292,12 +2299,12 @@
       "id": 718,
       "name": "US-95/Wolf Lodge from MP 12 to MP 22",
       "roadway": "I-90",
-      "roadCondition": "Icy Patches",
-      "weatherCondition": "Cloudy",
+      "roadCondition": "",
+      "weatherCondition": "",
       "restriction": "",
       "notes": [],
-      "level": "caution",
-      "lastUpdated": "2026-12-29T14:10:25.000Z"
+      "level": "unknown",
+      "lastUpdated": "2026-12-29T21:10:45.000Z"
     },
     {
       "id": 720,
@@ -2607,7 +2614,7 @@
       "restriction": "",
       "notes": [],
       "level": "caution",
-      "lastUpdated": "2026-12-29T14:11:36.000Z"
+      "lastUpdated": "2026-12-29T21:09:41.000Z"
     },
     {
       "id": 761,
