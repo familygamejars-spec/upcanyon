@@ -381,21 +381,21 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.98f67d7bb5af99fbce2aa3cdcf4b746fada92457.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.a6e64a892c2fa6eb0ec601b5291ab49e937496ee.002.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 30 at 1:43AM MST until December 31 at 11:00PM MST by NWS Riverton WY",
-        "description": "* WHAT...Heavy snow expected. Total snow accumulations between 10 and\n16 inches, and 1 to 2 feet across the higher elevations with\nlocalized amounts nearing 3 feet possible. South-southwest winds\ngusting as high as 40 mph.\n\n* WHERE...Teton and Gros Ventre Mountains and Salt River and Wyoming\nRanges.\n\n* WHEN...From 8 AM this morning to 11 PM MST Thursday.\n\n* IMPACTS...Travel could be very difficult, especially in the\nbackcountry. Commutes along Teton, Togwotee, and Salt River Passes\nwill likely be very difficult at times. Heavy snow and gusty winds\nwill create reduced visibilities and hazardous conditions.",
+        "headline": "Winter Storm Warning issued December 30 at 12:15PM MST until December 31 at 11:00PM MST by NWS Riverton WY",
+        "description": "* WHAT...Heavy snow expected. Total snow accumulations between 10 and\n16 inches, and 1 to 2 feet across the higher elevations.\nSouth-southwest winds gusting as high as 40 mph.\n\n* WHERE...Teton and Gros Ventre Mountains and Salt River and Wyoming\nRanges.\n\n* WHEN...Until 11 PM MST Thursday.\n\n* IMPACTS...Travel could be very difficult, especially in the\nbackcountry. Commutes along Teton, Togwotee, and Salt River Passes\nwill likely be very difficult at times. Heavy snow and gusty winds\nwill create reduced visibilities and hazardous conditions.\n\n* ADDITIONAL DETAILS...The strongest winds will be Wednesday night.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. The latest road conditions for the\nstate you are calling from can be obtained by calling 5 1 1.",
-        "onset": "2026-12-30T08:00:00-07:00",
+        "onset": "2026-12-30T12:15:00-07:00",
         "ends": "2026-12-31T23:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98f67d7bb5af99fbce2aa3cdcf4b746fada92457.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6e64a892c2fa6eb0ec601b5291ab49e937496ee.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 9.7,
-      "next48In": 15.7,
+      "next24In": 9.6,
+      "next48In": 15.6,
       "next72In": 17.1,
       "gridUpdated": "2026-12-30T18:46:44+00:00"
     }

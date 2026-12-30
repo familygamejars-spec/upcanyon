@@ -9,7 +9,7 @@
     "gridX": 110,
     "gridY": 167,
     "elevationM": 2669.1336,
-    "forecastUpdated": "2026-12-30T18:31:32+00:00",
+    "forecastUpdated": "2026-12-30T19:26:33+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-30T12:00:00-07:00",
@@ -370,33 +370,33 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-30T18:00:00+00:00",
+      "timestamp": "2026-12-30T18:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 39,
-      "windMph": 14,
-      "windGustMph": 26,
-      "windDirection": 123.5,
-      "humidity": 56,
+      "temperatureF": 38,
+      "windMph": 6,
+      "windGustMph": 31,
+      "windDirection": 167.5,
+      "humidity": 58,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.120d3bca39b06f03d95838be55736bcf85e900c1.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.0960761fcba3b7e54077f538da82d441869f2d29.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 29 at 10:39PM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Total snow accumulations 6 to 12 inches. Locally higher\namounts possible in areas favored in southwest flow including the\nBear River Range. Upper ridgeline winds gusting in excess of 50 mph\nat times.\n\n* WHERE...The Wasatch and Western Uinta Uinta Mountains.\n\n* WHEN...From 8 PM Wednesday to 5 AM MST Friday.\n\n* IMPACTS...Travel could be difficult at times. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...The period of heaviest snowfall is expected\nThursday afternoon through Thursday evening.",
+        "headline": "Winter Weather Advisory issued December 30 at 12:26PM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Total snow accumulations 6 to 16 inches. Locally higher\namounts possible in areas favored in southwest flow including the\nBear River Range. Upper ridgeline winds gusting in excess of 50 mph\nat times.\n\n* WHERE...The Wasatch Mountains, and Western Uinta Mountains.\n\n* WHEN...From 8 PM this evening to 5 AM MST Friday.\n\n* IMPACTS...Travel could be difficult at times. Traction law\nrestrictions may be enacted.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
         "onset": "2026-12-30T20:00:00-07:00",
         "ends": "2027-01-01T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.120d3bca39b06f03d95838be55736bcf85e900c1.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0960761fcba3b7e54077f538da82d441869f2d29.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 6.7,
-      "next48In": 16.5,
-      "next72In": 18.9,
+      "next24In": 6.9,
+      "next48In": 16.6,
+      "next72In": 19.1,
       "gridUpdated": "2026-12-30T18:31:32+00:00"
     }
   }
