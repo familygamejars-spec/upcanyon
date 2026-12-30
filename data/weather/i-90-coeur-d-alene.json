@@ -9,10 +9,10 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2026-12-30T04:11:14+00:00",
+    "forecastUpdated": "2026-12-30T05:01:17+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T20:00:00-08:00",
+      "startTime": "2026-12-29T21:00:00-08:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T20:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "6 mph",
-        "windDirection": "NE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T21:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T08:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 77,
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T20:00:00-08:00",
+        "startTime": "2026-12-29T21:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -365,27 +365,14 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2026-12-30T03:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 9,
-      "windGustMph": 14,
-      "windDirection": 332,
-      "humidity": 93,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.1,
-      "gridUpdated": "2026-12-30T04:11:14+00:00"
+      "gridUpdated": "2026-12-30T05:01:17+00:00"
     }
   }
 }
