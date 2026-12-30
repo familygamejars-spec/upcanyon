@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Today",
-        "startTime": "2026-12-30T11:00:00-08:00",
+        "name": "This Afternoon",
+        "startTime": "2026-12-30T13:00:00-08:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
         "precipChance": 96,
         "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Sunny then Light Rain",
-        "detailedForecast": "Rain after 4pm. Mostly sunny. High near 42, with temperatures falling to around 39 in the afternoon. Southeast wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/sct/rain,100?size=medium"
+        "windDirection": "E",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "Rain after 4pm. Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. East wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,13 +365,26 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,80?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD90",
+      "stationName": "Wallace Viaduct",
+      "distanceKm": 1.5,
+      "elevationM": 851.0016,
+      "timestamp": "2026-12-30T20:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 33,
+      "windMph": 1,
+      "windGustMph": 5,
+      "windDirection": 13,
+      "humidity": 99,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
       "next24In": 0.1,
       "next48In": 0.3,
-      "next72In": 0.9,
+      "next72In": 1,
       "gridUpdated": "2026-12-30T18:31:46+00:00"
     }
   }

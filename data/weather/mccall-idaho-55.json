@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T12:00:00-07:00",
+        "startTime": "2026-12-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "13 to 18 mph",
+        "windSpeed": "18 mph",
         "windDirection": "SSE",
-        "shortForecast": "Isolated T-storms",
-        "detailedForecast": "Isolated thunderstorms and rain and snow showers. Cloudy, with a high near 38. South southeast wind 13 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
+        "shortForecast": "Showers And Thunderstorms",
+        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 38. South southeast wind around 18 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-30T20:45:00+00:00",
+      "timestamp": "2026-12-30T21:00:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 7,
+      "temperatureF": 36,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 120,
-      "humidity": 75,
+      "windDirection": null,
+      "humidity": 81,
       "representative": true
     },
     "alerts": [
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 1.6,
       "next48In": 2.5,
-      "next72In": 5.2,
+      "next72In": 5.3,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }
   }

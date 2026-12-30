@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T12:00:00-07:00",
+        "startTime": "2026-12-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Jerome County Airport",
       "distanceKm": 78.2,
       "elevationM": 1225.9056,
-      "timestamp": "2026-12-30T20:45:00+00:00",
+      "timestamp": "2026-12-30T21:00:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 48,
-      "windMph": 17,
-      "windGustMph": 25,
-      "windDirection": 160,
+      "windMph": null,
+      "windGustMph": 30,
+      "windDirection": null,
       "humidity": 57,
       "representative": false
     },
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 0.9,
+      "next24In": 1,
       "next48In": 2.1,
       "next72In": 6.4,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
