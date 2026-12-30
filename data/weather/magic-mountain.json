@@ -12,18 +12,31 @@
     "forecastUpdated": "2026-12-30T05:29:37+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T23:00:00-07:00",
+      "startTime": "2026-12-29T22:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 11,
-      "windSpeed": "26 mph",
+      "precipChance": 13,
+      "windSpeed": "24 mph",
       "windDirection": "S",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2026-12-29T22:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 13,
+        "windSpeed": "24 mph",
+        "windDirection": "S",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
+      },
       {
         "name": "",
         "startTime": "2026-12-29T23:00:00-07:00",
@@ -166,33 +179,20 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2026-12-30T10:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 30,
-        "windSpeed": "35 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T23:00:00-07:00",
+        "startTime": "2026-12-29T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 14,
-        "windSpeed": "26 to 30 mph",
+        "windSpeed": "24 to 30 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 28 overnight. South wind 26 to 30 mph, with gusts as high as 47 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly cloudy. Low around 25, with temperatures rising to around 28 overnight. South wind 24 to 30 mph, with gusts as high as 47 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-30T05:05:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2026-12-30T06:00:00+00:00",
+      "textDescription": "Cloudy and Windy",
       "temperatureF": 41,
-      "windMph": 17,
-      "windGustMph": null,
+      "windMph": 22,
+      "windGustMph": 32,
       "windDirection": 160,
-      "humidity": 56,
+      "humidity": 61,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 2.2,
+      "next24In": 2.4,
       "next48In": 6.8,
       "next72In": 7.7,
       "gridUpdated": "2026-12-30T05:29:37+00:00"
