@@ -9,34 +9,21 @@
     "gridX": 109,
     "gridY": 157,
     "elevationM": 2039.112,
-    "forecastUpdated": "2026-12-29T18:31:32+00:00",
+    "forecastUpdated": "2026-12-30T05:41:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T22:00:00-07:00",
+      "startTime": "2026-12-29T23:00:00-07:00",
       "isDaytime": false,
       "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 1,
-      "windSpeed": "8 mph",
+      "precipChance": 12,
+      "windSpeed": "9 mph",
       "windDirection": "SSE",
-      "shortForecast": "Partly Cloudy",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "8 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T23:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "12 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T22:00:00-07:00",
+        "startTime": "2026-12-29T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 35,
-        "windSpeed": "8 to 13 mph",
+        "windSpeed": "9 to 13 mph",
         "windDirection": "SSE",
         "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 2am. Mostly cloudy. Low around 31, with temperatures rising to around 34 overnight. South southeast wind 8 to 13 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of snow after 2am. Mostly cloudy. Low around 31, with temperatures rising to around 34 overnight. South southeast wind 9 to 13 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/bkn/snow,40?size=medium"
       },
       {
@@ -370,26 +370,26 @@
       "stationName": "Heber Valley Airport",
       "distanceKm": 16.1,
       "elevationM": 1705.9656,
-      "timestamp": "2026-12-30T04:55:00+00:00",
-      "textDescription": "",
-      "temperatureF": 36,
+      "timestamp": "2026-12-30T05:35:00+00:00",
+      "textDescription": "Partly Cloudy",
+      "temperatureF": 35,
       "windMph": 3,
       "windGustMph": null,
       "windDirection": null,
-      "humidity": 41,
+      "humidity": 45,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.f82363790001b9eb97cae7c3fde053912aec8394.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.120d3bca39b06f03d95838be55736bcf85e900c1.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 29 at 11:31AM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Total snow accumulations 5 to 10 inches. Locally higher\namounts possible in areas favored in southwest flow including the\nBear River Range. Upper ridgeline winds gusting in excess of 50 mph\nat times.\n\n* WHERE...The Wasatch and Western Uinta Uinta Mountains.\n\n* WHEN...From 8 PM Wednesday to 5 AM MST Friday.\n\n* IMPACTS...Winter driving conditions are expected.\n\n* ADDITIONAL DETAILS...The period of heaviest snowfall is expected\nThursday afternoon through Thursday evening. Areas favored in\nsouthwest flow may see local totals in excess of 12 inches.",
+        "headline": "Winter Weather Advisory issued December 29 at 10:39PM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Total snow accumulations 6 to 12 inches. Locally higher\namounts possible in areas favored in southwest flow including the\nBear River Range. Upper ridgeline winds gusting in excess of 50 mph\nat times.\n\n* WHERE...The Wasatch and Western Uinta Uinta Mountains.\n\n* WHEN...From 8 PM Wednesday to 5 AM MST Friday.\n\n* IMPACTS...Travel could be difficult at times. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...The period of heaviest snowfall is expected\nThursday afternoon through Thursday evening.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
         "onset": "2026-12-30T20:00:00-07:00",
         "ends": "2027-01-01T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f82363790001b9eb97cae7c3fde053912aec8394.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.120d3bca39b06f03d95838be55736bcf85e900c1.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.392&lon=-111.587",
@@ -397,7 +397,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 0,
-      "gridUpdated": "2026-12-29T18:31:32+00:00"
+      "gridUpdated": "2026-12-30T05:41:33+00:00"
     }
   }
 }

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T05:01:17+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T21:00:00-08:00",
+      "startTime": "2026-12-29T22:00:00-08:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 10,
+      "precipChance": 51,
       "windSpeed": "6 mph",
       "windDirection": "NE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T21:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "6 mph",
-        "windDirection": "NE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T22:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T09:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 77,
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T21:00:00-08:00",
+        "startTime": "2026-12-29T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "6 mph",
         "windDirection": "NE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 10pm. Mostly cloudy. Low around 31, with temperatures rising to around 33 overnight. Northeast wind around 6 mph. Chance of precipitation is 80%. Little or no snow accumulation expected.",
+        "detailedForecast": "Snow. Cloudy. Low around 31, with temperatures rising to around 33 overnight. Northeast wind around 6 mph. Chance of precipitation is 80%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,80?size=medium"
       },
       {
