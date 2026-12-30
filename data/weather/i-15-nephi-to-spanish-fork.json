@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T18:00:00-07:00",
+        "startTime": "2026-12-29T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 10,
-        "windSpeed": "14 to 24 mph",
+        "windSpeed": "17 to 24 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 26, with temperatures rising to around 30 overnight. South southwest wind 14 to 24 mph, with gusts as high as 35 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 26, with temperatures rising to around 30 overnight. South southwest wind 17 to 24 mph, with gusts as high as 35 mph.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2026-12-30T03:56:00+00:00",
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2026-12-30T04:15:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 40,
+      "temperatureF": 34,
       "windMph": 13,
       "windGustMph": null,
-      "windDirection": 120,
-      "humidity": 41,
+      "windDirection": 150,
+      "humidity": 60,
       "representative": false
     },
     "alerts": [
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 0,
-      "next48In": 2.8,
+      "next48In": 2.9,
       "next72In": 3.6,
       "gridUpdated": "2026-12-29T18:31:32+00:00"
     }

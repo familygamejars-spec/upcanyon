@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T18:00:00-07:00",
+        "startTime": "2026-12-29T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 14,
-        "windSpeed": "16 to 29 mph",
-        "windDirection": "S",
+        "windSpeed": "18 to 29 mph",
+        "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 26, with temperatures rising to around 30 overnight. South wind 16 to 29 mph, with gusts as high as 43 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly cloudy. Low around 26, with temperatures rising to around 30 overnight. South southwest wind 18 to 29 mph, with gusts as high as 43 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "RCKI1",
-      "stationName": "CITY OF ROCKS",
-      "distanceKm": 24.8,
-      "elevationM": 1623.06,
-      "timestamp": "2026-12-30T03:58:00+00:00",
-      "textDescription": "",
-      "temperatureF": 37,
-      "windMph": 4,
-      "windGustMph": 16,
-      "windDirection": 354,
-      "humidity": null,
+      "stationId": "KBYI",
+      "stationName": "Burley Municipal Airport",
+      "distanceKm": 28.7,
+      "elevationM": 1260.9576,
+      "timestamp": "2026-12-30T05:05:00+00:00",
+      "textDescription": "Cloudy and Windy",
+      "temperatureF": 43,
+      "windMph": 20,
+      "windGustMph": 30,
+      "windDirection": 210,
+      "humidity": 42,
       "representative": false
     },
     "alerts": [
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 2.4,
-      "next48In": 9.4,
+      "next24In": 2.6,
+      "next48In": 9.5,
       "next72In": 10.8,
       "gridUpdated": "2026-12-29T23:30:48+00:00"
     }
