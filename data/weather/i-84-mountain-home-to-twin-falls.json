@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T16:00:00-07:00",
+        "startTime": "2026-12-30T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 51,
         "temperatureUnit": "F",
         "precipChance": 60,
-        "windSpeed": "16 to 22 mph",
+        "windSpeed": "16 to 24 mph",
         "windDirection": "E",
         "shortForecast": "Showers And Thunderstorms Likely",
-        "detailedForecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 51. East wind 16 to 22 mph, with gusts as high as 31 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/day/tsra,60?size=medium"
+        "detailedForecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 51. East wind 16 to 24 mph, with gusts as high as 33 mph. Chance of precipitation is 60%.",
+        "icon": "https://api.weather.gov/icons/land/day/tsra_sct,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,60?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KMUO",
-      "stationName": "Mountain Home Air Force Base",
-      "distanceKm": 46.4,
-      "elevationM": 912.876,
-      "timestamp": "2026-12-30T21:55:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 49,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
-      "humidity": 60,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {

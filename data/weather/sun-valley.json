@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T16:00:00-07:00",
+        "startTime": "2026-12-30T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 99,
         "windSpeed": "12 mph",
         "windDirection": "SSE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 35. South southeast wind around 12 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+        "shortForecast": "Snow",
+        "detailedForecast": "Snow before 3pm, then rain and snow. Cloudy, with a high near 35. South southeast wind around 12 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 4.1,
-      "next48In": 5.8,
-      "next72In": 12.9,
+      "next24In": 3.8,
+      "next48In": 5.5,
+      "next72In": 12.6,
       "gridUpdated": "2026-12-30T19:05:51+00:00"
     }
   }
