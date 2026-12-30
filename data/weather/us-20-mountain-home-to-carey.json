@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-07:00",
+        "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "13 to 18 mph",
+        "windSpeed": "13 to 17 mph",
         "windDirection": "ESE",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Widespread snow showers before 11am, then widespread snow showers and isolated thunderstorms between 11am and noon, then isolated thunderstorms and widespread rain and snow showers. Cloudy, with a high near 38. East southeast wind 13 to 18 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Widespread snow showers before 11am, then widespread snow showers and isolated thunderstorms between 11am and noon, then isolated thunderstorms and widespread rain and snow showers. Cloudy, with a high near 38. East southeast wind 13 to 17 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 1.1,
-      "next48In": 2.4,
-      "next72In": 5.1,
+      "next24In": 1,
+      "next48In": 2.3,
+      "next72In": 5,
       "gridUpdated": "2026-12-30T11:28:43+00:00"
     }
   }

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-07:00",
+        "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 22,
-        "windSpeed": "31 to 35 mph",
+        "precipChance": 19,
+        "windSpeed": "35 mph",
         "windDirection": "SSW",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow between 7am and 5pm. Mostly cloudy, with a high near 31. South southwest wind 31 to 35 mph, with gusts as high as 52 mph. Chance of precipitation is 20%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
+        "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
+        "detailedForecast": "A slight chance of snow between 4pm and 5pm. Mostly cloudy, with a high near 31. South southwest wind around 35 mph, with gusts as high as 52 mph. Chance of precipitation is 20%. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn/snow,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "RCKI1",
-      "stationName": "CITY OF ROCKS",
-      "distanceKm": 24.8,
-      "elevationM": 1623.06,
-      "timestamp": "2026-12-30T15:58:00+00:00",
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-30T16:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 3,
-      "windGustMph": 13,
-      "windDirection": 86,
-      "humidity": null,
+      "temperatureF": 35,
+      "windMph": null,
+      "windGustMph": 41,
+      "windDirection": null,
+      "humidity": 85,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 8.1,
+      "next24In": 8.3,
       "next48In": 11.5,
       "next72In": 12.7,
       "gridUpdated": "2026-12-30T12:01:06+00:00"

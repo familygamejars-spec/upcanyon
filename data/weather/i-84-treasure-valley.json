@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-07:00",
+        "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "KEUL",
-      "stationName": "Caldwell - Caldwell Industrial Airport",
-      "distanceKm": 14.7,
-      "elevationM": 737.9208,
-      "timestamp": "2026-12-30T16:15:00+00:00",
-      "textDescription": "Mostly Cloudy",
+      "stationId": "KMAN",
+      "stationName": "Nampa Municipal Airport",
+      "distanceKm": 7.3,
+      "elevationM": 772.9728,
+      "timestamp": "2026-12-30T16:55:00+00:00",
+      "textDescription": "Clear and Windy",
       "temperatureF": 46,
-      "windMph": 15,
-      "windGustMph": null,
-      "windDirection": 100,
-      "humidity": 71,
-      "representative": false
+      "windMph": 23,
+      "windGustMph": 30,
+      "windDirection": 120,
+      "humidity": 66,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",

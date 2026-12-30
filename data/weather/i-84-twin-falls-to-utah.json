@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-07:00",
+        "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 46,
         "temperatureUnit": "F",
-        "precipChance": 21,
-        "windSpeed": "18 to 22 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain before 5pm. Mostly cloudy, with a high near 46. South southeast wind 18 to 22 mph, with gusts as high as 37 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium"
+        "precipChance": 16,
+        "windSpeed": "22 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
+        "detailedForecast": "A slight chance of rain between 4pm and 5pm. Mostly cloudy, with a high near 46. South wind around 22 mph, with gusts as high as 37 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn/rain,20?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-30T16:15:00+00:00",
+      "timestamp": "2026-12-30T17:05:00+00:00",
       "textDescription": "Cloudy and Windy",
       "temperatureF": 43,
-      "windMph": 21,
-      "windGustMph": 26,
+      "windMph": 20,
+      "windGustMph": null,
       "windDirection": 200,
-      "humidity": 61,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [

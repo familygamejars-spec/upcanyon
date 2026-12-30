@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-07:00",
+        "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 81,
-        "windSpeed": "22 to 29 mph",
+        "windSpeed": "22 to 28 mph",
         "windDirection": "S",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Scattered snow showers before 11am, then widespread snow showers and isolated thunderstorms. Mostly cloudy, with a high near 34. South wind 22 to 29 mph, with gusts as high as 45 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Scattered snow showers before 11am, then widespread snow showers and isolated thunderstorms. Mostly cloudy, with a high near 34. South wind 22 to 28 mph, with gusts as high as 41 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       },
       {
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "TCFI1",
-      "stationName": "TOWN CREEK",
-      "distanceKm": 24.4,
-      "elevationM": 1415.796,
-      "timestamp": "2026-12-30T16:19:00+00:00",
+      "stationId": "BOGI1",
+      "stationName": "BOGUS BASIN",
+      "distanceKm": 0.3,
+      "elevationM": 1932.432,
+      "timestamp": "2026-12-30T16:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 0,
+      "temperatureF": 31,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 306,
-      "humidity": 100,
-      "representative": false
+      "windDirection": null,
+      "humidity": null,
+      "representative": true
     },
     "alerts": [
       {
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 1.7,
       "next48In": 3.1,
-      "next72In": 5.4,
+      "next72In": 5.5,
       "gridUpdated": "2026-12-30T11:28:43+00:00"
     }
   }

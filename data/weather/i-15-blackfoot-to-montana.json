@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-07:00",
+        "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 98,
-        "windSpeed": "3 to 15 mph",
+        "precipChance": 90,
+        "windSpeed": "7 to 15 mph",
         "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 10am, then rain and snow between 10am and 1pm, then rain and snow. Mostly cloudy, with a high near 37. South wind 3 to 15 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,80?size=medium"
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain and snow before 1pm, then rain and snow. Mostly cloudy, with a high near 37. South wind 7 to 15 mph, with gusts as high as 32 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-30T16:15:00+00:00",
-      "textDescription": "Snow and Fog",
+      "timestamp": "2026-12-30T17:05:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
-      "windMph": 10,
-      "windGustMph": 16,
+      "windMph": 11,
+      "windGustMph": null,
       "windDirection": 190,
-      "humidity": 86,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
     "snow": {
-      "next24In": 1.4,
-      "next48In": 1.5,
-      "next72In": 1.5,
+      "next24In": 1.3,
+      "next48In": 1.3,
+      "next72In": 1.3,
       "gridUpdated": "2026-12-30T12:01:06+00:00"
     }
   }

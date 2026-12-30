@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-07:00",
+        "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 43,
         "temperatureUnit": "F",
-        "precipChance": 49,
-        "windSpeed": "20 to 28 mph",
+        "precipChance": 28,
+        "windSpeed": "23 to 28 mph",
         "windDirection": "SSE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a high near 43. South southeast wind 20 to 28 mph, with gusts as high as 41 mph. Chance of precipitation is 50%.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,30?size=medium"
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "A chance of rain. Mostly cloudy, with a high near 43. South southeast wind 23 to 28 mph, with gusts as high as 41 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/day/rain,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,11 +370,11 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2026-12-30T16:15:00+00:00",
-      "textDescription": "Light Rain",
+      "timestamp": "2026-12-30T17:05:00+00:00",
+      "textDescription": "Cloudy and Breezy",
       "temperatureF": 39,
-      "windMph": 26,
-      "windGustMph": 36,
+      "windMph": 25,
+      "windGustMph": 31,
       "windDirection": 180,
       "humidity": 81,
       "representative": false
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",
     "snow": {
-      "next24In": 1.3,
+      "next24In": 1.4,
       "next48In": 1.5,
       "next72In": 1.6,
       "gridUpdated": "2026-12-30T12:01:06+00:00"

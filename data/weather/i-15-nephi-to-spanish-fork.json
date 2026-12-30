@@ -9,7 +9,7 @@
     "gridX": 100,
     "gridY": 136,
     "elevationM": 2339.0352,
-    "forecastUpdated": "2026-12-30T16:01:22+00:00",
+    "forecastUpdated": "2026-12-30T17:02:00+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-30T10:00:00-07:00",
@@ -54,7 +54,7 @@
         "name": "",
         "startTime": "2026-12-30T12:00:00-07:00",
         "isDaytime": true,
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "13 mph",
@@ -67,7 +67,7 @@
         "name": "",
         "startTime": "2026-12-30T13:00:00-07:00",
         "isDaytime": true,
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "13 mph",
@@ -80,7 +80,7 @@
         "name": "",
         "startTime": "2026-12-30T14:00:00-07:00",
         "isDaytime": true,
-        "temperature": 35,
+        "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "12 mph",
@@ -106,7 +106,7 @@
         "name": "",
         "startTime": "2026-12-30T16:00:00-07:00",
         "isDaytime": true,
-        "temperature": 36,
+        "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 2,
         "windSpeed": "12 mph",
@@ -119,7 +119,7 @@
         "name": "",
         "startTime": "2026-12-30T17:00:00-07:00",
         "isDaytime": true,
-        "temperature": 34,
+        "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "20 mph",
@@ -158,7 +158,7 @@
         "name": "",
         "startTime": "2026-12-30T20:00:00-07:00",
         "isDaytime": false,
-        "temperature": 34,
+        "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 4,
         "windSpeed": "24 mph",
@@ -171,7 +171,7 @@
         "name": "",
         "startTime": "2026-12-30T21:00:00-07:00",
         "isDaytime": false,
-        "temperature": 34,
+        "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 4,
         "windSpeed": "24 mph",
@@ -186,13 +186,13 @@
         "name": "Today",
         "startTime": "2026-12-30T10:00:00-07:00",
         "isDaytime": true,
-        "temperature": 37,
+        "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 4,
         "windSpeed": "12 to 22 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 37, with temperatures falling to around 34 in the afternoon. South southwest wind 12 to 22 mph.",
+        "detailedForecast": "Mostly cloudy. High near 36, with temperatures falling to around 33 in the afternoon. South southwest wind 12 to 22 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -205,7 +205,7 @@
         "windSpeed": "20 to 31 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 32, with temperatures rising to around 36 overnight. South southwest wind 20 to 31 mph, with gusts as high as 46 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.",
+        "detailedForecast": "A chance of snow after 5am. Mostly cloudy. Low around 32, with temperatures rising to around 36 overnight. South southwest wind 20 to 31 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn/snow,40?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "13 to 31 mph",
         "windDirection": "SSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. High near 37, with temperatures falling to around 34 in the afternoon. South southwest wind 13 to 31 mph, with gusts as high as 46 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow. Cloudy. High near 37, with temperatures falling to around 34 in the afternoon. South southwest wind 13 to 31 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,80?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Nephi Municipal Airport",
       "distanceKm": 20,
       "elevationM": 1530.7056,
-      "timestamp": "2026-12-30T16:15:00+00:00",
-      "textDescription": "",
+      "timestamp": "2026-12-30T16:35:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 39,
-      "windMph": 13,
+      "windMph": 16,
       "windGustMph": null,
       "windDirection": 160,
-      "humidity": 70,
+      "humidity": 65,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 3.6,
-      "next72In": 3.9,
-      "gridUpdated": "2026-12-30T16:01:22+00:00"
+      "next24In": 0.2,
+      "next48In": 4.2,
+      "next72In": 4.6,
+      "gridUpdated": "2026-12-30T17:02:00+00:00"
     }
   }
 }
