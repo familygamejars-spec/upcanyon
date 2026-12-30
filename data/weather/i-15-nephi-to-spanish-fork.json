@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-30T03:00:00-07:00",
+        "startTime": "2026-12-30T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 20,
-        "windSpeed": "25 mph",
+        "windSpeed": "18 to 25 mph",
         "windDirection": "SSW",
         "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow before 5am. Mostly cloudy. Low around 26, with temperatures rising to around 32 overnight. South southwest wind around 25 mph, with gusts as high as 36 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "A slight chance of snow between 2am and 5am. Mostly cloudy. Low around 26, with temperatures rising to around 32 overnight. South southwest wind 18 to 25 mph, with gusts as high as 36 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 0,
-      "next48In": 10.8,
+      "next48In": 11,
       "next72In": 12,
       "gridUpdated": "2026-12-30T06:31:30+00:00"
     }
