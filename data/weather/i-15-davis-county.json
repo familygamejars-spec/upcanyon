@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-30T05:00:00-07:00",
+        "startTime": "2026-12-30T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
-        "precipChance": 17,
+        "precipChance": 35,
         "windSpeed": "12 mph",
         "windDirection": "SSE",
-        "shortForecast": "Slight Chance Light Rain",
-        "detailedForecast": "A slight chance of rain. Cloudy. Low around 35, with temperatures rising to around 42 overnight. South southeast wind around 12 mph. Chance of precipitation is 20%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,20?size=medium"
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "A chance of rain. Cloudy. Low around 35, with temperatures rising to around 42 overnight. South southeast wind around 12 mph. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/night/rain,40?size=medium"
       },
       {
         "name": "Wednesday",
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 21.7,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-30T12:10:00+00:00",
+      "timestamp": "2026-12-30T12:35:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 45,
-      "windMph": 13,
-      "windGustMph": null,
-      "windDirection": 160,
+      "windMph": 15,
+      "windGustMph": 24,
+      "windDirection": 170,
       "humidity": 49,
       "representative": false
     },
