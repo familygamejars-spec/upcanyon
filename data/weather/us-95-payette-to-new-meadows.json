@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T11:28:43+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-30T06:00:00-07:00",
+      "isDaytime": true,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 92,
-      "windSpeed": "8 mph",
-      "windDirection": "NNW",
+      "windSpeed": "9 mph",
+      "windDirection": "N",
       "shortForecast": "Widespread Rain Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain_showers,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 92,
-        "windSpeed": "8 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Widespread Rain Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Widespread Showers And Thunderstorms",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 66,
+        "windSpeed": "12 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain_showers,70?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 92,
-        "windSpeed": "8 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Widespread Rain Showers",
-        "detailedForecast": "Widespread rain showers. Cloudy, with a low around 32. North northwest wind around 8 mph, with gusts as high as 21 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,90?size=medium"
-      },
-      {
-        "name": "Wednesday",
+        "name": "Today",
         "startTime": "2026-12-30T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium"
       },
       {
-        "name": "Wednesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "NNW",
         "shortForecast": "Isolated Snow Showers then Scattered Rain And Snow Showers",
-        "detailedForecast": "Isolated snow showers before 11am, then scattered rain and snow showers. Partly sunny, with a high near 40. Chance of precipitation is 30%. Little or no snow accumulation expected.",
+        "detailedForecast": "Isolated snow showers before 11am, then scattered rain and snow showers. Partly sunny, with a high near 40. North northwest wind around 5 mph. Chance of precipitation is 30%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/day/snow,20/snow,30?size=medium"
       },
       {
@@ -283,7 +270,7 @@
         "windSpeed": "3 mph",
         "windDirection": "WSW",
         "shortForecast": "Widespread Snow Showers then Patchy Fog",
-        "detailedForecast": "Widespread snow showers before 8am, then widespread snow showers and patchy fog between 8am and 11am, then patchy fog and scattered rain and snow showers between 11am and 5pm. Mostly cloudy, with a high near 38. Chance of precipitation is 80%.",
+        "detailedForecast": "Widespread snow showers before 8am, then widespread snow showers and patchy fog between 8am and 11am, then patchy fog and scattered rain and snow showers between 11am and 5pm. Mostly cloudy, with a high near 38. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,50?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "1 mph",
         "windDirection": "SSE",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers and patchy fog before 5pm, then a chance of rain and snow showers. Mostly cloudy, with a high near 38.",
+        "detailedForecast": "A chance of snow showers and patchy fog before 5pm, then a chance of rain and snow showers. Mostly cloudy, with a high near 38. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,40?size=medium"
+      },
+      {
+        "name": "Tuesday Night",
+        "startTime": "2027-01-05T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 62,
+        "windSpeed": "1 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Rain And Snow Showers",
+        "detailedForecast": "A chance of rain and snow showers before 1am, then patchy fog and a chance of rain and snow showers between 1am and 3am, then areas of fog and a chance of rain and snow showers between 3am and 5am, then areas of fog and rain and snow showers likely. Mostly cloudy, with a low around 28. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,60?size=medium"
       }
     ],
     "observation": {
@@ -370,12 +370,12 @@
       "stationName": "McCall Airport",
       "distanceKm": 58.3,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-30T12:35:00+00:00",
+      "timestamp": "2026-12-30T12:55:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
-      "windMph": 8,
+      "windMph": 9,
       "windGustMph": null,
-      "windDirection": 170,
+      "windDirection": 180,
       "humidity": 86,
       "representative": false
     },

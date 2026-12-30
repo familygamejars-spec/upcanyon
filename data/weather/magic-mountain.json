@@ -12,8 +12,8 @@
     "forecastUpdated": "2026-12-30T11:28:43+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-30T06:00:00-07:00",
+      "isDaytime": true,
       "temperature": 28,
       "temperatureUnit": "F",
       "precipChance": 33,
@@ -21,22 +21,9 @@
       "windDirection": "S",
       "shortForecast": "Scattered Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 33,
-        "windSpeed": "35 mph",
-        "windDirection": "S",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Scattered Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 98,
+        "windSpeed": "37 mph",
+        "windDirection": "S",
+        "shortForecast": "Widespread Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-30T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 33,
-        "windSpeed": "35 mph",
-        "windDirection": "S",
-        "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "Scattered snow showers. Mostly cloudy. Low around 25, with temperatures rising to around 28 overnight. South wind around 35 mph, with gusts as high as 52 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
-      },
-      {
-        "name": "Wednesday",
+        "name": "Today",
         "startTime": "2026-12-30T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,100?size=medium"
       },
       {
-        "name": "Wednesday Night",
+        "name": "Tonight",
         "startTime": "2026-12-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
@@ -231,7 +218,7 @@
         "windSpeed": "6 to 12 mph",
         "windDirection": "S",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Widespread snow showers. Cloudy, with a high near 30. South wind 6 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Widespread snow showers. Cloudy. High near 30, with temperatures falling to around 26 in the afternoon. South wind 6 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,60?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "10 to 28 mph",
         "windDirection": "SSE",
         "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "Scattered snow showers. Mostly cloudy, with a high near 31. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "Scattered snow showers. Mostly cloudy, with a high near 31. South southeast wind 10 to 28 mph, with gusts as high as 45 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Partly Sunny then Slight Chance Snow Showers",
         "detailedForecast": "A slight chance of snow showers after 5pm. Partly sunny, with a high near 26. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium"
+      },
+      {
+        "name": "Tuesday Night",
+        "startTime": "2027-01-05T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 20,
+        "windSpeed": "9 to 18 mph",
+        "windDirection": "S",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "A slight chance of snow showers. Mostly cloudy, with a low around 20. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       }
     ],
     "observation": {
@@ -370,11 +370,11 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-30T12:50:00+00:00",
+      "timestamp": "2026-12-30T12:55:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 43,
       "windMph": null,
-      "windGustMph": 38,
+      "windGustMph": 43,
       "windDirection": null,
       "humidity": 57,
       "representative": false
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 5.2,
       "next48In": 7.7,
-      "next72In": 9.2,
+      "next72In": 9.3,
       "gridUpdated": "2026-12-30T11:28:43+00:00"
     }
   }
