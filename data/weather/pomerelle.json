@@ -9,14 +9,14 @@
     "gridX": 64,
     "gridY": 28,
     "elevationM": 2499.0552,
-    "forecastUpdated": "2026-12-29T22:26:08+00:00",
+    "forecastUpdated": "2026-12-29T23:30:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T16:00:00-07:00",
+      "startTime": "2026-12-29T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 27,
+      "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 0,
+      "precipChance": 1,
       "windSpeed": "14 mph",
       "windDirection": "S",
       "shortForecast": "Sunny",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "14 mph",
-        "windDirection": "S",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T17:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "28 mph",
+        "windDirection": "S",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-29T15:00:00-07:00",
+        "startTime": "2026-12-29T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "15 mph",
+        "windSpeed": "14 mph",
         "windDirection": "S",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny. High near 30, with temperatures falling to around 26 in the afternoon. South wind around 15 mph, with gusts as high as 23 mph.",
+        "detailedForecast": "Sunny. High near 30, with temperatures falling to around 26 in the afternoon. South wind around 14 mph, with gusts as high as 21 mph.",
         "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD45",
-      "stationName": "Conner Summit",
-      "distanceKm": 8.8,
-      "elevationM": 1734.312,
-      "timestamp": "2026-12-29T23:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 19,
+      "stationId": "KBYI",
+      "stationName": "Burley Municipal Airport",
+      "distanceKm": 28.7,
+      "elevationM": 1260.9576,
+      "timestamp": "2026-12-30T00:05:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 43,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 126,
-      "humidity": 45,
+      "windDirection": 180,
+      "humidity": 36,
       "representative": false
     },
     "alerts": [
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 0.6,
-      "next48In": 8.6,
+      "next24In": 0.8,
+      "next48In": 8.7,
       "next72In": 10.5,
-      "gridUpdated": "2026-12-29T22:26:08+00:00"
+      "gridUpdated": "2026-12-29T23:30:48+00:00"
     }
   }
 }

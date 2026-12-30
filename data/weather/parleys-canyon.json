@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-29T18:31:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T16:00:00-07:00",
+      "startTime": "2026-12-29T17:00:00-07:00",
       "isDaytime": true,
-      "temperature": 36,
+      "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 0,
+      "precipChance": 1,
       "windSpeed": "8 mph",
-      "windDirection": "S",
+      "windDirection": "SSE",
       "shortForecast": "Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/few?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/few?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "8 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-29T13:00:00-07:00",
+        "startTime": "2026-12-29T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 12.6,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-29T22:40:00+00:00",
-      "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 2,
-      "windGustMph": 8,
-      "windDirection": 209.4,
-      "humidity": 31,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 28.8,
+      "elevationM": 1288.0848,
+      "timestamp": "2026-12-30T00:05:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 48,
+      "windMph": 15,
+      "windGustMph": 22,
+      "windDirection": 180,
+      "humidity": 25,
       "representative": false
     },
     "alerts": [
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
       "next24In": 0,
-      "next48In": 0.7,
+      "next48In": 0.8,
       "next72In": 2.8,
       "gridUpdated": "2026-12-29T18:31:32+00:00"
     }
