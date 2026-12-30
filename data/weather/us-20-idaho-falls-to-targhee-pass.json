@@ -9,34 +9,21 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-30T11:31:08+00:00",
+    "forecastUpdated": "2026-12-30T12:01:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T04:00:00-07:00",
+      "startTime": "2026-12-30T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 30,
+      "precipChance": 65,
       "windSpeed": "2 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Chance Light Snow",
+      "windDirection": "SE",
+      "shortForecast": "Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 30,
-        "windSpeed": "2 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 68,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-30T04:00:00-07:00",
+        "startTime": "2026-12-30T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 15,
         "temperatureUnit": "F",
@@ -381,6 +381,17 @@
     },
     "alerts": [
       {
+        "id": "urn:oid:2.49.0.1.840.0.04e72a3cd8ad420b1c0f3aacffe5f787521a1019.001.1",
+        "event": "Winter Storm Warning",
+        "severity": "Severe",
+        "headline": "Winter Storm Warning issued December 30 at 4:55AM MST until December 31 at 11:00AM MST by NWS Pocatello ID",
+        "description": "* WHAT...Heavy snow. Total snow accumulations between 10 and 20\ninches. Locally higher amounts near Montana border and Yellowstone\nNational Park.  Winds gusting as high as 45 mph.\n\n* WHERE...Beaverhead - Lemhi Highlands and Centennial Mountains -\nIsland Park.\n\n* WHEN...Until 11 AM MST Thursday.\n\n* IMPACTS...Travel could be very difficult to impossible. The\nhazardous conditions will impact the Wednesday morning and evening\ncommutes. Gusty winds could bring down tree branches.",
+        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
+        "onset": "2026-12-30T04:55:00-07:00",
+        "ends": "2026-12-31T11:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04e72a3cd8ad420b1c0f3aacffe5f787521a1019.001.1"
+      },
+      {
         "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1",
         "event": "Winter Storm Watch",
         "severity": "Severe",
@@ -390,25 +401,14 @@
         "onset": "2026-12-30T05:00:00-07:00",
         "ends": "2027-01-01T05:00:00-07:00",
         "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.2",
-        "event": "Winter Storm Warning",
-        "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 29 at 12:35PM MST until December 31 at 11:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Moderate to Heavy snow possible at times. Total snow\naccumulations of 10 to 20 inches at or above 6000 feet is possible.\nLocalized amounts may reach or exceed 2 feet along the Idaho sides\nof the Montana border and Yellowstone National Park. Winds could\ngust as high as 45 mph.\n\n* WHERE...Beaverhead - Lemhi Highlands and Centennial Mountains -\nIsland Park. This includes Monida, Raynolds, and Targhee Passes.\n\n* WHEN...From 11 PM this evening to 11 AM MST Thursday.\n\n* IMPACTS...Travel could be very difficult to impossible.",
-        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
-        "onset": "2026-12-29T23:00:00-07:00",
-        "ends": "2026-12-31T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.2"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
-      "next24In": 10.9,
-      "next48In": 15.4,
-      "next72In": 15.5,
-      "gridUpdated": "2026-12-30T11:31:08+00:00"
+      "next24In": 11,
+      "next48In": 15.3,
+      "next72In": 15.4,
+      "gridUpdated": "2026-12-30T12:01:06+00:00"
     }
   }
 }

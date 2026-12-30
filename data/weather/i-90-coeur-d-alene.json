@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T11:26:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T03:00:00-08:00",
+      "startTime": "2026-12-30T04:00:00-08:00",
       "isDaytime": false,
-      "temperature": 32,
+      "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 51,
+      "precipChance": 77,
       "windSpeed": "5 mph",
-      "windDirection": "E",
-      "shortForecast": "Chance Light Snow",
+      "windDirection": "NE",
+      "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T03:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 51,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T04:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Rain Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T15:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 60,
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Light Rain Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,60?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-30T03:00:00-08:00",
+        "startTime": "2026-12-30T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
@@ -366,18 +366,18 @@
       }
     ],
     "observation": {
-      "stationId": "ITD20",
-      "stationName": "Vets Memorial Brdg",
-      "distanceKm": 24.3,
-      "elevationM": 747.6744,
-      "timestamp": "2026-12-30T11:00:00+00:00",
+      "stationId": "ITDA6",
+      "stationName": "Cataldo",
+      "distanceKm": 7.9,
+      "elevationM": 662.94,
+      "timestamp": "2026-12-30T11:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 38,
-      "windMph": 3,
-      "windGustMph": null,
-      "windDirection": 61,
-      "humidity": 87,
-      "representative": false
+      "temperatureF": 34,
+      "windMph": 1,
+      "windGustMph": 6,
+      "windDirection": 266,
+      "humidity": 95,
+      "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
