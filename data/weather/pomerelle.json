@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T06:30:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T00:00:00-07:00",
+      "startTime": "2026-12-30T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 24,
+      "temperature": 26,
       "temperatureUnit": "F",
       "precipChance": 13,
-      "windSpeed": "20 mph",
+      "windSpeed": "22 mph",
       "windDirection": "SSW",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 13,
-        "windSpeed": "20 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T01:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 28,
+        "temperatureUnit": "F",
+        "precipChance": 7,
+        "windSpeed": "32 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-30T00:00:00-07:00",
+        "startTime": "2026-12-30T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 13,
-        "windSpeed": "20 to 29 mph",
+        "windSpeed": "22 to 29 mph",
         "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 22, with temperatures rising to around 27 overnight. South southwest wind 20 to 29 mph, with gusts as high as 44 mph. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
+        "shortForecast": "Cloudy",
+        "detailedForecast": "Cloudy. Low around 22, with temperatures rising to around 27 overnight. South southwest wind 22 to 29 mph, with gusts as high as 44 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=medium"
       },
       {
         "name": "Wednesday",
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 4.2,
+      "next24In": 4.4,
       "next48In": 11,
       "next72In": 12.3,
       "gridUpdated": "2026-12-30T06:30:50+00:00"
