@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T21:00:00-07:00",
+        "startTime": "2026-12-29T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 14,
         "windSpeed": "18 to 29 mph",
-        "windDirection": "SSW",
+        "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 26, with temperatures rising to around 30 overnight. South southwest wind 18 to 29 mph, with gusts as high as 43 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly cloudy. Low around 26, with temperatures rising to around 30 overnight. South wind 18 to 29 mph, with gusts as high as 43 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Conner Summit",
       "distanceKm": 8.8,
       "elevationM": 1734.312,
-      "timestamp": "2026-12-30T03:00:00+00:00",
-      "textDescription": "Breezy",
-      "temperatureF": 35,
-      "windMph": 30,
-      "windGustMph": 40,
-      "windDirection": 123,
-      "humidity": 46,
+      "timestamp": "2026-12-30T03:45:00+00:00",
+      "textDescription": "",
+      "temperatureF": 36,
+      "windMph": null,
+      "windGustMph": 38,
+      "windDirection": null,
+      "humidity": 47,
       "representative": false
     },
     "alerts": [
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 2,
-      "next48In": 9.3,
+      "next24In": 2.2,
+      "next48In": 9.4,
       "next72In": 10.7,
       "gridUpdated": "2026-12-29T23:30:48+00:00"
     }

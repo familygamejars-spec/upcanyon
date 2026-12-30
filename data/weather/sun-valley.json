@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-29T21:00:00-07:00",
+        "startTime": "2026-12-29T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "7 mph",
         "windDirection": "ESE",
         "shortForecast": "Heavy Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 23, with temperatures rising to around 28 overnight. East southeast wind around 7 mph. Chance of precipitation is 100%. New snow accumulation of 11 to 17 inches possible.",
+        "detailedForecast": "Snow after 9pm. Mostly cloudy. Low around 23, with temperatures rising to around 28 overnight. East southeast wind around 7 mph. Chance of precipitation is 100%. New snow accumulation of 11 to 17 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,100?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSNT",
-      "stationName": "Stanley, Stanley Ranger Station",
-      "distanceKm": 74.4,
-      "elevationM": 1979.9808,
-      "timestamp": "2026-12-30T02:51:00+00:00",
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-30T03:50:00+00:00",
       "textDescription": "",
-      "temperatureF": 28,
-      "windMph": 5,
+      "temperatureF": 27,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 46,
+      "windDirection": 290,
+      "humidity": 68,
       "representative": false
     },
     "alerts": [
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 18.8,
-      "next48In": 21.8,
-      "next72In": 24.3,
+      "next24In": 18.9,
+      "next48In": 21.9,
+      "next72In": 24.4,
       "gridUpdated": "2026-12-29T23:30:48+00:00"
     }
   }
