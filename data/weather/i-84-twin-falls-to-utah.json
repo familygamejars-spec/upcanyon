@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T19:05:51+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T13:00:00-07:00",
+      "startTime": "2026-12-30T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 45,
+      "temperature": 46,
       "temperatureUnit": "F",
       "precipChance": 5,
-      "windSpeed": "20 mph",
+      "windSpeed": "21 mph",
       "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 45,
-        "temperatureUnit": "F",
-        "precipChance": 5,
-        "windSpeed": "20 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 94,
+        "windSpeed": "10 mph",
+        "windDirection": "SW",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T13:00:00-07:00",
+        "startTime": "2026-12-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 48,
         "temperatureUnit": "F",
         "precipChance": 7,
-        "windSpeed": "20 to 23 mph",
+        "windSpeed": "23 mph",
         "windDirection": "S",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 48, with temperatures falling to around 46 in the afternoon. South wind 20 to 23 mph, with gusts as high as 36 mph. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Partly sunny. High near 48, with temperatures falling to around 46 in the afternoon. South wind around 23 mph, with gusts as high as 36 mph. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
@@ -370,11 +370,11 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2026-12-30T20:10:00+00:00",
-      "textDescription": "Light Rain",
+      "timestamp": "2026-12-30T20:45:00+00:00",
+      "textDescription": "Mostly Clear and Breezy",
       "temperatureF": 48,
-      "windMph": 33,
-      "windGustMph": 41,
+      "windMph": 30,
+      "windGustMph": 44,
       "windDirection": 190,
       "humidity": 50,
       "representative": false
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 0.8,
       "next48In": 0.8,
-      "next72In": 0.8,
+      "next72In": 0.9,
       "gridUpdated": "2026-12-30T19:05:51+00:00"
     }
   }

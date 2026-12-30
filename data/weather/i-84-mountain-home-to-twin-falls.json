@@ -12,11 +12,11 @@
     "forecastUpdated": "2026-12-30T18:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T13:00:00-07:00",
+      "startTime": "2026-12-30T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 49,
+      "temperature": 50,
       "temperatureUnit": "F",
-      "precipChance": 38,
+      "precipChance": 35,
       "windSpeed": "24 mph",
       "windDirection": "E",
       "shortForecast": "Chance Showers And Thunderstorms",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/tsra_sct,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 49,
-        "temperatureUnit": "F",
-        "precipChance": 38,
-        "windSpeed": "24 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Showers And Thunderstorms",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/tsra_sct,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T14:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Slight Chance Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Slight Chance Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T13:00:00-07:00",
+        "startTime": "2026-12-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 51,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "E",
         "shortForecast": "Showers And Thunderstorms Likely",
         "detailedForecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 51. East wind 16 to 24 mph, with gusts as high as 33 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/day/tsra_sct,60?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/tsra,60?size=medium"
       },
       {
         "name": "Tonight",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,60?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KMUO",
-      "stationName": "Mountain Home Air Force Base",
-      "distanceKm": 46.4,
-      "elevationM": 912.876,
-      "timestamp": "2026-12-30T18:55:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 48,
-      "windMph": 18,
-      "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 61,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {

@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T18:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T13:00:00-07:00",
+      "startTime": "2026-12-30T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 41,
+      "temperature": 42,
       "temperatureUnit": "F",
-      "precipChance": 83,
-      "windSpeed": "9 mph",
-      "windDirection": "S",
+      "precipChance": 90,
+      "windSpeed": "10 mph",
+      "windDirection": "E",
       "shortForecast": "Showers And Thunderstorms",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/tsra,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/tsra,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 83,
-        "windSpeed": "9 mph",
-        "windDirection": "S",
-        "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/tsra,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 15,
+        "windSpeed": "2 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Slight Chance Rain And Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T13:00:00-07:00",
+        "startTime": "2026-12-30T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
         "precipChance": 96,
         "windSpeed": "9 to 14 mph",
-        "windDirection": "S",
+        "windDirection": "SSE",
         "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 44. South wind 9 to 14 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 44. South southeast wind 9 to 14 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KMYL",
-      "stationName": "McCall Airport",
-      "distanceKm": 58.3,
-      "elevationM": 1530.096,
-      "timestamp": "2026-12-30T20:10:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 10,
-      "windGustMph": null,
-      "windDirection": 160,
-      "humidity": 75,
+      "stationId": "ITD36",
+      "stationName": "Smiths Ferry",
+      "distanceKm": 55.6,
+      "elevationM": 1402.9944,
+      "timestamp": "2026-12-30T20:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 2,
+      "windGustMph": 5,
+      "windDirection": 200,
+      "humidity": 94,
       "representative": false
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0.1,
-      "next72In": 1.1,
+      "next72In": 1.2,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }
   }
