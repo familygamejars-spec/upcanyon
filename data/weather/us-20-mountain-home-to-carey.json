@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T05:29:37+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T22:00:00-07:00",
+      "startTime": "2026-12-29T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 28,
+      "temperature": 22,
       "temperatureUnit": "F",
-      "precipChance": 43,
-      "windSpeed": "12 mph",
-      "windDirection": "ENE",
-      "shortForecast": "Chance Snow Showers",
+      "precipChance": 68,
+      "windSpeed": "8 mph",
+      "windDirection": "ESE",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 43,
-        "windSpeed": "12 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T23:00:00-07:00",
@@ -174,6 +161,19 @@
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 97,
+        "windSpeed": "10 mph",
+        "windDirection": "E",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 96,
         "windSpeed": "10 mph",
         "windDirection": "E",
         "shortForecast": "Light Snow",
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 4.1,
-      "next48In": 5.3,
-      "next72In": 5.8,
-      "gridUpdated": "2026-12-30T05:29:37+00:00"
+      "next24In": 4,
+      "next48In": 5.5,
+      "next72In": 6.4,
+      "gridUpdated": "2026-12-30T06:37:31+00:00"
     }
   }
 }
