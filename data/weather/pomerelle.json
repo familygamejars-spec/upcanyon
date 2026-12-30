@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-30T02:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-29T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "24 to 29 mph",
+        "precipChance": 13,
+        "windSpeed": "17 to 29 mph",
         "windDirection": "SSW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 22, with temperatures rising to around 27 overnight. South southwest wind 24 to 29 mph, with gusts as high as 44 mph. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Mostly cloudy. Low around 22, with temperatures rising to around 27 overnight. South southwest wind 17 to 29 mph, with gusts as high as 44 mph. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "RCKI1",
-      "stationName": "CITY OF ROCKS",
-      "distanceKm": 24.8,
-      "elevationM": 1623.06,
-      "timestamp": "2026-12-30T07:58:00+00:00",
+      "stationId": "ITD45",
+      "stationName": "Conner Summit",
+      "distanceKm": 8.8,
+      "elevationM": 1734.312,
+      "timestamp": "2026-12-30T09:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 36,
-      "windMph": 2,
-      "windGustMph": null,
-      "windDirection": 6,
-      "humidity": null,
+      "temperatureF": 33,
+      "windMph": null,
+      "windGustMph": 47,
+      "windDirection": null,
+      "humidity": 89,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.3138&lon=-113.6142",
     "snow": {
-      "next24In": 5,
+      "next24In": 5.3,
       "next48In": 11.1,
       "next72In": 12.4,
       "gridUpdated": "2026-12-30T06:30:50+00:00"
