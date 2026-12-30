@@ -12,7 +12,7 @@
     "forecastUpdated": "2026-12-30T19:41:45+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T15:00:00-07:00",
+      "startTime": "2026-12-30T16:00:00-07:00",
       "isDaytime": true,
       "temperature": 44,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "10 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T16:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 38,
+        "windSpeed": "14 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T15:00:00-07:00",
+        "startTime": "2026-12-30T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.7,
+      "next72In": 0.8,
       "gridUpdated": "2026-12-30T19:41:45+00:00"
     }
   }
