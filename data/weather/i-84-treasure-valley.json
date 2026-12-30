@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-29T18:29:30+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-29T17:00:00-07:00",
-      "isDaytime": true,
-      "temperature": 49,
+      "startTime": "2026-12-29T18:00:00-07:00",
+      "isDaytime": false,
+      "temperature": 48,
       "temperatureUnit": "F",
-      "precipChance": 11,
+      "precipChance": 25,
       "windSpeed": "14 mph",
       "windDirection": "SE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Chance Rain Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain_showers,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-29T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 49,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "14 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-29T18:00:00-07:00",
@@ -179,22 +166,22 @@
         "shortForecast": "Slight Chance Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T05:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "18 mph",
+        "windDirection": "SE",
+        "shortForecast": "Slight Chance Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       }
     ],
     "periods": [
-      {
-        "name": "This Afternoon",
-        "startTime": "2026-12-29T17:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 51,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "14 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a high near 51. Southeast wind around 14 mph, with gusts as high as 24 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
-      },
       {
         "name": "Tonight",
         "startTime": "2026-12-29T18:00:00-07:00",
@@ -257,7 +244,7 @@
         "windSpeed": "5 to 8 mph",
         "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 31.",
+        "detailedForecast": "Mostly cloudy, with a low around 31. Southeast wind 5 to 8 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -283,7 +270,7 @@
         "windSpeed": "6 mph",
         "windDirection": "SE",
         "shortForecast": "Rain Showers Likely",
-        "detailedForecast": "Rain showers likely. Mostly cloudy, with a low around 34. Chance of precipitation is 70%.",
+        "detailedForecast": "Rain showers likely. Mostly cloudy, with a low around 34. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,60/rain_showers,70?size=medium"
       },
       {
@@ -361,23 +348,36 @@
         "windSpeed": "5 mph",
         "windDirection": "ESE",
         "shortForecast": "Slight Chance Snow Showers",
-        "detailedForecast": "A slight chance of snow showers after 11pm. Mostly cloudy, with a low around 29.",
+        "detailedForecast": "A slight chance of snow showers after 11pm. Mostly cloudy, with a low around 29. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+      },
+      {
+        "name": "Tuesday",
+        "startTime": "2027-01-05T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "6 mph",
+        "windDirection": "SE",
+        "shortForecast": "Slight Chance Snow Showers",
+        "detailedForecast": "A slight chance of snow showers before 5pm, then a slight chance of rain and snow showers. Partly sunny, with a high near 42.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       }
     ],
     "observation": {
-      "stationId": "KMAN",
-      "stationName": "Nampa Municipal Airport",
-      "distanceKm": 7.3,
-      "elevationM": 772.9728,
-      "timestamp": "2026-12-29T23:35:00+00:00",
+      "stationId": "KEUL",
+      "stationName": "Caldwell - Caldwell Industrial Airport",
+      "distanceKm": 14.7,
+      "elevationM": 737.9208,
+      "timestamp": "2026-12-30T00:35:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 50,
-      "windMph": null,
+      "temperatureF": 48,
+      "windMph": 16,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 34,
-      "representative": true
+      "windDirection": 110,
+      "humidity": 37,
+      "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.62&lon=-116.45",
