@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-30T13:00:00-08:00",
+        "name": "Today",
+        "startTime": "2026-12-30T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
         "precipChance": 96,
         "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "Rain after 4pm. Partly sunny. High near 42, with temperatures falling to around 39 in the afternoon. East wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium"
+        "windDirection": "SE",
+        "shortForecast": "Mostly Sunny then Light Rain",
+        "detailedForecast": "Rain after 4pm. Mostly sunny. High near 42, with temperatures falling to around 39 in the afternoon. Southeast wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/sct/rain,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2026-12-30T20:00:00+00:00",
+      "timestamp": "2026-12-30T21:15:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 1,
-      "windGustMph": 5,
-      "windDirection": 13,
+      "temperatureF": 34,
+      "windMph": 2,
+      "windGustMph": null,
+      "windDirection": 7,
       "humidity": 99,
       "representative": true
     },

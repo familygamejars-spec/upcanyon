@@ -183,8 +183,8 @@
     ],
     "periods": [
       {
-        "name": "This Afternoon",
-        "startTime": "2026-12-30T13:00:00-08:00",
+        "name": "Today",
+        "startTime": "2026-12-30T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "SE",
         "shortForecast": "Light Rain",
         "detailedForecast": "Rain. Mostly cloudy. High near 45, with temperatures falling to around 41 in the afternoon. Southeast wind around 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,80?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2026-12-30T20:11:00+00:00",
+      "timestamp": "2026-12-30T21:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 46,
-      "windMph": 7,
+      "temperatureF": 47,
+      "windMph": 8,
       "windGustMph": 19,
-      "windDirection": 99,
-      "humidity": 69,
+      "windDirection": 88,
+      "humidity": 63,
       "representative": true
     },
     "alerts": [],

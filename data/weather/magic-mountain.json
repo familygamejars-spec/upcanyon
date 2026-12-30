@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T14:00:00-07:00",
+        "startTime": "2026-12-30T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 99,
-        "windSpeed": "33 to 37 mph",
+        "windSpeed": "33 to 38 mph",
         "windDirection": "S",
         "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers and isolated thunderstorms before 3pm, then isolated thunderstorms and rain and snow showers. Mostly cloudy, with a high near 33. South wind 33 to 37 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "A chance of snow showers and isolated thunderstorms before 3pm, then isolated thunderstorms and rain and snow showers. Mostly cloudy, with a high near 33. South wind 33 to 38 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2026-12-30T21:00:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 48,
-      "windMph": null,
-      "windGustMph": 58,
-      "windDirection": null,
-      "humidity": 50,
+      "timestamp": "2026-12-30T21:35:00+00:00",
+      "textDescription": "Clear and Breezy",
+      "temperatureF": 46,
+      "windMph": 36,
+      "windGustMph": 48,
+      "windDirection": 180,
+      "humidity": 57,
       "representative": false
     },
     "alerts": [
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 6,
       "next48In": 7.9,
-      "next72In": 11.6,
+      "next72In": 11.8,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }
   }
