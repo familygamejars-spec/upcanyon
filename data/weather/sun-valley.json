@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T12:01:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T08:00:00-07:00",
+      "startTime": "2026-12-30T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 27,
+      "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 96,
+      "precipChance": 87,
       "windSpeed": "9 mph",
       "windDirection": "SE",
       "shortForecast": "Heavy Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 96,
-        "windSpeed": "9 mph",
-        "windDirection": "SE",
-        "shortForecast": "Heavy Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 33,
+        "temperatureUnit": "F",
+        "precipChance": 26,
+        "windSpeed": "12 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T08:00:00-07:00",
+        "startTime": "2026-12-30T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "SE",
         "shortForecast": "Heavy Snow",
         "detailedForecast": "Snow before 4pm, then rain and snow. Cloudy, with a high near 35. Southeast wind 8 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,7 +370,7 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-30T14:15:00+00:00",
+      "timestamp": "2026-12-30T14:47:00+00:00",
       "textDescription": "",
       "temperatureF": 28,
       "windMph": 0,
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 9.9,
-      "next48In": 11.5,
-      "next72In": 17.5,
+      "next24In": 9.4,
+      "next48In": 10.9,
+      "next72In": 17.1,
       "gridUpdated": "2026-12-30T12:01:06+00:00"
     }
   }

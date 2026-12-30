@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T11:28:43+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T08:00:00-07:00",
+      "startTime": "2026-12-30T09:00:00-07:00",
       "isDaytime": true,
       "temperature": 44,
       "temperatureUnit": "F",
       "precipChance": 30,
-      "windSpeed": "22 mph",
+      "windSpeed": "21 mph",
       "windDirection": "SE",
       "shortForecast": "Scattered Rain Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 44,
-        "temperatureUnit": "F",
-        "precipChance": 30,
-        "windSpeed": "22 mph",
-        "windDirection": "SE",
-        "shortForecast": "Scattered Rain Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Isolated Showers And Thunderstorms",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/tsra_sct,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 20,
+        "windSpeed": "10 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Isolated Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T08:00:00-07:00",
+        "startTime": "2026-12-30T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Nampa Municipal Airport",
       "distanceKm": 7.3,
       "elevationM": 772.9728,
-      "timestamp": "2026-12-30T14:55:00+00:00",
-      "textDescription": "Partly Cloudy and Windy",
-      "temperatureF": 45,
-      "windMph": 21,
-      "windGustMph": 30,
+      "timestamp": "2026-12-30T15:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 46,
+      "windMph": 17,
+      "windGustMph": null,
       "windDirection": 120,
-      "humidity": 76,
+      "humidity": 71,
       "representative": true
     },
     "alerts": [],

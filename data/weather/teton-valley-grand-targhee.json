@@ -9,34 +9,21 @@
     "gridX": 37,
     "gridY": 154,
     "elevationM": 2762.0976,
-    "forecastUpdated": "2026-12-30T14:16:35+00:00",
+    "forecastUpdated": "2026-12-30T15:47:28+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T08:00:00-07:00",
+      "startTime": "2026-12-30T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 25,
+      "temperature": 26,
       "temperatureUnit": "F",
-      "precipChance": 46,
+      "precipChance": 67,
       "windSpeed": "15 mph",
       "windDirection": "S",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Light Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 46,
-        "windSpeed": "15 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow And Patchy Blowing Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/blizzard,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 85,
+        "windSpeed": "20 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Snow And Patchy Blowing Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/blizzard,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T08:00:00-07:00",
+        "startTime": "2026-12-30T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Jackson, Jackson Hole Airport",
       "distanceKm": 26.8,
       "elevationM": 1965.96,
-      "timestamp": "2026-12-30T13:56:00+00:00",
+      "timestamp": "2026-12-30T14:56:00+00:00",
       "textDescription": "",
-      "temperatureF": 18,
-      "windMph": 0,
+      "temperatureF": 21,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 240,
       "humidity": 86,
       "representative": false
     },
@@ -394,10 +394,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.785&lon=-110.947",
     "snow": {
-      "next24In": 10.7,
-      "next48In": 14.2,
-      "next72In": 14.2,
-      "gridUpdated": "2026-12-30T14:16:35+00:00"
+      "next24In": 10.9,
+      "next48In": 14.1,
+      "next72In": 14.1,
+      "gridUpdated": "2026-12-30T15:47:28+00:00"
     }
   }
 }
