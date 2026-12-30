@@ -9,34 +9,21 @@
     "gridX": 173,
     "gridY": 114,
     "elevationM": 627.888,
-    "forecastUpdated": "2026-12-30T12:36:46+00:00",
+    "forecastUpdated": "2026-12-30T15:12:00+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T06:00:00-08:00",
+      "startTime": "2026-12-30T07:00:00-08:00",
       "isDaytime": true,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 95,
+      "precipChance": 71,
       "windSpeed": "3 mph",
       "windDirection": "NE",
-      "shortForecast": "Rain And Snow",
+      "shortForecast": "Rain And Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T06:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 95,
-        "windSpeed": "3 mph",
-        "windDirection": "NE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T07:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T18:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 95,
+        "windSpeed": "6 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T06:00:00-08:00",
+        "startTime": "2026-12-30T07:00:00-08:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "NE",
         "shortForecast": "Rain And Snow",
         "detailedForecast": "Rain and snow. Mostly cloudy. High near 39, with temperatures falling to around 37 in the afternoon. Northeast wind around 6 mph. Chance of precipitation is 100%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
+        "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "KSZT",
-      "stationName": "Sandpoint, Sandpoint Airport",
-      "distanceKm": 3.4,
-      "elevationM": 648.0048,
-      "timestamp": "2026-12-30T14:15:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 30,
-      "windMph": 0,
+      "stationId": "STZI1",
+      "stationName": "SCHWEITZER BASIN",
+      "distanceKm": 13.3,
+      "elevationM": 1856.232,
+      "timestamp": "2026-12-30T14:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 25,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 0,
-      "humidity": 100,
-      "representative": true
+      "windDirection": null,
+      "humidity": null,
+      "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.ef288379f74c7c1b03acb8c37c06cc90d4a93eef.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.3b39e476d1649d056318ecc4d79ca6cd49c9941a.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 30 at 4:32AM PST until December 30 at 11:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...A wintry mix of rain, snow, and local pockets of freezing\nrain. Additional snow accumulations up to two inches. Ice\naccumulations less than a tenth of an inch.\n\n* WHERE...Eastport, Newport, Northport, Flowery Trail Road,\nFruitland, Schweitzer Mountain Road, Tiger, Ione, Metaline,\nChewelah, Bonners Ferry, Orin-Rice Road, Colville, Deer Park,\nPriest River, Kettle Falls, Sandpoint, Metaline Falls,\nSpringdale-Hunters Road, Clark Fork, and Athol.\n\n* WHEN...Until 11 PM PST this evening.\n\n* IMPACTS...Travel could be difficult.\n\n* ADDITIONAL DETAILS...A wintry mix will become light or come to an\nend by late this morning before rain and snow increases between 4\nPM and 7 PM today.",
+        "headline": "Winter Weather Advisory issued December 30 at 7:09AM PST until December 30 at 11:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...A wintry mix of rain, snow, and local pockets of freezing\nrain. Additional snow accumulations up to two inches. Ice\naccumulations less than a tenth of an inch.\n\n* WHERE...Clark Fork, Tiger, Sandpoint, Schweitzer Mountain Road,\nEastport, Northport, Newport, Ione, Colville, Metaline, Metaline\nFalls, Bonners Ferry, Flowery Trail Road, Priest River,\nSpringdale-Hunters Road, Orin-Rice Road, Chewelah, Kettle Falls,\nDeer Park, Athol, and Fruitland.\n\n* WHEN...Until 11 PM PST this evening.\n\n* IMPACTS...Travel could be difficult.\n\n* ADDITIONAL DETAILS...A wintry mix will become light or come to an\nend by late this morning before rain and snow increases between 4\nPM and 7 PM today.",
         "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
-        "onset": "2026-12-30T04:32:00-08:00",
+        "onset": "2026-12-30T07:09:00-08:00",
         "ends": "2026-12-30T23:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef288379f74c7c1b03acb8c37c06cc90d4a93eef.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b39e476d1649d056318ecc4d79ca6cd49c9941a.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.27&lon=-116.55",
@@ -397,7 +397,7 @@
       "next24In": 0.1,
       "next48In": 0.1,
       "next72In": 0.2,
-      "gridUpdated": "2026-12-30T12:36:46+00:00"
+      "gridUpdated": "2026-12-30T15:12:00+00:00"
     }
   }
 }
