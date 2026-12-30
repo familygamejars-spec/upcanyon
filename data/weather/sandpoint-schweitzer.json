@@ -9,12 +9,12 @@
     "gridX": 171,
     "gridY": 119,
     "elevationM": 1457.8584,
-    "forecastUpdated": "2026-12-30T17:57:06+00:00",
+    "forecastUpdated": "2026-12-30T18:31:46+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T10:00:00-08:00",
+      "startTime": "2026-12-30T11:00:00-08:00",
       "isDaytime": true,
-      "temperature": 25,
+      "temperature": 27,
       "temperatureUnit": "F",
       "precipChance": 49,
       "windSpeed": "7 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T10:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 49,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T11:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T22:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 35,
+        "windSpeed": "18 mph",
+        "windDirection": "SW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T10:00:00-08:00",
+        "startTime": "2026-12-30T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -292,8 +292,8 @@
         "isDaytime": true,
         "temperature": 24,
         "temperatureUnit": "F",
-        "precipChance": 65,
-        "windSpeed": "7 mph",
+        "precipChance": 66,
+        "windSpeed": "3 to 7 mph",
         "windDirection": "NE",
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely after 10am. Mostly cloudy, with a high near 24. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
@@ -305,11 +305,11 @@
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 65,
+        "precipChance": 66,
         "windSpeed": "7 mph",
         "windDirection": "NE",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Cloudy, with a low around 20. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 20. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,50?size=medium"
       },
       {
@@ -318,11 +318,11 @@
         "isDaytime": true,
         "temperature": 25,
         "temperatureUnit": "F",
-        "precipChance": 47,
+        "precipChance": 46,
         "windSpeed": "6 mph",
-        "windDirection": "N",
+        "windDirection": "E",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 25. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a high near 25. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
@@ -331,8 +331,8 @@
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
-        "precipChance": 52,
-        "windSpeed": "7 mph",
+        "precipChance": 51,
+        "windSpeed": "6 mph",
         "windDirection": "E",
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 21. Chance of precipitation is 50%. New snow accumulation of 1 to 2 inches possible.",
@@ -344,7 +344,7 @@
         "isDaytime": true,
         "temperature": 27,
         "temperatureUnit": "F",
-        "precipChance": 52,
+        "precipChance": 51,
         "windSpeed": "6 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
@@ -358,26 +358,26 @@
         "temperature": 24,
         "temperatureUnit": "F",
         "precipChance": 86,
-        "windSpeed": "7 mph",
-        "windDirection": "E",
+        "windSpeed": "6 mph",
+        "windDirection": "SE",
         "shortForecast": "Light Snow",
         "detailedForecast": "Snow. Mostly cloudy, with a low around 24. Chance of precipitation is 90%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,90?size=medium"
       }
     ],
     "observation": {
-      "stationId": "STZI1",
-      "stationName": "SCHWEITZER BASIN",
-      "distanceKm": 1.6,
-      "elevationM": 1856.232,
-      "timestamp": "2026-12-30T16:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 25,
-      "windMph": null,
+      "stationId": "KSZT",
+      "stationName": "Sandpoint, Sandpoint Airport",
+      "distanceKm": 8.8,
+      "elevationM": 648.0048,
+      "timestamp": "2026-12-30T17:55:00+00:00",
+      "textDescription": "Light Snow",
+      "temperatureF": 32,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": null,
-      "representative": true
+      "windDirection": 60,
+      "humidity": 100,
+      "representative": false
     },
     "alerts": [
       {
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 1.4,
-      "next48In": 1.9,
+      "next24In": 1.3,
+      "next48In": 1.8,
       "next72In": 2.3,
       "gridUpdated": "2026-12-30T17:57:06+00:00"
     }
