@@ -9,34 +9,21 @@
     "gridX": 171,
     "gridY": 119,
     "elevationM": 1457.8584,
-    "forecastUpdated": "2026-12-30T17:06:24+00:00",
+    "forecastUpdated": "2026-12-30T17:57:06+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T09:00:00-08:00",
+      "startTime": "2026-12-30T10:00:00-08:00",
       "isDaytime": true,
       "temperature": 25,
       "temperatureUnit": "F",
-      "precipChance": 90,
+      "precipChance": 49,
       "windSpeed": "7 mph",
       "windDirection": "S",
-      "shortForecast": "Light Snow",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T09:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 25,
-        "temperatureUnit": "F",
-        "precipChance": 90,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T10:00:00-08:00",
@@ -67,7 +54,7 @@
         "name": "",
         "startTime": "2026-12-30T12:00:00-08:00",
         "isDaytime": true,
-        "temperature": 28,
+        "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 49,
         "windSpeed": "6 mph",
@@ -80,7 +67,7 @@
         "name": "",
         "startTime": "2026-12-30T13:00:00-08:00",
         "isDaytime": true,
-        "temperature": 28,
+        "temperature": 27,
         "temperatureUnit": "F",
         "precipChance": 49,
         "windSpeed": "7 mph",
@@ -148,7 +135,7 @@
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 99,
-        "windSpeed": "12 mph",
+        "windSpeed": "10 mph",
         "windDirection": "E",
         "shortForecast": "Light Snow",
         "detailedForecast": "",
@@ -161,7 +148,7 @@
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 99,
-        "windSpeed": "10 mph",
+        "windSpeed": "7 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow",
         "detailedForecast": "",
@@ -174,8 +161,21 @@
         "temperature": 26,
         "temperatureUnit": "F",
         "precipChance": 99,
-        "windSpeed": "13 mph",
+        "windSpeed": "12 mph",
         "windDirection": "S",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-30T21:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 27,
+        "temperatureUnit": "F",
+        "precipChance": 99,
+        "windSpeed": "15 mph",
+        "windDirection": "SW",
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-30T09:00:00-08:00",
+        "startTime": "2026-12-30T10:00:00-08:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -192,8 +192,8 @@
         "windSpeed": "6 to 13 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 29, with temperatures falling to around 26 in the afternoon. Southeast wind 6 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90/snow,100?size=medium"
+        "detailedForecast": "Snow. Mostly cloudy. High near 29, with temperatures falling to around 26 in the afternoon. Southeast wind 6 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50/snow,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -202,10 +202,10 @@
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 99,
-        "windSpeed": "6 to 18 mph",
+        "windSpeed": "6 to 20 mph",
         "windDirection": "S",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 4am. Mostly cloudy, with a low around 20. South wind 6 to 18 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow before 4am. Mostly cloudy, with a low around 20. South wind 6 to 20 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,40?size=medium"
       },
       {
@@ -218,7 +218,7 @@
         "windSpeed": "6 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Sunny then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 4pm. Mostly sunny. High near 28, with temperatures falling to around 23 in the afternoon. Southwest wind around 6 mph. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of snow after 4pm. Mostly sunny. High near 28, with temperatures falling to around 23 in the afternoon. Southwest wind around 6 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/sct/snow,30?size=medium"
       },
       {
@@ -231,7 +231,7 @@
         "windSpeed": "6 mph",
         "windDirection": "N",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 4am. Mostly cloudy, with a low around 19. North wind around 6 mph. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of snow before 4am. Mostly cloudy, with a low around 19. North wind around 6 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,20?size=medium"
       },
       {
@@ -257,7 +257,7 @@
         "windSpeed": "10 to 22 mph",
         "windDirection": "N",
         "shortForecast": "Mostly Cloudy then Chance Light Snow",
-        "detailedForecast": "A chance of snow after 4am. Mostly cloudy, with a low around 18. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of snow after 4am. Mostly cloudy, with a low around 18. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/wind_bkn/snow,30?size=medium"
       },
       {
@@ -270,7 +270,7 @@
         "windSpeed": "3 to 17 mph",
         "windDirection": "NE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 4pm. Mostly cloudy, with a high near 24. Chance of precipitation is 30%.",
+        "detailedForecast": "A chance of snow before 4pm. Mostly cloudy, with a high near 24. Chance of precipitation is 30%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -381,22 +381,22 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.3b39e476d1649d056318ecc4d79ca6cd49c9941a.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.a7ecdef6c9d8c6c3b3fde61289a19872ec534250.003.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 30 at 7:09AM PST until December 30 at 11:00PM PST by NWS Spokane WA",
-        "description": "* WHAT...A wintry mix of rain, snow, and local pockets of freezing\nrain. Additional snow accumulations up to two inches. Ice\naccumulations less than a tenth of an inch.\n\n* WHERE...Clark Fork, Tiger, Sandpoint, Schweitzer Mountain Road,\nEastport, Northport, Newport, Ione, Colville, Metaline, Metaline\nFalls, Bonners Ferry, Flowery Trail Road, Priest River,\nSpringdale-Hunters Road, Orin-Rice Road, Chewelah, Kettle Falls,\nDeer Park, Athol, and Fruitland.\n\n* WHEN...Until 11 PM PST this evening.\n\n* IMPACTS...Travel could be difficult.\n\n* ADDITIONAL DETAILS...A wintry mix will become light or come to an\nend by late this morning before rain and snow increases between 4\nPM and 7 PM today.",
+        "headline": "Winter Weather Advisory issued December 30 at 9:50AM PST until December 30 at 11:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow. Additional snow accumulations up to two inches.\n\n* WHERE...Clark Fork, Tiger, Sandpoint, Schweitzer Mountain Road,\nEastport, Northport, Newport, Ione, Colville, Metaline, Metaline\nFalls, Bonners Ferry, Flowery Trail Road, Priest River,\nSpringdale-Hunters Road, Orin-Rice Road, Chewelah, Kettle Falls,\nDeer Park, Athol, and Fruitland.\n\n* WHEN...Until 11 PM PST this evening.\n\n* IMPACTS...Travel could be difficult.\n\n* ADDITIONAL DETAILS...A wintry mix will become light or come to an\nend by late this morning before rain and snow increases between 4\nPM and 7 PM today.",
         "instruction": "Slow down and use caution while traveling. In Idaho, for the latest\nroad information in Idaho, call 5 1 1. In Washington, for the latest\ntravel information in Washington, go to https://wsdot.wa.gov/travel",
-        "onset": "2026-12-30T07:09:00-08:00",
+        "onset": "2026-12-30T09:50:00-08:00",
         "ends": "2026-12-30T23:00:00-08:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b39e476d1649d056318ecc4d79ca6cd49c9941a.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7ecdef6c9d8c6c3b3fde61289a19872ec534250.003.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=48.368&lon=-116.62",
     "snow": {
-      "next24In": 2.1,
-      "next48In": 2.1,
-      "next72In": 2.1,
+      "next24In": 2,
+      "next48In": 2,
+      "next72In": 2,
       "gridUpdated": "2026-12-30T17:06:24+00:00"
     }
   }
