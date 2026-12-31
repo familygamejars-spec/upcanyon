@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "UT224",
-      "stationName": "SR-224 at Meadows Drive",
-      "distanceKm": 9.5,
-      "elevationM": 2041.2456,
-      "timestamp": "2026-12-31T15:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 34,
-      "windMph": 9,
-      "windGustMph": 21,
-      "windDirection": 132.6,
-      "humidity": 84,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.999f08e14b6bd17a864419543117d5e5f65ef136.002.1",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 14.3,
-      "next48In": 18.4,
-      "next72In": 29.2,
+      "next24In": 14.2,
+      "next48In": 18.3,
+      "next72In": 28.9,
       "gridUpdated": "2026-12-31T15:41:36+00:00"
     }
   }
