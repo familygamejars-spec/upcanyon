@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T23:30:54+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T18:00:00-07:00",
+      "startTime": "2026-12-30T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 100,
-      "windSpeed": "14 mph",
+      "precipChance": 96,
+      "windSpeed": "15 mph",
       "windDirection": "SSE",
       "shortForecast": "Rain And Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "14 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T19:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T18:00:00-07:00",
+        "startTime": "2026-12-30T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 100,
+        "precipChance": 96,
         "windSpeed": "3 to 15 mph",
         "windDirection": "SE",
         "shortForecast": "Rain And Snow",
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 3.2,
+      "next24In": 3,
       "next48In": 5,
-      "next72In": 11.6,
+      "next72In": 11.4,
       "gridUpdated": "2026-12-30T23:30:54+00:00"
     }
   }

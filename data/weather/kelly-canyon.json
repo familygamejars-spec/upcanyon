@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,40?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 26,
+      "elevationM": 1481.0232,
+      "timestamp": "2026-12-31T01:55:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 39,
+      "windMph": 18,
+      "windGustMph": 28,
+      "windDirection": 190,
+      "humidity": 75,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {

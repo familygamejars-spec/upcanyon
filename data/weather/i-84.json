@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-30T19:41:45+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T18:00:00-07:00",
+      "startTime": "2026-12-30T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 43,
+      "temperature": 42,
       "temperatureUnit": "F",
       "precipChance": 9,
       "windSpeed": "15 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 43,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "15 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T19:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 83,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T18:00:00-07:00",
+        "startTime": "2026-12-30T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -365,13 +365,26 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KOGD",
+      "stationName": "Ogden-Hinckley Airport",
+      "distanceKm": 16.8,
+      "elevationM": 1353.312,
+      "timestamp": "2026-12-31T01:25:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 48,
+      "windMph": null,
+      "windGustMph": 29,
+      "windDirection": null,
+      "humidity": 50,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.14&lon=-111.83",
     "snow": {
       "next24In": 0,
       "next48In": 0,
-      "next72In": 0.4,
+      "next72In": 0.5,
       "gridUpdated": "2026-12-30T19:41:45+00:00"
     }
   }
