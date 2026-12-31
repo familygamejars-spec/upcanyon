@@ -9,7 +9,7 @@
     "gridX": 100,
     "gridY": 136,
     "elevationM": 2339.0352,
-    "forecastUpdated": "2026-12-31T07:52:07+00:00",
+    "forecastUpdated": "2026-12-31T13:26:52+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-31T06:00:00-07:00",
@@ -366,30 +366,30 @@
       }
     ],
     "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 20,
-      "elevationM": 1530.7056,
-      "timestamp": "2026-12-31T11:35:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 39,
-      "windMph": 14,
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 36.2,
+      "elevationM": 1370.076,
+      "timestamp": "2026-12-31T12:56:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 45,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 75,
+      "windDirection": 140,
+      "humidity": 56,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.c9a0e08962087813503d02405374a09de444d97f.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.999f08e14b6bd17a864419543117d5e5f65ef136.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 31 at 12:47AM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
+        "headline": "Winter Weather Advisory issued December 31 at 6:20AM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
         "description": "* WHAT...Snow. Total snow accumulations 8 to 18 inches. Locally\nhigher amounts up to 2 feet in areas favored in southwest flow\nincluding the Bear River Range. Ridgeline winds gusting in excess\nof 50 mph.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...Until 5 AM MST Friday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-31T00:47:00-07:00",
+        "onset": "2026-12-31T06:20:00-07:00",
         "ends": "2027-01-01T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9a0e08962087813503d02405374a09de444d97f.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.999f08e14b6bd17a864419543117d5e5f65ef136.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
@@ -397,7 +397,7 @@
       "next24In": 1.7,
       "next48In": 2.8,
       "next72In": 8.8,
-      "gridUpdated": "2026-12-31T07:52:07+00:00"
+      "gridUpdated": "2026-12-31T13:26:52+00:00"
     }
   }
 }
