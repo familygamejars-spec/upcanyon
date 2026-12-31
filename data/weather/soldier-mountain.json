@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-31T07:13:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2026-12-31T06:00:00-07:00",
+      "isDaytime": true,
       "temperature": 22,
       "temperatureUnit": "F",
       "precipChance": 15,
       "windSpeed": "2 mph",
-      "windDirection": "E",
+      "windDirection": "ENE",
       "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 22,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 88,
+        "windSpeed": "5 mph",
+        "windDirection": "E",
+        "shortForecast": "Widespread Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2026-12-31T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 21,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "2 mph",
-        "windDirection": "E",
-        "shortForecast": "Isolated Snow Showers",
-        "detailedForecast": "Isolated snow showers. Mostly cloudy, with a low around 21. East wind around 2 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
-      },
-      {
-        "name": "Thursday",
+        "name": "Today",
         "startTime": "2026-12-31T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,90?size=medium"
       },
       {
-        "name": "Thursday Night",
+        "name": "Tonight",
         "startTime": "2026-12-31T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 24,
@@ -231,7 +218,7 @@
         "windSpeed": "5 to 8 mph",
         "windDirection": "NE",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Widespread snow showers. Mostly cloudy, with a high near 35. Northeast wind 5 to 8 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Widespread snow showers. Mostly cloudy. High near 35, with temperatures falling to around 31 in the afternoon. Northeast wind 5 to 8 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,100?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "7 to 12 mph",
         "windDirection": "NW",
         "shortForecast": "Widespread Rain And Snow Showers",
-        "detailedForecast": "Widespread rain and snow showers before 5pm. Mostly cloudy, with a high near 37. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Widespread rain and snow showers before 5pm. Mostly cloudy, with a high near 37. Northwest wind 7 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,80?size=medium"
       },
       {
@@ -361,8 +348,21 @@
         "windSpeed": "5 mph",
         "windDirection": "E",
         "shortForecast": "Rain And Snow Showers",
-        "detailedForecast": "Snow showers likely before 11am, then rain and snow showers. Mostly cloudy, with a high near 39. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Snow showers likely before 11am, then rain and snow showers. Mostly cloudy, with a high near 39. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
+      },
+      {
+        "name": "Wednesday Night",
+        "startTime": "2027-01-06T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 76,
+        "windSpeed": "5 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Rain And Snow Showers",
+        "detailedForecast": "Rain and snow showers. Mostly cloudy, with a low around 30. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,70?size=medium"
       }
     ],
     "observation": {
@@ -370,20 +370,20 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 20.2,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-31T11:00:00+00:00",
+      "timestamp": "2026-12-31T11:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 27,
-      "windMph": 4,
-      "windGustMph": 5,
-      "windDirection": 222.7,
-      "humidity": 87,
+      "temperatureF": 26,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 34.84,
+      "humidity": 88,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
       "next24In": 2.4,
-      "next48In": 5.9,
+      "next48In": 6.1,
       "next72In": 8,
       "gridUpdated": "2026-12-31T07:13:33+00:00"
     }
