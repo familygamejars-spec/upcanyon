@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T22:00:00-07:00",
+        "startTime": "2026-12-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 50,
-        "windSpeed": "3 to 12 mph",
+        "precipChance": 100,
+        "windSpeed": "3 to 15 mph",
         "windDirection": "SE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 2am. Mostly cloudy, with a low around 20. Southeast wind 3 to 12 mph. Chance of precipitation is 50%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,30?size=medium"
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain and snow before 2am. Mostly cloudy, with a low around 20. Southeast wind 3 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,30?size=medium"
       },
       {
         "name": "Thursday",
@@ -370,12 +370,12 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2026-12-31T03:50:00+00:00",
-      "textDescription": "Light Snow",
+      "timestamp": "2026-12-31T04:50:00+00:00",
+      "textDescription": "",
       "temperatureF": 36,
-      "windMph": 11,
+      "windMph": 10,
       "windGustMph": null,
-      "windDirection": 110,
+      "windDirection": 120,
       "humidity": 100,
       "representative": false
     },
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 2.2,
-      "next48In": 4.7,
-      "next72In": 10.2,
+      "next24In": 2.1,
+      "next48In": 4.6,
+      "next72In": 10,
       "gridUpdated": "2026-12-30T23:30:54+00:00"
     }
   }

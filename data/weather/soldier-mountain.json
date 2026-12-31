@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T22:00:00-07:00",
+        "startTime": "2026-12-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "2 to 8 mph",
+        "windSpeed": "2 to 16 mph",
         "windDirection": "SE",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers. Mostly cloudy, with a low around 23. Southeast wind 2 to 8 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "shortForecast": "Isolated T-storms",
+        "detailedForecast": "Showers and thunderstorms before 7pm, then isolated thunderstorms and rain and snow showers. Mostly cloudy, with a low around 23. Southeast wind 2 to 16 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,60?size=medium"
       },
       {
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 3,
-      "next48In": 5.6,
-      "next72In": 10.8,
+      "next24In": 2.9,
+      "next48In": 5.5,
+      "next72In": 10.7,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }
   }

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T22:00:00-07:00",
+        "startTime": "2026-12-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
         "precipChance": 98,
         "windSpeed": "12 to 23 mph",
-        "windDirection": "SSW",
+        "windDirection": "S",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a low around 29. South southwest wind 12 to 23 mph, with gusts as high as 46 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Rain and snow. Cloudy, with a low around 29. South wind 12 to 23 mph, with gusts as high as 46 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,100?size=medium"
       },
       {
@@ -370,22 +370,22 @@
       "stationName": "Ririe",
       "distanceKm": 7.4,
       "elevationM": 1556.3088,
-      "timestamp": "2026-12-31T04:00:00+00:00",
+      "timestamp": "2026-12-31T04:45:00+00:00",
       "textDescription": "",
       "temperatureF": 39,
-      "windMph": 15,
-      "windGustMph": 24,
-      "windDirection": 146,
-      "humidity": 83,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": 81,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 4.4,
+      "next24In": 4.5,
       "next48In": 5.6,
-      "next72In": 7.1,
-      "gridUpdated": "2026-12-30T23:30:54+00:00"
+      "next72In": 7.2,
+      "gridUpdated": "2026-12-31T05:30:59+00:00"
     }
   }
 }

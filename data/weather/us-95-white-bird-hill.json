@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T22:00:00-07:00",
+        "startTime": "2026-12-30T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 36,
-        "windSpeed": "9 to 13 mph",
+        "precipChance": 45,
+        "windSpeed": "9 to 18 mph",
         "windDirection": "S",
         "shortForecast": "Chance Rain And Snow then Mostly Cloudy",
-        "detailedForecast": "A chance of rain and snow before midnight. Mostly cloudy, with a low around 28. South wind 9 to 13 mph, with gusts as high as 20 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40/bkn?size=medium"
+        "detailedForecast": "A chance of rain before 8pm, then a chance of rain and snow between 8pm and midnight. Mostly cloudy, with a low around 28. South wind 9 to 18 mph, with gusts as high as 28 mph. Chance of precipitation is 50%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50/bkn?size=medium"
       },
       {
         "name": "Thursday",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KGIC",
-      "stationName": "Grangeville - Idaho County Airport",
-      "distanceKm": 15.8,
-      "elevationM": 1001.8776,
-      "timestamp": "2026-12-31T02:35:00+00:00",
+      "stationId": "SCFI1",
+      "stationName": "SLATE CREEK",
+      "distanceKm": 22.6,
+      "elevationM": 477.9264,
+      "timestamp": "2026-12-31T04:10:00+00:00",
       "textDescription": "",
-      "temperatureF": 42,
-      "windMph": 17,
-      "windGustMph": 29,
-      "windDirection": 200,
-      "humidity": 64,
+      "temperatureF": 49,
+      "windMph": 8,
+      "windGustMph": 13,
+      "windDirection": 122,
+      "humidity": 62,
       "representative": false
     },
     "alerts": [],
