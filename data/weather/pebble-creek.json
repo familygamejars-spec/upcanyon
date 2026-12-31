@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KPIH",
-      "stationName": "Pocatello, Pocatello Regional Airport",
-      "distanceKm": 37.8,
-      "elevationM": 1356.0552,
-      "timestamp": "2026-12-31T00:00:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 45,
-      "windMph": null,
-      "windGustMph": 47,
-      "windDirection": null,
-      "humidity": 66,
-      "representative": false
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.43ebd59e1ba847c842a45858989e8cd3819e7774.001.2",
@@ -394,9 +381,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 10.4,
+      "next24In": 10.5,
       "next48In": 13.3,
-      "next72In": 15.1,
+      "next72In": 15.2,
       "gridUpdated": "2026-12-30T23:30:54+00:00"
     }
   }
