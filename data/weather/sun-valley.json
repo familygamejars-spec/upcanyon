@@ -381,6 +381,17 @@
     },
     "alerts": [
       {
+        "id": "urn:oid:2.49.0.1.840.0.4f45e5350a4f5665a5287f6d8f326a2905d5883b.002.1",
+        "event": "Winter Storm Watch",
+        "severity": "Severe",
+        "headline": "Winter Storm Watch issued December 31 at 12:10PM MST until January 2 at 8:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Heavy snow possible. Total snow accumulations 12 to 24\ninches possible above 6500 feet.\n\n* WHERE...Big Lost Highlands/Copper Basin, Lost River Range, Lost\nRiver Valley, Sun Valley Region, Wood River Foothills, and\nBeaverhead - Lemhi Highlands.\n\n* WHEN...From Friday evening through Saturday evening.\n\n* IMPACTS...Travel could be very difficult to impossible.",
+        "instruction": "Monitor the latest forecasts for updates on this situation.",
+        "onset": "2027-01-01T20:00:00-07:00",
+        "ends": "2027-01-02T20:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f45e5350a4f5665a5287f6d8f326a2905d5883b.002.1"
+      },
+      {
         "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.002.1",
         "event": "Winter Storm Watch",
         "severity": "Severe",
@@ -395,9 +406,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
       "next24In": 2,
-      "next48In": 10,
-      "next72In": 10.4,
-      "gridUpdated": "2026-12-31T17:51:12+00:00"
+      "next48In": 11.5,
+      "next72In": 12.2,
+      "gridUpdated": "2026-12-31T18:31:06+00:00"
     }
   }
 }
