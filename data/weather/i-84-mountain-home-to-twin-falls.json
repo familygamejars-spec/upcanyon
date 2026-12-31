@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T18:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T22:00:00-07:00",
+      "startTime": "2026-12-30T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 42,
+      "temperature": 41,
       "temperatureUnit": "F",
-      "precipChance": 60,
-      "windSpeed": "6 mph",
-      "windDirection": "WNW",
-      "shortForecast": "Rain Showers Likely",
+      "precipChance": 15,
+      "windSpeed": "5 mph",
+      "windDirection": "W",
+      "shortForecast": "Slight Chance Rain Showers",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/rain_showers,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 60,
-        "windSpeed": "6 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Rain Showers Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/rain_showers,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T23:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Slight Chance Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 22,
+        "windSpeed": "14 mph",
+        "windDirection": "E",
+        "shortForecast": "Slight Chance Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T18:00:00-07:00",
+        "startTime": "2026-12-30T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 62,
-        "windSpeed": "5 to 12 mph",
-        "windDirection": "WNW",
-        "shortForecast": "Showers And Thunderstorms Likely",
-        "detailedForecast": "Showers and thunderstorms likely. Mostly cloudy, with a low around 34. West northwest wind 5 to 12 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/night/tsra,60/tsra,20?size=medium"
+        "precipChance": 15,
+        "windSpeed": "5 to 8 mph",
+        "windDirection": "NW",
+        "shortForecast": "Slight Chance Rain Showers",
+        "detailedForecast": "A slight chance of rain showers. Mostly cloudy, with a low around 34. Northwest wind 5 to 8 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=medium"
       },
       {
         "name": "Thursday",
@@ -370,13 +370,13 @@
       "stationName": "Mountain Home Air Force Base",
       "distanceKm": 46.4,
       "elevationM": 912.876,
-      "timestamp": "2026-12-31T03:55:00+00:00",
+      "timestamp": "2026-12-31T04:55:00+00:00",
       "textDescription": "Mostly Clear",
       "temperatureF": 43,
-      "windMph": 6,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 230,
-      "humidity": 68,
+      "windDirection": 200,
+      "humidity": 49,
       "representative": false
     },
     "alerts": [],
