@@ -9,10 +9,10 @@
     "gridX": 101,
     "gridY": 191,
     "elevationM": 1473.0984,
-    "forecastUpdated": "2026-12-31T13:26:52+00:00",
+    "forecastUpdated": "2026-12-31T15:41:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T08:00:00-07:00",
+      "startTime": "2026-12-31T09:00:00-07:00",
       "isDaytime": true,
       "temperature": 41,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 86,
-        "windSpeed": "10 mph",
-        "windDirection": "S",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T09:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/rain,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 78,
+        "windSpeed": "12 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/rain,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-31T06:00:00-07:00",
+        "startTime": "2026-12-31T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 48,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 12.7,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-31T15:05:00+00:00",
+      "timestamp": "2026-12-31T15:20:00+00:00",
       "textDescription": "Light Rain",
       "temperatureF": 39,
-      "windMph": 6,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 60,
+      "windDirection": 0,
       "humidity": 93,
       "representative": false
     },
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0,
       "next72In": 1.2,
-      "gridUpdated": "2026-12-31T13:26:52+00:00"
+      "gridUpdated": "2026-12-31T15:41:36+00:00"
     }
   }
 }
