@@ -9,7 +9,7 @@
     "gridX": 148,
     "gridY": 107,
     "elevationM": 1851.9648,
-    "forecastUpdated": "2026-12-31T08:55:58+00:00",
+    "forecastUpdated": "2026-12-31T10:20:59+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2026-12-31T03:00:00-07:00",
@@ -381,15 +381,15 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.43ebd59e1ba847c842a45858989e8cd3819e7774.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.3b0c8a4a88c2e11535d896e4cf81fa8fa81fc26b.003.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
-        "headline": "Winter Storm Warning issued December 30 at 12:01PM MST until December 31 at 11:00AM MST by NWS Pocatello ID",
-        "description": "* WHAT...Moderate to heavy snow expected. Additional snow\naccumulations of 9 to 15 inches possible. Locally higher amounts\napproaching 2 feet are possible near Montana border and Yellowstone\nNational Park.  Winds gusting as high as 45 mph.\n\n* WHERE...Beaverhead - Lemhi Highlands and Centennial Mountains -\nIsland Park. This includes Monida, Raynolds, and Targhee Passes.\n\n* WHEN...Until 11 AM MST Thursday.\n\n* IMPACTS...Travel could be very difficult to impossible.",
+        "headline": "Winter Storm Warning issued December 31 at 3:18AM MST until December 31 at 11:00AM MST by NWS Pocatello ID",
+        "description": "* WHAT...Heavy snow. Additional snow accumulations up to 3 inches.\n\n* WHERE...Beaverhead - Lemhi Highlands and Centennial Mountains -\nIsland Park.\n\n* WHEN...Until 11 AM MST this morning.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Thursday morning commute.",
         "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
-        "onset": "2026-12-30T12:01:00-07:00",
+        "onset": "2026-12-31T03:18:00-07:00",
         "ends": "2026-12-31T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43ebd59e1ba847c842a45858989e8cd3819e7774.003.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b0c8a4a88c2e11535d896e4cf81fa8fa81fc26b.003.1"
       },
       {
         "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1",
@@ -405,10 +405,10 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
-      "next24In": 4.3,
-      "next48In": 6.2,
-      "next72In": 8.6,
-      "gridUpdated": "2026-12-31T08:55:58+00:00"
+      "next24In": 4.2,
+      "next48In": 6,
+      "next72In": 8.4,
+      "gridUpdated": "2026-12-31T10:20:59+00:00"
     }
   }
 }
