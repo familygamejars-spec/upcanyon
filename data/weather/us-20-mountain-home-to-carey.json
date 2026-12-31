@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T23:00:00-07:00",
+        "startTime": "2026-12-30T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before midnight, then a chance of snow showers and patchy fog between midnight and 1am, then areas of fog and a chance of snow showers. Mostly cloudy, with a low around 23. East wind around 5 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
+        "precipChance": 95,
+        "windSpeed": "2 to 6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Rain And Snow Showers",
+        "detailedForecast": "Rain and snow showers before midnight, then a chance of snow showers and patchy fog between midnight and 1am, then areas of fog and a chance of snow showers. Mostly cloudy, with a low around 23. East southeast wind 2 to 6 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100/snow,40?size=medium"
       },
       {
         "name": "Thursday",
@@ -370,20 +370,20 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2026-12-31T04:00:00+00:00",
+      "timestamp": "2026-12-31T05:00:00+00:00",
       "textDescription": "",
-      "temperatureF": 35,
-      "windMph": 1,
-      "windGustMph": 3,
-      "windDirection": 191.9,
-      "humidity": 96,
+      "temperatureF": 34,
+      "windMph": null,
+      "windGustMph": null,
+      "windDirection": null,
+      "humidity": 90,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 1.7,
-      "next48In": 3.1,
+      "next48In": 3.2,
       "next72In": 6.9,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }

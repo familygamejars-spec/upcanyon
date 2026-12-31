@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T23:00:00-07:00",
+        "startTime": "2026-12-30T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 18,
         "temperatureUnit": "F",
-        "precipChance": 24,
-        "windSpeed": "2 to 9 mph",
+        "precipChance": 93,
+        "windSpeed": "2 to 13 mph",
         "windDirection": "S",
-        "shortForecast": "Chance Snow Showers",
-        "detailedForecast": "A chance of snow showers before 3am, then a chance of snow showers and patchy fog between 3am and 5am, then patchy fog and a slight chance of snow showers. Mostly cloudy, with a low around 18. South wind 2 to 9 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "shortForecast": "Snow Showers",
+        "detailedForecast": "Snow showers before 3am, then a chance of snow showers and patchy fog between 3am and 5am, then patchy fog and a slight chance of snow showers. Mostly cloudy, with a low around 18. South wind 2 to 13 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,20?size=medium"
       },
       {
         "name": "Thursday",
@@ -370,7 +370,7 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-31T05:50:00+00:00",
+      "timestamp": "2026-12-31T06:15:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 30,
       "windMph": 10,
