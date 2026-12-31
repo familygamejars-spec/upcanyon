@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-31T07:52:07+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T01:00:00-07:00",
+      "startTime": "2026-12-31T02:00:00-07:00",
       "isDaytime": false,
       "temperature": 45,
       "temperatureUnit": "F",
-      "precipChance": 10,
-      "windSpeed": "15 mph",
+      "precipChance": 19,
+      "windSpeed": "13 mph",
       "windDirection": "S",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Slight Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/rain,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 45,
-        "temperatureUnit": "F",
-        "precipChance": 10,
-        "windSpeed": "15 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T02:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Light Rain Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 47,
+        "temperatureUnit": "F",
+        "precipChance": 69,
+        "windSpeed": "15 mph",
+        "windDirection": "S",
+        "shortForecast": "Light Rain Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,70?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-31T01:00:00-07:00",
+        "startTime": "2026-12-31T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 41,
-        "windSpeed": "15 mph",
+        "windSpeed": "13 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain after 2am. Cloudy. Low around 41, with temperatures rising to around 44 overnight. South wind around 15 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of rain. Cloudy. Low around 41, with temperatures rising to around 44 overnight. South wind around 13 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/rain,40?size=medium"
       },
       {
