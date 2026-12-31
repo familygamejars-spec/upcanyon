@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-31T16:00:00-07:00",
+        "startTime": "2026-12-31T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 96,
         "windSpeed": "9 mph",
-        "windDirection": "SW",
+        "windDirection": "SSW",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. High near 31, with temperatures falling to around 29 in the afternoon. Southwest wind around 9 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+        "detailedForecast": "Snow. Cloudy. High near 31, with temperatures falling to around 29 in the afternoon. South southwest wind around 9 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -366,16 +366,16 @@
       }
     ],
     "observation": {
-      "stationId": "ITD25",
-      "stationName": "Pocatello (Monte Vista)",
-      "distanceKm": 26.2,
-      "elevationM": 1403.604,
-      "timestamp": "2026-12-31T22:15:00+00:00",
+      "stationId": "KPIH",
+      "stationName": "Pocatello, Pocatello Regional Airport",
+      "distanceKm": 37.8,
+      "elevationM": 1356.0552,
+      "timestamp": "2026-12-31T22:50:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 6,
+      "temperatureF": 33,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 133,
+      "windDirection": 80,
       "humidity": 96,
       "representative": false
     },
@@ -394,8 +394,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
-      "next24In": 4.1,
-      "next48In": 6.2,
+      "next24In": 4,
+      "next48In": 6.3,
       "next72In": 9.3,
       "gridUpdated": "2026-12-31T19:16:35+00:00"
     }
