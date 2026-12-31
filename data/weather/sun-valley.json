@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-31T19:16:35+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T15:00:00-07:00",
+      "startTime": "2026-12-31T16:00:00-07:00",
       "isDaytime": true,
-      "temperature": 33,
+      "temperature": 31,
       "temperatureUnit": "F",
       "precipChance": 77,
-      "windSpeed": "5 mph",
+      "windSpeed": "3 mph",
       "windDirection": "ESE",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T15:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 77,
-        "windSpeed": "5 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T16:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T03:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 25,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "2 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-31T15:00:00-07:00",
+        "startTime": "2026-12-31T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 89,
-        "windSpeed": "5 mph",
+        "windSpeed": "3 mph",
         "windDirection": "E",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. High near 33, with temperatures falling to around 31 in the afternoon. East wind around 5 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow. Cloudy. High near 33, with temperatures falling to around 31 in the afternoon. East wind around 3 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KLLJ",
-      "stationName": "Challis - Challis Airport",
-      "distanceKm": 94.5,
-      "elevationM": 1531.9248,
-      "timestamp": "2026-12-31T22:10:00+00:00",
-      "textDescription": "Mostly Cloudy",
-      "temperatureF": 30,
-      "windMph": 3,
+      "stationId": "KSUN",
+      "stationName": "Hailey, Friedman Memorial Airport",
+      "distanceKm": 20.7,
+      "elevationM": 1620.9264,
+      "timestamp": "2026-12-31T21:55:00+00:00",
+      "textDescription": "",
+      "temperatureF": 28,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 340,
-      "humidity": 59,
+      "windDirection": null,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [
@@ -407,7 +407,7 @@
     "snow": {
       "next24In": 2.2,
       "next48In": 11.2,
-      "next72In": 12.8,
+      "next72In": 12.9,
       "gridUpdated": "2026-12-31T19:16:35+00:00"
     }
   }
