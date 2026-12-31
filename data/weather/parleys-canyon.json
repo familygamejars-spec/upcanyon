@@ -370,33 +370,33 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 12.6,
       "elevationM": 2041.2456,
-      "timestamp": "2026-12-31T06:30:00+00:00",
+      "timestamp": "2026-12-31T07:20:00+00:00",
       "textDescription": "",
-      "temperatureF": 41,
-      "windMph": 6,
-      "windGustMph": 21,
-      "windDirection": 227.7,
-      "humidity": 58,
+      "temperatureF": 36,
+      "windMph": 5,
+      "windGustMph": 23,
+      "windDirection": 174,
+      "humidity": 73,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.fd56295dbe2d404f6c8f101ca1b42cf9cf211b03.001.1",
+        "id": "urn:oid:2.49.0.1.840.0.c9a0e08962087813503d02405374a09de444d97f.001.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 30 at 9:41PM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow. Total snow accumulations 6 to 16 inches. Locally\nhigher amounts possible in areas favored in southwest flow\nincluding the Bear River Range. Upper ridgeline winds gusting in\nexcess of 50 mph at times.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...Until 5 AM MST Friday.\n\n* IMPACTS...Travel could be difficult at times. Traction law\nrestrictions may be enacted.",
+        "headline": "Winter Weather Advisory issued December 31 at 12:47AM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow. Total snow accumulations 8 to 18 inches. Locally\nhigher amounts up to 2 feet in areas favored in southwest flow\nincluding the Bear River Range. Ridgeline winds gusting in excess\nof 50 mph.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...Until 5 AM MST Friday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-30T21:41:00-07:00",
+        "onset": "2026-12-31T00:47:00-07:00",
         "ends": "2027-01-01T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd56295dbe2d404f6c8f101ca1b42cf9cf211b03.001.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9a0e08962087813503d02405374a09de444d97f.001.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
       "next24In": 0.1,
       "next48In": 0.8,
-      "next72In": 6,
+      "next72In": 6.1,
       "gridUpdated": "2026-12-31T06:51:43+00:00"
     }
   }
