@@ -9,34 +9,21 @@
     "gridX": 120,
     "gridY": 89,
     "elevationM": 1463.04,
-    "forecastUpdated": "2026-12-31T10:20:59+00:00",
+    "forecastUpdated": "2026-12-31T11:51:09+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T04:00:00-07:00",
+      "startTime": "2026-12-31T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 23,
-      "windSpeed": "16 mph",
-      "windDirection": "SSW",
-      "shortForecast": "Light Snow Likely",
+      "precipChance": 13,
+      "windSpeed": "14 mph",
+      "windDirection": "S",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "16 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 32,
+        "windSpeed": "6 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-31T04:00:00-07:00",
+        "startTime": "2026-12-31T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
-        "precipChance": 23,
-        "windSpeed": "16 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy, with a low around 31. South southwest wind around 16 mph, with gusts as high as 28 mph. Chance of precipitation is 20%. New snow accumulation of less than one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "precipChance": 13,
+        "windSpeed": "14 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 31. South wind around 14 mph, with gusts as high as 26 mph. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow?size=medium"
       },
       {
         "name": "Thursday",
@@ -370,26 +370,26 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2026-12-31T11:05:00+00:00",
+      "timestamp": "2026-12-31T11:30:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
-      "temperatureF": 30,
-      "windMph": 16,
-      "windGustMph": 25,
+      "temperatureF": 31,
+      "windMph": 14,
+      "windGustMph": 23,
       "windDirection": 210,
-      "humidity": 100,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.3b0c8a4a88c2e11535d896e4cf81fa8fa81fc26b.005.1",
+        "id": "urn:oid:2.49.0.1.840.0.97679d75f0ad03bf54709667d8de83c8f32e44af.005.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 31 at 3:18AM MST until December 31 at 12:00PM MST by NWS Pocatello ID",
-        "description": "* WHAT...Snow. Total snow accumulations of 2 to 4 inches this\nmorning.\n\n* WHERE...Lower Snake River Plain and Upper Snake River Plain.\n\n* WHEN...Until noon MST today.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Thursday morning commute.",
+        "headline": "Winter Weather Advisory issued December 31 at 4:46AM MST until December 31 at 12:00PM MST by NWS Pocatello ID",
+        "description": "* WHAT...Snow. Additional snow accumulations up to two inches.\n\n* WHERE...Lower Snake River Plain and Upper Snake River Plain.\n\n* WHEN...Until noon MST today.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Thursday morning commute.",
         "instruction": "Slow down and use caution while traveling. Call 5 1 1 or visit\n511.idaho.gov for the latest road conditions.",
-        "onset": "2026-12-31T03:18:00-07:00",
+        "onset": "2026-12-31T04:46:00-07:00",
         "ends": "2026-12-31T12:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3b0c8a4a88c2e11535d896e4cf81fa8fa81fc26b.005.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97679d75f0ad03bf54709667d8de83c8f32e44af.005.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
@@ -397,7 +397,7 @@
       "next24In": 0.5,
       "next48In": 0.9,
       "next72In": 1.4,
-      "gridUpdated": "2026-12-31T10:20:59+00:00"
+      "gridUpdated": "2026-12-31T11:51:09+00:00"
     }
   }
 }
