@@ -12,9 +12,9 @@
     "forecastUpdated": "2026-12-31T15:41:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T09:00:00-07:00",
+      "startTime": "2026-12-31T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 30,
+      "temperature": 29,
       "temperatureUnit": "F",
       "precipChance": 91,
       "windSpeed": "15 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 91,
-        "windSpeed": "15 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T10:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 90,
+        "windSpeed": "13 mph",
+        "windDirection": "S",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2026-12-31T09:00:00-07:00",
+        "startTime": "2026-12-31T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "UT224",
+      "stationName": "SR-224 at Meadows Drive",
+      "distanceKm": 9.5,
+      "elevationM": 2041.2456,
+      "timestamp": "2026-12-31T16:10:00+00:00",
+      "textDescription": "",
+      "temperatureF": 33,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 120.8,
+      "humidity": 91,
+      "representative": false
+    },
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.999f08e14b6bd17a864419543117d5e5f65ef136.002.1",
@@ -380,11 +393,6 @@
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
-    "snow": {
-      "next24In": 14.2,
-      "next48In": 18.3,
-      "next72In": 28.9,
-      "gridUpdated": "2026-12-31T15:41:36+00:00"
-    }
+    "snow": null
   }
 }
