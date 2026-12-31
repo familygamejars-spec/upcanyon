@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T19:41:45+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T19:00:00-07:00",
+      "startTime": "2026-12-30T20:00:00-07:00",
       "isDaytime": false,
       "temperature": 48,
       "temperatureUnit": "F",
-      "precipChance": 4,
-      "windSpeed": "18 mph",
+      "precipChance": 5,
+      "windSpeed": "20 mph",
       "windDirection": "SSE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T19:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 48,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "18 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T20:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T07:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "precipChance": 45,
+        "windSpeed": "17 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-30T19:00:00-07:00",
+        "startTime": "2026-12-30T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 41,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 7.9,
       "elevationM": 1288.0848,
-      "timestamp": "2026-12-31T02:15:00+00:00",
-      "textDescription": "Clear and Windy",
-      "temperatureF": 52,
-      "windMph": 22,
-      "windGustMph": 33,
-      "windDirection": 160,
+      "timestamp": "2026-12-31T02:40:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 50,
+      "windMph": null,
+      "windGustMph": 32,
+      "windDirection": null,
       "humidity": 43,
       "representative": true
     },
