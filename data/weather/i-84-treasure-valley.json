@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T12:00:00-07:00",
+        "startTime": "2026-12-30T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
-        "precipChance": 60,
-        "windSpeed": "15 to 23 mph",
+        "precipChance": 34,
+        "windSpeed": "15 mph",
         "windDirection": "SSE",
-        "shortForecast": "Showers And Thunderstorms Likely",
-        "detailedForecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 54. South southeast wind 15 to 23 mph, with gusts as high as 33 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/day/tsra_sct,60?size=medium"
+        "shortForecast": "Chance Showers And Thunderstorms",
+        "detailedForecast": "A chance of showers and thunderstorms. Partly sunny, with a high near 54. South southeast wind around 15 mph, with gusts as high as 29 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Nampa Municipal Airport",
       "distanceKm": 7.3,
       "elevationM": 772.9728,
-      "timestamp": "2026-12-30T23:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 52,
-      "windMph": null,
+      "timestamp": "2026-12-30T23:35:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 50,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 58,
+      "windDirection": 150,
+      "humidity": 66,
       "representative": true
     },
     "alerts": [],

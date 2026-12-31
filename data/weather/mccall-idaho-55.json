@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T12:00:00-07:00",
+        "startTime": "2026-12-30T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "13 to 18 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Isolated T-storms",
-        "detailedForecast": "Isolated thunderstorms and rain and snow showers. Cloudy, with a high near 38. South southeast wind 13 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
+        "precipChance": 93,
+        "windSpeed": "16 mph",
+        "windDirection": "S",
+        "shortForecast": "Showers And Thunderstorms",
+        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 38. South wind around 16 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/tsra,90?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,11 +370,11 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-30T23:45:00+00:00",
+      "timestamp": "2026-12-31T00:00:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 28,
       "windDirection": null,
       "humidity": 93,
       "representative": true
@@ -394,9 +394,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 1.7,
-      "next48In": 2.5,
-      "next72In": 5.5,
+      "next24In": 1.6,
+      "next48In": 2.4,
+      "next72In": 5.4,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }
   }

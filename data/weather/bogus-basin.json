@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T12:00:00-07:00",
+        "startTime": "2026-12-30T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 76,
-        "windSpeed": "21 to 25 mph",
-        "windDirection": "S",
-        "shortForecast": "Snow Showers",
-        "detailedForecast": "Snow showers and isolated thunderstorms before 3pm, then isolated thunderstorms and rain and snow showers. Mostly cloudy, with a high near 34. South wind 21 to 25 mph, with gusts as high as 39 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
+        "precipChance": 74,
+        "windSpeed": "22 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Isolated T-storms",
+        "detailedForecast": "Isolated thunderstorms and rain and snow showers likely. Mostly cloudy, with a high near 34. South southeast wind around 22 mph, with gusts as high as 33 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,70?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,7 +370,7 @@
       "stationName": "BOGUS BASIN",
       "distanceKm": 0.3,
       "elevationM": 1932.432,
-      "timestamp": "2026-12-30T22:00:00+00:00",
+      "timestamp": "2026-12-30T23:00:00+00:00",
       "textDescription": "",
       "temperatureF": 33,
       "windMph": null,
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 1.7,
       "next48In": 2.4,
-      "next72In": 6,
+      "next72In": 5.9,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }
   }

@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T14:00:00-07:00",
+        "startTime": "2026-12-30T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 44,
         "temperatureUnit": "F",
-        "precipChance": 96,
-        "windSpeed": "9 to 14 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 44. South southeast wind 9 to 14 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium"
+        "precipChance": 69,
+        "windSpeed": "9 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Showers And Thunderstorms Likely",
+        "detailedForecast": "Showers and thunderstorms likely. Mostly cloudy, with a high near 44. North northwest wind around 9 mph. Chance of precipitation is 70%.",
+        "icon": "https://api.weather.gov/icons/land/day/tsra,70?size=medium"
       },
       {
         "name": "Tonight",
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 36,
       "windMph": 2,
-      "windGustMph": null,
+      "windGustMph": 11,
       "windDirection": 308,
       "humidity": 92,
       "representative": false

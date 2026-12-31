@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T12:00:00-07:00",
+        "startTime": "2026-12-30T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 95,
-        "windSpeed": "15 to 18 mph",
+        "windSpeed": "15 mph",
         "windDirection": "E",
         "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 36. East wind 15 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 36. East wind around 15 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium"
       },
       {
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 34,
       "windMph": 12,
-      "windGustMph": null,
+      "windGustMph": 19,
       "windDirection": 83.2,
       "humidity": 94,
       "representative": false
@@ -395,7 +395,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 1.2,
-      "next48In": 2.2,
+      "next48In": 2.3,
       "next72In": 6.8,
       "gridUpdated": "2026-12-30T18:29:32+00:00"
     }

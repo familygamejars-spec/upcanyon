@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T14:00:00-07:00",
+        "startTime": "2026-12-30T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
         "precipChance": 2,
-        "windSpeed": "12 to 15 mph",
-        "windDirection": "ESE",
+        "windSpeed": "15 mph",
+        "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 45, with temperatures falling to around 41 in the afternoon. East southeast wind 12 to 15 mph.",
+        "detailedForecast": "Mostly cloudy. High near 45, with temperatures falling to around 41 in the afternoon. East wind around 15 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-30T23:45:00+00:00",
+      "timestamp": "2026-12-31T00:00:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 45,
-      "windMph": 10,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 150,
+      "windDirection": null,
       "humidity": 49,
       "representative": false
     },
