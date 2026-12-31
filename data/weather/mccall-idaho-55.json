@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-30T18:29:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-30T16:00:00-07:00",
+      "startTime": "2026-12-30T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 100,
-      "windSpeed": "18 mph",
+      "precipChance": 93,
+      "windSpeed": "16 mph",
       "windDirection": "S",
       "shortForecast": "Showers And Thunderstorms",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/tsra,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-30T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "18 mph",
-        "windDirection": "S",
-        "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-30T17:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2026-12-31T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 20,
+        "temperatureUnit": "F",
+        "precipChance": 24,
+        "windSpeed": "2 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Chance Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-30T13:00:00-07:00",
+        "startTime": "2026-12-30T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "15 to 18 mph",
+        "windSpeed": "13 to 18 mph",
         "windDirection": "SSE",
-        "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 38. South southeast wind 15 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/tsra,100?size=medium"
+        "shortForecast": "Isolated T-storms",
+        "detailedForecast": "Isolated thunderstorms and rain and snow showers. Cloudy, with a high near 38. South southeast wind 13 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2026-12-30T23:10:00+00:00",
+      "timestamp": "2026-12-30T23:45:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 34,
-      "windMph": 10,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 190,
-      "humidity": 86,
+      "windDirection": null,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [
