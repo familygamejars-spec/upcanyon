@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-31T05:00:00-07:00",
+        "startTime": "2026-12-31T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 22,
         "temperatureUnit": "F",
         "precipChance": 15,
-        "windSpeed": "3 mph",
-        "windDirection": "ENE",
+        "windSpeed": "0 to 3 mph",
+        "windDirection": "NW",
         "shortForecast": "Patchy Fog",
-        "detailedForecast": "Patchy fog and isolated snow showers. Mostly cloudy, with a low around 22. East northeast wind around 3 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
+        "detailedForecast": "Patchy fog and isolated snow showers. Mostly cloudy, with a low around 22. Northwest wind 0 to 3 mph. Chance of precipitation is 20%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
       },
       {
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 2,
-      "next48In": 3.8,
+      "next48In": 3.9,
       "next72In": 5.6,
       "gridUpdated": "2026-12-31T07:13:33+00:00"
     }

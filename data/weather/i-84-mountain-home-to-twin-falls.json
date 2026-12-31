@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2026-12-31T05:00:00-07:00",
+        "startTime": "2026-12-31T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 15,
-        "windSpeed": "7 mph",
-        "windDirection": "ENE",
+        "windSpeed": "2 to 7 mph",
+        "windDirection": "NNE",
         "shortForecast": "Isolated Rain Showers",
-        "detailedForecast": "Isolated rain showers. Mostly cloudy, with a low around 34. East northeast wind around 7 mph. Chance of precipitation is 20%.",
+        "detailedForecast": "Isolated rain showers. Mostly cloudy, with a low around 34. North northeast wind 2 to 7 mph. Chance of precipitation is 20%.",
         "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KGNG",
-      "stationName": "Gooding Municipal Airport",
-      "distanceKm": 44.5,
-      "elevationM": 1137.5136,
-      "timestamp": "2026-12-31T10:54:00+00:00",
-      "textDescription": "Partly Cloudy",
-      "temperatureF": 36,
-      "windMph": 6,
-      "windGustMph": null,
-      "windDirection": 220,
-      "humidity": 93,
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 51.6,
+      "elevationM": 1535.8872,
+      "timestamp": "2026-12-31T11:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 27,
+      "windMph": 4,
+      "windGustMph": 5,
+      "windDirection": 222.7,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [],
