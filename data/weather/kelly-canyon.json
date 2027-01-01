@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T13:00:00-07:00",
+        "startTime": "2027-01-01T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 26,
-        "windSpeed": "6 to 10 mph",
+        "windSpeed": "7 to 10 mph",
         "windDirection": "ESE",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "A slight chance of snow before 2pm, then a chance of rain and snow. Mostly cloudy, with a high near 37. East southeast wind 6 to 10 mph, with gusts as high as 21 mph. Chance of precipitation is 30%.",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a high near 37. East southeast wind 7 to 10 mph, with gusts as high as 21 mph. Chance of precipitation is 30%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -365,13 +365,26 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,60?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "ITD18",
+      "stationName": "Ririe",
+      "distanceKm": 7.4,
+      "elevationM": 1556.3088,
+      "timestamp": "2027-01-01T21:30:00+00:00",
+      "textDescription": "",
+      "temperatureF": 35,
+      "windMph": 2,
+      "windGustMph": null,
+      "windDirection": 86,
+      "humidity": 90,
+      "representative": true
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.6391&lon=-111.6216",
     "snow": {
-      "next24In": 0.3,
+      "next24In": 0.4,
       "next48In": 3.5,
-      "next72In": 5.1,
+      "next72In": 5.2,
       "gridUpdated": "2027-01-01T19:05:45+00:00"
     }
   }

@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T13:00:00-07:00",
+        "startTime": "2027-01-01T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "3 to 7 mph",
-        "windDirection": "NE",
+        "windSpeed": "7 mph",
+        "windDirection": "ENE",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow. Mostly cloudy. High near 36, with temperatures falling to around 34 in the afternoon. Northeast wind 3 to 7 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow. Cloudy. High near 36, with temperatures falling to around 34 in the afternoon. East northeast wind around 7 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2027-01-01T21:20:00+00:00",
+      "timestamp": "2027-01-01T21:55:00+00:00",
       "textDescription": "Snow",
       "temperatureF": 28,
       "windMph": 11,
       "windGustMph": null,
       "windDirection": 330,
-      "humidity": 86,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [
@@ -406,7 +406,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
       "next24In": 10.1,
-      "next48In": 11.2,
+      "next48In": 11.3,
       "next72In": 14.4,
       "gridUpdated": "2027-01-01T19:05:45+00:00"
     }

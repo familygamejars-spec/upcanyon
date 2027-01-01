@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T13:00:00-07:00",
+        "startTime": "2027-01-01T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "10 mph",
         "windDirection": "NNE",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a high near 37. North northeast wind around 10 mph, with gusts as high as 18 mph. Chance of precipitation is 50%.",
+        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a high near 37. North northeast wind around 10 mph. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/night/snow,50/snow,30?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KRXE",
+      "stationName": "Rexburg, Rexburg-Madison County Airport",
+      "distanceKm": 31.8,
+      "elevationM": 1481.0232,
+      "timestamp": "2027-01-01T22:15:00+00:00",
+      "textDescription": "Light Snow and Fog/Mist",
+      "temperatureF": 34,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 30,
+      "humidity": 93,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.8&lon=-112.2",
     "snow": {
