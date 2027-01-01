@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T04:11:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T21:00:00-08:00",
+      "startTime": "2026-12-31T22:00:00-08:00",
       "isDaytime": false,
       "temperature": 23,
       "temperatureUnit": "F",
-      "precipChance": 24,
-      "windSpeed": "7 mph",
+      "precipChance": 39,
+      "windSpeed": "6 mph",
       "windDirection": "S",
-      "shortForecast": "Slight Chance Light Snow",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T21:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 24,
-        "windSpeed": "7 mph",
-        "windDirection": "S",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T22:00:00-08:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T09:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 14,
+        "windSpeed": "3 mph",
+        "windDirection": "SW",
+        "shortForecast": "Areas Of Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-31T21:00:00-08:00",
+        "startTime": "2026-12-31T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
         "precipChance": 43,
-        "windSpeed": "2 to 7 mph",
+        "windSpeed": "2 to 6 mph",
         "windDirection": "SW",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 1am, then a chance of snow and patchy fog. Mostly cloudy, with a low around 20. Southwest wind 2 to 7 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of snow before 1am, then a chance of snow and patchy fog. Mostly cloudy, with a low around 20. Southwest wind 2 to 6 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
