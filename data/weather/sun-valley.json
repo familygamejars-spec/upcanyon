@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-31T23:31:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T18:00:00-07:00",
+      "startTime": "2026-12-31T19:00:00-07:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 88,
+      "precipChance": 95,
       "windSpeed": "3 mph",
       "windDirection": "E",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T18:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 88,
-        "windSpeed": "3 mph",
-        "windDirection": "E",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T19:00:00-07:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T06:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 19,
+        "windSpeed": "3 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSUN",
-      "stationName": "Hailey, Friedman Memorial Airport",
-      "distanceKm": 20.7,
-      "elevationM": 1620.9264,
-      "timestamp": "2027-01-01T01:32:00+00:00",
-      "textDescription": "Light Snow",
-      "temperatureF": 28,
-      "windMph": 6,
+      "stationId": "KLLJ",
+      "stationName": "Challis - Challis Airport",
+      "distanceKm": 94.5,
+      "elevationM": 1531.9248,
+      "timestamp": "2027-01-01T02:20:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 27,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 300,
-      "humidity": 100,
+      "windDirection": 0,
+      "humidity": 80,
       "representative": false
     },
     "alerts": [
@@ -405,8 +405,8 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 3.2,
-      "next48In": 10.7,
+      "next24In": 3.4,
+      "next48In": 10.6,
       "next72In": 13.1,
       "gridUpdated": "2026-12-31T23:31:02+00:00"
     }
