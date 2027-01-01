@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T02:00:00-07:00",
+        "startTime": "2027-01-01T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 40,
         "windSpeed": "5 mph",
-        "windDirection": "SSW",
+        "windDirection": "S",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a low around 31. South southwest wind around 5 mph. Chance of precipitation is 40%.",
+        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a low around 31. South wind around 5 mph. Chance of precipitation is 40%.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2027-01-01T08:40:00+00:00",
-      "textDescription": "Light Rain",
-      "temperatureF": 32,
-      "windMph": 6,
+      "timestamp": "2027-01-01T08:55:00+00:00",
+      "textDescription": "Light Rain and Fog/Mist",
+      "temperatureF": 34,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 210,
-      "humidity": 100,
+      "windDirection": 200,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
@@ -385,7 +385,7 @@
       "next24In": 0,
       "next48In": 0.6,
       "next72In": 1.2,
-      "gridUpdated": "2027-01-01T06:30:50+00:00"
+      "gridUpdated": "2027-01-01T09:21:17+00:00"
     }
   }
 }

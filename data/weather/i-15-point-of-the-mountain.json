@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T02:00:00-07:00",
+        "startTime": "2027-01-01T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 40,
         "temperatureUnit": "F",
         "precipChance": 52,
-        "windSpeed": "14 mph",
+        "windSpeed": "16 mph",
         "windDirection": "SSE",
         "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain. Mostly cloudy. Low around 40, with temperatures rising to around 42 overnight. South southeast wind around 14 mph. Chance of precipitation is 50%.",
+        "detailedForecast": "A chance of rain. Mostly cloudy. Low around 40, with temperatures rising to around 42 overnight. South southeast wind around 16 mph. Chance of precipitation is 50%.",
         "icon": "https://api.weather.gov/icons/land/night/rain,50?size=medium"
       },
       {
@@ -371,10 +371,10 @@
       "distanceKm": 17.8,
       "elevationM": 1400.8608,
       "timestamp": "2027-01-01T08:15:00+00:00",
-      "textDescription": "",
+      "textDescription": "Light Rain",
       "temperatureF": 43,
       "windMph": null,
-      "windGustMph": null,
+      "windGustMph": 22,
       "windDirection": null,
       "humidity": 81,
       "representative": false
