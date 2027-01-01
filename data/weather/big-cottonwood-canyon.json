@@ -12,9 +12,9 @@
     "forecastUpdated": "2027-01-01T12:11:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T06:00:00-07:00",
+      "startTime": "2027-01-01T07:00:00-07:00",
       "isDaytime": true,
-      "temperature": 30,
+      "temperature": 29,
       "temperatureUnit": "F",
       "precipChance": 50,
       "windSpeed": "12 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 50,
-        "windSpeed": "12 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "17 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T06:00:00-07:00",
+        "startTime": "2027-01-01T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2027-01-01T12:30:00+00:00",
+      "timestamp": "2027-01-01T13:10:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
-      "windMph": 2,
-      "windGustMph": 4,
-      "windDirection": 306.2,
+      "temperatureF": 31,
+      "windMph": 1,
+      "windGustMph": null,
+      "windDirection": 318.5,
       "humidity": 96,
       "representative": false
     },
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 2.3,
+      "next24In": 2.6,
       "next48In": 16.4,
       "next72In": 19.8,
       "gridUpdated": "2027-01-01T12:11:36+00:00"

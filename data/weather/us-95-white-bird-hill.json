@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T11:48:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T06:00:00-07:00",
+      "startTime": "2027-01-01T07:00:00-07:00",
       "isDaytime": true,
-      "temperature": 27,
+      "temperature": 28,
       "temperatureUnit": "F",
-      "precipChance": 3,
+      "precipChance": 0,
       "windSpeed": "5 mph",
-      "windDirection": "SE",
+      "windDirection": "ESE",
       "shortForecast": "Mostly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 27,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T07:00:00-07:00",
@@ -179,16 +166,29 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T06:00:00-07:00",
+        "startTime": "2027-01-01T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
-        "precipChance": 3,
+        "precipChance": 2,
         "windSpeed": "5 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny",
@@ -382,7 +382,7 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
     "snow": {
-      "next24In": 0.7,
+      "next24In": 0.8,
       "next48In": 1.9,
       "next72In": 2.3,
       "gridUpdated": "2027-01-01T11:48:13+00:00"

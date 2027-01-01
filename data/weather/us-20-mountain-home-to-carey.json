@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T10:22:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T06:00:00-07:00",
+      "startTime": "2027-01-01T07:00:00-07:00",
       "isDaytime": true,
       "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 15,
       "windSpeed": "2 mph",
-      "windDirection": "NE",
+      "windDirection": "ENE",
       "shortForecast": "Patchy Fog",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 24,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "2 mph",
-        "windDirection": "NE",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Widespread Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "16 mph",
+        "windDirection": "E",
+        "shortForecast": "Widespread Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T06:00:00-07:00",
+        "startTime": "2027-01-01T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
@@ -370,8 +370,8 @@
       "stationName": "Jerome County Airport",
       "distanceKm": 78.2,
       "elevationM": 1225.9056,
-      "timestamp": "2027-01-01T13:15:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2027-01-01T13:40:00+00:00",
+      "textDescription": "Partly Cloudy",
       "temperatureF": 34,
       "windMph": 10,
       "windGustMph": null,
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 2,
       "next48In": 2.7,
-      "next72In": 6.6,
+      "next72In": 6.7,
       "gridUpdated": "2027-01-01T10:22:50+00:00"
     }
   }
