@@ -12,11 +12,11 @@
     "forecastUpdated": "2027-01-01T18:29:31+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T13:00:00-07:00",
+      "startTime": "2027-01-01T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 34,
+      "temperature": 35,
       "temperatureUnit": "F",
-      "precipChance": 0,
+      "precipChance": 7,
       "windSpeed": "9 mph",
       "windDirection": "ENE",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "9 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 99,
+        "windSpeed": "9 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T12:00:00-07:00",
+        "startTime": "2027-01-01T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 36,
         "windSpeed": "12 mph",
-        "windDirection": "ENE",
+        "windDirection": "E",
         "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow after 3pm. Mostly cloudy. High near 35, with temperatures falling to around 31 in the afternoon. East northeast wind around 12 mph, with gusts as high as 28 mph. Chance of precipitation is 40%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "A chance of rain and snow after 3pm. Cloudy. High near 35, with temperatures falling to around 31 in the afternoon. East wind around 12 mph, with gusts as high as 28 mph. Chance of precipitation is 40%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=medium"
       },
       {
@@ -374,7 +374,7 @@
       "textDescription": "",
       "temperatureF": 28,
       "windMph": 13,
-      "windGustMph": null,
+      "windGustMph": 17,
       "windDirection": 103.5,
       "humidity": 98,
       "representative": false
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
       "next24In": 4.5,
-      "next48In": 6,
+      "next48In": 6.2,
       "next72In": 11.1,
       "gridUpdated": "2027-01-01T18:29:31+00:00"
     }

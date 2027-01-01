@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T18:31:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T13:00:00-07:00",
+      "startTime": "2027-01-01T14:00:00-07:00",
       "isDaytime": true,
-      "temperature": 50,
+      "temperature": 51,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "8 mph",
+      "windSpeed": "12 mph",
       "windDirection": "ESE",
       "shortForecast": "Partly Sunny",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T13:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 50,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "8 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T14:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T01:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "10 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T12:00:00-07:00",
+        "startTime": "2027-01-01T14:00:00-07:00",
         "isDaytime": true,
         "temperature": 51,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "8 to 13 mph",
+        "windSpeed": "13 mph",
         "windDirection": "ESE",
         "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. East southeast wind 8 to 13 mph.",
+        "detailedForecast": "Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. East southeast wind around 13 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2027-01-01T20:50:00+00:00",
-      "textDescription": "Clear",
+      "timestamp": "2027-01-01T21:05:00+00:00",
+      "textDescription": "Clear and Windy",
       "temperatureF": 55,
-      "windMph": null,
+      "windMph": 22,
       "windGustMph": null,
-      "windDirection": null,
+      "windDirection": 140,
       "humidity": 35,
       "representative": true
     },
