@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T19:00:56+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T12:00:00-07:00",
+      "startTime": "2027-01-01T13:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 29,
       "temperatureUnit": "F",
-      "precipChance": 17,
+      "precipChance": 14,
       "windSpeed": "5 mph",
       "windDirection": "S",
-      "shortForecast": "Slight Chance Light Snow",
+      "shortForecast": "Partly Sunny",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T12:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 17,
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Slight Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T13:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T00:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 2,
+        "windSpeed": "23 mph",
+        "windDirection": "SSE",
+        "shortForecast": "Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_ovc?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T12:00:00-07:00",
+        "startTime": "2027-01-01T13:00:00-07:00",
         "isDaytime": true,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "5 to 14 mph",
         "windDirection": "S",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 5pm. Mostly cloudy, with a high near 29. South wind 5 to 14 mph, with gusts as high as 22 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "A chance of snow between 2pm and 5pm. Mostly cloudy, with a high near 29. South wind 5 to 14 mph, with gusts as high as 22 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
       },
       {
@@ -371,7 +371,7 @@
       "distanceKm": 26.8,
       "elevationM": 1965.96,
       "timestamp": "2027-01-01T18:59:00+00:00",
-      "textDescription": "Cloudy",
+      "textDescription": "",
       "temperatureF": 36,
       "windMph": 0,
       "windGustMph": null,
