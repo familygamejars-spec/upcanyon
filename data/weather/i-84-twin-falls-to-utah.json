@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-31T23:31:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T21:00:00-07:00",
+      "startTime": "2026-12-31T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 81,
-      "windSpeed": "6 mph",
-      "windDirection": "SE",
-      "shortForecast": "Rain And Snow",
+      "precipChance": 68,
+      "windSpeed": "5 mph",
+      "windDirection": "SSE",
+      "shortForecast": "Rain And Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 81,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T22:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 35,
+        "temperatureUnit": "F",
+        "precipChance": 23,
+        "windSpeed": "5 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-31T21:00:00-07:00",
+        "startTime": "2026-12-31T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 33,
         "temperatureUnit": "F",
-        "precipChance": 81,
-        "windSpeed": "2 to 6 mph",
+        "precipChance": 68,
+        "windSpeed": "5 mph",
         "windDirection": "SSE",
-        "shortForecast": "Rain And Snow then Rain And Snow Likely",
-        "detailedForecast": "Rain and snow before 10pm, then rain and snow likely between 10pm and 4am. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. South southeast wind 2 to 6 mph. Chance of precipitation is 80%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,20?size=medium"
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "Rain and snow likely before 4am. Mostly cloudy. Low around 33, with temperatures rising to around 35 overnight. South southeast wind around 5 mph. Chance of precipitation is 70%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,20?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -366,16 +366,16 @@
       }
     ],
     "observation": {
-      "stationId": "KBYI",
-      "stationName": "Burley Municipal Airport",
-      "distanceKm": 14.7,
-      "elevationM": 1260.9576,
-      "timestamp": "2027-01-01T04:00:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 34,
-      "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 0,
+      "stationId": "ITD88",
+      "stationName": "Raft River",
+      "distanceKm": 15.9,
+      "elevationM": 1379.8296,
+      "timestamp": "2027-01-01T04:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 33,
+      "windMph": 8,
+      "windGustMph": 8,
+      "windDirection": 133,
       "humidity": 100,
       "representative": false
     },

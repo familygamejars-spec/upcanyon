@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-31T20:50:48+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T21:00:00-07:00",
+      "startTime": "2026-12-31T22:00:00-07:00",
       "isDaytime": false,
       "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 49,
-      "windSpeed": "6 mph",
+      "precipChance": 41,
+      "windSpeed": "5 mph",
       "windDirection": "ENE",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T21:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 49,
-        "windSpeed": "6 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T22:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Patchy Fog",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T09:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 24,
+        "temperatureUnit": "F",
+        "precipChance": 12,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-31T21:00:00-07:00",
+        "startTime": "2026-12-31T22:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 49,
-        "windSpeed": "2 to 6 mph",
+        "precipChance": 41,
+        "windSpeed": "5 mph",
         "windDirection": "ENE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 10pm, then a chance of snow and patchy fog. Mostly cloudy, with a low around 23. East northeast wind 2 to 6 mph. Chance of precipitation is 50%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50/snow?size=medium"
+        "detailedForecast": "A chance of snow and patchy fog. Mostly cloudy, with a low around 23. East northeast wind around 5 mph. Chance of precipitation is 40%. New snow accumulation of around one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40/snow?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,12 +370,12 @@
       "stationName": "FAIRFIELD",
       "distanceKm": 10.4,
       "elevationM": 1535.8872,
-      "timestamp": "2027-01-01T03:00:00+00:00",
+      "timestamp": "2027-01-01T04:00:00+00:00",
       "textDescription": "",
       "temperatureF": 30,
-      "windMph": 5,
-      "windGustMph": 7,
-      "windDirection": 105.7,
+      "windMph": 3,
+      "windGustMph": 4,
+      "windDirection": 115,
       "humidity": 99,
       "representative": false
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
       "next24In": 1.8,
-      "next48In": 2.9,
+      "next48In": 2.8,
       "next72In": 5.6,
       "gridUpdated": "2026-12-31T20:50:48+00:00"
     }
