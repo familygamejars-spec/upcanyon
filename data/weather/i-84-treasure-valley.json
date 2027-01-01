@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T06:29:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T23:00:00-07:00",
+      "startTime": "2027-01-01T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 37,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 2,
-      "windSpeed": "7 mph",
-      "windDirection": "SSE",
+      "precipChance": 1,
+      "windSpeed": "6 mph",
+      "windDirection": "ESE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "7 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T00:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/ovc?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "1 mph",
+        "windDirection": "SW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-31T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2027-01-01T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 4,
-        "windSpeed": "2 to 7 mph",
+        "windSpeed": "2 to 6 mph",
         "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy then Patchy Fog",
-        "detailedForecast": "Patchy fog after 3am. Mostly cloudy, with a low around 30. East southeast wind 2 to 7 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn/fog?size=medium"
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "Patchy fog after 3am. Mostly cloudy, with a low around 30. East southeast wind 2 to 6 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/fog?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,12 +370,12 @@
       "stationName": "Caldwell - Caldwell Industrial Airport",
       "distanceKm": 14.7,
       "elevationM": 737.9208,
-      "timestamp": "2027-01-01T06:50:00+00:00",
+      "timestamp": "2027-01-01T06:55:00+00:00",
       "textDescription": "Mostly Cloudy",
       "temperatureF": 37,
-      "windMph": 7,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 120,
+      "windDirection": 100,
       "humidity": 93,
       "representative": false
     },
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 0.4,
-      "next72In": 0.8,
+      "next72In": 0.9,
       "gridUpdated": "2027-01-01T06:29:36+00:00"
     }
   }

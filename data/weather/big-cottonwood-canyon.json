@@ -9,12 +9,12 @@
     "gridX": 110,
     "gridY": 167,
     "elevationM": 2669.1336,
-    "forecastUpdated": "2027-01-01T06:31:37+00:00",
+    "forecastUpdated": "2027-01-01T07:16:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T23:00:00-07:00",
+      "startTime": "2027-01-01T00:00:00-07:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 32,
       "windSpeed": "15 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 32,
-        "windSpeed": "15 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T00:00:00-07:00",
@@ -177,6 +164,19 @@
         "windSpeed": "12 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 3,
+        "windSpeed": "13 mph",
+        "windDirection": "S",
+        "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
@@ -381,34 +381,34 @@
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.d8443a88e61b531cbe45fa3e9ba80613812e814c.003.1",
+        "id": "urn:oid:2.49.0.1.840.0.7fa0f677fd7693e48a9f0a478eb60a529feb9b6d.002.2",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 31 at 9:08PM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 3 to 8 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 6 to 12 inches, with locally higher amounts\nup to 16 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains, and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST\nFriday. For the second Winter Weather Advisory, from 11 PM Friday\nto 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of heavy snow will continue into\nFriday morning, followed by a lull during the daytime Friday.\nSnowfall will redevelop Friday night, with the heaviest snowfall\nrates expected mid day Saturday into the overnight hours.",
-        "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
-        "onset": "2026-12-31T21:08:00-07:00",
-        "ends": "2027-01-01T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8443a88e61b531cbe45fa3e9ba80613812e814c.003.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.d8443a88e61b531cbe45fa3e9ba80613812e814c.003.2",
-        "event": "Winter Weather Advisory",
-        "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued December 31 at 9:08PM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 3 to 8 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 6 to 12 inches, with locally higher amounts\nup to 16 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains, and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST\nFriday. For the second Winter Weather Advisory, from 11 PM Friday\nto 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of heavy snow will continue into\nFriday morning, followed by a lull during the daytime Friday.\nSnowfall will redevelop Friday night, with the heaviest snowfall\nrates expected mid day Saturday into the overnight hours.",
+        "headline": "Winter Weather Advisory issued January 1 at 12:11AM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 3 to 8 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 6 to 12 inches, with locally higher amounts\nup to 16 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST early\nthis morning. For the second Winter Weather Advisory, from 11 PM\nthis evening to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of heavy snow will continue into\nFriday morning, followed by a lull during the daytime Friday.\nSnowfall will redevelop Friday night, with the heaviest snowfall\nrates expected mid day Saturday into the overnight hours.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
         "onset": "2027-01-01T23:00:00-07:00",
         "ends": "2027-01-03T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8443a88e61b531cbe45fa3e9ba80613812e814c.003.2"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7fa0f677fd7693e48a9f0a478eb60a529feb9b6d.002.2"
+      },
+      {
+        "id": "urn:oid:2.49.0.1.840.0.7fa0f677fd7693e48a9f0a478eb60a529feb9b6d.002.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued January 1 at 12:11AM MST until January 1 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow. For the first Winter Weather Advisory, additional snow\naccumulations up to 3 to 8 inches. Ridgeline winds gusting in\nexcess of 50 mph. For the second Winter Weather Advisory, total\nsnow accumulations of 6 to 12 inches, with locally higher amounts\nup to 16 inches above 9000 feet in the Wasatch Mountains.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST early\nthis morning. For the second Winter Weather Advisory, from 11 PM\nthis evening to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of heavy snow will continue into\nFriday morning, followed by a lull during the daytime Friday.\nSnowfall will redevelop Friday night, with the heaviest snowfall\nrates expected mid day Saturday into the overnight hours.",
+        "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
+        "onset": "2027-01-01T00:11:00-07:00",
+        "ends": "2027-01-01T05:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7fa0f677fd7693e48a9f0a478eb60a529feb9b6d.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 2.7,
-      "next48In": 11.4,
-      "next72In": 13.5,
-      "gridUpdated": "2027-01-01T04:21:33+00:00"
+      "next24In": 2.6,
+      "next48In": 17.8,
+      "next72In": 20,
+      "gridUpdated": "2027-01-01T07:16:33+00:00"
     }
   }
 }

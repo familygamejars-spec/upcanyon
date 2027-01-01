@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T06:29:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T23:00:00-07:00",
+      "startTime": "2027-01-01T00:00:00-07:00",
       "isDaytime": false,
       "temperature": 38,
       "temperatureUnit": "F",
-      "precipChance": 7,
-      "windSpeed": "7 mph",
+      "precipChance": 4,
+      "windSpeed": "6 mph",
       "windDirection": "E",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "7 mph",
-        "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T00:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Slight Chance Rain Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 25,
+        "windSpeed": "7 mph",
+        "windDirection": "E",
+        "shortForecast": "Chance Rain Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2026-12-31T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2027-01-01T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 7,
-        "windSpeed": "7 mph",
+        "precipChance": 4,
+        "windSpeed": "6 mph",
         "windDirection": "E",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 32. East wind around 7 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 32. East wind around 6 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "FAFI",
-      "stationName": "FAIRFIELD",
-      "distanceKm": 51.6,
-      "elevationM": 1535.8872,
-      "timestamp": "2027-01-01T06:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 29,
-      "windMph": 3,
-      "windGustMph": 4,
-      "windDirection": 324.6,
-      "humidity": 99,
+      "stationId": "KMUO",
+      "stationName": "Mountain Home Air Force Base",
+      "distanceKm": 46.4,
+      "elevationM": 912.876,
+      "timestamp": "2027-01-01T05:55:00+00:00",
+      "textDescription": "Mostly Cloudy",
+      "temperatureF": 41,
+      "windMph": 6,
+      "windGustMph": null,
+      "windDirection": 90,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
