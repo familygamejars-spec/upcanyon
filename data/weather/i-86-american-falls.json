@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-31T19:00:00-07:00",
+        "startTime": "2026-12-31T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 87,
-        "windSpeed": "5 to 9 mph",
+        "windSpeed": "5 to 10 mph",
         "windDirection": "E",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow before 5am. Mostly cloudy, with a low around 31. East wind 5 to 9 mph. Chance of precipitation is 90%. Little or no snow accumulation expected.",
+        "detailedForecast": "Rain and snow before 5am. Mostly cloudy, with a low around 31. East wind 5 to 10 mph. Chance of precipitation is 90%. Little or no snow accumulation expected.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,30?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Pocatello, Pocatello Regional Airport",
       "distanceKm": 34.6,
       "elevationM": 1356.0552,
-      "timestamp": "2027-01-01T01:50:00+00:00",
+      "timestamp": "2027-01-01T02:20:00+00:00",
       "textDescription": "Light Rain",
       "temperatureF": 34,
-      "windMph": 0,
+      "windMph": 8,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 340,
       "humidity": 93,
       "representative": false
     },
@@ -383,7 +383,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.78&lon=-112.95",
     "snow": {
       "next24In": 0.1,
-      "next48In": 0.5,
+      "next48In": 0.6,
       "next72In": 1.7,
       "gridUpdated": "2026-12-31T23:31:02+00:00"
     }
