@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-31T17:00:00-07:00",
+        "startTime": "2026-12-31T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
         "temperatureUnit": "F",
         "precipChance": 88,
-        "windSpeed": "8 mph",
+        "windSpeed": "9 mph",
         "windDirection": "SSE",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 39. South southeast wind around 8 mph. Chance of precipitation is 90%.",
+        "detailedForecast": "Rain and snow before 5pm, then rain and snow. Cloudy, with a high near 39. South southeast wind around 9 mph. Chance of precipitation is 90%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -406,8 +406,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.759&lon=-111.623",
     "snow": {
       "next24In": 0.5,
-      "next48In": 2.8,
-      "next72In": 5.6,
+      "next48In": 3,
+      "next72In": 5.7,
       "gridUpdated": "2026-12-31T20:06:56+00:00"
     }
   }

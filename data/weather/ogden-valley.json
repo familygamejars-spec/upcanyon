@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-31T17:00:00-07:00",
+        "startTime": "2026-12-31T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 42,
         "temperatureUnit": "F",
         "precipChance": 91,
         "windSpeed": "12 mph",
         "windDirection": "SE",
-        "shortForecast": "Light Rain",
-        "detailedForecast": "Rain. Cloudy. High near 42, with temperatures falling to around 40 in the afternoon. Southeast wind around 12 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,90?size=medium"
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "Rain and snow. Cloudy. High near 42, with temperatures falling to around 40 in the afternoon. Southeast wind around 12 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,21 +370,21 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2026-12-31T22:53:00+00:00",
-      "textDescription": "",
-      "temperatureF": 45,
+      "timestamp": "2026-12-31T23:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 46,
       "windMph": null,
-      "windGustMph": 30,
+      "windGustMph": null,
       "windDirection": null,
-      "humidity": 76,
+      "humidity": 66,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.301&lon=-111.828",
     "snow": {
       "next24In": 0,
-      "next48In": 0,
-      "next72In": 1.5,
+      "next48In": 0.1,
+      "next72In": 1.6,
       "gridUpdated": "2026-12-31T20:06:56+00:00"
     }
   }

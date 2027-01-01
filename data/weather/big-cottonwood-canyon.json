@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-31T17:00:00-07:00",
+        "startTime": "2026-12-31T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
-        "precipChance": 91,
-        "windSpeed": "14 mph",
+        "precipChance": 94,
+        "windSpeed": "10 to 14 mph",
         "windDirection": "S",
-        "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy. High near 33, with temperatures falling to around 31 in the afternoon. South wind around 14 mph, with gusts as high as 32 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+        "shortForecast": "Heavy Snow",
+        "detailedForecast": "Snow. Cloudy. High near 33, with temperatures falling to around 31 in the afternoon. South wind 10 to 14 mph, with gusts as high as 32 mph. Chance of precipitation is 90%. New snow accumulation of 8 to 12 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=medium"
       },
       {
@@ -405,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 9.8,
-      "next48In": 17.4,
-      "next72In": 21.1,
+      "next24In": 9.4,
+      "next48In": 17.3,
+      "next72In": 20.8,
       "gridUpdated": "2026-12-31T20:06:56+00:00"
     }
   }

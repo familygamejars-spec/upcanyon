@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-31T17:00:00-07:00",
+        "startTime": "2026-12-31T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "precipChance": 57,
-        "windSpeed": "16 mph",
+        "precipChance": 84,
+        "windSpeed": "10 to 16 mph",
         "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Mostly cloudy. High near 37, with temperatures falling to around 34 in the afternoon. South southwest wind around 16 mph. Chance of precipitation is 60%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow. Cloudy. High near 37, with temperatures falling to around 34 in the afternoon. South southwest wind 10 to 16 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -406,7 +406,7 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 0.7,
-      "next48In": 5.1,
+      "next48In": 5.3,
       "next72In": 7.7,
       "gridUpdated": "2026-12-31T20:06:56+00:00"
     }

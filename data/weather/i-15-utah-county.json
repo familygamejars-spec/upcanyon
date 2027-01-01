@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-31T17:00:00-07:00",
+        "startTime": "2026-12-31T16:00:00-07:00",
         "isDaytime": true,
         "temperature": 47,
         "temperatureUnit": "F",
-        "precipChance": 67,
+        "precipChance": 84,
         "windSpeed": "7 mph",
         "windDirection": "SE",
-        "shortForecast": "Light Rain Likely",
-        "detailedForecast": "Rain likely. Cloudy. High near 47, with temperatures falling to around 44 in the afternoon. Southeast wind around 7 mph. Chance of precipitation is 70%.",
-        "icon": "https://api.weather.gov/icons/land/day/rain,70?size=medium"
+        "shortForecast": "Light Rain",
+        "detailedForecast": "Rain. Cloudy. High near 47, with temperatures falling to around 44 in the afternoon. Southeast wind around 7 mph. Chance of precipitation is 80%.",
+        "icon": "https://api.weather.gov/icons/land/day/rain,80?size=medium"
       },
       {
         "name": "Tonight",
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2026-12-31T22:56:00+00:00",
-      "textDescription": "",
-      "temperatureF": 42,
-      "windMph": 3,
+      "timestamp": "2026-12-31T23:55:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 43,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 40,
-      "humidity": 89,
+      "windDirection": null,
+      "humidity": 76,
       "representative": true
     },
     "alerts": [],
