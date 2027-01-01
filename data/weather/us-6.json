@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-31T19:00:00-07:00",
+        "startTime": "2026-12-31T20:00:00-07:00",
         "isDaytime": false,
         "temperature": 32,
         "temperatureUnit": "F",
-        "precipChance": 56,
+        "precipChance": 34,
         "windSpeed": "9 to 13 mph",
         "windDirection": "E",
-        "shortForecast": "Rain And Snow Likely then Chance Rain And Snow",
-        "detailedForecast": "Rain and snow likely before 8pm, then a chance of rain and snow. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. East wind 9 to 13 mph. Chance of precipitation is 60%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,30?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow. Mostly cloudy. Low around 32, with temperatures rising to around 34 overnight. East wind 9 to 13 mph. Chance of precipitation is 30%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,30?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,20 +370,20 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2027-01-01T02:20:00+00:00",
-      "textDescription": "Light Rain",
+      "timestamp": "2027-01-01T03:00:00+00:00",
+      "textDescription": "Cloudy",
       "temperatureF": 45,
-      "windMph": 20,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 120,
-      "humidity": 66,
+      "windDirection": null,
+      "humidity": 61,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.98&lon=-111.35",
     "snow": {
       "next24In": 0,
-      "next48In": 0.7,
+      "next48In": 0.8,
       "next72In": 1.4,
       "gridUpdated": "2026-12-31T20:06:56+00:00"
     }
