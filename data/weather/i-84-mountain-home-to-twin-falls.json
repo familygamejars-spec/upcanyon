@@ -366,32 +366,20 @@
       }
     ],
     "observation": {
-      "stationId": "KMUO",
-      "stationName": "Mountain Home Air Force Base",
-      "distanceKm": 46.4,
-      "elevationM": 912.876,
-      "timestamp": "2027-01-01T19:55:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 5,
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 51.6,
+      "elevationM": 1535.8872,
+      "timestamp": "2027-01-01T20:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 28,
+      "windMph": 13,
       "windGustMph": null,
-      "windDirection": 230,
-      "humidity": 84,
+      "windDirection": 103.5,
+      "humidity": 98,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.403bbf579243e0a021458024a26cd24a6d6aa49f.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued January 1 at 11:25AM MST by NWS Boise ID",
-        "description": "Dense fog is reducing visibility to less than 1/4 mile across\nportions of Ada County, including Boise and Meridian. The low\nvisibility is making for hazardous driving conditions. If driving,\nslow down, use your headlights, and leave plenty of distance ahead\nof you.",
-        "instruction": null,
-        "onset": "2027-01-01T11:25:00-07:00",
-        "ends": "2027-01-01T14:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.403bbf579243e0a021458024a26cd24a6d6aa49f.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
       "next24In": 0,
