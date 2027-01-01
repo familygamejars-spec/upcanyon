@@ -12,31 +12,18 @@
     "forecastUpdated": "2026-12-31T23:31:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2026-12-31T20:00:00-07:00",
+      "startTime": "2026-12-31T21:00:00-07:00",
       "isDaytime": false,
-      "temperature": 33,
+      "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 46,
+      "precipChance": 42,
       "windSpeed": "5 mph",
       "windDirection": "N",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2026-12-31T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 46,
-        "windSpeed": "5 mph",
-        "windDirection": "N",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2026-12-31T21:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 10,
+        "windSpeed": "3 mph",
+        "windDirection": "E",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-31T18:00:00-07:00",
+        "startTime": "2026-12-31T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 84,
-        "windSpeed": "6 mph",
-        "windDirection": "ENE",
+        "windSpeed": "5 mph",
+        "windDirection": "SSE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. Low around 31, with temperatures rising to around 33 overnight. East northeast wind around 6 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Snow. Mostly cloudy. Low around 31, with temperatures rising to around 33 overnight. South southeast wind around 5 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,80/snow,50?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2027-01-01T03:00:00+00:00",
+      "timestamp": "2027-01-01T03:45:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 30,
-      "windMph": 0,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": 0,
+      "windDirection": 50,
       "humidity": 100,
       "representative": false
     },
