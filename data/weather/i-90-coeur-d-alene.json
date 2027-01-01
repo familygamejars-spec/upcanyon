@@ -9,7 +9,7 @@
     "gridX": 172,
     "gridY": 82,
     "elevationM": 1011.936,
-    "forecastUpdated": "2027-01-01T17:46:43+00:00",
+    "forecastUpdated": "2027-01-01T18:26:27+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2027-01-01T10:00:00-08:00",
@@ -366,26 +366,38 @@
       }
     ],
     "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2027-01-01T17:15:00+00:00",
+      "stationId": "ITD20",
+      "stationName": "Vets Memorial Brdg",
+      "distanceKm": 24.3,
+      "elevationM": 747.6744,
+      "timestamp": "2027-01-01T17:45:00+00:00",
       "textDescription": "",
-      "temperatureF": 32,
+      "temperatureF": 37,
       "windMph": 1,
-      "windGustMph": 3,
-      "windDirection": 186,
-      "humidity": 99,
-      "representative": true
+      "windGustMph": 2,
+      "windDirection": 289,
+      "humidity": 98,
+      "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.f2bab6903fc03a064ef28e719c0b32301bfafe13.001.1",
+        "event": "Winter Weather Advisory",
+        "severity": "Moderate",
+        "headline": "Winter Weather Advisory issued January 1 at 10:23AM PST until January 2 at 4:00PM PST by NWS Spokane WA",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 1 and 3\ninches above 3000 feet. Up to 2 inches at elevations below 3000\nfeet.\n\n* WHERE...St. Maries, Kellogg, Wallace, Pinehurst, Lookout Pass,\nMullan, Fourth Of July Pass, Osburn, Fernwood, and Dobson Pass.\n\n* WHEN...From 10 PM this evening to 4 PM PST Saturday.\n\n* IMPACTS...Plan on slippery road conditions.",
+        "instruction": "Slow down and use caution while traveling. For the latest road\ninformation in Idaho, call 5 1 1.",
+        "onset": "2027-01-01T22:00:00-08:00",
+        "ends": "2027-01-02T16:00:00-08:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f2bab6903fc03a064ef28e719c0b32301bfafe13.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.6&lon=-116.4",
     "snow": {
       "next24In": 0.7,
-      "next48In": 1.1,
+      "next48In": 1.2,
       "next72In": 2.4,
-      "gridUpdated": "2027-01-01T17:46:43+00:00"
+      "gridUpdated": "2027-01-01T18:26:27+00:00"
     }
   }
 }
