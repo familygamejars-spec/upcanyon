@@ -183,17 +183,17 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2027-01-01T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-31T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
-        "precipChance": 9,
+        "precipChance": 18,
         "windSpeed": "2 mph",
         "windDirection": "E",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 23, with temperatures rising to around 27 overnight. East wind around 2 mph.",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
+        "shortForecast": "Slight Chance Snow Showers then Mostly Cloudy",
+        "detailedForecast": "A slight chance of snow showers before midnight. Mostly cloudy. Low around 23, with temperatures rising to around 27 overnight. East wind around 2 mph. Chance of precipitation is 20%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/bkn?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 2,
+      "next24In": 2.1,
       "next48In": 4.4,
-      "next72In": 8,
+      "next72In": 8.1,
       "gridUpdated": "2027-01-01T06:29:36+00:00"
     }
   }

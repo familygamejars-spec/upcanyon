@@ -183,16 +183,16 @@
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2027-01-01T01:00:00-07:00",
+        "name": "Tonight",
+        "startTime": "2026-12-31T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 21,
         "temperatureUnit": "F",
-        "precipChance": 2,
-        "windSpeed": "6 mph",
-        "windDirection": "W",
+        "precipChance": 6,
+        "windSpeed": "8 mph",
+        "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy, with a low around 21. West wind around 6 mph.",
+        "detailedForecast": "Mostly cloudy, with a low around 21. Southwest wind around 8 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
@@ -370,21 +370,21 @@
       "stationName": "Boise Air Terminal",
       "distanceKm": 24.9,
       "elevationM": 860.1456,
-      "timestamp": "2027-01-01T07:25:00+00:00",
+      "timestamp": "2027-01-01T07:53:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 37,
-      "windMph": 5,
+      "temperatureF": 38,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 87,
+      "windDirection": 0,
+      "humidity": 82,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.766&lon=-116.098",
     "snow": {
-      "next24In": 1.8,
+      "next24In": 1.9,
       "next48In": 5.5,
-      "next72In": 8.8,
+      "next72In": 8.9,
       "gridUpdated": "2027-01-01T06:29:36+00:00"
     }
   }
