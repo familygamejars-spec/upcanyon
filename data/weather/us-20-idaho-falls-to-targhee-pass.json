@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T11:30:58+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T04:00:00-07:00",
+      "startTime": "2027-01-01T05:00:00-07:00",
       "isDaytime": false,
       "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 83,
+      "precipChance": 52,
       "windSpeed": "1 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Light Snow",
+      "windDirection": "ESE",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 83,
-        "windSpeed": "1 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T05:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 46,
+        "windSpeed": "3 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T04:00:00-07:00",
+        "startTime": "2027-01-01T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
-        "precipChance": 83,
+        "precipChance": 52,
         "windSpeed": "1 mph",
-        "windDirection": "SE",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Cloudy. Low around 28, with temperatures rising to around 30 overnight. Southeast wind around 1 mph. Chance of precipitation is 80%. New snow accumulation of around one inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
+        "windDirection": "ESE",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Cloudy. Low around 28, with temperatures rising to around 30 overnight. East southeast wind around 1 mph. Chance of precipitation is 50%. Little or no snow accumulation expected.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,31 +370,19 @@
       "stationName": "Henry's Lake",
       "distanceKm": 42,
       "elevationM": 2016.8616,
-      "timestamp": "2027-01-01T11:00:00+00:00",
+      "timestamp": "2027-01-01T11:15:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
-      "windMph": 10,
+      "windMph": 12,
       "windGustMph": null,
-      "windDirection": 151,
+      "windDirection": 139,
       "humidity": 100,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1",
-        "event": "Winter Storm Watch",
-        "severity": "Severe",
-        "headline": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
-        "description": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
-        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
-        "onset": "2026-12-30T05:00:00-07:00",
-        "ends": "2027-01-01T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.25&lon=-111.45",
     "snow": {
-      "next24In": 0.2,
+      "next24In": 0.1,
       "next48In": 2.7,
       "next72In": 5.6,
       "gridUpdated": "2027-01-01T11:30:58+00:00"

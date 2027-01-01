@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T07:41:38+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T04:00:00-07:00",
+      "startTime": "2027-01-01T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 37,
+      "temperature": 36,
       "temperatureUnit": "F",
-      "precipChance": 93,
-      "windSpeed": "5 mph",
+      "precipChance": 69,
+      "windSpeed": "3 mph",
       "windDirection": "E",
-      "shortForecast": "Rain And Snow",
+      "shortForecast": "Rain And Snow Likely",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 93,
-        "windSpeed": "5 mph",
-        "windDirection": "E",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T05:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 5,
+        "windSpeed": "8 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T04:00:00-07:00",
+        "startTime": "2027-01-01T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
@@ -370,8 +370,8 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 19.8,
       "elevationM": 1353.312,
-      "timestamp": "2027-01-01T11:00:00+00:00",
-      "textDescription": "Cloudy",
+      "timestamp": "2027-01-01T11:35:00+00:00",
+      "textDescription": "Light Rain",
       "temperatureF": 37,
       "windMph": 0,
       "windGustMph": null,
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0,
       "next48In": 1.3,
-      "next72In": 3.5,
+      "next72In": 3.6,
       "gridUpdated": "2027-01-01T07:41:38+00:00"
     }
   }
