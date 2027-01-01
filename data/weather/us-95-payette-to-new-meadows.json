@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T10:22:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T09:00:00-07:00",
+      "startTime": "2027-01-01T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 28,
+      "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "2 mph",
+      "windSpeed": "1 mph",
       "windDirection": "NNW",
-      "shortForecast": "Areas Of Fog",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "2 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Areas Of Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/fog?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T10:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Scattered Rain And Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 48,
+        "windSpeed": "2 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Scattered Rain And Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T09:00:00-07:00",
+        "startTime": "2027-01-01T10:00:00-07:00",
         "isDaytime": true,
         "temperature": 41,
         "temperatureUnit": "F",
         "precipChance": 48,
         "windSpeed": "2 mph",
         "windDirection": "N",
-        "shortForecast": "Areas Of Fog then Scattered Rain And Snow Showers",
-        "detailedForecast": "Areas of fog before 10am, then scattered rain and snow showers. Mostly cloudy, with a high near 41. North wind around 2 mph. Chance of precipitation is 50%.",
-        "icon": "https://api.weather.gov/icons/land/day/fog/snow,50?size=medium"
+        "shortForecast": "Mostly Cloudy then Scattered Rain And Snow Showers",
+        "detailedForecast": "Scattered rain and snow showers after 5pm. Mostly cloudy, with a high near 41. North wind around 2 mph. Chance of precipitation is 50%.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn/snow,50?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,36 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "ITD36",
-      "stationName": "Smiths Ferry",
-      "distanceKm": 55.6,
-      "elevationM": 1402.9944,
-      "timestamp": "2027-01-01T15:45:00+00:00",
-      "textDescription": "",
-      "temperatureF": 19,
-      "windMph": 2,
+      "stationId": "KMYL",
+      "stationName": "McCall Airport",
+      "distanceKm": 58.3,
+      "elevationM": 1530.096,
+      "timestamp": "2027-01-01T16:50:00+00:00",
+      "textDescription": "Clear",
+      "temperatureF": 16,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 241,
-      "humidity": 89,
+      "windDirection": 0,
+      "humidity": 100,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.20d6c8e8b6a81859fbe80e570be0b936b06baebe.001.1",
-        "event": "Dense Fog Advisory",
-        "severity": "Moderate",
-        "headline": "Dense Fog Advisory issued January 1 at 6:09AM MST until January 1 at 10:00AM MST by NWS Boise ID",
-        "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Lower Treasure Valley and Upper Weiser River.\n\n* WHEN...Until 10 AM MST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
-        "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
-        "onset": "2027-01-01T06:09:00-07:00",
-        "ends": "2027-01-01T10:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.20d6c8e8b6a81859fbe80e570be0b936b06baebe.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.57&lon=-116.68",
     "snow": {
       "next24In": 0.5,
-      "next48In": 1.1,
+      "next48In": 1.2,
       "next72In": 4.4,
       "gridUpdated": "2027-01-01T10:22:50+00:00"
     }
