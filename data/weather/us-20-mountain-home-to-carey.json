@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T10:22:50+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T08:00:00-07:00",
+      "startTime": "2027-01-01T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 23,
+      "temperature": 24,
       "temperatureUnit": "F",
       "precipChance": 15,
       "windSpeed": "3 mph",
       "windDirection": "NE",
-      "shortForecast": "Patchy Fog",
+      "shortForecast": "Isolated Snow Showers",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 23,
-        "temperatureUnit": "F",
-        "precipChance": 15,
-        "windSpeed": "3 mph",
-        "windDirection": "NE",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,20?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T09:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Widespread Snow Showers",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-01T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "precipChance": 100,
+        "windSpeed": "15 mph",
+        "windDirection": "E",
+        "shortForecast": "Widespread Rain And Snow Showers",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T08:00:00-07:00",
+        "startTime": "2027-01-01T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "3 to 14 mph",
+        "windSpeed": "2 to 14 mph",
         "windDirection": "ENE",
         "shortForecast": "Widespread Snow Showers",
-        "detailedForecast": "Widespread snow showers and patchy fog. Mostly cloudy. High near 35, with temperatures falling to around 30 in the afternoon. East northeast wind 3 to 14 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Widespread snow showers and patchy fog. Mostly cloudy. High near 35, with temperatures falling to around 30 in the afternoon. East northeast wind 2 to 14 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,100?size=medium"
       },
       {
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 2,
       "next48In": 2.8,
-      "next72In": 7,
+      "next72In": 7.1,
       "gridUpdated": "2027-01-01T10:22:50+00:00"
     }
   }
