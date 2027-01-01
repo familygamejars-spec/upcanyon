@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T02:00:00-08:00",
+        "startTime": "2027-01-01T04:00:00-08:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
-        "precipChance": 20,
+        "precipChance": 4,
         "windSpeed": "3 mph",
         "windDirection": "E",
-        "shortForecast": "Patchy Freezing Fog",
-        "detailedForecast": "Patchy freezing fog and a slight chance of snow before 4am. Mostly cloudy. Low around 27, with temperatures rising to around 30 overnight. East wind around 3 mph. Chance of precipitation is 20%. Little or no snow accumulation expected.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 27, with temperatures rising to around 30 overnight. East wind around 3 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,12 +370,12 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2027-01-01T11:15:00+00:00",
+      "timestamp": "2027-01-01T11:45:00+00:00",
       "textDescription": "",
       "temperatureF": 32,
-      "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 286,
+      "windMph": 0,
+      "windGustMph": 2,
+      "windDirection": 225,
       "humidity": 99,
       "representative": true
     },

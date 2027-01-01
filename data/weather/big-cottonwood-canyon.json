@@ -9,7 +9,7 @@
     "gridX": 110,
     "gridY": 167,
     "elevationM": 2669.1336,
-    "forecastUpdated": "2027-01-01T07:41:38+00:00",
+    "forecastUpdated": "2027-01-01T12:11:36+00:00",
     "nowForecast": {
       "name": "",
       "startTime": "2027-01-01T05:00:00-07:00",
@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T03:00:00-07:00",
+        "startTime": "2027-01-01T05:00:00-07:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
-        "precipChance": 60,
+        "precipChance": 50,
         "windSpeed": "12 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Cloudy. Low around 27, with temperatures rising to around 29 overnight. South southwest wind around 12 mph. Chance of precipitation is 60%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=medium"
+        "windDirection": "S",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Cloudy. Low around 27, with temperatures rising to around 29 overnight. South wind around 12 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,50?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,31 +370,31 @@
       "stationName": "SR-224 at Meadows Drive",
       "distanceKm": 9.5,
       "elevationM": 2041.2456,
-      "timestamp": "2027-01-01T11:10:00+00:00",
+      "timestamp": "2027-01-01T11:40:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 9,
-      "windGustMph": null,
-      "windDirection": 148.9,
+      "temperatureF": 32,
+      "windMph": 0,
+      "windGustMph": 3,
+      "windDirection": 0,
       "humidity": 92,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.9c6d59fc9c224c2931b1f7d5cac5bed8dcf6dcb5.005.2",
+        "id": "urn:oid:2.49.0.1.840.0.88c710b33a17ce9c50dfa71ccc6a6daa6e1bda59.001.2",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued January 1 at 12:36AM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
-        "description": "* WHAT...For the first Winter Weather Advisory, snow. Additional snow\naccumulations 2 to 6 inches. For the second Winter Weather\nAdvisory, snow expected. Total snow accumulations between 6 and 12\ninches, locally up to 18 inches upper Cottonwoods. Winds gusting as\nhigh as 60 mph.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...For the first Winter Weather Advisory, until 5 AM MST early\nthis morning. For the second Winter Weather Advisory, from 11 PM\nthis evening to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of heavy snow will continue into\nFriday morning, followed by a lull during the daytime Friday.\nSnowfall will redevelop Friday night, with the heaviest snowfall\nrates expected mid day Saturday into the overnight hours.",
+        "headline": "Winter Weather Advisory issued January 1 at 5:09AM MST until January 3 at 5:00AM MST by NWS Salt Lake City UT",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 6 and 12\ninches, locally up to 18 inches upper Cottonwoods. Winds gusting as\nhigh as 60 mph.\n\n* WHERE...The Wasatch Mountains and Western Uinta Mountains.\n\n* WHEN...From 11 PM this evening to 5 AM MST Sunday.\n\n* IMPACTS...Winter driving conditions can be expected. Traction law\nrestrictions may be enacted.\n\n* ADDITIONAL DETAILS...Periods of snow will redevelop tonight, with\nthe heaviest snowfall rates expected to begin midday Saturday.",
         "instruction": "Slow down and use caution while traveling. For winter road conditions\nfrom the Utah Department of Transportation, visit\nhttp://www.udottraffic.utah.gov.\n\nFor graphical depictions of the snowfall forecast, including Official\nNWS Forecast, High End Amount, and Low End Amount, visit\nweather.gov/slc/winter.",
         "onset": "2027-01-01T23:00:00-07:00",
         "ends": "2027-01-03T05:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c6d59fc9c224c2931b1f7d5cac5bed8dcf6dcb5.005.2"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88c710b33a17ce9c50dfa71ccc6a6daa6e1bda59.001.2"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.606&lon=-111.587",
     "snow": {
-      "next24In": 1.4,
+      "next24In": 1.7,
       "next48In": 16.5,
       "next72In": 19.7,
       "gridUpdated": "2027-01-01T07:41:38+00:00"

@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T05:00:00-07:00",
+        "startTime": "2027-01-01T03:00:00-07:00",
         "isDaytime": false,
         "temperature": 23,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "5 mph",
         "windDirection": "S",
         "shortForecast": "Scattered Snow Showers",
-        "detailedForecast": "Scattered snow showers. Mostly cloudy, with a low around 23. South wind around 5 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+        "detailedForecast": "Scattered snow showers. Mostly cloudy, with a low around 23. South wind around 5 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
       },
       {
@@ -370,19 +370,19 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2027-01-01T11:35:00+00:00",
+      "timestamp": "2027-01-01T12:10:00+00:00",
       "textDescription": "Partly Cloudy",
       "temperatureF": 34,
-      "windMph": 5,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 270,
+      "windDirection": 0,
       "humidity": 93,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 1.8,
+      "next24In": 1.9,
       "next48In": 6.7,
       "next72In": 8.8,
       "gridUpdated": "2027-01-01T10:22:50+00:00"
