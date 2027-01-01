@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-01T03:00:00-08:00",
+        "startTime": "2027-01-01T05:00:00-08:00",
         "isDaytime": false,
         "temperature": 27,
         "temperatureUnit": "F",
-        "precipChance": 29,
+        "precipChance": 9,
         "windSpeed": "2 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 4am. Mostly cloudy. Low around 27, with temperatures rising to around 30 overnight. South wind around 2 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=medium"
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. Low around 27, with temperatures rising to around 30 overnight. Southeast wind around 2 mph.",
+        "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2027-01-01T12:15:00+00:00",
+      "timestamp": "2027-01-01T12:30:00+00:00",
       "textDescription": "",
       "temperatureF": 31,
-      "windMph": 2,
+      "windMph": 1,
       "windGustMph": 2,
-      "windDirection": 47,
+      "windDirection": 48,
       "humidity": 99,
       "representative": true
     },

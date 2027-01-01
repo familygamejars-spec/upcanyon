@@ -370,21 +370,33 @@
       "stationName": "Smiths Ferry",
       "distanceKm": 55.6,
       "elevationM": 1402.9944,
-      "timestamp": "2027-01-01T12:15:00+00:00",
+      "timestamp": "2027-01-01T12:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 24,
-      "windMph": 2,
+      "temperatureF": 23,
+      "windMph": 1,
       "windGustMph": 3,
-      "windDirection": 295,
-      "humidity": 95,
+      "windDirection": 335,
+      "humidity": 94,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.20d6c8e8b6a81859fbe80e570be0b936b06baebe.001.1",
+        "event": "Dense Fog Advisory",
+        "severity": "Moderate",
+        "headline": "Dense Fog Advisory issued January 1 at 6:09AM MST until January 1 at 10:00AM MST by NWS Boise ID",
+        "description": "* WHAT...Visibility one quarter mile or less in dense fog.\n\n* WHERE...Lower Treasure Valley and Upper Weiser River.\n\n* WHEN...Until 10 AM MST this morning.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+        "instruction": "If driving, slow down, use your headlights, and leave plenty of\ndistance ahead of you.",
+        "onset": "2027-01-01T06:09:00-07:00",
+        "ends": "2027-01-01T10:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.20d6c8e8b6a81859fbe80e570be0b936b06baebe.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.57&lon=-116.68",
     "snow": {
-      "next24In": 0.1,
-      "next48In": 0.7,
-      "next72In": 4,
+      "next24In": 0.2,
+      "next48In": 0.8,
+      "next72In": 4.1,
       "gridUpdated": "2027-01-01T10:22:50+00:00"
     }
   }
