@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T13:00:00-07:00",
+        "startTime": "2027-01-01T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 54,
         "temperatureUnit": "F",
@@ -365,20 +365,7 @@
         "icon": "https://api.weather.gov/icons/land/night/rain,70/snow,50?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "KSLC",
-      "stationName": "Salt Lake City, Salt Lake City International Airport",
-      "distanceKm": 7.9,
-      "elevationM": 1288.0848,
-      "timestamp": "2027-01-01T19:20:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 48,
-      "windMph": 8,
-      "windGustMph": null,
-      "windDirection": 130,
-      "humidity": 62,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=40.72&lon=-112.03",
     "snow": {

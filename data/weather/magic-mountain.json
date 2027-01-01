@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T13:00:00-07:00",
+        "startTime": "2027-01-01T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 61,
-        "windSpeed": "16 to 26 mph",
-        "windDirection": "SSE",
+        "windSpeed": "12 to 26 mph",
+        "windDirection": "SE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow before 4pm, then rain and snow likely. Mostly cloudy, with a high near 34. South southeast wind 16 to 26 mph, with gusts as high as 40 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+        "detailedForecast": "A chance of snow between 1pm and 4pm, then rain and snow likely. Mostly cloudy, with a high near 34. Southeast wind 12 to 26 mph, with gusts as high as 40 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Joslin Field - Magic Valley Regional Airport",
       "distanceKm": 35.9,
       "elevationM": 1268.8824,
-      "timestamp": "2027-01-01T19:35:00+00:00",
+      "timestamp": "2027-01-01T20:10:00+00:00",
       "textDescription": "Unknown Precipitation",
       "temperatureF": 36,
-      "windMph": null,
-      "windGustMph": null,
-      "windDirection": null,
+      "windMph": 18,
+      "windGustMph": 26,
+      "windDirection": 70,
       "humidity": 93,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 3.7,
-      "next48In": 6.2,
+      "next24In": 3.9,
+      "next48In": 6.3,
       "next72In": 8.7,
       "gridUpdated": "2027-01-01T18:29:31+00:00"
     }
