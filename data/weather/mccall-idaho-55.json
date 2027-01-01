@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-31T21:00:00-07:00",
+        "startTime": "2026-12-31T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 20,
         "temperatureUnit": "F",
-        "precipChance": 62,
+        "precipChance": 68,
         "windSpeed": "0 to 3 mph",
         "windDirection": "SSE",
         "shortForecast": "Light Snow Likely then Patchy Fog",
-        "detailedForecast": "Snow likely and patchy fog before midnight, then patchy fog and a slight chance of snow. Mostly cloudy. Low around 20, with temperatures rising to around 25 overnight. South southeast wind 0 to 3 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,60/snow,20?size=medium"
+        "detailedForecast": "Snow likely before 9pm, then snow likely and patchy fog between 9pm and midnight, then patchy fog and a slight chance of snow. Mostly cloudy. Low around 20, with temperatures rising to around 25 overnight. South southeast wind 0 to 3 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 2 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70/snow,20?size=medium"
       },
       {
         "name": "New Year's Day",
@@ -370,21 +370,21 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2027-01-01T03:45:00+00:00",
+      "timestamp": "2027-01-01T04:00:00+00:00",
       "textDescription": "Light Snow and Fog/Mist",
       "temperatureF": 28,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 40,
+      "windDirection": 0,
       "humidity": 93,
       "representative": true
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=44.91&lon=-116.1",
     "snow": {
-      "next24In": 0.9,
-      "next48In": 2.5,
-      "next72In": 5.4,
+      "next24In": 0.8,
+      "next48In": 2.4,
+      "next72In": 5.3,
       "gridUpdated": "2026-12-31T20:50:48+00:00"
     }
   }
