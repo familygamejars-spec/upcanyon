@@ -12,9 +12,9 @@
     "forecastUpdated": "2027-01-02T13:06:39+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T06:00:00-07:00",
+      "startTime": "2027-01-02T07:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 34,
       "temperatureUnit": "F",
       "precipChance": 100,
       "windSpeed": "2 mph",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T06:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "2 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Patchy Fog",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T07:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 26,
+        "temperatureUnit": "F",
+        "precipChance": 1,
+        "windSpeed": "24 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2027-01-02T06:00:00-07:00",
+        "startTime": "2027-01-02T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -370,8 +370,8 @@
       "stationName": "Jerome County Airport",
       "distanceKm": 90.4,
       "elevationM": 1225.9056,
-      "timestamp": "2027-01-02T12:53:00+00:00",
-      "textDescription": "",
+      "timestamp": "2027-01-02T13:20:00+00:00",
+      "textDescription": "Unknown Precipitation and Fog",
       "temperatureF": 34,
       "windMph": null,
       "windGustMph": null,
@@ -379,13 +379,25 @@
       "humidity": 100,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.25df3f63b6f8fc436a8e2f3c261d4d6f8b5fa676.001.1",
+        "event": "Avalanche Warning",
+        "severity": "Unknown",
+        "headline": "Avalanche Warning issued January 2 at 6:55AM MST by NWS Boise ID",
+        "description": "The following message is transmitted at the request of the Forest\nService Sawtooth Avalanche Center.\n\n...The Forest Service Sawtooth Avalanche Center in Ketchum Idaho\nhas issued a BACKCOUNTRY AVALANCHE WARNING...\n\n* WHAT...The avalanche danger is HIGH.\n\n* WHERE...The southern Sawtooth, Soldier, Smoky, Boulder,\nPioneer, and White Cloud Mountains, including the mountains\nabove the Wood River Valley and those near Galena Summit, Trail\nCreek Summit, and Ketchum, Hailey, Bellevue, Fairfield, and\nCarey. The backcountry avalanche warning does not apply to\nhighway avalanche programs or operating ski areas.\n\n* WHEN...In effect from Sat 05:00 MST to Sun 07:00 MST.\n\n* IMPACTS...An intense storm bringing heavy snow and moderate to\nstrong winds will overload a weak snowpack. Natural and human-\ntriggered avalanches large enough to bury people are almost\ncertain. Very large avalanches, large enough to bury vehicles or\ndestroy a house, may occur naturally.",
+        "instruction": "Very dangerous avalanche conditions exist. Travel in avalanche\nterrain is not recommended. Stay off of and out from below steep\nslopes-slopes steeper than about 30 degrees. Avalanches may be\ntriggered remotely-from flat terrain above, below, and to the\nsides of steep slopes. Natural and human-triggered avalanches may\nrun long distances and can impact gentler terrain below.\n\nConsult WWW.SAWTOOTHAVALANCHE.COM or WWW.AVALANCHE.ORG for more\ndetailed information.\n\nSimilar avalanche danger may exist at locations outside the\ncoverage area of this or any avalanche center.\n\nLAT...LON 4337 11508 4361 11508 4409 11519 4420 11516 4430 11518\n4431 11517 4416 11503 4386 11499 4381 11471 4360 11468\n4348 11451 4340 11455",
+        "onset": "2027-01-02T06:55:00-07:00",
+        "ends": "2027-01-03T07:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25df3f63b6f8fc436a8e2f3c261d4d6f8b5fa676.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
       "next24In": 1.3,
-      "next48In": 5.8,
-      "next72In": 12.2,
-      "gridUpdated": "2027-01-02T06:29:33+00:00"
+      "next48In": 6.8,
+      "next72In": 10.6,
+      "gridUpdated": "2027-01-02T13:06:39+00:00"
     }
   }
 }
