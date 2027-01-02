@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T17:00:00-07:00",
+        "startTime": "2027-01-01T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 45,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "23 mph",
-        "windDirection": "E",
+        "windSpeed": "20 to 23 mph",
+        "windDirection": "ESE",
         "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 45, with temperatures falling to around 43 in the afternoon. East wind around 23 mph, with gusts as high as 33 mph.",
+        "detailedForecast": "Mostly sunny. High near 45, with temperatures falling to around 43 in the afternoon. East southeast wind 20 to 23 mph, with gusts as high as 33 mph.",
         "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 41.9,
       "elevationM": 1370.076,
-      "timestamp": "2027-01-01T23:30:00+00:00",
-      "textDescription": "Clear",
-      "temperatureF": 54,
+      "timestamp": "2027-01-01T23:56:00+00:00",
+      "textDescription": "",
+      "temperatureF": 52,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
-      "humidity": 38,
+      "humidity": 39,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.98&lon=-111.35",
     "snow": {
-      "next24In": 0.1,
+      "next24In": 0.2,
       "next48In": 1.5,
       "next72In": 3,
       "gridUpdated": "2027-01-01T18:31:32+00:00"

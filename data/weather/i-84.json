@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T17:00:00-07:00",
+        "startTime": "2027-01-01T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 48,
         "temperatureUnit": "F",
-        "precipChance": 0,
-        "windSpeed": "12 mph",
-        "windDirection": "ESE",
+        "precipChance": 2,
+        "windSpeed": "6 to 12 mph",
+        "windDirection": "SE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. High near 48, with temperatures falling to around 45 in the afternoon. East southeast wind around 12 mph.",
+        "detailedForecast": "Mostly cloudy. High near 48, with temperatures falling to around 45 in the afternoon. Southeast wind 6 to 12 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -370,20 +370,20 @@
       "stationName": "Ogden-Hinckley Airport",
       "distanceKm": 16.8,
       "elevationM": 1353.312,
-      "timestamp": "2027-01-01T23:30:00+00:00",
+      "timestamp": "2027-01-01T23:55:00+00:00",
       "textDescription": "Mostly Clear",
-      "temperatureF": 43,
-      "windMph": 6,
+      "temperatureF": 39,
+      "windMph": 7,
       "windGustMph": null,
       "windDirection": 320,
-      "humidity": 81,
+      "humidity": 93,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=41.14&lon=-111.83",
     "snow": {
-      "next24In": 0,
-      "next48In": 3.1,
+      "next24In": 0.2,
+      "next48In": 3.2,
       "next72In": 5.9,
       "gridUpdated": "2027-01-01T18:31:32+00:00"
     }

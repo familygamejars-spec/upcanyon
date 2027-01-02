@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T17:00:00-07:00",
+        "startTime": "2027-01-01T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 52,
         "temperatureUnit": "F",
         "precipChance": 1,
-        "windSpeed": "17 mph",
+        "windSpeed": "13 to 17 mph",
         "windDirection": "SSE",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 52. South southeast wind around 17 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny, with a high near 52. South southeast wind 13 to 17 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 17.8,
-      "elevationM": 1400.8608,
-      "timestamp": "2027-01-01T23:15:00+00:00",
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 31.6,
+      "elevationM": 1370.076,
+      "timestamp": "2027-01-01T23:56:00+00:00",
       "textDescription": "",
       "temperatureF": 52,
       "windMph": null,
       "windGustMph": null,
       "windDirection": null,
-      "humidity": 40,
+      "humidity": 39,
       "representative": false
     },
     "alerts": [],

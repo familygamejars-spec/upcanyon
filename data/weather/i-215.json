@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T17:00:00-07:00",
+        "startTime": "2027-01-01T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 53,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "9 mph",
         "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "Partly sunny. High near 53, with temperatures falling to around 51 in the afternoon. South wind around 9 mph.",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "Mostly cloudy. High near 53, with temperatures falling to around 51 in the afternoon. South wind around 9 mph.",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KSVR",
-      "stationName": "South Valley Regional Airport",
-      "distanceKm": 11.5,
-      "elevationM": 1400.8608,
-      "timestamp": "2027-01-01T23:15:00+00:00",
-      "textDescription": "",
-      "temperatureF": 52,
-      "windMph": null,
+      "stationId": "KSLC",
+      "stationName": "Salt Lake City, Salt Lake City International Airport",
+      "distanceKm": 12.4,
+      "elevationM": 1288.0848,
+      "timestamp": "2027-01-01T23:55:00+00:00",
+      "textDescription": "Mostly Clear",
+      "temperatureF": 46,
+      "windMph": 3,
       "windGustMph": null,
-      "windDirection": null,
-      "humidity": 40,
+      "windDirection": 350,
+      "humidity": null,
       "representative": false
     },
     "alerts": [],

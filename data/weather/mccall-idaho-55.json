@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T17:00:00-07:00",
+        "startTime": "2027-01-01T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 32,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 mph",
         "windDirection": "NNE",
         "shortForecast": "Chance Light Snow",
-        "detailedForecast": "A chance of snow. Cloudy, with a high near 32. North northeast wind around 3 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "A chance of snow after 5pm. Mostly cloudy, with a high near 32. North northeast wind around 3 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,50?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2027-01-01T23:30:00+00:00",
+      "timestamp": "2027-01-01T23:55:00+00:00",
       "textDescription": "Cloudy",
-      "temperatureF": 25,
+      "temperatureF": 23,
       "windMph": 5,
       "windGustMph": null,
-      "windDirection": 270,
-      "humidity": 86,
+      "windDirection": 210,
+      "humidity": 93,
       "representative": true
     },
     "alerts": [],
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 3.7,
       "next48In": 5.2,
-      "next72In": 8.2,
+      "next72In": 8.3,
       "gridUpdated": "2027-01-01T21:37:33+00:00"
     }
   }

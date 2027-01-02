@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T17:00:00-07:00",
+        "startTime": "2027-01-01T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
         "temperatureUnit": "F",
         "precipChance": 97,
-        "windSpeed": "15 mph",
-        "windDirection": "E",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and snow. Cloudy, with a high near 35. East wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New snow accumulation of less than one inch possible.",
+        "windSpeed": "16 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "Snow likely before 5pm, then rain and snow. Cloudy, with a high near 35. East northeast wind around 16 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New snow accumulation of around one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 1.5,
+      "next24In": 1.4,
       "next48In": 3.4,
-      "next72In": 6.9,
+      "next72In": 7,
       "gridUpdated": "2027-01-01T21:37:33+00:00"
     }
   }

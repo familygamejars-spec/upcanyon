@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T14:00:00-07:00",
+        "startTime": "2027-01-01T12:00:00-07:00",
         "isDaytime": true,
         "temperature": 38,
         "temperatureUnit": "F",
         "precipChance": 1,
         "windSpeed": "14 to 22 mph",
         "windDirection": "S",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny. High near 38, with temperatures falling to around 35 in the afternoon. South wind 14 to 22 mph.",
-        "icon": "https://api.weather.gov/icons/land/day/wind_sct?size=medium"
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "Partly sunny. High near 38, with temperatures falling to around 35 in the afternoon. South wind 14 to 22 mph.",
+        "icon": "https://api.weather.gov/icons/land/day/wind_bkn?size=medium"
       },
       {
         "name": "Tonight",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KU14",
-      "stationName": "Nephi Municipal Airport",
-      "distanceKm": 20,
-      "elevationM": 1530.7056,
-      "timestamp": "2027-01-01T23:15:00+00:00",
-      "textDescription": "Clear",
+      "stationId": "KPVU",
+      "stationName": "Provo Municipal Airport",
+      "distanceKm": 36.2,
+      "elevationM": 1370.076,
+      "timestamp": "2027-01-01T23:56:00+00:00",
+      "textDescription": "",
       "temperatureF": 52,
-      "windMph": 17,
+      "windMph": null,
       "windGustMph": null,
-      "windDirection": 170,
-      "humidity": 43,
+      "windDirection": null,
+      "humidity": 39,
       "representative": false
     },
     "alerts": [
@@ -394,7 +394,7 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
-      "next24In": 4.8,
+      "next24In": 5.1,
       "next48In": 8.9,
       "next72In": 10.5,
       "gridUpdated": "2027-01-01T18:31:32+00:00"
