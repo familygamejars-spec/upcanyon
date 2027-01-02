@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T22:16:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T21:00:00-08:00",
+      "startTime": "2027-01-01T22:00:00-08:00",
       "isDaytime": false,
       "temperature": 30,
       "temperatureUnit": "F",
-      "precipChance": 1,
+      "precipChance": 38,
       "windSpeed": "8 mph",
       "windDirection": "NE",
-      "shortForecast": "Mostly Cloudy",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T21:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "8 mph",
-        "windDirection": "NE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T22:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T09:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 76,
+        "windSpeed": "3 mph",
+        "windDirection": "SW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T21:00:00-08:00",
+        "startTime": "2027-01-01T22:00:00-08:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "3 to 8 mph",
         "windDirection": "NE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow after 10pm. Cloudy, with a low around 28. Northeast wind 3 to 8 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow. Cloudy, with a low around 28. Northeast wind 3 to 8 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,80?size=medium"
       },
       {
@@ -370,13 +370,13 @@
       "stationName": "Cataldo",
       "distanceKm": 7.9,
       "elevationM": 662.94,
-      "timestamp": "2027-01-02T04:45:00+00:00",
+      "timestamp": "2027-01-02T05:30:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 4,
-      "windGustMph": 5,
-      "windDirection": 335,
-      "humidity": 99,
+      "temperatureF": 32,
+      "windMph": 3,
+      "windGustMph": null,
+      "windDirection": 338,
+      "humidity": 96,
       "representative": true
     },
     "alerts": [

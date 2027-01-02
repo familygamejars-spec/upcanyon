@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T04:01:39+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T22:00:00-07:00",
+      "startTime": "2027-01-01T23:00:00-07:00",
       "isDaytime": false,
-      "temperature": 46,
+      "temperature": 44,
       "temperatureUnit": "F",
       "precipChance": 1,
-      "windSpeed": "8 mph",
-      "windDirection": "ESE",
+      "windSpeed": "7 mph",
+      "windDirection": "SE",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T22:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 46,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "8 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T23:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Chance Light Rain",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T10:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "precipChance": 50,
+        "windSpeed": "8 mph",
+        "windDirection": "S",
+        "shortForecast": "Chance Light Rain",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T22:00:00-07:00",
+        "startTime": "2027-01-01T23:00:00-07:00",
         "isDaytime": false,
         "temperature": 37,
         "temperatureUnit": "F",
@@ -370,13 +370,13 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 1.7,
       "elevationM": 1288.0848,
-      "timestamp": "2027-01-02T05:00:00+00:00",
+      "timestamp": "2027-01-02T05:30:00+00:00",
       "textDescription": "Clear",
-      "temperatureF": 50,
-      "windMph": 3,
+      "temperatureF": 46,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 110,
-      "humidity": 37,
+      "windDirection": 0,
+      "humidity": 46,
       "representative": true
     },
     "alerts": [],
