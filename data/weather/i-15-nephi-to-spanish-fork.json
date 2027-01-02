@@ -9,14 +9,14 @@
     "gridX": 100,
     "gridY": 136,
     "elevationM": 2339.0352,
-    "forecastUpdated": "2027-01-02T07:06:44+00:00",
+    "forecastUpdated": "2027-01-02T08:41:40+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T01:00:00-07:00",
+      "startTime": "2027-01-02T02:00:00-07:00",
       "isDaytime": false,
       "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 1,
+      "precipChance": 7,
       "windSpeed": "32 mph",
       "windDirection": "S",
       "shortForecast": "Mostly Cloudy",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T01:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "32 mph",
-        "windDirection": "S",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T02:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T13:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 94,
+        "windSpeed": "15 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-02T01:00:00-07:00",
+        "startTime": "2027-01-02T02:00:00-07:00",
         "isDaytime": false,
         "temperature": 30,
         "temperatureUnit": "F",
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KPVU",
-      "stationName": "Provo Municipal Airport",
-      "distanceKm": 36.2,
-      "elevationM": 1370.076,
-      "timestamp": "2027-01-02T08:10:00+00:00",
-      "textDescription": "Mostly Clear",
-      "temperatureF": 55,
+      "stationId": "KU14",
+      "stationName": "Nephi Municipal Airport",
+      "distanceKm": 20,
+      "elevationM": 1530.7056,
+      "timestamp": "2027-01-02T08:15:00+00:00",
+      "textDescription": "",
+      "temperatureF": 54,
       "windMph": null,
-      "windGustMph": 31,
+      "windGustMph": null,
       "windDirection": null,
-      "humidity": 24,
+      "humidity": 26,
       "representative": false
     },
     "alerts": [
@@ -395,9 +395,9 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=39.9&lon=-111.77",
     "snow": {
       "next24In": 8.3,
-      "next48In": 9.6,
-      "next72In": 10.8,
-      "gridUpdated": "2027-01-02T07:06:44+00:00"
+      "next48In": 9.7,
+      "next72In": 10.7,
+      "gridUpdated": "2027-01-02T08:41:40+00:00"
     }
   }
 }
