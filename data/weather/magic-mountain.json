@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T06:29:33+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T23:00:00-07:00",
+      "startTime": "2027-01-02T00:00:00-07:00",
       "isDaytime": false,
       "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 37,
-      "windSpeed": "31 mph",
+      "windSpeed": "30 mph",
       "windDirection": "S",
       "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T23:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 37,
-        "windSpeed": "31 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T00:00:00-07:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T11:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 23,
+        "temperatureUnit": "F",
+        "precipChance": 85,
+        "windSpeed": "26 mph",
+        "windDirection": "W",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2027-01-01T23:00:00-07:00",
+        "name": "Overnight",
+        "startTime": "2027-01-02T00:00:00-07:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "14 to 31 mph",
+        "windSpeed": "14 to 30 mph",
         "windDirection": "SSE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy. Low around 28, with temperatures rising to around 31 overnight. South southeast wind 14 to 31 mph, with gusts as high as 44 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,100?size=medium"
+        "detailedForecast": "Snow. Mostly cloudy. Low around 28, with temperatures rising to around 31 overnight. South southeast wind 14 to 30 mph, with gusts as high as 43 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
         "name": "Saturday",
@@ -382,10 +382,10 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.1865&lon=-114.2901",
     "snow": {
-      "next24In": 4.9,
-      "next48In": 7,
-      "next72In": 8.8,
-      "gridUpdated": "2027-01-02T00:39:35+00:00"
+      "next24In": 5.1,
+      "next48In": 6.2,
+      "next72In": 6.6,
+      "gridUpdated": "2027-01-02T06:29:33+00:00"
     }
   }
 }
