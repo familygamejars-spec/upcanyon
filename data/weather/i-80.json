@@ -12,44 +12,18 @@
     "forecastUpdated": "2027-01-02T10:51:16+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T07:00:00-07:00",
+      "startTime": "2027-01-02T09:00:00-07:00",
       "isDaytime": true,
-      "temperature": 42,
+      "temperature": 43,
       "temperatureUnit": "F",
-      "precipChance": 28,
+      "precipChance": 50,
       "windSpeed": "8 mph",
-      "windDirection": "SE",
+      "windDirection": "S",
       "shortForecast": "Chance Light Rain",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T07:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 28,
-        "windSpeed": "8 mph",
-        "windDirection": "SE",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,30?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2027-01-02T08:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "precipChance": 50,
-        "windSpeed": "8 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/rain,50?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T09:00:00-07:00",
@@ -179,20 +153,46 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T19:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 37,
+        "temperatureUnit": "F",
+        "precipChance": 68,
+        "windSpeed": "12 mph",
+        "windDirection": "W",
+        "shortForecast": "Rain And Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T20:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 18,
+        "windSpeed": "7 mph",
+        "windDirection": "W",
+        "shortForecast": "Slight Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
       }
     ],
     "periods": [
       {
         "name": "Today",
-        "startTime": "2027-01-02T06:00:00-07:00",
+        "startTime": "2027-01-02T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 47,
         "temperatureUnit": "F",
         "precipChance": 95,
         "windSpeed": "8 to 13 mph",
-        "windDirection": "S",
+        "windDirection": "SSW",
         "shortForecast": "Light Rain Likely then Rain And Snow",
-        "detailedForecast": "Rain likely before 2pm, then rain and snow. Cloudy. High near 47, with temperatures falling to around 39 in the afternoon. South wind 8 to 13 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "detailedForecast": "Rain likely before 2pm, then rain and snow. Cloudy. High near 47, with temperatures falling to around 39 in the afternoon. South southwest wind 8 to 13 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,70/snow,100?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Salt Lake City, Salt Lake City International Airport",
       "distanceKm": 1.7,
       "elevationM": 1288.0848,
-      "timestamp": "2027-01-02T14:40:00+00:00",
-      "textDescription": "Partly Cloudy and Windy",
+      "timestamp": "2027-01-02T15:40:00+00:00",
+      "textDescription": "Mostly Clear",
       "temperatureF": 46,
-      "windMph": 20,
-      "windGustMph": 25,
-      "windDirection": 190,
+      "windMph": 8,
+      "windGustMph": null,
+      "windDirection": 200,
       "humidity": 61,
       "representative": true
     },
