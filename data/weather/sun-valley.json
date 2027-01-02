@@ -9,34 +9,21 @@
     "gridX": 48,
     "gridY": 94,
     "elevationM": 1829.1048,
-    "forecastUpdated": "2027-01-01T23:01:07+00:00",
+    "forecastUpdated": "2027-01-01T23:30:36+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T16:00:00-07:00",
+      "startTime": "2027-01-01T17:00:00-07:00",
       "isDaytime": true,
       "temperature": 34,
       "temperatureUnit": "F",
-      "precipChance": 64,
-      "windSpeed": "6 mph",
+      "precipChance": 100,
+      "windSpeed": "7 mph",
       "windDirection": "ENE",
-      "shortForecast": "Light Snow Likely",
+      "shortForecast": "Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T16:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 64,
-        "windSpeed": "6 mph",
-        "windDirection": "ENE",
-        "shortForecast": "Light Snow Likely",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T17:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Rain And Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T04:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 91,
+        "windSpeed": "6 mph",
+        "windDirection": "ESE",
+        "shortForecast": "Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
       }
     ],
     "periods": [
       {
         "name": "New Year's Day",
-        "startTime": "2027-01-01T16:00:00-07:00",
+        "startTime": "2027-01-01T17:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
@@ -192,7 +192,7 @@
         "windSpeed": "7 mph",
         "windDirection": "ENE",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy. High near 36, with temperatures falling to around 34 in the afternoon. East northeast wind around 7 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
+        "detailedForecast": "Snow. Cloudy. High near 36, with temperatures falling to around 34 in the afternoon. East northeast wind around 7 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Hailey, Friedman Memorial Airport",
       "distanceKm": 20.7,
       "elevationM": 1620.9264,
-      "timestamp": "2027-01-01T22:55:00+00:00",
-      "textDescription": "Light Snow",
+      "timestamp": "2027-01-01T23:15:00+00:00",
+      "textDescription": "Snow",
       "temperatureF": 28,
-      "windMph": null,
+      "windMph": 11,
       "windGustMph": null,
-      "windDirection": null,
+      "windDirection": 300,
       "humidity": 100,
       "representative": false
     },
@@ -390,25 +390,14 @@
         "onset": "2027-01-01T20:00:00-07:00",
         "ends": "2027-01-02T20:00:00-07:00",
         "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbb45d57f6af1d9b3aad7e27ab48d6f33b8cf6a8.001.1"
-      },
-      {
-        "id": "urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.002.1",
-        "event": "Winter Storm Watch",
-        "severity": "Severe",
-        "headline": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
-        "description": "The Winter Storm Watch has been replaced. Please see the latest information from NWS Pocatello ID on this developing situation.",
-        "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. Call 5 1 1 or visit 511.idaho.gov\nfor the latest road conditions.",
-        "onset": "2026-12-29T23:00:00-07:00",
-        "ends": "2027-01-01T17:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd42af29be9e361fa09a79ef524a2fb229413074.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 10,
+      "next24In": 9.9,
       "next48In": 11.4,
       "next72In": 14.3,
-      "gridUpdated": "2027-01-01T23:01:07+00:00"
+      "gridUpdated": "2027-01-01T23:30:36+00:00"
     }
   }
 }
