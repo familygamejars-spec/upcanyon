@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T11:51:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T04:00:00-08:00",
+      "startTime": "2027-01-02T05:00:00-08:00",
       "isDaytime": false,
-      "temperature": 31,
+      "temperature": 32,
       "temperatureUnit": "F",
       "precipChance": 90,
       "windSpeed": "2 mph",
-      "windDirection": "N",
+      "windDirection": "W",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T04:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 90,
-        "windSpeed": "2 mph",
-        "windDirection": "N",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,90?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T05:00:00-08:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,60?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T16:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 11,
+        "windSpeed": "2 mph",
+        "windDirection": "SE",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "ITD90",
-      "stationName": "Wallace Viaduct",
-      "distanceKm": 1.5,
-      "elevationM": 851.0016,
-      "timestamp": "2027-01-02T12:00:00+00:00",
+      "stationId": "NUCI1",
+      "stationName": "NUCKOLS",
+      "distanceKm": 3.4,
+      "elevationM": 1219.2,
+      "timestamp": "2027-01-02T13:08:00+00:00",
       "textDescription": "",
-      "temperatureF": 31,
-      "windMph": 2,
+      "temperatureF": 29,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 227,
-      "humidity": 99,
+      "windDirection": 271,
+      "humidity": 91,
       "representative": true
     },
     "alerts": [

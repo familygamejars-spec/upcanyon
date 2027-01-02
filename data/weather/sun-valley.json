@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T11:30:54+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T05:00:00-07:00",
-      "isDaytime": false,
+      "startTime": "2027-01-02T06:00:00-07:00",
+      "isDaytime": true,
       "temperature": 31,
       "temperatureUnit": "F",
-      "precipChance": 99,
+      "precipChance": 97,
       "windSpeed": "5 mph",
       "windDirection": "ESE",
       "shortForecast": "Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 99,
-        "windSpeed": "5 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T06:00:00-07:00",
@@ -179,24 +166,24 @@
         "shortForecast": "Mostly Cloudy",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T17:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 4,
+        "windSpeed": "8 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Partly Sunny",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Overnight",
-        "startTime": "2027-01-02T05:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 99,
-        "windSpeed": "5 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Snow",
-        "detailedForecast": "Snow. Cloudy, with a low around 30. East southeast wind around 5 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
-      },
-      {
-        "name": "Saturday",
+        "name": "Today",
         "startTime": "2027-01-02T06:00:00-07:00",
         "isDaytime": true,
         "temperature": 35,
@@ -209,7 +196,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,90?size=medium"
       },
       {
-        "name": "Saturday Night",
+        "name": "Tonight",
         "startTime": "2027-01-02T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 9,
@@ -231,7 +218,7 @@
         "windSpeed": "6 mph",
         "windDirection": "E",
         "shortForecast": "Partly Sunny then Snow",
-        "detailedForecast": "Snow after noon. Partly sunny, with a high near 29. East wind around 6 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 6 inches possible.",
+        "detailedForecast": "Snow after noon. Partly sunny. High near 29, with temperatures falling to around 27 in the afternoon. East wind around 6 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 6 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/bkn/snow,90?size=medium"
       },
       {
@@ -257,7 +244,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SW",
         "shortForecast": "Light Snow Likely",
-        "detailedForecast": "Snow likely. Partly sunny, with a high near 30. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible.",
+        "detailedForecast": "Snow likely. Partly sunny, with a high near 30. Southwest wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 3 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,60?size=medium"
       },
       {
@@ -363,6 +350,19 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "A chance of snow. Partly sunny, with a high near 38. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30?size=medium"
+      },
+      {
+        "name": "Friday Night",
+        "startTime": "2027-01-08T18:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 21,
+        "temperatureUnit": "F",
+        "precipChance": 43,
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "A chance of snow. Mostly cloudy, with a low around 21. Chance of precipitation is 40%. New snow accumulation of less than one inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,40?size=medium"
       }
     ],
     "observation": {
@@ -381,6 +381,17 @@
     },
     "alerts": [
       {
+        "id": "urn:oid:2.49.0.1.840.0.20b86724cf3390e2aeaa32be42219a782cbad9a2.001.1",
+        "event": "Avalanche Warning",
+        "severity": "Unknown",
+        "headline": "Avalanche Warning issued January 2 at 6:29AM MST by NWS Pocatello ID",
+        "description": "AVWPIH\n\n* WHAT...Avalanche warning. The avalanche danger is HIGH.\n\n* WHERE...The southern Sawtooth, Soldier, Smoky, Boulder,\nPioneer, and White Cloud Mountains, including the mountains\nabove the Wood River Valley and those near Galena Summit, Trail\nCreek Summit, and Ketchum, Hailey, Bellevue, Fairfield, and\nCarey. The backcountry avalanche warning does not apply to\nhighway avalanche programs or operating ski areas.\n\n* WHEN...Until 7 AM MST Sunday.\n\n* IMPACTS...An intense storm bringing heavy snow and moderate to\nstrong winds will overload a weak snowpack. Natural and human\ntriggered avalanches large enough to bury people are almost\ncertain. Very large avalanches, large enough to bury vehicles or\ndestroy a house, may occur naturally.",
+        "instruction": "Very dangerous avalanche conditions exist. Travel in avalanche\nterrain is not recommended. Stay off of and out from below steep\nslopes slopes steeper than about 30 degrees. Avalanches may be\ntriggered remotely from flat terrain above, below, and to the\nsides of steep slopes. Natural and human triggered avalanches may\nrun long distances and can impact gentler terrain below.\n\nConsult www.sawtoothavalanche.com or www.avalanche.org for more\ndetailed information.\n\nSimilar avalanche danger may exist at locations outside the\ncoverage area of this or any avalanche center.",
+        "onset": "2027-01-02T06:29:00-07:00",
+        "ends": "2027-01-03T07:00:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.20b86724cf3390e2aeaa32be42219a782cbad9a2.001.1"
+      },
+      {
         "id": "urn:oid:2.49.0.1.840.0.60517250970148b78773ab629aaf4a7802436474.001.1",
         "event": "Winter Storm Warning",
         "severity": "Severe",
@@ -394,9 +405,9 @@
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.68&lon=-114.365",
     "snow": {
-      "next24In": 3,
-      "next48In": 7.8,
-      "next72In": 11.1,
+      "next24In": 2.8,
+      "next48In": 7.5,
+      "next72In": 11,
       "gridUpdated": "2027-01-02T11:30:54+00:00"
     }
   }
