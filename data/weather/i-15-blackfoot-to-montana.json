@@ -184,16 +184,16 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T20:00:00-07:00",
+        "startTime": "2027-01-01T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
-        "precipChance": 39,
-        "windSpeed": "7 mph",
+        "precipChance": 42,
+        "windSpeed": "8 mph",
         "windDirection": "NNE",
-        "shortForecast": "Chance Light Rain",
-        "detailedForecast": "A chance of rain before 2am. Mostly cloudy, with a low around 34. North northeast wind around 7 mph. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/night/rain,40/rain,20?size=medium"
+        "shortForecast": "Chance Rain And Snow",
+        "detailedForecast": "A chance of rain and snow before 2am. Mostly cloudy, with a low around 34. North northeast wind around 8 mph. Chance of precipitation is 40%.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,40/snow,20?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "Rexburg, Rexburg-Madison County Airport",
       "distanceKm": 31.8,
       "elevationM": 1481.0232,
-      "timestamp": "2027-01-02T02:30:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 37,
-      "windMph": 5,
+      "timestamp": "2027-01-02T03:10:00+00:00",
+      "textDescription": "Light Rain",
+      "temperatureF": 36,
+      "windMph": 7,
       "windGustMph": null,
-      "windDirection": 40,
-      "humidity": 81,
+      "windDirection": 30,
+      "humidity": 87,
       "representative": false
     },
     "alerts": [],

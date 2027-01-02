@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T20:00:00-07:00",
+        "startTime": "2027-01-01T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
         "precipChance": 96,
-        "windSpeed": "2 mph",
-        "windDirection": "NNW",
+        "windSpeed": "3 mph",
+        "windDirection": "N",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before midnight, then snow and patchy fog. Cloudy, with a low around 25. North northwest wind around 2 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
+        "detailedForecast": "Snow before midnight, then snow and patchy fog. Cloudy, with a low around 25. North wind around 3 mph. Chance of precipitation is 100%. New snow accumulation of 2 to 4 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,90/snow,100?size=medium"
       },
       {
@@ -370,8 +370,8 @@
       "stationName": "McCall Airport",
       "distanceKm": 1.8,
       "elevationM": 1530.096,
-      "timestamp": "2027-01-02T02:30:00+00:00",
-      "textDescription": "Light Snow and Fog/Mist",
+      "timestamp": "2027-01-02T03:10:00+00:00",
+      "textDescription": "Light Snow",
       "temperatureF": 27,
       "windMph": 0,
       "windGustMph": null,
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 3.4,
       "next48In": 5.3,
-      "next72In": 8.8,
+      "next72In": 8.9,
       "gridUpdated": "2027-01-02T00:39:35+00:00"
     }
   }

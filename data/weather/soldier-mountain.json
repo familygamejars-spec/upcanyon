@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T20:00:00-07:00",
+        "startTime": "2027-01-01T18:00:00-07:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "10 mph",
+        "windSpeed": "8 to 12 mph",
         "windDirection": "ESE",
         "shortForecast": "Snow",
-        "detailedForecast": "Snow before 11pm, then rain and snow. Cloudy. Low around 31, with temperatures rising to around 35 overnight. East southeast wind around 10 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+        "detailedForecast": "Snow before 11pm, then rain and snow. Cloudy. Low around 31, with temperatures rising to around 35 overnight. East southeast wind 8 to 12 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
         "icon": "https://api.weather.gov/icons/land/night/snow,100?size=medium"
       },
       {
@@ -366,24 +366,24 @@
       }
     ],
     "observation": {
-      "stationId": "KGNG",
-      "stationName": "Gooding Municipal Airport",
-      "distanceKm": 64,
-      "elevationM": 1137.5136,
-      "timestamp": "2027-01-02T00:54:00+00:00",
-      "textDescription": "Cloudy and Windy",
-      "temperatureF": 36,
-      "windMph": 20,
-      "windGustMph": null,
-      "windDirection": 70,
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 20.2,
+      "elevationM": 1535.8872,
+      "timestamp": "2027-01-02T02:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 32,
+      "windMph": 17,
+      "windGustMph": 23,
+      "windDirection": 93.2,
       "humidity": 100,
       "representative": false
     },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.4897&lon=-114.8405",
     "snow": {
-      "next24In": 3.6,
-      "next48In": 6.5,
+      "next24In": 3.3,
+      "next48In": 6.4,
       "next72In": 11.9,
       "gridUpdated": "2027-01-02T00:39:35+00:00"
     }
