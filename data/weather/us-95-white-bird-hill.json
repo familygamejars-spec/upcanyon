@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T20:01:02+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T20:00:00-07:00",
+      "startTime": "2027-01-01T21:00:00-07:00",
       "isDaytime": false,
       "temperature": 31,
       "temperatureUnit": "F",
-      "precipChance": 25,
-      "windSpeed": "2 mph",
+      "precipChance": 22,
+      "windSpeed": "1 mph",
       "windDirection": "NNE",
-      "shortForecast": "Chance Light Snow",
+      "shortForecast": "Slight Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T20:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 31,
-        "temperatureUnit": "F",
-        "precipChance": 25,
-        "windSpeed": "2 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Chance Light Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T21:00:00-07:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T08:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "precipChance": 83,
+        "windSpeed": "2 mph",
+        "windDirection": "WNW",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T20:00:00-07:00",
+        "startTime": "2027-01-01T21:00:00-07:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "NE",
         "shortForecast": "Light Snow",
         "detailedForecast": "Snow. Mostly cloudy, with a low around 29. Northeast wind around 2 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,80?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,80?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,26 +370,26 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2027-01-02T02:55:00+00:00",
-      "textDescription": "",
+      "timestamp": "2027-01-02T03:35:00+00:00",
+      "textDescription": "Clear",
       "temperatureF": 31,
-      "windMph": 3,
+      "windMph": 0,
       "windGustMph": null,
-      "windDirection": 220,
-      "humidity": 95,
+      "windDirection": 0,
+      "humidity": 96,
       "representative": false
     },
     "alerts": [
       {
-        "id": "urn:oid:2.49.0.1.840.0.d263de88275e07c0ea8db282817c8f02403bff8e.002.1",
+        "id": "urn:oid:2.49.0.1.840.0.ea3120a4d325ecd6908cddf1d8b088c6fcc96c99.002.1",
         "event": "Winter Weather Advisory",
         "severity": "Moderate",
-        "headline": "Winter Weather Advisory issued January 1 at 11:29AM MST until January 2 at 11:00AM MST by NWS Missoula MT",
-        "description": "* WHAT...Snow expected. Total snow accumulations between 1 to 3\ninches.\n\n* WHERE...White Bird Grade, Grangeville and vicinity, Highway 95\nSlate Creek to Riggins, Camas Prairie, and Greer Grade.\n\n* WHEN...From 10 PM this evening to 10 AM PST Saturday.\n\n* IMPACTS...Plan on slippery road conditions.",
+        "headline": "Winter Weather Advisory issued January 1 at 8:35PM MST until January 2 at 11:00AM MST by NWS Missoula MT",
+        "description": "* WHAT...Snow expected. Total snow accumulations between 1 to 3\ninches.\n\n* WHERE...Camas Prairie, Greer Grade, Grangeville and vicinity,\nHighway 95 Slate Creek to Riggins, and White Bird Grade.\n\n* WHEN...Until 10 AM PST Saturday.\n\n* IMPACTS...Plan on slippery road conditions.",
         "instruction": "Slow down and use caution while traveling. The latest road conditions\nfor the state you are calling from can be obtained by calling 5 1 1.",
         "onset": "2027-01-01T23:00:00-07:00",
         "ends": "2027-01-02T11:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d263de88275e07c0ea8db282817c8f02403bff8e.002.1"
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea3120a4d325ecd6908cddf1d8b088c6fcc96c99.002.1"
       }
     ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=45.82&lon=-116.24",
