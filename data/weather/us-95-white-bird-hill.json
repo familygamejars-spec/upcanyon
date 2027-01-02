@@ -184,7 +184,7 @@
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T21:00:00-07:00",
+        "startTime": "2027-01-01T19:00:00-07:00",
         "isDaytime": false,
         "temperature": 29,
         "temperatureUnit": "F",
@@ -193,7 +193,7 @@
         "windDirection": "NE",
         "shortForecast": "Light Snow",
         "detailedForecast": "Snow. Mostly cloudy, with a low around 29. Northeast wind around 2 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,20/snow,80?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/snow,30/snow,80?size=medium"
       },
       {
         "name": "Saturday",
@@ -370,13 +370,13 @@
       "stationName": "Grangeville - Idaho County Airport",
       "distanceKm": 15.8,
       "elevationM": 1001.8776,
-      "timestamp": "2027-01-02T03:35:00+00:00",
+      "timestamp": "2027-01-02T03:55:00+00:00",
       "textDescription": "Clear",
       "temperatureF": 31,
       "windMph": 0,
       "windGustMph": null,
       "windDirection": 0,
-      "humidity": 96,
+      "humidity": 95,
       "representative": false
     },
     "alerts": [
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 2.4,
       "next48In": 2.5,
-      "next72In": 2.7,
+      "next72In": 2.8,
       "gridUpdated": "2027-01-01T20:01:02+00:00"
     }
   }
