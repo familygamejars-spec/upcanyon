@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2027-01-02T07:00:00-07:00",
+        "startTime": "2027-01-02T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "2 to 28 mph",
-        "windDirection": "WNW",
+        "windSpeed": "8 to 28 mph",
+        "windDirection": "W",
         "shortForecast": "Rain And Snow",
-        "detailedForecast": "Rain and patchy fog before 8am, then rain and snow between 8am and 2pm. Mostly cloudy. High near 34, with temperatures falling to around 25 in the afternoon. West northwest wind 2 to 28 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
+        "detailedForecast": "Rain and snow before 2pm. Mostly cloudy. High near 34, with temperatures falling to around 25 in the afternoon. West wind 8 to 28 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,50?size=medium"
       },
       {
@@ -382,9 +382,9 @@
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43.33&lon=-114.95",
     "snow": {
-      "next24In": 0.8,
+      "next24In": 0.7,
       "next48In": 4.4,
-      "next72In": 8,
+      "next72In": 8.1,
       "gridUpdated": "2027-01-02T13:06:39+00:00"
     }
   }

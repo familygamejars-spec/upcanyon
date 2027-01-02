@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2027-01-02T07:00:00-07:00",
+        "startTime": "2027-01-02T09:00:00-07:00",
         "isDaytime": true,
         "temperature": 46,
         "temperatureUnit": "F",
         "precipChance": 97,
-        "windSpeed": "6 to 10 mph",
+        "windSpeed": "6 to 9 mph",
         "windDirection": "S",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain before 2pm, then rain and snow between 2pm and 5pm, then rain and snow likely. Cloudy. High near 46, with temperatures falling to around 38 in the afternoon. South wind 6 to 10 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain before 2pm, then rain and snow between 2pm and 5pm, then rain and snow likely. Cloudy. High near 46, with temperatures falling to around 38 in the afternoon. South wind 6 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/rain,80/snow,100?size=medium"
       },
       {
@@ -370,12 +370,12 @@
       "stationName": "Provo Municipal Airport",
       "distanceKm": 5.3,
       "elevationM": 1370.076,
-      "timestamp": "2027-01-02T15:40:00+00:00",
+      "timestamp": "2027-01-02T16:10:00+00:00",
       "textDescription": "Cloudy",
       "temperatureF": 46,
-      "windMph": null,
-      "windGustMph": 32,
-      "windDirection": null,
+      "windMph": 18,
+      "windGustMph": null,
+      "windDirection": 170,
       "humidity": 53,
       "representative": true
     },
