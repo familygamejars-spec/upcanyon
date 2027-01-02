@@ -1149,7 +1149,7 @@
       "type": "incident",
       "subType": "traffic incident",
       "category": "Crash",
-      "description": "Crash, WB SR-201 at MP 15, SLC. Right Shoulder Blocked.",
+      "description": "Crash, WB SR-201 at MP 15, SLC. Right Lane (of 3 Lanes) Blocked, Right Shoulder Blocked.",
       "location": "",
       "county": "Salt Lake",
       "lanesAffected": "Blocked",
@@ -1157,8 +1157,27 @@
       "severity": "Minor",
       "lat": 40.72399,
       "lon": -111.94017,
-      "reported": "2027-01-02T07:24:59.000Z",
-      "start": "2027-01-02T07:24:59.000Z",
+      "reported": "2027-01-02T07:37:06.000Z",
+      "start": "2027-01-02T07:37:06.000Z",
+      "plannedEnd": null
+    },
+    {
+      "id": 41834,
+      "roadway": "I-15",
+      "direction": "SB",
+      "type": "incident",
+      "subType": "traffic incident",
+      "category": "Crash",
+      "description": "Crash, SB I-15 at MP 7 (N of Bluff St, St George). Closed.",
+      "location": "",
+      "county": "Washington",
+      "lanesAffected": "Closed",
+      "fullClosure": true,
+      "severity": "Major",
+      "lat": 37.1118,
+      "lon": -113.5573,
+      "reported": "2027-01-02T07:32:33.000Z",
+      "start": "2027-01-02T07:32:33.000Z",
       "plannedEnd": null
     }
   ]
