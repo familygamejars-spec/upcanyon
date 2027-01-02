@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T10:51:16+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T04:00:00-07:00",
+      "startTime": "2027-01-02T05:00:00-07:00",
       "isDaytime": false,
-      "temperature": 41,
+      "temperature": 40,
       "temperatureUnit": "F",
-      "precipChance": 1,
+      "precipChance": 24,
       "windSpeed": "7 mph",
-      "windDirection": "ESE",
-      "shortForecast": "Mostly Cloudy",
+      "windDirection": "SE",
+      "shortForecast": "Slight Chance Rain And Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,20?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T04:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "precipChance": 1,
-        "windSpeed": "7 mph",
-        "windDirection": "ESE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T05:00:00-07:00",
@@ -172,6 +159,19 @@
         "startTime": "2027-01-02T15:00:00-07:00",
         "isDaytime": true,
         "temperature": 39,
+        "temperatureUnit": "F",
+        "precipChance": 97,
+        "windSpeed": "15 mph",
+        "windDirection": "SSW",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T16:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 97,
         "windSpeed": "15 mph",
