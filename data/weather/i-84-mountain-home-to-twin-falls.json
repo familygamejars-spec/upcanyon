@@ -365,7 +365,20 @@
         "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=medium"
       }
     ],
-    "observation": null,
+    "observation": {
+      "stationId": "KGNG",
+      "stationName": "Gooding Municipal Airport",
+      "distanceKm": 44.5,
+      "elevationM": 1137.5136,
+      "timestamp": "2027-01-02T07:14:00+00:00",
+      "textDescription": "Cloudy",
+      "temperatureF": 39,
+      "windMph": 13,
+      "windGustMph": null,
+      "windDirection": 70,
+      "humidity": 100,
+      "representative": false
+    },
     "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=43&lon=-115.3",
     "snow": {
