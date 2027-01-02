@@ -12,7 +12,7 @@
     "forecastUpdated": "2027-01-02T06:17:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T00:00:00-08:00",
+      "startTime": "2027-01-02T01:00:00-08:00",
       "isDaytime": false,
       "temperature": 34,
       "temperatureUnit": "F",
@@ -24,19 +24,6 @@
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T00:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "precipChance": 12,
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T01:00:00-08:00",
@@ -172,6 +159,19 @@
         "startTime": "2027-01-02T11:00:00-08:00",
         "isDaytime": true,
         "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 27,
+        "windSpeed": "5 mph",
+        "windDirection": "W",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,30?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T12:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 33,
         "temperatureUnit": "F",
         "precipChance": 27,
         "windSpeed": "5 mph",
@@ -370,13 +370,13 @@
       "stationName": "POTLATCH",
       "distanceKm": 0.8,
       "elevationM": 774.8016,
-      "timestamp": "2027-01-02T08:11:00+00:00",
+      "timestamp": "2027-01-02T09:11:00+00:00",
       "textDescription": "",
-      "temperatureF": 33,
+      "temperatureF": 32,
       "windMph": 0,
-      "windGustMph": null,
-      "windDirection": 80,
-      "humidity": 88,
+      "windGustMph": 1,
+      "windDirection": 344,
+      "humidity": 92,
       "representative": true
     },
     "alerts": [],
