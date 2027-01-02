@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Today",
-        "startTime": "2027-01-02T09:00:00-07:00",
+        "startTime": "2027-01-02T07:00:00-07:00",
         "isDaytime": true,
         "temperature": 36,
         "temperatureUnit": "F",
         "precipChance": 100,
-        "windSpeed": "5 to 20 mph",
-        "windDirection": "NNW",
-        "shortForecast": "Light Snow",
-        "detailedForecast": "Snow before 3pm. Mostly cloudy. High near 36, with temperatures falling to around 27 in the afternoon. North northwest wind 5 to 20 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
+        "windSpeed": "2 to 20 mph",
+        "windDirection": "ENE",
+        "shortForecast": "Patchy Fog",
+        "detailedForecast": "Patchy fog and rain and snow before 3pm. Mostly cloudy. High near 36, with temperatures falling to around 27 in the afternoon. East northeast wind 2 to 20 mph, with gusts as high as 33 mph. Chance of precipitation is 100%. New snow accumulation of 1 to 2 inches possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,100/snow,60?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "FAFI",
-      "stationName": "FAIRFIELD",
-      "distanceKm": 20.2,
-      "elevationM": 1535.8872,
-      "timestamp": "2027-01-02T15:00:00+00:00",
-      "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 5,
-      "windGustMph": 8,
-      "windDirection": 157.6,
-      "humidity": 99,
+      "stationId": "KJER",
+      "stationName": "Jerome County Airport",
+      "distanceKm": 90.4,
+      "elevationM": 1225.9056,
+      "timestamp": "2027-01-02T16:35:00+00:00",
+      "textDescription": "Snow and Freezing Fog",
+      "temperatureF": 30,
+      "windMph": 23,
+      "windGustMph": 29,
+      "windDirection": 260,
+      "humidity": 100,
       "representative": false
     },
     "alerts": [
@@ -396,7 +396,7 @@
     "snow": {
       "next24In": 0.8,
       "next48In": 6.6,
-      "next72In": 11.7,
+      "next72In": 11.9,
       "gridUpdated": "2027-01-02T13:06:39+00:00"
     }
   }

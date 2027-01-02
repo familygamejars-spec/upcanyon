@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T15:41:18+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T09:00:00-07:00",
+      "startTime": "2027-01-02T10:00:00-07:00",
       "isDaytime": true,
-      "temperature": 35,
+      "temperature": 33,
       "temperatureUnit": "F",
-      "precipChance": 100,
-      "windSpeed": "16 mph",
+      "precipChance": 88,
+      "windSpeed": "25 mph",
       "windDirection": "WSW",
-      "shortForecast": "Rain And Snow",
+      "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,90?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "precipChance": 100,
-        "windSpeed": "16 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Rain And Snow",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/snow,100?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T10:00:00-07:00",
@@ -174,6 +161,19 @@
         "temperature": 30,
         "temperatureUnit": "F",
         "precipChance": 1,
+        "windSpeed": "35 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Mostly Cloudy",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/wind_bkn?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 0,
         "windSpeed": "35 mph",
         "windDirection": "WSW",
         "shortForecast": "Mostly Cloudy",
@@ -370,28 +370,16 @@
       "stationName": "Burley Municipal Airport",
       "distanceKm": 14.7,
       "elevationM": 1260.9576,
-      "timestamp": "2027-01-02T16:10:00+00:00",
-      "textDescription": "Heavy Snow and Freezing Fog",
-      "temperatureF": 30,
+      "timestamp": "2027-01-02T16:44:00+00:00",
+      "textDescription": "Windy",
+      "temperatureF": 31,
       "windMph": 21,
-      "windGustMph": 29,
-      "windDirection": 250,
-      "humidity": 100,
+      "windGustMph": null,
+      "windDirection": 260,
+      "humidity": 96,
       "representative": false
     },
-    "alerts": [
-      {
-        "id": "urn:oid:2.49.0.1.840.0.e6126c6ce6f36bd5dc93ed1210cb26b4424074ea.001.1",
-        "event": "Special Weather Statement",
-        "severity": "Moderate",
-        "headline": "Special Weather Statement issued January 2 at 9:02AM MST by NWS Pocatello ID",
-        "description": "At 902 AM MST, Doppler radar was tracking the leading edge of an area\nof heavy snow extending from near Craters of the Moon to Coldwater to\nnear Conner Summit, moving northeast at 25 mph. Visibility is down to\none half to one quarter mile at times along with gusts of 25 to 35\nmph.\n\nLocations impacted include...\nPocatello, Blackfoot, Burley, Rupert, American Falls, Heyburn,\nMalta, Neeley, Lake Walcott, American Falls Reservoir, Chubbuck,\nAberdeen, Paul, Oakley, Declo, Rockland, Albion, Minidoka and\nAtomic City.",
-        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions. Use extra caution if you must travel into or\nthrough this area of snow. Rapid changes in visibility and\npotentially slick roads are likely to lead to accidents. Be prepared\nfor snow or ice covered roads. Slow down and allow extra time when\ntraveling.",
-        "onset": "2027-01-02T09:02:00-07:00",
-        "ends": "2027-01-02T10:00:00-07:00",
-        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6126c6ce6f36bd5dc93ed1210cb26b4424074ea.001.1"
-      }
-    ],
+    "alerts": [],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.5&lon=-113.6",
     "snow": {
       "next24In": 1.1,
