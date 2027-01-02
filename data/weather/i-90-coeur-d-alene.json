@@ -12,18 +12,31 @@
     "forecastUpdated": "2027-01-02T11:51:19+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T06:00:00-08:00",
-      "isDaytime": true,
+      "startTime": "2027-01-02T05:00:00-08:00",
+      "isDaytime": false,
       "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 80,
-      "windSpeed": "2 mph",
+      "windSpeed": "3 mph",
       "windDirection": "N",
       "shortForecast": "Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
     },
     "hourly": [
+      {
+        "name": "",
+        "startTime": "2027-01-02T05:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 80,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=small"
+      },
       {
         "name": "",
         "startTime": "2027-01-02T06:00:00-08:00",
@@ -166,24 +179,24 @@
         "shortForecast": "Partly Sunny",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
-      {
-        "name": "",
-        "startTime": "2027-01-02T17:00:00-08:00",
-        "isDaytime": true,
-        "temperature": 28,
-        "temperatureUnit": "F",
-        "precipChance": 9,
-        "windSpeed": "3 mph",
-        "windDirection": "S",
-        "shortForecast": "Partly Sunny",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Today",
+        "name": "Overnight",
+        "startTime": "2027-01-02T05:00:00-08:00",
+        "isDaytime": false,
+        "temperature": 29,
+        "temperatureUnit": "F",
+        "precipChance": 80,
+        "windSpeed": "3 mph",
+        "windDirection": "N",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "Snow. Cloudy, with a low around 29. North wind around 3 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
+        "icon": "https://api.weather.gov/icons/land/night/snow,80?size=medium"
+      },
+      {
+        "name": "Saturday",
         "startTime": "2027-01-02T06:00:00-08:00",
         "isDaytime": true,
         "temperature": 30,
@@ -196,7 +209,7 @@
         "icon": "https://api.weather.gov/icons/land/day/snow,80/snow,50?size=medium"
       },
       {
-        "name": "Tonight",
+        "name": "Saturday Night",
         "startTime": "2027-01-02T18:00:00-08:00",
         "isDaytime": false,
         "temperature": 23,
@@ -244,7 +257,7 @@
         "windSpeed": "5 mph",
         "windDirection": "SE",
         "shortForecast": "Light Snow",
-        "detailedForecast": "Snow. Mostly cloudy, with a high near 33. Southeast wind around 5 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
+        "detailedForecast": "Snow. Mostly cloudy, with a high near 33. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
         "icon": "https://api.weather.gov/icons/land/day/snow,30/snow,90?size=medium"
       },
       {
@@ -350,35 +363,9 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "Rain and snow likely. Mostly cloudy, with a high near 38. Chance of precipitation is 70%.",
         "icon": "https://api.weather.gov/icons/land/day/snow,70/snow,60?size=medium"
-      },
-      {
-        "name": "Friday Night",
-        "startTime": "2027-01-08T18:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 43,
-        "windSpeed": "6 mph",
-        "windDirection": "SE",
-        "shortForecast": "Chance Rain And Snow",
-        "detailedForecast": "A chance of rain and snow. Mostly cloudy, with a low around 32. Chance of precipitation is 40%.",
-        "icon": "https://api.weather.gov/icons/land/night/snow,40?size=medium"
       }
     ],
-    "observation": {
-      "stationId": "ITDA6",
-      "stationName": "Cataldo",
-      "distanceKm": 7.9,
-      "elevationM": 662.94,
-      "timestamp": "2027-01-02T13:30:00+00:00",
-      "textDescription": "",
-      "temperatureF": 33,
-      "windMph": 1,
-      "windGustMph": null,
-      "windDirection": 203,
-      "humidity": 95,
-      "representative": true
-    },
+    "observation": null,
     "alerts": [
       {
         "id": "urn:oid:2.49.0.1.840.0.25eacde0a2b143568c21d3b6833fbc3097629b03.001.1",
