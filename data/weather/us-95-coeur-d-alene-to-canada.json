@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T06:17:32+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T23:00:00-08:00",
+      "startTime": "2027-01-02T00:00:00-08:00",
       "isDaytime": false,
       "temperature": 33,
       "temperatureUnit": "F",
       "precipChance": 11,
-      "windSpeed": "12 mph",
+      "windSpeed": "13 mph",
       "windDirection": "N",
       "shortForecast": "Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T23:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 33,
-        "temperatureUnit": "F",
-        "precipChance": 11,
-        "windSpeed": "12 mph",
-        "windDirection": "N",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T00:00:00-08:00",
@@ -179,21 +166,34 @@
         "shortForecast": "Chance Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T11:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "precipChance": 42,
+        "windSpeed": "2 mph",
+        "windDirection": "N",
+        "shortForecast": "Chance Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
       }
     ],
     "periods": [
       {
-        "name": "Tonight",
-        "startTime": "2027-01-01T23:00:00-08:00",
+        "name": "Overnight",
+        "startTime": "2027-01-02T00:00:00-08:00",
         "isDaytime": false,
         "temperature": 31,
         "temperatureUnit": "F",
         "precipChance": 70,
         "windSpeed": "9 to 13 mph",
         "windDirection": "N",
-        "shortForecast": "Cloudy then Light Snow Likely",
+        "shortForecast": "Light Snow Likely",
         "detailedForecast": "Snow likely after 4am. Cloudy, with a low around 31. North wind 9 to 13 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
-        "icon": "https://api.weather.gov/icons/land/night/ovc/snow,70?size=medium"
+        "icon": "https://api.weather.gov/icons/land/night/snow,70?size=medium"
       },
       {
         "name": "Saturday",
@@ -384,7 +384,7 @@
     "snow": {
       "next24In": 0.3,
       "next48In": 1.4,
-      "next72In": 2,
+      "next72In": 2.1,
       "gridUpdated": "2027-01-02T06:17:32+00:00"
     }
   }

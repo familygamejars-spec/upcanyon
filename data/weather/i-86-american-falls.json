@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T06:31:01+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T00:00:00-07:00",
+      "startTime": "2027-01-02T01:00:00-07:00",
       "isDaytime": false,
-      "temperature": 38,
+      "temperature": 37,
       "temperatureUnit": "F",
-      "precipChance": 4,
+      "precipChance": 7,
       "windSpeed": "10 mph",
-      "windDirection": "NNE",
-      "shortForecast": "Cloudy",
+      "windDirection": "NE",
+      "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
+      "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T00:00:00-07:00",
-        "isDaytime": false,
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "precipChance": 4,
-        "windSpeed": "10 mph",
-        "windDirection": "NNE",
-        "shortForecast": "Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/ovc?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T01:00:00-07:00",
@@ -179,20 +166,33 @@
         "shortForecast": "Rain And Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T12:00:00-07:00",
+        "isDaytime": true,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "precipChance": 83,
+        "windSpeed": "24 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Rain And Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-02T00:00:00-07:00",
+        "startTime": "2027-01-02T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 34,
         "temperatureUnit": "F",
         "precipChance": 12,
         "windSpeed": "10 mph",
-        "windDirection": "NNE",
+        "windDirection": "NE",
         "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "Mostly cloudy. Low around 34, with temperatures rising to around 36 overnight. North northeast wind around 10 mph.",
+        "detailedForecast": "Mostly cloudy. Low around 34, with temperatures rising to around 36 overnight. Northeast wind around 10 mph.",
         "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium"
       },
       {
