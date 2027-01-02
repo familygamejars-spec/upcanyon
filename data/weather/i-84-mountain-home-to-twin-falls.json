@@ -184,15 +184,15 @@
     "periods": [
       {
         "name": "Overnight",
-        "startTime": "2027-01-02T02:00:00-07:00",
+        "startTime": "2027-01-02T01:00:00-07:00",
         "isDaytime": false,
         "temperature": 37,
         "temperatureUnit": "F",
         "precipChance": 98,
         "windSpeed": "5 to 8 mph",
-        "windDirection": "WNW",
+        "windDirection": "NW",
         "shortForecast": "Light Rain",
-        "detailedForecast": "Rain. Cloudy, with a low around 37. West northwest wind 5 to 8 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "detailedForecast": "Rain. Cloudy, with a low around 37. Northwest wind 5 to 8 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
         "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium"
       },
       {
@@ -366,17 +366,17 @@
       }
     ],
     "observation": {
-      "stationId": "KGNG",
-      "stationName": "Gooding Municipal Airport",
-      "distanceKm": 44.5,
-      "elevationM": 1137.5136,
-      "timestamp": "2027-01-02T08:54:00+00:00",
-      "textDescription": "Cloudy",
-      "temperatureF": 39,
-      "windMph": 10,
-      "windGustMph": null,
-      "windDirection": 70,
-      "humidity": 100,
+      "stationId": "FAFI",
+      "stationName": "FAIRFIELD",
+      "distanceKm": 51.6,
+      "elevationM": 1535.8872,
+      "timestamp": "2027-01-02T10:00:00+00:00",
+      "textDescription": "",
+      "temperatureF": 34,
+      "windMph": 13,
+      "windGustMph": 16,
+      "windDirection": 104.5,
+      "humidity": 99,
       "representative": false
     },
     "alerts": [],
