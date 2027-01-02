@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-02T15:41:18+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-02T09:00:00-07:00",
+      "startTime": "2027-01-02T10:00:00-07:00",
       "isDaytime": true,
       "temperature": 32,
       "temperatureUnit": "F",
-      "precipChance": 14,
-      "windSpeed": "8 mph",
-      "windDirection": "SSE",
-      "shortForecast": "Mostly Cloudy",
+      "precipChance": 36,
+      "windSpeed": "6 mph",
+      "windDirection": "S",
+      "shortForecast": "Chance Light Snow",
       "detailedForecast": "",
-      "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
+      "icon": "https://api.weather.gov/icons/land/day/snow,40?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-02T09:00:00-07:00",
-        "isDaytime": true,
-        "temperature": 32,
-        "temperatureUnit": "F",
-        "precipChance": 14,
-        "windSpeed": "8 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/day/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-02T10:00:00-07:00",
@@ -179,6 +166,19 @@
         "shortForecast": "Light Snow Likely",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/night/snow,70?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T21:00:00-07:00",
+        "isDaytime": false,
+        "temperature": 22,
+        "temperatureUnit": "F",
+        "precipChance": 57,
+        "windSpeed": "23 mph",
+        "windDirection": "WSW",
+        "shortForecast": "Light Snow Likely",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/night/snow,60?size=small"
       }
     ],
     "periods": [
@@ -370,16 +370,28 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 26.2,
       "elevationM": 1403.604,
-      "timestamp": "2027-01-02T16:30:00+00:00",
+      "timestamp": "2027-01-02T17:00:00+00:00",
       "textDescription": "",
       "temperatureF": 39,
-      "windMph": 2,
+      "windMph": 1,
       "windGustMph": null,
-      "windDirection": 109,
-      "humidity": 72,
+      "windDirection": 227,
+      "humidity": 73,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.696a76e241978e5c8f54cba92f3a484c73265e24.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued January 2 at 10:22AM MST by NWS Pocatello ID",
+        "description": "At 1022 AM MST, Doppler radar was tracking an area of moderate to\nheavy snow along a line from 6 miles northwest of Southeast Inl to 8\nmiles northeast of Juniper, moving east at 20 mph. Visibilities down\nto between one half and one quarter mile are likely along with gusts\n25 to 35 mph.\n\nLocations impacted include...\nSouthern Idaho Falls, Pocatello, Blackfoot, American Falls,\nMcCammon, Lava Hot Springs, Malta, American Falls Reservoir,\nNeeley, Lake Walcott, Goshen, Chubbuck, Shelley, Aberdeen, Inkom,\nRoberts, Firth, Arimo, Rockland and Minidoka.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions. Use extra caution if you must travel into or\nthrough this area of snow. Rapid changes in visibility and\npotentially slick roads are likely to lead to accidents. Be prepared\nfor snow or ice covered roads. Slow down and allow extra time when\ntraveling.",
+        "onset": "2027-01-02T10:22:00-07:00",
+        "ends": "2027-01-02T11:15:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.696a76e241978e5c8f54cba92f3a484c73265e24.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.7735&lon=-112.1527",
     "snow": {
       "next24In": 4.8,

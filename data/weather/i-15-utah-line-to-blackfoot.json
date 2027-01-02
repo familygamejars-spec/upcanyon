@@ -370,16 +370,28 @@
       "stationName": "Pocatello (Monte Vista)",
       "distanceKm": 34,
       "elevationM": 1403.604,
-      "timestamp": "2027-01-02T16:30:00+00:00",
+      "timestamp": "2027-01-02T17:00:00+00:00",
       "textDescription": "",
       "temperatureF": 39,
-      "windMph": 2,
+      "windMph": 1,
       "windGustMph": null,
-      "windDirection": 109,
-      "humidity": 72,
+      "windDirection": 227,
+      "humidity": 73,
       "representative": false
     },
-    "alerts": [],
+    "alerts": [
+      {
+        "id": "urn:oid:2.49.0.1.840.0.696a76e241978e5c8f54cba92f3a484c73265e24.001.1",
+        "event": "Special Weather Statement",
+        "severity": "Moderate",
+        "headline": "Special Weather Statement issued January 2 at 10:22AM MST by NWS Pocatello ID",
+        "description": "At 1022 AM MST, Doppler radar was tracking an area of moderate to\nheavy snow along a line from 6 miles northwest of Southeast Inl to 8\nmiles northeast of Juniper, moving east at 20 mph. Visibilities down\nto between one half and one quarter mile are likely along with gusts\n25 to 35 mph.\n\nLocations impacted include...\nSouthern Idaho Falls, Pocatello, Blackfoot, American Falls,\nMcCammon, Lava Hot Springs, Malta, American Falls Reservoir,\nNeeley, Lake Walcott, Goshen, Chubbuck, Shelley, Aberdeen, Inkom,\nRoberts, Firth, Arimo, Rockland and Minidoka.",
+        "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions. Use extra caution if you must travel into or\nthrough this area of snow. Rapid changes in visibility and\npotentially slick roads are likely to lead to accidents. Be prepared\nfor snow or ice covered roads. Slow down and allow extra time when\ntraveling.",
+        "onset": "2027-01-02T10:22:00-07:00",
+        "ends": "2027-01-02T11:15:00-07:00",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.696a76e241978e5c8f54cba92f3a484c73265e24.001.1"
+      }
+    ],
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=42.6&lon=-112.3",
     "snow": {
       "next24In": 2.8,
