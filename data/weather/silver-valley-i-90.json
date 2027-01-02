@@ -12,31 +12,18 @@
     "forecastUpdated": "2027-01-01T22:16:13+00:00",
     "nowForecast": {
       "name": "",
-      "startTime": "2027-01-01T20:00:00-08:00",
+      "startTime": "2027-01-01T21:00:00-08:00",
       "isDaytime": false,
       "temperature": 30,
       "temperatureUnit": "F",
       "precipChance": 3,
       "windSpeed": "5 mph",
-      "windDirection": "SE",
+      "windDirection": "SW",
       "shortForecast": "Mostly Cloudy",
       "detailedForecast": "",
       "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
     },
     "hourly": [
-      {
-        "name": "",
-        "startTime": "2027-01-01T20:00:00-08:00",
-        "isDaytime": false,
-        "temperature": 30,
-        "temperatureUnit": "F",
-        "precipChance": 3,
-        "windSpeed": "5 mph",
-        "windDirection": "SE",
-        "shortForecast": "Mostly Cloudy",
-        "detailedForecast": "",
-        "icon": "https://api.weather.gov/icons/land/night/bkn?size=small"
-      },
       {
         "name": "",
         "startTime": "2027-01-01T21:00:00-08:00",
@@ -179,12 +166,25 @@
         "shortForecast": "Light Snow",
         "detailedForecast": "",
         "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
+      },
+      {
+        "name": "",
+        "startTime": "2027-01-02T08:00:00-08:00",
+        "isDaytime": true,
+        "temperature": 30,
+        "temperatureUnit": "F",
+        "precipChance": 81,
+        "windSpeed": "0 mph",
+        "windDirection": "",
+        "shortForecast": "Light Snow",
+        "detailedForecast": "",
+        "icon": "https://api.weather.gov/icons/land/day/snow,80?size=small"
       }
     ],
     "periods": [
       {
         "name": "Tonight",
-        "startTime": "2027-01-01T20:00:00-08:00",
+        "startTime": "2027-01-01T21:00:00-08:00",
         "isDaytime": false,
         "temperature": 28,
         "temperatureUnit": "F",
@@ -370,12 +370,12 @@
       "stationName": "Wallace Viaduct",
       "distanceKm": 1.5,
       "elevationM": 851.0016,
-      "timestamp": "2027-01-02T04:00:00+00:00",
+      "timestamp": "2027-01-02T04:45:00+00:00",
       "textDescription": "",
       "temperatureF": 29,
-      "windMph": 2,
+      "windMph": 1,
       "windGustMph": 5,
-      "windDirection": 84,
+      "windDirection": 98,
       "humidity": 98,
       "representative": true
     },
@@ -395,8 +395,8 @@
     "forecastPageUrl": "https://forecast.weather.gov/MapClick.php?lat=47.474&lon=-115.928",
     "snow": {
       "next24In": 1.3,
-      "next48In": 2.5,
-      "next72In": 3.4,
+      "next48In": 2.6,
+      "next72In": 3.5,
       "gridUpdated": "2027-01-01T22:16:13+00:00"
     }
   }
